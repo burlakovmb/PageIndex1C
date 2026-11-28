@@ -19,6 +19,8 @@
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <hierarchyType>HierarchyFoldersAndItems</hierarchyType>
   <levelCount>5</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>

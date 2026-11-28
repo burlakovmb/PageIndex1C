@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="626f9a28-0cc7-40b8-932e-b6a373d35dcf">
-  <name>ИндексацияСтраницДокументовТесты</name>
+  <name>ТестыИндексацииСтраницДокументов</name>
   <synonym>
     <key>ru</key>
     <value>Индексация страниц документов: тесты</value>
@@ -24,7 +24,7 @@
   <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="4902fc65-3677-4de0-8676-489d0fc2cc92"/>
   <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="16a50b43-dd2c-486b-9f86-83a31ebe3899"/>
   <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
-  <namePrefix>ИндексацияСтраницДокументовТесты</namePrefix>
+  <namePrefix>Тесты</namePrefix>
   <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
   <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
   <defaultRunMode>ManagedApplication</defaultRunMode>
