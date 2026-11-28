@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="efc29096-4497-457c-9707-c228b8d55e4d">
+  <name>ИндексацияСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов</value>
+  </synonym>
+  <rootURL>pageindex</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="0b516ea8-af88-4631-8dab-2c77fe780947">
+    <name>Документы</name>
+    <template>/documents</template>
+    <methods uuid="82b88991-5978-4da7-8ed7-a933bcc6c3b8">
+      <name>ПолучитьДокументы</name>
+      <httpMethod>GET</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументыGET</handler>
+    </methods>
+    <methods uuid="c5dbf5e8-4905-4404-9f7e-49e3b0f6b415">
+      <name>СоздатьДокумент</name>
+      <httpMethod>POST</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументыPOST</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="c5009274-989f-4245-90e2-872cbfd81a5e">
+    <name>Документ</name>
+    <template>/documents/{doc_id}</template>
+    <methods uuid="f36e604b-d19b-429d-a00a-4a926252b886">
+      <name>ПолучитьДокумент</name>
+      <httpMethod>GET</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументGET</handler>
+    </methods>
+    <methods uuid="46ef9bb9-e107-49a2-8dbf-ce5531a0ccdd">
+      <name>УдалитьДокумент</name>
+      <httpMethod>DELETE</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументDELETE</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="fbae27e1-1e12-4840-8c00-e41ef8a5bd11">
+    <name>ДеревоДокумента</name>
+    <template>/documents/{doc_id}/tree</template>
+    <methods uuid="4d418ce0-d958-4565-9720-fdab2cb06a0d">
+      <name>ПолучитьДерево</name>
+      <httpMethod>GET</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДеревоGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="72f5b91c-ec0b-42d7-b818-8a4eb407335d">
+    <name>СтраницыДокумента</name>
+    <template>/documents/{doc_id}/pages</template>
+    <methods uuid="33520584-e6cb-41e4-9baf-ccbdaa826784">
+      <name>ПолучитьСтраницы</name>
+      <httpMethod>GET</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикСтраницыGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="ced36432-b232-4c21-aa42-39f560b73ec8">
+    <name>Чат</name>
+    <template>/chat/completions</template>
+    <methods uuid="54949aaa-dc2f-40d5-afd2-0010f6309dc0">
+      <name>ЗавершитьЧат</name>
+      <httpMethod>POST</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОбработчикЧатЗавершенияPOST</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="1840c1b8-abd9-49b0-81d5-6a5849fab1fc">
+    <name>MCP</name>
+    <template>/mcp</template>
+    <methods uuid="da62964d-e682-492d-ba41-2b13df0d1812">
+      <name>ОбработатьMCP</name>
+      <httpMethod>POST</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовИнструментыАгентаСервер.ОбработчикMCPЗавершенияPOST</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

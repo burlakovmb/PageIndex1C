@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00631af3-023c-4cce-87a4-ce82e341af49">
+  <producedTypes>
+    <managerType typeId="05d57106-7ffc-44f9-a228-8405a24b607d" valueTypeId="2863b933-d22b-4721-87a7-a383092080ea"/>
+    <valueManagerType typeId="3a33ffd3-4e5a-4abd-a868-c5e080964d31" valueTypeId="487176aa-2cb0-4f56-8b66-c49a8502b572"/>
+    <valueKeyType typeId="7c9decce-c32c-4437-9e87-42306a843229" valueTypeId="fc92c98b-0fff-4639-bbfa-9776d4de1c58"/>
+  </producedTypes>
+  <name>МинимумСтраницПараллельнойИндексации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Минимум страниц параллельной индексации</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

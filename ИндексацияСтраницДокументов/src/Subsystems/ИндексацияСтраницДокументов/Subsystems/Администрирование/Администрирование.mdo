@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3b81f8b-27a2-453b-bec2-6b3242c8e8e4">
+  <name>Администрирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Администрирование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ПодключенияLLM</content>
+  <content>Catalog.МоделиLLM</content>
+  <content>Catalog.КлючиДоступа</content>
+  <content>Constant.ТаймаутЗапросаLLM</content>
+  <content>Constant.ТаймаутЗапросаCloud</content>
+  <content>Constant.ЛимитОжиданияИнструментаСек</content>
+  <content>Constant.ЛимитСимволовОтветаИнструмента</content>
+  <content>Constant.МаксимумСтраницВЗапросе</content>
+  <content>Constant.ПорогПервойЧастиСтруктуры</content>
+  <content>Constant.МаксимумХодовАгента</content>
+  <content>Constant.МаксимумСловСаммариУзла</content>
+  <content>Constant.МинимумСтраницПараллельнойИндексации</content>
+  <content>Constant.МаксимумПараллельныхЗаданийИндексации</content>
+  <content>Constant.ИспользоватьЛокальнуюИндексацию</content>
+  <content>Constant.ИспользоватьАгентскийЧат</content>
+  <content>Constant.ИспользоватьMCPСервис</content>
+  <content>Constant.ИспользоватьОблакоИндексацииСтраницДокументов</content>
+  <content>FunctionalOption.ИспользоватьЛокальнуюИндексацию</content>
+  <content>FunctionalOption.ИспользоватьАгентскийЧат</content>
+  <content>FunctionalOption.ИспользоватьMCPСервис</content>
+  <content>FunctionalOption.ИспользоватьОблакоИндексацииСтраницДокументов</content>
+  <content>ScheduledJob.ОчисткаСобытийДиалогов</content>
+  <content>Role.НастройкаПодключенийLLM</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

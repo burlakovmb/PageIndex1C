@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1798f670-a01d-4c52-94f7-7a9436f24d31">
+  <producedTypes>
+    <selectionType typeId="d93c3485-bd51-40db-bf08-3efb409a9325" valueTypeId="88b8ce5c-b575-4369-85ae-4b002ba07b22"/>
+    <listType typeId="ec7173aa-94af-4397-9ae9-fc7d868b98c9" valueTypeId="0e5fcd8f-f66b-4d60-81fd-4bbd7101c4f6"/>
+    <managerType typeId="3c612bcb-cca9-4902-b956-bac4a384b939" valueTypeId="50744b49-004f-49ae-8d9f-03650bb60930"/>
+    <recordSetType typeId="19cc7bb1-5462-4595-8dde-8ea1af32f4b5" valueTypeId="5de34dd8-5115-4c01-87b5-84ff621c9939"/>
+    <recordKeyType typeId="94dab4fe-4801-478d-ba63-bc8dd9be2676" valueTypeId="4c3452df-aa1f-4a97-bfa3-3d8a1be9ed7d"/>
+    <recordType typeId="114debd5-eb17-4fc7-9ba0-f3ac15dc1714" valueTypeId="8645b1fe-5a83-48b4-a42d-9902db212099"/>
+    <recordManagerType typeId="a41684cf-f4d8-499e-a944-00fdc87e6272" valueTypeId="3486af65-114e-4c02-b655-65131be66404"/>
+  </producedTypes>
+  <name>СообщенияДиалогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения диалогов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2a44e97a-bedc-42f2-a76b-745f24bca5a7">
+    <name>Роль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль</value>
+    </synonym>
+    <type>
+      <types>EnumRef.РолиСообщений</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="b95764e7-4356-44a1-83c1-ae3c31c4cf60">
+    <name>Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ab837228-2b5c-4671-a17c-d5138b78b00f">
+    <name>ДатаСоздания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4225be06-8259-4a62-b6c5-e203caff42fa">
+    <name>ТокеныЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токены запроса</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c6c5a682-8f16-4901-8909-2c00b125f032">
+    <name>ТокеныОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токены ответа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>19</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a53d7b8f-fb25-4eb5-9e62-c81db59aed57">
+    <name>Диалог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Диалог</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДиалогиСДокументами</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="2275817f-7235-4ad1-9c79-67b4898163e9">
+    <name>НомерСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер сообщения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

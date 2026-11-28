@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a10bf37-97fa-46c9-aefc-44d588322c7d">
+  <name>ИндексацияСтраницДокументовМакетКолонкиСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: макет колонки (сервер)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e87baae-12ce-4fec-b105-ac441d8b96c4">
+  <name>Диалоги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диалоги</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ДиалогиСДокументами</content>
+  <content>InformationRegister.СообщенияДиалогов</content>
+  <content>InformationRegister.СобытияДиалогов</content>
+  <content>Role.ВедениеДиалоговСДокументами</content>
+  <content>CommonModule.ИндексацияСтраницДокументовДиалогиВызовСервера</content>
+  <content>CommonModule.ИндексацияСтраницДокументовДиалогиКлиент</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

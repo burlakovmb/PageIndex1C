@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69f7312e-65a9-48f3-8291-de883423727b">
+  <producedTypes>
+    <selectionType typeId="e176037a-ab7b-4da2-b111-47d19a5124cc" valueTypeId="e54cb3c6-1d01-47dc-b6eb-0b0522852118"/>
+    <listType typeId="eda8fbde-b5e4-4f9d-bfb5-86fa436f372c" valueTypeId="26044997-37b8-4c24-861e-26e33c00dbac"/>
+    <managerType typeId="2917a4f2-4643-45b4-8289-eac19bf9650f" valueTypeId="b3c18103-62bd-4a21-92d8-f4504abce63c"/>
+    <recordSetType typeId="f340bc56-7456-4a28-8e33-0dc895cb7678" valueTypeId="c7beeffb-5972-4d1c-ae83-3cf1d4dd63f0"/>
+    <recordKeyType typeId="e67e3b0a-21e4-470e-ae68-98519ba46434" valueTypeId="ad4c90f3-14e3-429a-85c6-2356d7792ace"/>
+    <recordType typeId="7c2dd6ea-00f5-46fe-b151-816a760be23d" valueTypeId="3d801b2c-2a57-4c9b-93f8-d7e3e59909ff"/>
+    <recordManagerType typeId="35a9ae97-93f5-4395-86a5-85e2e76afaaf" valueTypeId="5e4ff5f2-6fe1-41cb-a5c1-adba4a8bf473"/>
+  </producedTypes>
+  <name>ТекстыСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тексты страниц документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="96d30236-da12-46bf-99b7-cb24018852b4">
+    <name>Текст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="8bb75183-09f7-40ab-9ccb-7346a7b9f66c">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИндексируемыеДокументы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="9c68463a-5982-408a-94f1-212cc1b68234">
+    <name>НомерСтраницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер страницы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

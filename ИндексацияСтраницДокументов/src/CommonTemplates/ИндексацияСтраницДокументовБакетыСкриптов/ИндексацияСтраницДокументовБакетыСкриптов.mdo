@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a68c83ae-4330-419d-b2c5-f22a47dda5b9">
+  <name>ИндексацияСтраницДокументовБакетыСкриптов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бакеты скриптов</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

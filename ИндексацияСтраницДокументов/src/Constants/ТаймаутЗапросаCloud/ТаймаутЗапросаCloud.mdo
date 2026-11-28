@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af712fe0-7aad-4d9b-9f75-fded5c357fb8">
+  <producedTypes>
+    <managerType typeId="13881072-2a57-42cb-a8c8-b6678d6aca14" valueTypeId="45094744-85ed-4a98-89d9-f280fb86561a"/>
+    <valueManagerType typeId="47997a48-7376-4b64-8b71-a0526e60e70a" valueTypeId="49d1b4be-6774-4468-ae0d-15bffe686855"/>
+    <valueKeyType typeId="772ee1f6-f8b2-4d63-9641-b3c619e12e81" valueTypeId="53bbdb21-c5e0-48c8-b6a9-5d37eb35a4f8"/>
+  </producedTypes>
+  <name>ТаймаутЗапросаCloud</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймаут запроса облака</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

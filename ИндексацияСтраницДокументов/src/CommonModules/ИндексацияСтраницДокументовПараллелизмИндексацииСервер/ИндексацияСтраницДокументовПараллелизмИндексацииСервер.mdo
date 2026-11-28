@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba9c5b89-c932-4465-a626-277900c01da8">
+  <name>ИндексацияСтраницДокументовПараллелизмИндексацииСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: параллелизм индексации (сервер)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

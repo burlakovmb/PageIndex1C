@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="635a9111-9830-4acd-8e27-cb76f7af9ae0">
+  <producedTypes>
+    <managerType typeId="d25301c6-8972-4557-ba63-260270fefa59" valueTypeId="4e1c1e89-7ee5-4c10-9b4d-969889f58c54"/>
+    <valueManagerType typeId="4d28aa7c-4a31-41e5-ba72-8f1f9c52abb7" valueTypeId="14fd1ab1-7599-475f-80fd-ec9223ebcfcb"/>
+    <valueKeyType typeId="96f60af8-b09b-43aa-8051-7af06cda2f8d" valueTypeId="4d327083-7754-4146-987a-a97395e574ef"/>
+  </producedTypes>
+  <name>ИспользоватьMCPСервис</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать MCP-сервис</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

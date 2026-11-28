@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7a1fb451-6dd0-4a8d-acc3-3d0de470e77a">
+  <name>ИндексацияСтраницДокументовФразыКолонтитулов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фразы колонтитулов</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

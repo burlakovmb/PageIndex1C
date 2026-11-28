@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="07641185-3fb4-48a4-aa0d-1ac940fa08d1">
+  <name>ИндексацияСтраницДокументовТаблицаГлифов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таблица глифов</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

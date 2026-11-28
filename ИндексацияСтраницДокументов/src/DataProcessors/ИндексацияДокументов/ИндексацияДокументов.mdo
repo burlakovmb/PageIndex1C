@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e9d3c40-c8cc-46d4-985c-7fc03848a19a">
+  <producedTypes>
+    <objectType typeId="ba8c0dcc-4cf9-4ece-a160-dc250c577332" valueTypeId="6b0ea3d9-245f-4a1d-a76f-2f688b124722"/>
+    <managerType typeId="80cd1cf9-8771-4ded-93e5-1c247fc529c5" valueTypeId="f47ab851-f8ff-4ff1-b4ce-623d1bf42d5e"/>
+  </producedTypes>
+  <name>ИндексацияДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="32ad1382-c081-414c-abae-8c96b6ec8708">
+  <producedTypes>
+    <refType typeId="82c78d2e-5d69-46af-b269-b53100c4e45f" valueTypeId="953a8c4c-e30d-4648-b1d5-1ae24486c8c2"/>
+    <listType typeId="34312d4f-e738-436b-80b5-ebe0053c739e" valueTypeId="2212b72b-7191-49c4-a0c4-8c6b59d94e79"/>
+    <managerType typeId="6fb10e71-7dc2-4fe5-80a7-f642a8ee7ef8" valueTypeId="7aa8efab-609b-4a36-b825-25117acca289"/>
+  </producedTypes>
+  <name>ТипыСобытийДиалога</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы событий диалога</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bf462b12-610a-4ecd-bfaa-af84e1a1929f">
+    <name>Размышление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размышление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="46dc89b0-e052-4a1b-bfa4-d47917d816d1">
+    <name>ФрагментОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фрагмент ответа</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="78297b80-5be2-48a4-9b28-69f5ffdc1dad">
+    <name>ВызовИнструмента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вызов инструмента</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4895204f-f8bf-4ec9-8dae-ff1a7083ee01">
+    <name>РезультатИнструмента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат инструмента</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="89761137-6fb5-4321-9f34-38471db84678">
+    <name>ФинальныйОтвет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Финальный ответ</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

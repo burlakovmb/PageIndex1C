@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="50140f2a-6eb9-4dba-aeec-d44e109ec700">
+  <name>ИндексацияСтраницДокументовАгентЧатаСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: агент чата (сервер)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

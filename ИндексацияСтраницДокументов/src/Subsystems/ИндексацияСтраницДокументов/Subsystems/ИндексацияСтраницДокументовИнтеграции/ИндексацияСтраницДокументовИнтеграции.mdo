@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="22c6301c-5929-48cd-bd50-99e94e77db9e">
+  <name>ИндексацияСтраницДокументовИнтеграции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: интеграции</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>HTTPService.ИндексацияСтраницДокументов</content>
+  <content>CommonModule.ИндексацияСтраницДокументовИнтеграцияLLMСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовИнтеграцияCloudСервер</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d4ce025-70df-4ca8-adb3-7a2af2b9205f">
+  <producedTypes>
+    <managerType typeId="c3ce7da4-f6b1-4c10-90b5-3e80bab3819c" valueTypeId="23460376-edf8-45de-bfae-27bb9310c4ab"/>
+    <valueManagerType typeId="8f604010-a917-4848-8fa3-b5cf5578259b" valueTypeId="53f95303-ba3d-4c03-a7de-dd5e28f83034"/>
+    <valueKeyType typeId="af5e387e-392a-43f8-8e8a-0c6c29d70cbf" valueTypeId="ca41bf71-282d-4ee7-9d74-94a6dd509d1a"/>
+  </producedTypes>
+  <name>ИспользоватьАгентскийЧат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать агентский чат</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

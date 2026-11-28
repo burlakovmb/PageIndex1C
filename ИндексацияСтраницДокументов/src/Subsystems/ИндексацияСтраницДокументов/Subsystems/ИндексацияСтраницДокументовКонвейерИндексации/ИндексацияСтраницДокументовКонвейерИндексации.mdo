@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="531d6c00-b20f-4f05-8836-b424ff6e4908">
+  <name>ИндексацияСтраницДокументовКонвейерИндексации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: конвейер индексации</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.ЗаданияИндексации</content>
+  <content>ScheduledJob.ОбработкаЗаданийИндексации</content>
+  <content>CommonModule.ИндексацияСтраницДокументовДокументыСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовДокументыВызовСервера</content>
+  <content>CommonModule.ИндексацияСтраницДокументовДокументыКлиент</content>
+  <content>CommonModule.ИндексацияСтраницДокументовЗаданияИндексацииСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовКлассическаяИндексацияСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовИндексацияMarkdownСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовОглавленияСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовСборкаДереваСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовОптимизацияДереваСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовПараллелизмИндексацииСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовИменованиеКлиентСервер</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

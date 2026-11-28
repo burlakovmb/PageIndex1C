@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="26fec827-4d06-4afb-a3fa-2a84553b744a">
+  <producedTypes>
+    <managerType typeId="d126cb3d-9738-4508-974b-b6b6d9653951" valueTypeId="854ce508-6e5c-4e7e-a3b4-59f3daab8916"/>
+    <valueManagerType typeId="14438459-ad42-4712-80ef-7d1a0e1b3f70" valueTypeId="30351e2f-ae30-425e-bc08-2bf03d1badf3"/>
+    <valueKeyType typeId="4c7308a0-e280-4a1b-8ae3-6878569a9df3" valueTypeId="61ef4ad0-758a-417a-90e6-f925c3d16bfb"/>
+  </producedTypes>
+  <name>МаксимумХодовАгента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимум ходов агента</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

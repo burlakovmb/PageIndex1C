@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="74c95c62-9ab9-468b-a475-d3b4534260ef">
+  <producedTypes>
+    <objectType typeId="eeb4b34e-77b3-4c4c-86b9-35ed2c0b3d71" valueTypeId="bb39952b-814b-465c-96fc-b0dde52e3507"/>
+    <refType typeId="6bb1ac9a-7ca1-4a42-b9a6-f9ee9421903a" valueTypeId="d99ecc65-dae0-471a-8e78-6dd050cd9d14"/>
+    <selectionType typeId="2f74082d-5d7e-4158-a058-f0a8ce1a138c" valueTypeId="6b4e683d-94dd-423c-87ba-8f6b32587a6c"/>
+    <listType typeId="4f153968-3a74-4bb2-93b9-2ec3ee990a19" valueTypeId="24344f03-528f-4796-9b44-00415f3630d7"/>
+    <managerType typeId="8a28fc9b-b22f-4ced-932f-1f208ff4084d" valueTypeId="8018653a-90b6-4092-b1bd-25339d6e5f25"/>
+  </producedTypes>
+  <name>КлючиДоступа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ключи доступа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.КлючиДоступа.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.КлючиДоступа.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>1</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="e6af27cb-898b-4069-b0d3-eadc0e51c2bc">
+    <name>ВладелецКлюча</name>
+    <synonym>
+      <key>ru</key>
+      <value>Владелец ключа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5f326bbb-dcbd-4878-a02b-03002ba0abea">
+    <name>Маска</name>
+    <synonym>
+      <key>ru</key>
+      <value>Маска</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="585654ed-03b8-4fa3-98dc-b27d1ade9112">
+    <name>Тип</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="07c74ac7-720d-4525-af1e-dad9e0265864">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

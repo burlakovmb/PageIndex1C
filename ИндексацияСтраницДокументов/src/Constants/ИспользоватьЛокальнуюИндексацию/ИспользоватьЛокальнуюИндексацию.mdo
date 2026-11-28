@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af72eab2-6564-4a31-8626-926ea4be5cc3">
+  <producedTypes>
+    <managerType typeId="d3e7103a-737f-4976-910c-3593df6cc6c2" valueTypeId="bef23dd0-7452-45d2-8bc6-012435b4f35c"/>
+    <valueManagerType typeId="c882a9b7-c360-4fbb-84b5-ab1b18a4debc" valueTypeId="266585a6-87bd-403e-b4d5-a0dd8da02f4b"/>
+    <valueKeyType typeId="055f8280-8e8b-47cb-bb2b-117cc257c591" valueTypeId="7a9f1ecd-f1ea-4f3a-8982-27dd3e8b0707"/>
+  </producedTypes>
+  <name>ИспользоватьЛокальнуюИндексацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать локальную индексацию</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

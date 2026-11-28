@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5bf475a1-7ddc-4fcc-9bbd-52fa2f079ff0">
+  <producedTypes>
+    <objectType typeId="ee312ddd-3fab-45f7-9c1e-45ced3b9139d" valueTypeId="f2a2ccef-9bc9-4a0c-a2e8-c8987ca6bdcb"/>
+    <refType typeId="9fb5bada-bd0a-4c0c-81b4-dfaf5453b9e7" valueTypeId="45e9112c-ec16-41cb-ad57-50dc8638ad46"/>
+    <selectionType typeId="7c0cf78c-b5e3-48b9-817b-1cd21c6240d0" valueTypeId="a7494e80-d9cb-4a99-973c-aecff2a8ae56"/>
+    <listType typeId="72d29684-234c-485d-ae3d-cf7e70c66327" valueTypeId="8a33d45c-90be-44df-bf0c-c8d6f3b07f19"/>
+    <managerType typeId="1b5e7bf9-7afa-493b-a444-fd6563acc2c7" valueTypeId="fe66d8f4-914f-421c-8da2-bf61c501a47a"/>
+  </producedTypes>
+  <name>ПапкиДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Папки документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПапкиДокументов.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ПапкиДокументов.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <hierarchical>true</hierarchical>
+  <hierarchyType>HierarchyFoldersAndItems</hierarchyType>
+  <levelCount>5</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="68428707-6dea-449c-9be7-036065baebbe">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

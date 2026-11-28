@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6771efd8-0b66-4e6a-bf89-8e5fef52c94b">
+  <name>ИндексацияСтраницДокументовХранение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Индексация страниц документов: хранение</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonTemplate.ИндексацияСтраницДокументовТаблицаГлифов</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовНормализованныеЮникоды</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовБакетыСкриптов</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовКатегорииЮникода</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовСтандартныеКодировки</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовСловариЗаголовков</content>
+  <content>CommonTemplate.ИндексацияСтраницДокументовФразыКолонтитулов</content>
+  <content>CommonModule.ИндексацияСтраницДокументовPDFОбъектыСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовPDFПотокиСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовPDFШрифтыСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовPDFТекстСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовPDFСпаныСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовЮникодСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовМакетСтрокиСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовМакетКолонкиСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовМакетБлокиСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовНумерацияСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовСтатистикаДокументаСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовКлассификацияСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовЗаголовкиСервер</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

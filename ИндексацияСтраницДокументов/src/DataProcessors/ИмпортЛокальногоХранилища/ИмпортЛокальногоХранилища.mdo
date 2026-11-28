@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f063780-13aa-42c5-be3f-47c50da8ede3">
+  <producedTypes>
+    <objectType typeId="6dd3a65c-0d0c-4be4-8b7e-a11620e0db62" valueTypeId="a50675b0-5891-4d84-a2ec-0ca60c3ae78b"/>
+    <managerType typeId="ca614cd0-15bf-4ae7-b2a8-d3a59a4147f5" valueTypeId="5d017b7d-04b6-40a7-a44e-7e284264798b"/>
+  </producedTypes>
+  <name>ИмпортЛокальногоХранилища</name>
+  <synonym>
+    <key>ru</key>
+    <value>Импорт локального хранилища</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>

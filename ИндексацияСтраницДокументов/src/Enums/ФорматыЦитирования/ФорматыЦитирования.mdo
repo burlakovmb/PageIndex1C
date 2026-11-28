@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="019063d5-750b-458c-9a68-a93769b97974">
+  <producedTypes>
+    <refType typeId="2d5c83c4-0a6f-49af-adc7-863a95c2b83e" valueTypeId="4c77a1e7-c199-4988-a83b-0ac23d5c94e5"/>
+    <listType typeId="3c7091ff-4cba-4b06-8c15-3aa8a193fa4b" valueTypeId="69a55eb0-ec7c-4dcb-a2fe-3648735e5cd4"/>
+    <managerType typeId="ecbee070-895e-46b9-9418-00481cfdc520" valueTypeId="b9ae9539-9916-40cd-8d03-49eca9c2c508"/>
+  </producedTypes>
+  <name>ФорматыЦитирования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форматы цитирования</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b798b335-ff3c-4ab8-a1e9-857fe041bad3">
+    <name>Markdown</name>
+    <synonym>
+      <key>ru</key>
+      <value>Markdown</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f13ca59a-da19-40a0-ad71-8f3d78f0a888">
+    <name>Теги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Теги</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
