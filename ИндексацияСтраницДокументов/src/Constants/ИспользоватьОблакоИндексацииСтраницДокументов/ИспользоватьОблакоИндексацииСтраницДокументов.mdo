@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02174708-91aa-4880-ad8a-1d42bf71130b">
+  <producedTypes>
+    <managerType typeId="eed3f89f-b0da-4c88-9b1d-a52ac9b57eac" valueTypeId="c99c969a-ed12-48da-81a1-90b1bbf37a46"/>
+    <valueManagerType typeId="a2f5b318-73e6-4031-9e15-ffc3b431e0e8" valueTypeId="eed678e6-195b-49dd-8adb-0ce88d645eb0"/>
+    <valueKeyType typeId="38d2fddf-77ce-47ec-9ef6-48140ced3618" valueTypeId="f34f47d8-45e1-4976-8152-c9428f4d41c4"/>
+  </producedTypes>
+  <name>ИспользоватьОблакоИндексацииСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать облако индексации страниц документов</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

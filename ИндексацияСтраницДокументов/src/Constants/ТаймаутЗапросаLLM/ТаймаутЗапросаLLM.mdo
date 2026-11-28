@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81d5a82d-c314-4506-a6b3-be0850862b28">
+  <producedTypes>
+    <managerType typeId="4ace13ad-7229-4ba0-a715-fe95566a331a" valueTypeId="13c3da6b-a2a6-4afc-88cd-a897b241d748"/>
+    <valueManagerType typeId="0188511c-2457-440f-91c9-84f8b11b9213" valueTypeId="b0d2befc-46fb-42c1-a722-9a8f416c900c"/>
+    <valueKeyType typeId="36c310fe-5786-4dae-8146-5e165f63f55e" valueTypeId="07d606d2-fd29-4b4a-9272-8b802904b7fc"/>
+  </producedTypes>
+  <name>ТаймаутЗапросаLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймаут запроса LLM</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

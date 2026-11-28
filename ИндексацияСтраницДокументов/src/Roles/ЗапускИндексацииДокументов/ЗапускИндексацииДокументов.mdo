@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eae72668-b3c4-433c-9dac-ddfe59740290">
+  <name>ЗапускИндексацииДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запуск индексации документов</value>
+  </synonym>
+</mdclass:Role>

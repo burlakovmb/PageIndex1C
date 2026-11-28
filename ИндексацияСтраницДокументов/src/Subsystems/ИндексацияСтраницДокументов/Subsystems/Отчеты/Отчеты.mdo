@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ecaf0e9c-f097-4426-bc6b-495177887cfb">
+  <name>Отчеты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчеты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Report.ИспользованиеТокенов</content>
+  <content>Role.ЧтениеОтчетовИндексацииСтраницДокументов</content>
+  <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
+</mdclass:Subsystem>

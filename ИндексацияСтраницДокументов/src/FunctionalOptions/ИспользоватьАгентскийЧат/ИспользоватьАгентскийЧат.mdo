@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cef1969-b830-4950-b80a-fdba2590b185">
+  <name>ИспользоватьАгентскийЧат</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать агентский чат</value>
+  </synonym>
+  <location>Constant.ИспользоватьАгентскийЧат</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2374a3df-4301-4709-b99b-0ce50f36b986">
+  <producedTypes>
+    <objectType typeId="e10c39b4-8269-4a6a-8e3e-8f4480089021" valueTypeId="830a7592-bea8-49b5-86a0-9fcb7c2b42f4"/>
+    <refType typeId="55ece1b8-bae4-43c6-9779-2d82726d8a7e" valueTypeId="61b4eafe-4b54-4ea3-8244-2b7a06daf098"/>
+    <selectionType typeId="6a2054c9-6a65-48ad-aa0f-88be4d1455a3" valueTypeId="d1cfdf9d-a5b3-4ef1-8d1e-0b93445a5476"/>
+    <listType typeId="03844b36-a32b-4b9c-90eb-e8c65dbf8ecf" valueTypeId="eb13fd01-82af-49fa-8fec-44028d2ab160"/>
+    <managerType typeId="697f5bcc-ca43-4e50-8f28-a0a4074c1bbb" valueTypeId="3ed0c613-fbd5-40c7-b98f-71c48f699f87"/>
+  </producedTypes>
+  <name>ДиалогиСДокументами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диалоги с документами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ДиалогиСДокументами.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ДиалогиСДокументами.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>1</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>36</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="98baaad5-2c83-4d0a-b2a5-ee4e8d479f95">
+    <name>Модель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.МоделиLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a776c215-b0f8-4878-b0fc-37a071693519">
+    <name>ФорматЦитат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формат цитат</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ФорматыЦитирования</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6854cf2a-4ee3-4f51-8b5c-9a6531bbd79c">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5464f432-2e83-4327-82fd-9ac00943b608">
+    <name>ИдентификаторРанта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор ранта</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="765b74af-f9aa-4a19-8d47-ca40365b5ceb">
+    <name>НомерПоследовательности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер последовательности</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="029c3451-5913-4c9f-bcb4-6744dc3d2c17">
+    <name>ДатаСоздания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата создания</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="98965773-b1dd-4fff-919f-0d40d559450e">
+    <name>ПоследняяАктивность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Последняя активность</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="b215a9e8-62c3-4030-9d9e-75ee82cf3a73">
+    <producedTypes>
+      <objectType typeId="c9033929-1f90-4d16-a9f1-17e87e2c3a90" valueTypeId="e9daab4b-6e0d-4dc1-bc35-1d50dc29f1be"/>
+      <rowType typeId="37b3d854-c802-41cf-a70c-651379549249" valueTypeId="5d8d07a8-b920-4f75-86b2-f581f8c56198"/>
+    </producedTypes>
+    <name>Документы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы</value>
+    </synonym>
+    <attributes uuid="81e32609-5eb9-4b11-84f6-5b29641ecd44">
+      <name>Документ</name>
+      <synonym>
+        <key>ru</key>
+        <value>Документ</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ИндексируемыеДокументы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8e20cc3-1c31-4f42-9bce-1def6e278ce7">
+  <name>ИспользоватьОблакоИндексацииСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать облако индексации страниц документов</value>
+  </synonym>
+  <location>Constant.ИспользоватьОблакоИндексацииСтраницДокументов</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

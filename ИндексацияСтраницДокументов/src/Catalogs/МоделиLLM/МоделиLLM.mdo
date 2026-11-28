@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ff63920e-b0ce-422e-bf92-b1f67b5cdd8f">
+  <producedTypes>
+    <objectType typeId="4e02075e-123d-4541-be45-d7460da331dc" valueTypeId="5e668822-1d67-459b-8135-8f7117f683f2"/>
+    <refType typeId="40726128-fa55-409a-8b9b-c98c8f26f208" valueTypeId="6a96a465-74f9-4a94-a45b-47869b4e04de"/>
+    <selectionType typeId="302bb6ca-3df3-4423-80ad-bc8bd74a35cb" valueTypeId="f7016282-1550-496b-9f83-ef5b73505de0"/>
+    <listType typeId="03a05fec-a292-4094-89ce-47af6c453fcc" valueTypeId="43e0adee-c473-4c46-b90c-0f164ced20f3"/>
+    <managerType typeId="f2282974-9c74-43aa-a62e-314bf98ca57e" valueTypeId="c1b629e1-fa1f-4b0b-9f49-61ad3e5c72b5"/>
+  </producedTypes>
+  <name>МоделиLLM</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модели LLM</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МоделиLLM.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.МоделиLLM.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>1</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>120</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="804a897e-3b89-4639-936b-3e6346c78c47">
+    <name>Подключение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подключение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПодключенияLLM</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cab342ed-a0a0-4e77-a573-2af6b504b904">
+    <name>ИдентификаторМодели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор модели</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>120</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b7df778e-c3be-4b40-8745-c8dd6f001483">
+    <name>Назначение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Назначение</value>
+    </synonym>
+    <type>
+      <types>EnumRef.НазначенияМоделей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="91a0045a-3fa5-4d63-b8d4-ace8627bc7f7">
+    <name>МаксимальныйКонтекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный контекст</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8ba88d36-5fd1-4cbe-85df-af155cdaa5dd">
+    <name>Активность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активность</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

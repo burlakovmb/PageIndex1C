@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6d8dcaa-1a34-4e1a-8ebd-691a05d5e752">
+  <producedTypes>
+    <selectionType typeId="39c54fa5-e823-4c46-b8b0-0791c13a0fef" valueTypeId="64616d27-ab11-40ed-9bef-06baa90b9df2"/>
+    <listType typeId="0a4c014c-40e0-4db3-8ca5-c29818238780" valueTypeId="d51d8ec7-b0dd-450b-a379-9d306a331b49"/>
+    <managerType typeId="0a23a2ae-b080-4e9d-b64e-61ddeeeba0b6" valueTypeId="58de4c08-af16-4d45-80b4-338d536103fb"/>
+    <recordSetType typeId="04d10e08-9d9c-4c1d-8cdf-05895c5bc962" valueTypeId="0ae5fd3f-86cf-46b6-a32f-b02ae83f88d0"/>
+    <recordKeyType typeId="40f28a62-49c1-48db-8330-1df717f194f6" valueTypeId="dcd0f94e-9d9f-408a-8521-cbc11e06f1d7"/>
+    <recordType typeId="3efdc9f3-fed5-44f3-a811-48ea68e66fe2" valueTypeId="698afa21-c9bc-4b2f-8ebb-69fe23f9583e"/>
+    <recordManagerType typeId="ae94486f-c5b7-442d-821f-510475760213" valueTypeId="5ab4e71c-3b03-4b91-a18c-4ad4ef773491"/>
+  </producedTypes>
+  <name>ЗаданияИндексации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задания индексации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="2ff0ab08-b6e1-4478-97e7-575739a82d1f">
+    <name>ДатаПостановки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата постановки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="0a54f3f6-877d-411c-8509-7cf438fb12a1">
+    <name>Попытки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Попытки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="66dec4a5-b2eb-4f1e-9178-59612f0f505f">
+    <name>Приоритет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приоритет</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="cbab9dd7-a427-445a-9725-198518f48d03">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИндексируемыеДокументы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

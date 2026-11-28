@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7ce9e1d-4275-43e4-8f45-96c462e19971">
+  <producedTypes>
+    <managerType typeId="0a7394a9-7177-434d-88ee-a5dd202bec79" valueTypeId="9c46c81e-27af-4744-9bbc-22df1f46c9e4"/>
+    <valueManagerType typeId="5892e421-e899-4c23-857b-0e958c70e261" valueTypeId="b9682a5a-72e6-442d-8743-7f23744f1561"/>
+    <valueKeyType typeId="48eb5e59-0a01-4bfa-84f7-bf6fac7f322a" valueTypeId="e46039f2-9950-4926-a409-8be82451f320"/>
+  </producedTypes>
+  <name>МаксимумСтраницВЗапросе</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимум страниц в запросе</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

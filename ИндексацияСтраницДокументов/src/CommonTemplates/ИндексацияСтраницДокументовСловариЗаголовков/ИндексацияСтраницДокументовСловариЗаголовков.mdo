@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="46f08cf8-b1a7-4c72-95c4-edf2d4bf18f2">
+  <name>ИндексацияСтраницДокументовСловариЗаголовков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Словари заголовков</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

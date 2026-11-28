@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75ba5ee0-4dbf-4df8-adc8-a80b8688ee04">
+  <producedTypes>
+    <refType typeId="fa0b63b6-11d3-47c2-8f57-641cd173d840" valueTypeId="e077d7de-feaf-4416-b75f-a2946c5b35e8"/>
+    <listType typeId="8195fb43-7207-42d0-be2f-eca395adcc1b" valueTypeId="cdc8a81b-f49d-417b-9049-df217442b47b"/>
+    <managerType typeId="0b4ce6f8-fc69-419d-80fe-30ae721fe58c" valueTypeId="cfaf6ebe-a2e9-48e1-bd97-76ed5f31605e"/>
+  </producedTypes>
+  <name>ИсточникиДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники документов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="94e99aba-65d6-4564-bbd4-e1dadee807ae">
+    <name>ЛокальныйФайл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Локальный файл</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3a03f82a-9258-4a28-81c0-25aef455bacf">
+    <name>ОблакоPageIndex</name>
+    <synonym>
+      <key>ru</key>
+      <value>Облако PageIndex</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

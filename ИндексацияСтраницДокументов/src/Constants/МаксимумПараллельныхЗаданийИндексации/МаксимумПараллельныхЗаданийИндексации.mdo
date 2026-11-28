@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b99719ce-c13b-4153-8996-6a3b9d22f917">
+  <producedTypes>
+    <managerType typeId="13b3a4f1-fcef-418b-8224-fbd3a939357e" valueTypeId="050ece54-ed8d-4076-bc73-b86f124f89ea"/>
+    <valueManagerType typeId="a0dcd535-daca-4858-906c-634b43e6d61c" valueTypeId="975eb7f4-a33b-4195-be86-b69f1d28aa44"/>
+    <valueKeyType typeId="2f079704-a7e2-447c-a6e0-f11c92d72ee4" valueTypeId="3fdf527c-eb08-46bc-ad5f-5f2a0c97d987"/>
+  </producedTypes>
+  <name>МаксимумПараллельныхЗаданийИндексации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимум параллельных заданий индексации</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

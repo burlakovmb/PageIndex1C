@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="84318cee-1abf-4fed-a210-7d0bc8af6548">
+  <name>ОчисткаСобытийДиалогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка событий диалогов</value>
+  </synonym>
+  <methodName>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОчиститьУстаревшиеСобытия</methodName>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

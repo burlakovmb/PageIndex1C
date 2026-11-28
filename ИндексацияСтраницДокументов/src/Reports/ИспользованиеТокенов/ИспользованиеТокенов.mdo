@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="145c162b-dff8-4c6b-9eef-4e9d9a4776da">
+  <producedTypes>
+    <objectType typeId="df5d4e15-8415-46f6-a9c1-4e1f08246d8c" valueTypeId="9464e687-168b-4c24-9591-e844bc63d7d5"/>
+    <managerType typeId="66bba153-4ad2-442a-a966-adc4ab6103a2" valueTypeId="d5186b3b-7248-4e62-a197-511371f81d0a"/>
+  </producedTypes>
+  <name>ИспользованиеТокенов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использование токенов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ИспользованиеТокенов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="cb93f3fa-1265-4b6b-be21-b25e3ec0f927">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

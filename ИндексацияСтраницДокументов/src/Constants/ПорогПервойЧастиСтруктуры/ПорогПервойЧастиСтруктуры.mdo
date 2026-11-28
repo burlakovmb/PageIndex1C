@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="058dee99-3bbb-4e25-b867-495288f512ce">
+  <producedTypes>
+    <managerType typeId="87382c2e-c096-4e5a-8367-b98ead562fec" valueTypeId="f9865cb4-b765-4a91-a164-4f33989f71c1"/>
+    <valueManagerType typeId="de830300-5651-448e-a2c0-ac4bdbd68357" valueTypeId="51298a55-24ab-4caf-bd3f-d9d396669a2b"/>
+    <valueKeyType typeId="0bfd5f38-ebb7-420c-b801-cd8c9e9e3bee" valueTypeId="938f10c8-ba48-426f-a480-401d4212a50f"/>
+  </producedTypes>
+  <name>ПорогПервойЧастиСтруктуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Порог первой части структуры</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

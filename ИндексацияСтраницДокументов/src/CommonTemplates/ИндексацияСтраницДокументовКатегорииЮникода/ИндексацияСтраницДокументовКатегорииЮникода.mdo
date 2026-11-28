@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="003b1a0b-d226-4b71-8676-b74e37e66256">
+  <name>ИндексацияСтраницДокументовКатегорииЮникода</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории Юникода</value>
+  </synonym>
+  <templateType>TextDocument</templateType>
+</mdclass:CommonTemplate>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad56102b-df20-41d0-a072-c620b6666776">
+  <producedTypes>
+    <managerType typeId="23e59a27-5ed9-4cd5-a6b2-585f5e4d48e2" valueTypeId="779d0bb1-eb60-4a62-9b85-006734285f99"/>
+    <valueManagerType typeId="483f49f9-f422-42b7-b48b-a60f4874558e" valueTypeId="ff75f094-2615-4c6b-a69b-f30eb35b1cdd"/>
+    <valueKeyType typeId="3e88f9ca-5efc-4c0b-9aa8-1966ca9b7eb7" valueTypeId="dc758d2a-09e0-47dd-8782-b7be4030c2d2"/>
+  </producedTypes>
+  <name>ЛимитОжиданияИнструментаСек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лимит ожидания инструмента, с</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="81df68ac-5a4f-4d74-9dff-6f9ebba103b1">
+  <producedTypes>
+    <selectionType typeId="8d474af9-2479-4784-a22d-0e88f60cfb81" valueTypeId="5f8827b7-2cb3-476d-85db-de00faf89f81"/>
+    <listType typeId="6ff68cdb-0ab7-43be-bdc8-0ef437f2ecf4" valueTypeId="a539f751-1887-4d1c-9dff-ae02abf6f791"/>
+    <managerType typeId="15ba89c2-3b0a-45ce-9cd0-e7ce6d6e3d76" valueTypeId="aaa27655-e07a-4954-982c-d629507c163f"/>
+    <recordSetType typeId="d2b62372-aaba-446d-b6ae-e96857e01309" valueTypeId="b3f85385-45b5-49f2-89d9-e0331017bc91"/>
+    <recordKeyType typeId="3263532a-9891-4b14-b11e-8e889e44a167" valueTypeId="2730de0c-5cd6-40a5-ae9d-0120336acdea"/>
+    <recordType typeId="97032dcc-066d-4d85-a54e-459bd38840f8" valueTypeId="9cbd2fb1-30a6-4b56-b689-ff12334005ae"/>
+    <recordManagerType typeId="58fb2a4f-f3c2-4e2b-acb7-2a680afc8ef5" valueTypeId="13002cb4-04b0-47d0-83ef-5bcde8b91b43"/>
+  </producedTypes>
+  <name>СобытияДиалогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>События диалогов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="028d3a9d-306e-4873-97e0-f12e88c9178a">
+    <name>ТипСобытия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип события</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыСобытийДиалога</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f80cfc6c-167b-4912-a54a-3f7d15a34b2d">
+    <name>Данные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8cb44ed0-b502-455a-bb74-0d46ba1e7093">
+    <name>ДатаСобытия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата события</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="7072bcba-1bac-45f4-a221-de7318061137">
+    <name>Диалог</name>
+    <synonym>
+      <key>ru</key>
+      <value>Диалог</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДиалогиСДокументами</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="73055705-249d-4b16-aebd-e4a8e682b1a1">
+    <name>Рант</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рант</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="ed411ba5-b45e-4f7f-8fba-76ce66c3041f">
+    <name>НомерПоследовательности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер последовательности</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ae95a41-22c1-41a6-8ff3-606ccccd0ace">
+  <name>ИспользоватьЛокальнуюИндексацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать локальную индексацию</value>
+  </synonym>
+  <location>Constant.ИспользоватьЛокальнуюИндексацию</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

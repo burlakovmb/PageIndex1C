@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3ca0a72-d012-4fc8-9230-ec395b4167ef">
+  <producedTypes>
+    <managerType typeId="68f2ed3b-2380-4323-9dcd-2522d37db633" valueTypeId="b74615ab-f0b3-4f12-8430-62743cca76f8"/>
+    <valueManagerType typeId="ca54427b-8b4a-411f-a7ba-53c21e5cea87" valueTypeId="a7542bf2-fea6-432e-acec-ba647bbce388"/>
+    <valueKeyType typeId="be27ce96-603c-48f4-b2b3-8c758e6363d0" valueTypeId="b32a86cd-cca1-45af-81f7-605915cad910"/>
+  </producedTypes>
+  <name>МаксимумСловСаммариУзла</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимум слов саммари узла</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

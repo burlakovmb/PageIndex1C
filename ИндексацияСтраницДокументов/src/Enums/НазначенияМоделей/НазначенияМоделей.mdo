@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="164ce7ba-dce5-494d-8500-c428f9d2e8fb">
+  <producedTypes>
+    <refType typeId="09626fda-1f5b-4ab7-9161-e7b67933ca6d" valueTypeId="a12c33d6-a6be-455d-a93b-61699b3b2d3c"/>
+    <listType typeId="92f930c6-8f7e-45ea-b7f5-14a283d2faa9" valueTypeId="fd1aa3ce-1ce7-401b-be39-ba71e710440b"/>
+    <managerType typeId="a5e34ef2-3ae4-43b5-b97d-1d2336d2e140" valueTypeId="5b7864f6-bdd3-4745-a4c1-7faab2016bf1"/>
+  </producedTypes>
+  <name>НазначенияМоделей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Назначения моделей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4624de9c-18c4-4f8f-b36f-3276c5379877">
+    <name>Индексация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индексация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2ef8f083-f7ac-449a-afca-9649674a5a19">
+    <name>Саммари</name>
+    <synonym>
+      <key>ru</key>
+      <value>Саммари</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f9785d3d-d790-4bb0-9125-a59c1ece67b4">
+    <name>Чат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Чат</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

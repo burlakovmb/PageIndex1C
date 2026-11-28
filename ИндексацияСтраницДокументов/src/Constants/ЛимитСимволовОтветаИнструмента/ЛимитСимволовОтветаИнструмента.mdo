@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="13a5f566-1e75-4345-871c-fd5e1af24ca8">
+  <producedTypes>
+    <managerType typeId="b51c078d-44dc-43d5-9243-847e4bf4b732" valueTypeId="b9a17845-7c0a-4c2c-9221-de76b89b27d0"/>
+    <valueManagerType typeId="07295bb7-2394-4d60-ac81-c8659caf0a05" valueTypeId="df558005-e282-4e5c-82fa-2c96e702e154"/>
+    <valueKeyType typeId="21938229-ed2c-4657-87e7-a014888e018f" valueTypeId="78d5c548-6920-43a4-aa1a-d3eabac134c6"/>
+  </producedTypes>
+  <name>ЛимитСимволовОтветаИнструмента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Лимит символов ответа инструмента</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

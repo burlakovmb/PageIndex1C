@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a70bfa3d-7a11-4256-b930-d0b24e832ed3">
+  <producedTypes>
+    <refType typeId="16be6529-010d-4c7f-99cc-04068fd7b605" valueTypeId="7c789894-bbb3-4d0a-b58b-d52053f80002"/>
+    <listType typeId="7e2c24e0-8ab9-43b1-8c21-910b5043f50b" valueTypeId="23c4b643-30cb-4b94-9157-906e4f14abec"/>
+    <managerType typeId="61bfdbaa-36cf-4e0e-a483-5caf79af9c61" valueTypeId="066b7285-95bd-4cca-8402-e5a73e653584"/>
+  </producedTypes>
+  <name>РолиСообщений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли сообщений</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="40388582-ae09-4c9f-89c1-05881172cdb6">
+    <name>Система</name>
+    <synonym>
+      <key>ru</key>
+      <value>Система</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0878680e-6be1-42c3-b6d7-850309fd5d10">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7d0e3edb-9d64-4f8e-82fb-22863414bd64">
+    <name>Ассистент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ассистент</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8f39bb35-63f1-4f55-8944-da11256e62f2">
+    <name>Инструмент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инструмент</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
