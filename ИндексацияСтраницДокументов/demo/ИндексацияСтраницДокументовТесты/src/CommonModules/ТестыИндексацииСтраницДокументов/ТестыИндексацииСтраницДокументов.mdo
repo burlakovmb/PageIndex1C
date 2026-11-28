@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b1e7544a-582f-44f4-877a-2439d6d99679">
+  <name>ТестыИндексацииСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тесты индексации страниц документов</value>
+  </synonym>
+  <comment>Тесты этапа 01: инвентаризация метаданных и обновление ИБ</comment>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
