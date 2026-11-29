@@ -1,0 +1,1209 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R12 0.12 Tf
+1 0 0 -1 55.0801 673.2 Tm
+[(\\mo)-3001.3(dules")]TJ
+56.5203 0 Td
+(and)Tj
+21.6 0 Td
+(in)Tj
+12.6 0 Td
+(ML)Tj
+20.8801 0 Td
+[(w)3001.3(e)]TJ
+16.0797 0 Td
+(use)Tj
+19.0801 0 Td
+(the)Tj
+19.0801 0 Td
+[(w)3001.3(ord)]TJ
+27.8398 0 Td
+(\\struc-)Tj
+-193.68 15 Td
+(ture".)Tj
+11.6398 15.3602 Td
+[(Lik)3001.3(ewise,)]TJ
+50.2797 0 Td
+(there)Tj
+29.7602 0 Td
+(is)Tj
+11.6398 0 Td
+(no)Tj
+16.0801 0 Td
+(standard)Tj
+48.7199 0 Td
+(terminology)Tj
+-168.12 15 Td
+(for)Tj
+16.9199 0 Td
+(\\the)Tj
+25.0801 0 Td
+[(t)2999.98(yp)-3001.3(e)]TJ
+25.4402 0 Td
+(of)Tj
+12.3602 0 Td
+(a)Tj
+8.88008 0 Td
+[(mo)-3000.69(dule",)]TJ
+49.6801 0 Td
+[(whic)3001.3(h)]TJ
+32.5199 0 Td
+(has)Tj
+19.9199 0 Td
+(aquired)Tj
+-190.8 14.8797 Td
+(names)Tj
+35.8801 0 Td
+[(suc)3001.3(h)]TJ
+26.5199 0 Td
+(as)Tj
+14.4 0 Td
+[(\\pac)3001.3(k)5000.61(age)]TJ
+49.4398 0 Td
+(description",)Tj
+69.1199 0 Td
+[(\\in)2998.66(ter-)]TJ
+-195.36 15 Td
+(face")Tj
+29.5199 0 Td
+(and)Tj
+22.8 0 Td
+(the)Tj
+20.1602 0 Td
+(ML)Tj
+21.9602 0 Td
+(term)Tj
+27.9602 0 Td
+(\\signature".)Tj
+-110.761 15.3602 Td
+(As)Tj
+18 0 Td
+[(w)3001.3(e)]TJ
+18 0 Td
+(shall)Tj
+28.0801 0 Td
+(see,)Tj
+23.0398 0 Td
+(the)Tj
+20.8801 0 Td
+(real)Tj
+23.5199 0 Td
+[(p)-2998.66(o)3000.69(w)3001.3(er)]TJ
+34.9195 0 Td
+(of)Tj
+14.0398 0 Td
+(a)Tj
+10.4398 0 Td
+[(mo)-3000.69(d-)]TJ
+-202.559 14.8801 Td
+(ules)Tj
+23.0398 0 Td
+(system)Tj
+38.4 0 Td
+(comes)Tj
+34.2 0 Td
+(from)Tj
+27.1199 0 Td
+(the)Tj
+19.8 0 Td
+[(abilit)3001.3(y)]TJ
+36 0 Td
+(to)Tj
+13.9199 0 Td
+(param-)Tj
+-192.48 15 Td
+(eterise)Tj
+35.7602 0 Td
+[(mo)-3000.69(dules.)]TJ
+50.2801 0 Td
+(Ada)Tj
+24.3602 0 Td
+(has)Tj
+20.2801 0 Td
+(\\generic)Tj
+44.7602 0 Td
+[(pac)2998.66(k)5000.61(ages".)]TJ
+-175.441 14.8801 Td
+(ML)Tj
+21.9602 0 Td
+(has)Tj
+20.8801 0 Td
+(\\functors".)Tj
+-31.2004 15.4797 Td
+(In)Tj
+15.6 0 Td
+(ML,)Tj
+26.2801 0 Td
+(a)Tj
+10.6801 0 Td
+(structure)Tj
+51.1199 0 Td
+(is)Tj
+12.7199 0 Td
+(a)Tj
+10.8 0 Td
+(collection)Tj
+52.9199 0 Td
+(of)Tj
+14.4 0 Td
+(data)Tj
+-206.16 14.8801 Td
+[(t)2999.98(yp)-3001.3(es,)]TJ
+38.5203 0 Td
+[(t)2999.98(yp)-3001.3(es,)]TJ
+38.5203 0 Td
+[(v)5000.61(alues,)]TJ
+42.4801 0 Td
+(exceptions)Tj
+60.3602 0 Td
+(and)Tj
+26.2801 0 Td
+[(ev)3000.69(en)]TJ
+-206.161 15 Td
+(other)Tj
+30.9602 0 Td
+(structures.)Tj
+60.7199 0 Td
+(A)Tj
+13.0801 0 Td
+(signature)Tj
+51.2398 0 Td
+[(sp)-3000.08(ecies)]TJ
+45.8398 0 Td
+[(t)3000.08(yp)-3001.3(es)]TJ
+-201.84 14.8801 Td
+(and)Tj
+24.4801 0 Td
+(data)Tj
+28.4398 0 Td
+[(t)2999.98(yp)-3001.3(es)]TJ
+32.7602 0 Td
+(and)Tj
+24.4801 0 Td
+[(giv)2999.98(es)]TJ
+30.4801 0 Td
+(the)Tj
+21.8398 0 Td
+[(t)3000.08(yp)-3001.3(es)]TJ
+32.7602 0 Td
+(of)Tj
+15.1199 0 Td
+[(v)5000.61(al-)]TJ
+-210.36 15 Td
+(ues)Tj
+19.8 0 Td
+(and)Tj
+22.3199 0 Td
+(exceptions.)Tj
+61.4398 0 Td
+(A)Tj
+12.2398 0 Td
+(functor)Tj
+40.2 0 Td
+(is)Tj
+11.4 0 Td
+[(essen)2998.66(tially)]TJ
+55.6801 0 Td
+(a)Tj
+-223.08 14.8801 Td
+(function)Tj
+45.4801 0 Td
+(from)Tj
+27.2398 0 Td
+(structures)Tj
+54.2398 0 Td
+(to)Tj
+13.9199 0 Td
+(structures.)Tj
+59.2801 0 Td
+[(F)8000.69(unc-)]TJ
+-200.16 15 Td
+(tors)Tj
+24.2398 0 Td
+(cannot)Tj
+39.1199 0 Td
+[(tak)2999.98(e)]TJ
+26.1602 0 Td
+(functors)Tj
+46.0801 0 Td
+(as)Tj
+15.1199 0 Td
+[(argumen)3000.69(ts,)]TJ
+61.2 0 Td
+(nor)Tj
+-211.92 14.8801 Td
+(can)Tj
+23.2801 0 Td
+(they)Tj
+28.2 0 Td
+[(pro)-3000.69(duce)]TJ
+46.4402 0 Td
+(functors)Tj
+47.1602 0 Td
+(as)Tj
+16.2 0 Td
+(results.)Tj
+47.4 0 Td
+(The)Tj
+-208.68 15 Td
+[(purp)-3001.3(ose)]TJ
+43.0801 0 Td
+(of)Tj
+12.4801 0 Td
+(this)Tj
+22.0801 0 Td
+(lecture)Tj
+37.4398 0 Td
+(is)Tj
+10.9199 0 Td
+(to)Tj
+13.5602 0 Td
+[(con)2998.66(vince)]TJ
+46.5602 0 Td
+[(y)2998.66(ou)]TJ
+21.2402 0 Td
+(that)Tj
+-207.361 15 Td
+[(ev)3000.64(en)]TJ
+26.2801 0 Td
+(this)Tj
+22.4398 0 Td
+[(apparen)2998.66(tly)]TJ
+58.2 0 Td
+(simple)Tj
+36.1199 0 Td
+(notion)Tj
+36.1199 0 Td
+(of)Tj
+12.9602 0 Td
+(functor)Tj
+-192.12 14.8797 Td
+(constitutes)Tj
+60.3602 0 Td
+(a)Tj
+10.8 0 Td
+[(p)-2998.66(o)3000.69(w)3001.3(erful)]TJ
+48.4797 0 Td
+(extension)Tj
+52.8 0 Td
+(of)Tj
+14.4 0 Td
+(the)Tj
+21.2398 0 Td
+(core)Tj
+-208.08 15 Td
+(language.)Tj
+54.9602 0 Td
+(As)Tj
+17.7602 0 Td
+(will)Tj
+22.6801 0 Td
+[(b)-2998.66(e)]TJ
+16.4398 0 Td
+(demonstrated,)Tj
+77.5199 0 Td
+(one)Tj
+21.9602 0 Td
+(can)Tj
+-211.32 14.8801 Td
+(write)Tj
+30.8398 0 Td
+(an)Tj
+17.2801 0 Td
+[(en)2999.37(tire)]TJ
+33.7199 0 Td
+(system)Tj
+39.8398 0 Td
+(using)Tj
+31.5602 0 Td
+(just)Tj
+24.1199 0 Td
+(signatures)Tj
+-177.36 15 Td
+(and)Tj
+22.2 0 Td
+(functors)Tj
+44.6398 0 Td
+(and)Tj
+22.0801 0 Td
+(then)Tj
+26.1602 0 Td
+(build)Tj
+29.2801 0 Td
+(the)Tj
+19.5602 0 Td
+(system)Tj
+38.2801 0 Td
+(using)Tj
+-202.2 14.8801 Td
+(functor)Tj
+40.6801 0 Td
+(applications.)Tj
+-29.0402 15.3598 Td
+(Imagine)Tj
+46.3199 0 Td
+[(w)3001.3(e)]TJ
+18.9598 0 Td
+[(w)3001.3(an)2999.98(t)]TJ
+30.3598 0 Td
+(to)Tj
+16.0801 0 Td
+(write)Tj
+31.6801 0 Td
+(a)Tj
+11.4 0 Td
+(parser)Tj
+36.9602 0 Td
+(for)Tj
+19.6801 0 Td
+(a)Tj
+-223.08 15 Td
+(programming)Tj
+71.7602 0 Td
+(language.)Tj
+53.1602 0 Td
+(In)Tj
+14.1602 0 Td
+(order)Tj
+30.1199 0 Td
+(to)Tj
+13.9199 0 Td
+(build)Tj
+29.5199 0 Td
+(the)Tj
+-212.64 15 Td
+(parser)Tj
+36.4801 0 Td
+[(top-do)2999.37(wn,)]TJ
+56.6402 0 Td
+[(w)3001.3(e)]TJ
+18.4797 0 Td
+[(migh)2999.98(t)]TJ
+34.8 0 Td
+(start)Tj
+29.4 0 Td
+[(b)3000.69(y)]TJ
+17.5199 0 Td
+[(sk)3000.69(etc)3000.69(h-)]TJ
+-193.32 14.8801 Td
+(ing)Tj
+20.6398 0 Td
+(the)Tj
+21.3602 0 Td
+(parser)Tj
+36.3602 0 Td
+(itself.)Tj
+36.3602 0 Td
+[(Ho)2999.37(w)3001.3(ev)3000.69(er,)]TJ
+51.8398 0 Td
+(as)Tj
+15.4801 0 Td
+(program-)Tj
+-182.04 15 Td
+(ming)Tj
+30.6 0 Td
+(normally)Tj
+50.4 0 Td
+(is)Tj
+13.0801 0 Td
+(a)Tj
+11.0398 0 Td
+(complex)Tj
+47.1602 0 Td
+[(pro)-3000.69(cess)]TJ
+42.1199 0 Td
+[(in)2999.27(v)2998.66(olv-)]TJ
+-194.4 14.8801 Td
+(ing)Tj
+21.7199 0 Td
+[(b)-2998.71(oth)]TJ
+29.8797 0 Td
+(the)Tj
+22.3199 0 Td
+[(o)-2998.66(dd)]TJ
+25.3199 0 Td
+[(lo)2999.37(w-lev)3001.3(el)]TJ
+49.9199 0 Td
+[(implemen)3000.69(tation)]TJ
+-149.159 15 Td
+(idea)Tj
+23.4 0 Td
+(and)Tj
+21.4801 0 Td
+(more)Tj
+28.0801 0 Td
+[(high-lev)3001.3(el)]TJ
+51.3598 0 Td
+(considerations)Tj
+75 0 Td
+[(ab)-2999.27(out)]TJ
+-199.32 14.8801 Td
+[(o)3000.64(v)2998.71(erall)]TJ
+38.0402 0 Td
+(structure,)Tj
+54.2398 0 Td
+(let)Tj
+17.6398 0 Td
+(us)Tj
+15.7199 0 Td
+(start)Tj
+28.6801 0 Td
+(at)Tj
+15 0 Td
+(an)Tj
+16.9199 0 Td
+[(in)2999.27(terme-)]TJ
+-186.24 15 Td
+(diate)Tj
+29.8801 0 Td
+[(lev)2999.32(el,)]TJ
+30.7199 0 Td
+(the)Tj
+20.7602 0 Td
+(problem)Tj
+46.0801 0 Td
+(of)Tj
+13.9199 0 Td
+(writing)Tj
+41.0398 0 Td
+(a)Tj
+10.3199 0 Td
+[(sym)2998.66(b)-2998.66(ol)]TJ
+-192.72 14.8801 Td
+(table.)Tj
+38.7602 0 Td
+(\(A)Tj
+18.8398 0 Td
+[(sym)2998.66(b)-2998.66(ol)]TJ
+41.6398 0 Td
+(table)Tj
+30.9602 0 Td
+(is)Tj
+13.4398 0 Td
+(simply)Tj
+39 0 Td
+(a)Tj
+11.4 0 Td
+[(facilit)3000.69(y)]TJ
+-194.04 15 Td
+[(whic)3001.3(h)]TJ
+33.9598 0 Td
+[(allo)3000.59(ws)]TJ
+35.4 0 Td
+(one)Tj
+21.9602 0 Td
+(to)Tj
+14.7602 0 Td
+(store)Tj
+29.1602 0 Td
+(and)Tj
+23.2801 0 Td
+[(retriev)3000.69(e)]TJ
+42.7199 0 Td
+(infor-)Tj
+-201.24 14.8797 Td
+(mation)Tj
+39.6 0 Td
+[(ab)-2999.37(out)]TJ
+33.6 0 Td
+[(sym)2998.66(b)-2998.66(ols.\))]TJ
+/R151 0.12 Tf
+-73.2 37.4402 Td
+(2.2)Tj
+37.5602 0 Td
+(Signatures)Tj
+/R12 0.12 Tf
+-37.5602 23.6398 Td
+(The)Tj
+23.6398 0 Td
+[(w)3001.3(a)3000.64(y)]TJ
+23.3996 0 Td
+(one)Tj
+21.1199 0 Td
+(in)Tj
+13.2 0 Td
+(ML)Tj
+21.6 0 Td
+[(sk)3000.69(etc)3000.59(hes)]TJ
+45 0 Td
+(a)Tj
+9.36016 0 Td
+(structure)Tj
+49.8 0 Td
+(is)Tj
+11.4 0 Td
+(to)Tj
+-218.52 14.8801 Td
+(write)Tj
+29.6398 0 Td
+[(do)2999.98(wn)]TJ
+30.6 0 Td
+(a)Tj
+9.48008 0 Td
+(signature.)Tj
+55.3199 0 Td
+(Here)Tj
+27.3602 0 Td
+(is)Tj
+11.5199 0 Td
+(a)Tj
+9.48008 0 Td
+(rst)Tj
+23.8801 0 Td
+[(sk)3000.69(etc)3000.69(h)]TJ
+-197.28 15 Td
+(of)Tj
+12.9602 0 Td
+(a)Tj
+9.48008 0 Td
+[(sym)2998.71(b)-2998.66(ol)]TJ
+39.7199 0 Td
+(table)Tj
+28.9199 0 Td
+(signature,)Tj
+53.8801 0 Td
+(called)Tj
+/R84 0.12 Tf
+32.7602 0 Td
+[(OT)6998.7(able)]TJ
+/R12 0.12 Tf
+40.6801 0 Td
+(as)Tj
+20.8797 -630.72 Td
+(it)Tj
+10.4398 0 Td
+(is)Tj
+10.5602 0 Td
+(opaque)Tj
+38.7602 0 Td
+(in)Tj
+12.3602 0 Td
+(the)Tj
+18.9602 0 Td
+(sense)Tj
+28.6801 0 Td
+(that)Tj
+24.1199 0 Td
+(it)Tj
+10.4398 0 Td
+[(do)-2999.27(es)]TJ
+25.2 0 Td
+(not)Tj
+19.5602 0 Td
+[(rev)2999.27(eal)]TJ
+-199.08 15 Td
+[(man)3001.3(y)]TJ
+31.9199 0 Td
+[(implemen)3000.69(tation)]TJ
+83.5199 0 Td
+(details.)Tj
+ET
+Q
+q 2289.6 0 0 -28.8 2943.48 6371.88 cm
+BI
+/IM true
+/W 1
+/H 1
+/BPC 1
+ID  
+EI Q
+q
+10 0 0 10 0 0 cm BT
+/R129 0.12 Tf
+1 0 0 -1 294.36 619.32 Tm
+(signature)Tj
+/R84 0.12 Tf
+59.2801 0 Td
+[(OT)6998.7(able)]TJ
+/R129 0.12 Tf
+40.0801 0 Td
+(=)Tj
+-99.3602 14.8801 Td
+(sig)Tj
+11.7598 15 Td
+(type)Tj
+/R84 0.12 Tf
+28.5602 0 Td
+(table)Tj
+/R129 0.12 Tf
+-28.5602 14.8797 Td
+(exception)Tj
+/R84 0.12 Tf
+59.2801 0 Td
+[(L)5000.61(o)5000(okup)]TJ
+/R129 0.12 Tf
+-59.2801 15 Td
+(val)Tj
+/R84 0.12 Tf
+22.3199 0 Td
+[(lo)5000(okup)]TJ
+/R129 0.12 Tf
+32.0398 0 Td
+(:)Tj
+/R84 0.12 Tf
+10.0801 0 Td
+(table)Tj
+/R129 0.12 Tf
+27.4801 0 Td
+(*)Tj
+/R84 0.12 Tf
+10.0801 0 Td
+(Sym)Tj
+/R173 0.12 Tf
+23.8801 0 Td
+(:)Tj
+/R84 0.12 Tf
+5.28008 0 Td
+(sym)Tj
+/R129 0.12 Tf
+23.7602 0 Td
+(->)Tj
+/R84 0.12 Tf
+16.2 0 Td
+[(V)6999.92(al)]TJ
+/R173 0.12 Tf
+18.8398 0 Td
+(:)Tj
+/R84 0.12 Tf
+5.28008 0 Td
+(value)Tj
+/R129 0.12 Tf
+-195.24 14.8801 Td
+(val)Tj
+/R84 0.12 Tf
+22.3199 0 Td
+[(up)5001.22(date)]TJ
+/R129 0.12 Tf
+32.8797 0 Td
+(:)Tj
+/R84 0.12 Tf
+10.0801 0 Td
+(table)Tj
+/R129 0.12 Tf
+27.4801 0 Td
+(*)Tj
+/R84 0.12 Tf
+10.0801 0 Td
+(Sym)Tj
+/R173 0.12 Tf
+23.8801 0 Td
+(:)Tj
+/R84 0.12 Tf
+5.28008 0 Td
+(sym)Tj
+/R129 0.12 Tf
+23.8801 0 Td
+(*)Tj
+/R84 0.12 Tf
+9.96016 0 Td
+[(V)6999.92(al)]TJ
+/R173 0.12 Tf
+18.8398 0 Td
+(:)Tj
+/R84 0.12 Tf
+5.28008 0 Td
+(value)Tj
+/R129 0.12 Tf
+-124.68 15 Td
+(->)Tj
+/R84 0.12 Tf
+16.2 0 Td
+(table)Tj
+/R129 0.12 Tf
+-93.2398 14.8801 Td
+(end)Tj
+ET
+Q
+q 2289.6 0 0 -28.8 2943.48 5026.68 cm
+BI
+/IM true
+/W 1
+/H 1
+/BPC 1
+ID  
+EI Q
+q
+10 0 0 10 0 0 cm BT
+/R12 0.12 Tf
+1 0 0 -1 294.36 460.92 Tm
+[(A)3000.08(t)]TJ
+17.5199 0 Td
+(this)Tj
+23.5199 0 Td
+(early)Tj
+29.5199 0 Td
+(stage,)Tj
+33.9602 0 Td
+[(w)3001.3(e)]TJ
+17.8797 0 Td
+(cannot)Tj
+39 0 Td
+[(kno)3000.49(w)]TJ
+31.0801 0 Td
+(exactly)Tj
+-192.48 14.8801 Td
+(what)Tj
+31.0801 0 Td
+[(sym)2998.66(b)-2998.66(ols)]TJ
+46.4398 0 Td
+(are)Tj
+21.3602 0 Td
+(going)Tj
+33 0 Td
+(to)Tj
+16.0801 0 Td
+[(b)-2998.86(e;)]TJ
+21.8398 0 Td
+(nor)Tj
+22.5602 0 Td
+(can)Tj
+23.2801 0 Td
+[(w)3001.3(e)]TJ
+-215.64 15 Td
+[(kno)3000.69(w)]TJ
+32.6398 0 Td
+(what)Tj
+31.3199 0 Td
+(kind)Tj
+28.3199 0 Td
+(of)Tj
+15.3602 0 Td
+[(v)5000.61(alues)]TJ
+36.8398 0 Td
+[(w)3001.3(e)]TJ
+19.3199 0 Td
+(are)Tj
+21.4801 0 Td
+(going)Tj
+33.2398 0 Td
+(to)Tj
+-218.52 14.8797 Td
+(store)Tj
+29.4 0 Td
+(with)Tj
+27.3602 0 Td
+(the)Tj
+20.7602 0 Td
+[(sym)2998.66(b)-2998.66(ols.)]TJ
+51.2398 0 Td
+(Therefore)Tj
+53.6398 0 Td
+[(w)3001.3(e)]TJ
+17.8797 0 Td
+(imag-)Tj
+-200.28 15 Td
+(ine)Tj
+18.1199 0 Td
+(structures)Tj
+/R84 0.12 Tf
+54 0 Td
+(Sym)Tj
+/R12 0.12 Tf
+25.8 0 Td
+(and)Tj
+/R84 0.12 Tf
+22.0801 0 Td
+[(V)6999.92(al)]TJ
+/R12 0.12 Tf
+21.1199 0 Td
+[(whic)3001.3(h)]TJ
+32.6398 0 Td
+(declare)Tj
+38.8801 0 Td
+(the)Tj
+-212.64 15 Td
+[(t)3000.08(yp)-3001.3(es)]TJ
+/R84 0.12 Tf
+30.9602 0 Td
+(sym)Tj
+/R12 0.12 Tf
+24.8398 0 Td
+(and)Tj
+/R84 0.12 Tf
+22.6801 0 Td
+(value)Tj
+/R12 0.12 Tf
+26.8801 0 Td
+(,)Tj
+7.2 0 Td
+[(resp)-2999.27(ectiv)3000.08(ely)7999.27(.)]TJ
+/R84 0.12 Tf
+67.3199 0 Td
+(Sym)Tj
+/R173 0.12 Tf
+23.8801 0 Td
+(:)Tj
+/R84 0.12 Tf
+5.28008 0 Td
+(sym)Tj
+/R12 0.12 Tf
+-209.04 14.8801 Td
+(is)Tj
+11.7602 0 Td
+(an)Tj
+16.2 0 Td
+(example)Tj
+45.7199 0 Td
+(of)Tj
+13.2 0 Td
+(a)Tj
+/R122 0.12 Tf
+9.71992 0 Td
+(long)Tj
+33.1199 0 Td
+(identifier)Tj
+/R12 0.12 Tf
+59.6398 0 Td
+(,)Tj
+7.08008 0 Td
+(in)Tj
+13.5602 0 Td
+(this)Tj
+-210 15 Td
+(case)Tj
+24.9602 0 Td
+(a)Tj
+9.83984 0 Td
+(long)Tj
+25.4398 0 Td
+[(t)3000.08(yp)-3001.3(e)]TJ
+26.4 0 Td
+(constructor.)Tj
+66.6 0 Td
+(The)Tj
+24.2398 0 Td
+[(t)3000.08(w)3001.3(o)]TJ
+22.0797 0 Td
+(struc-)Tj
+-199.559 14.8801 Td
+(ture)Tj
+27.4801 0 Td
+[(iden)3000.69(tiers)]TJ
+/R84 0.12 Tf
+56.4 0 Td
+(Sym)Tj
+/R12 0.12 Tf
+29.4 0 Td
+(and)Tj
+/R84 0.12 Tf
+25.4398 0 Td
+[(V)6999.92(al)]TJ
+/R12 0.12 Tf
+24.7199 0 Td
+(are)Tj
+/R122 0.12 Tf
+22.2 0 Td
+(free)Tj
+/R12 0.12 Tf
+33.6 0 Td
+(in)Tj
+/R84 0.12 Tf
+-219.24 15 Td
+[(OT)6998.7(able)]TJ
+/R12 0.12 Tf
+37.0801 0 Td
+(.)Tj
+-25.3203 14.8801 Td
+(There)Tj
+35.8801 0 Td
+(are)Tj
+21.4801 0 Td
+[(man)3001.3(y)]TJ
+33.9598 0 Td
+[(dieren)2999.27(t)]TJ
+48.2402 0 Td
+[(w)3001.3(a)3000.49(ys)]TJ
+30.3598 0 Td
+(of)Tj
+15.3602 0 Td
+(imple-)Tj
+-197.04 15 Td
+[(men)3000.69(ting)]TJ
+46.4398 0 Td
+(a)Tj
+10.9199 0 Td
+[(sym)2998.66(b)-2998.66(ol)]TJ
+41.1602 0 Td
+(table)Tj
+30.4801 0 Td
+[(whic)3001.3(h)]TJ
+34.5598 0 Td
+[(matc)2999.27(hes)]TJ
+46.4402 0 Td
+(this)Tj
+-210 14.8797 Td
+(signature.)Tj
+57.2398 0 Td
+(One)Tj
+25.4398 0 Td
+[(p)-2998.66(ossibilit)3000.49(y)]TJ
+56.2797 0 Td
+(is)Tj
+12.4801 0 Td
+(to)Tj
+14.8801 0 Td
+(use)Tj
+20.8801 0 Td
+(an)Tj
+16.9199 0 Td
+(asso-)Tj
+-204.12 15 Td
+(ciation)Tj
+38.4 0 Td
+(list,)Tj
+22.6801 0 Td
+(i.e.)Tj
+20.1602 0 Td
+(a)Tj
+9.71992 0 Td
+(list)Tj
+19.4398 0 Td
+(of)Tj
+13.2 0 Td
+(pairs)Tj
+28.6801 0 Td
+(of)Tj
+13.2 0 Td
+[(sym)2998.86(b)-2998.86(ols)]TJ
+44.6398 0 Td
+(and)Tj
+-210.12 14.8801 Td
+[(v)5000.61(alues.)]TJ
+39.4801 0 Td
+(Since)Tj
+30.6 0 Td
+(the)Tj
+20.1602 0 Td
+[(sym)2998.66(b)-2998.86(ol)]TJ
+40.0801 0 Td
+(table)Tj
+29.2801 0 Td
+(is)Tj
+11.7602 0 Td
+(going)Tj
+31.2 0 Td
+(to)Tj
+14.4 0 Td
+[(b)-2998.86(e)]TJ
+-216.961 15 Td
+(used)Tj
+25.6801 0 Td
+[(extensiv)2998.66(ely)7999.27(,)]TJ
+61.3203 0 Td
+[(w)3001.3(e)]TJ
+16.0797 0 Td
+(will)Tj
+21 0 Td
+(probably)Tj
+48 0 Td
+[(w)3001.3(an)3000.08(t)]TJ
+27.4797 0 Td
+(some-)Tj
+-199.56 14.8801 Td
+(thing)Tj
+30.2398 0 Td
+(more)Tj
+28.8 0 Td
+[(ecien)2999.27(t.)]TJ
+47.6402 0 Td
+[(W)8001.3(e)]TJ
+19.8 0 Td
+(cannot)Tj
+37.9199 0 Td
+(use)Tj
+19.8 0 Td
+(an)Tj
+15.8398 0 Td
+[(arra)3000.49(y)7998.86(,)]TJ
+-200.04 15 Td
+(for)Tj
+16.9199 0 Td
+[(arra)3000.69(ys)]TJ
+34.3199 0 Td
+(map)Tj
+24.9602 0 Td
+[(in)2999.27(tegers)]TJ
+42.3602 0 Td
+(\(rather)Tj
+38.7602 0 Td
+(than)Tj
+26.2801 0 Td
+[(sym)2998.86(b)-2998.86(ols\))]TJ
+-183.6 14.8801 Td
+(to)Tj
+15.3602 0 Td
+[(v)5000.61(alues.)]TJ
+42.2398 0 Td
+[(\(Actually)7999.27(,)]TJ
+55.4402 0 Td
+(the)Tj
+21.1199 0 Td
+(ML)Tj
+22.9199 0 Td
+(language)Tj
+49.8 0 Td
+(de-)Tj
+-206.88 15 Td
+(nition)Tj
+34.6801 0 Td
+[(do)-2999.27(es)]TJ
+27.1199 0 Td
+(not)Tj
+21.6 0 Td
+(include)Tj
+41.1602 0 Td
+[(arra)3000.49(ys,)]TJ
+39.3598 0 Td
+(but)Tj
+22.3199 0 Td
+(they)Tj
+27.1199 0 Td
+(are)Tj
+-213.36 14.8801 Td
+[(pro)2998.66(vided)]TJ
+48.8402 0 Td
+(in)Tj
+14.2801 0 Td
+(most)Tj
+29.4 0 Td
+[(implemen)3000.49(tations\).)]TJ
+99.2398 0 Td
+(But)Tj
+23.8801 0 Td
+[(w)3001.3(e)]TJ
+-215.64 15 Td
+(can)Tj
+23.4 0 Td
+[(implemen)3000.69(t)]TJ
+59.2801 0 Td
+(the)Tj
+22.0801 0 Td
+[(sym)2998.86(b)-2998.86(ol)]TJ
+41.8801 0 Td
+(table)Tj
+31.0801 0 Td
+(as)Tj
+16.2 0 Td
+(a)Tj
+11.5199 0 Td
+(hash)Tj
+-205.44 15 Td
+(table:)Tj
+37.8 0 Td
+[(w)3001.3(e)]TJ
+19.2 0 Td
+(can)Tj
+23.4 0 Td
+(require)Tj
+41.2801 0 Td
+(that)Tj
+27.2398 0 Td
+(the)Tj
+/R84 0.12 Tf
+22.0801 0 Td
+(Sym)Tj
+/R12 0.12 Tf
+28.5602 0 Td
+(struc-)Tj
+-199.56 14.8797 Td
+(ture)Tj
+25.8 0 Td
+[(pro)2998.66(vides)]TJ
+47.4 0 Td
+(a)Tj
+10.8 0 Td
+(hash)Tj
+28.5602 0 Td
+(function)Tj
+46.9199 0 Td
+(from)Tj
+28.6801 0 Td
+[(sym)2998.86(b)-2998.86(ols)]TJ
+-188.16 15 Td
+(to)Tj
+14.6398 0 Td
+[(in)2999.27(tegers)]TJ
+43.5602 0 Td
+(and)Tj
+23.0398 0 Td
+(then)Tj
+27 0 Td
+(assume)Tj
+40.6801 0 Td
+(the)Tj
+20.5199 0 Td
+(existence)Tj
+50.0398 0 Td
+(of)Tj
+-219.48 14.8801 Td
+(another)Tj
+41.7602 0 Td
+(structure,)Tj
+/R84 0.12 Tf
+52.3199 0 Td
+(IntMap)Tj
+/R12 0.12 Tf
+38.1602 0 Td
+(,)Tj
+6.23984 0 Td
+[(whic)3001.3(h)]TJ
+32.1598 0 Td
+[(implemen)3000.49(ts)]TJ
+-170.64 15 Td
+(maps)Tj
+29.7602 0 Td
+(on)Tj
+15.2398 0 Td
+(the)Tj
+19.2 0 Td
+[(in)2999.27(tegers.)]TJ
+47.5199 0 Td
+(Since)Tj
+29.6398 0 Td
+(the)Tj
+19.2 0 Td
+(hash)Tj
+26.4 0 Td
+(function)Tj
+-186.96 14.8801 Td
+[(ma)2998.66(y)]TJ
+25.4402 0 Td
+(map)Tj
+25.9199 0 Td
+[(dieren)2999.27(t)]TJ
+46.2 0 Td
+[(sym)2998.86(b)-2998.86(ols)]TJ
+44.6398 0 Td
+(to)Tj
+14.2801 0 Td
+(the)Tj
+20.0398 0 Td
+(same)Tj
+29.4 0 Td
+[(in)2999.27(te-)]TJ
+-205.92 15 Td
+(ger,)Tj
+23.2801 0 Td
+[(w)3001.3(e)]TJ
+17.5199 0 Td
+[(tak)3000.08(e)]TJ
+25.6801 0 Td
+(an)Tj
+/R84 0.12 Tf
+16.6801 0 Td
+(IntMap)Tj
+/R12 0.12 Tf
+41.6398 0 Td
+[(whic)3001.3(h)]TJ
+33.7199 0 Td
+(maps)Tj
+30.9602 0 Td
+[(in)2999.27(tegers)]TJ
+-200.52 29.8801 Td
+(10)Tj
+ET
+Q
+Q

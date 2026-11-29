@@ -1,0 +1,103 @@
+%!PS-Adobe-3.0 Resource-CMap
+%%DocumentNeededResources: ProcSet (CIDInit)
+%%IncludeResource: ProcSet (CIDInit)
+%%BeginResource: CMap (TeX-tctt0800-cm-super-ts1-0)
+%%Title: (TeX-tctt0800-cm-super-ts1-0 TeX tctt0800-cm-super-ts1 0)
+%%Version: 1.000
+%%EndComments
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo
+<< /Registry (TeX)
+/Ordering (tctt0800-cm-super-ts1)
+/Supplement 0
+>> def
+/CMapName /TeX-tctt0800-cm-super-ts1-0 def
+/CMapType 2 def
+1 begincodespacerange
+<00> <FF>
+endcodespacerange
+7 beginbfrange
+<30> <39> <0030>
+<84> <85> <2020>
+<A0> <A1> <2045>
+<A2> <AA> <00A2>
+<AE> <B7> <00AE>
+<B9> <BA> <00B9>
+<BC> <BE> <00BC>
+endbfrange
+66 beginbfchar
+<00> <0060>
+<01> <00B4>
+<04> <00A8>
+<05> <02DD>
+<07> <02C7>
+<09> <00AF>
+<0B> <00B8>
+<0C> <02DB>
+<0D> <201A>
+<12> <201E>
+<16> <F6DE>
+<17> <200C>
+<18> <2190>
+<19> <2192>
+<1F> <200C>
+<20> <2422>
+<24> <0024>
+<27> <0027>
+<2A> <2217>
+<2C> <002C>
+<2E> <002E>
+<2F> <2044>
+<3C> <2329>
+<3D> <2212>
+<3E> <232A>
+<4D> <2127>
+<4F> <25CB>
+<57> <2126>
+<5B> <301A>
+<5D> <301B>
+<5E> <2191>
+<5F> <2193>
+<60> <0060>
+<6E> <266A>
+<80> <02D8>
+<81> <02C7>
+<82> <02DD>
+<83> <00A0030F>
+<86> <2016>
+<87> <2030>
+<88> <2022>
+<89> <2103>
+<8A> <0024>
+<8B> <00A2>
+<8C> <0192>
+<8D> <20A1>
+<8E> <20A9>
+<8F> <20A6>
+<92> <20A4>
+<94> <203D>
+<96> <20AB>
+<97> <2122>
+<98> <2031>
+<99> <00B6>
+<9A> <0E3F>
+<9B> <2116>
+<9D> <212E>
+<9E> <25E6>
+<9F> <2120>
+<AC> <00AC>
+<AD> <2117>
+<B8> <203B>
+<BB> <221A>
+<BF> <20AC>
+<D6> <00D7>
+<F6> <00F7>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+%%EndResource
+%%EOF

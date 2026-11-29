@@ -1,0 +1,40 @@
+TJ
+T*
+[(the)-250(cost)-250(of)-250(EMD-based)-250(similarity)-250(queries)-250(by)-250(orders)-250(of)-250(magnitude.)]TJ
+/T1_4 11.955 Tf
+0 -26.468 TD
+[(1.)-1000(INTR)30.004(ODUCTION)]TJ
+/T1_5 8.966 Tf
+8.967 -12.951 Td
+[(Gi)25.004(v)15(en)-569.002(tw)9.993(o)-567.998(histograms)-569.002(\(e.g.,)-647.997(probability)-567.998(distrib)19.997(utions\),)-649.001(their)]TJ
+/T1_6 8.966 Tf
+-8.967 -10.461 Td
+[(Earth)-233.996(Mo)9.993(ver')40.005(s)-234.007(Distance)]TJ
+/T1_5 8.966 Tf
+88.028 0 Td
+[(\(EMD\))-233.996(is)-234.007(de\002ned)-235(as)-233.996(the)-234.007(minimum)-233.996(amount)]TJ
+-88.028 -10.461 Td
+[(of)-286.001(w)10.004(ork)-287.005(to)-286.001(transform)-286.001(one)-286.001(histogram)-286.994(into)-286.001(the)-286.001(other)55.005(.)-419.009(EMD)-286.001(is)-286.994(rob)19.997(ust)]TJ
+0 -10.461 TD
+[(to)-343.995(outliers)-344.999(and)-344.007(small)-343.995(shifts)-344.007(of)-344.999(v)25.004(alues)-344.007(among)-343.995(histogram)-344.007(bins)-344.999([20],)]TJ
+T*
+[(impro)15(ving)-334.002(the)-334.002(quality)-334.995(of)-334.002(similarity)-334.002(search)-333.991(in)-334.002(dif)24.993(ferent)-334.995(doma)1.004(in)-335.006(ar)19.997(-)]TJ
+0 -10.46 TD
+[(eas,)-320.998(such)-308.005(as)-307.002(computer)-306.991(vision)-307.002([19,)-168.005(21],)-322.002(machine)-306.991(learning)-307.002([6,)-168.005(9],)-322.002(in-)]TJ
+0 -10.461 TD
+[(formation)-329.006(retrie)25.004(v)25.004(al)-329.006([23,)-182.994(24],)-347.999(probabilistic)-329.006([25,)-182.994(32])-329.006(and)-328.995(multimedia)]TJ
+T*
+[(databases)-316.002([5,)-173.994(30].)-507.004(T)79.999(ypically)64.998(,)-332.999(the)-314.998(EMD)-316.002(between)-316.002(tw)10.004(o)-316.002(histograms)-316.002(is)]TJ
+T*
+[(modeled)-257.997(and)-258.008(solv)15(ed)-257.997(as)-257.997(a)-258.008(linear)-257.997(optimization)-257.997(problem,)-260.004(the)]TJ
+/T1_6 8.966 Tf
+208.224 0 Td
+(min-cost)Tj
+-208.224 -10.46 Td
+[(\003ow)-316.002(pr)45.001(oblem)]TJ
+/T1_5 8.966 Tf
+[(,)-331.995(which)-316.002(requires)-316.002(super)19.997(-cubic)-316.002(time.)-507.997(The)-316.002(high)-316.002(compu-)]TJ
+T*
+[(tational)-329.999(cost)-331.002(of)-329.999(EMD)-331.002(restricts)-329.999(its)-331.002(applicability)-329.999(to)-331.002(datasets)-329.999(of)-331.002(lo)25.004(w-)]TJ
+T*
+[(scale.)-361.003(F)15(or)-266.997(e)15(xample,)-271.001(in)-266.997(computer)-267.008(vision)-266.997(applications,)-271.001(the)-266.997(quality)-266.997(of)] 

@@ -1,0 +1,46 @@
+TJ
+T*
+[(\003o)25.004(w)-253(graph)-252.007(during)-253(the)-251.996(\003o)25.004(w)-253(calculations)-252.007(based)-253(on)-253(the)-251.996(edge)-253(weights.)]TJ
+T*
+[(Our)-250(adaptation)-250(signi\002cantly)-250(reduces)-250(the)-250(EMD)-250(computation)-250(time.)]TJ
+8.966 -10.46 Td
+[(Min-cost)-355.003(\003o)25.004(w)-353.999(algorithms,)-381(such)-355.003(as)-353.999(SIA,)-355.003(only)-354.992(aim)-353.999(at)-355.003(ef)24.993(\002ciently)]TJ
+-8.966 -10.461 Td
+[(e)25.004(v)24.993(aluating)-326.999(a)-326.999(single)-326.006(EMD)-326.999(computation)-326.999(b)19.997(ut)-326.999(the)15(y)-325.995(do)-326.999(not)-326.999(e)15(xploit)-327.01(the)]TJ
+T*
+[(e)15(x)15(ecution)-332.006(plan)-331.995(of)-331.002(EMD-based)-331.995(similarity)-332.006(queries.)-554.994(In)-332.006(other)-331.995(w)10.004(ords,)]TJ
+T*
+[(by)-384(inte)15(grating)-385.004(SIA)-384(into)-384(the)-384.993(\002lter)19.997(-and-re\002nement)-384(frame)25.004(w)9.993(ork)-384(as)-384.993(a)]TJ
+T*
+[(black-box)-212.003(module,)-219.999(the)-212.995(number)-212.003(of)-212.003(EMD)-212.995(calculations)-212.003(is)-212.003(not)-212.995(af)24.993(fected,)]TJ
+ET
+0.398 w 
+q
+1 0 0 1 316.8120117 104.9069977 cm
+0 0 m
+95.64 0 l
+S
+Q
+BT
+/T1_5 5.978 Tf
+317.808 98.041 Td
+(1)Tj
+/T1_5 8.966 Tf
+3.487 -3.809 Td
+(By)Tj
+/T1_6 8.966 Tf
+13.14 0 Td
+[(EMD)-298.001(calculation)]TJ
+/T1_5 8.966 Tf
+65.121 0 Td
+[(we)-298.001(refer)-298.994(to)-298.001(the)-299.005(entire)-298.001(run)-298.994(of)-298.001(an)-298.001(algorithmic)]TJ
+-82.744 -8.967 Td
+[(process)-250(that)-250(computes)-250(the)-250(EMD)-250(between)-250(tw)10.004(o)-250(histograms.)]TJ
+/T1_5 5.978 Tf
+0.996 -6.766 Td
+(2)Tj
+/T1_5 8.966 Tf
+3.487 -3.809 Td
+[(A)-250(linear)-250(estimation)-250(deri)25.004(v)15(ed)-250(from)-250(the)-250(IRMA)-250(e)14.989(xperiment)-250(in)-250([25].)]TJ
+ET
+ 

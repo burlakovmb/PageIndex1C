@@ -1,0 +1,19 @@
+{
+ "decoded_bytes": 343041,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "q1-fy25-earnings.pdf",
+ "filters": {
+  "/FlateDecode": 45
+ },
+ "header": "%PDF-1.6\r%âãÏÓ",
+ "objects": 87,
+ "pages": 22,
+ "predictors": {},
+ "schema_version": 1,
+ "size": 101417,
+ "stream_errors": [],
+ "streams_dumped": 45,
+ "streams_total": 45
+}

@@ -1,0 +1,19 @@
+{
+ "decoded_bytes": 1706360,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "earthmover.pdf",
+ "filters": {
+  "/FlateDecode": 1068
+ },
+ "header": "%PDF-1.5\n%âãÏÓ\n2",
+ "objects": 1530,
+ "pages": 12,
+ "predictors": {},
+ "schema_version": 1,
+ "size": 1036803,
+ "stream_errors": [],
+ "streams_dumped": 1069,
+ "streams_total": 1069
+}

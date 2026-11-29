@@ -1,0 +1,20 @@
+{
+ "decoded_bytes": 3608188,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "2023-annual-report-truncated.pdf",
+ "filters": {
+  "/DCTDecode": 1,
+  "/FlateDecode": 172
+ },
+ "header": "%PDF-1.7\n%âãÏÓ\n1",
+ "objects": 1170,
+ "pages": 50,
+ "predictors": {},
+ "schema_version": 1,
+ "size": 1463411,
+ "stream_errors": [],
+ "streams_dumped": 120,
+ "streams_total": 174
+}

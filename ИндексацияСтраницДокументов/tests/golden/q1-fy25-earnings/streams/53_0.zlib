@@ -1,0 +1,36 @@
+/CIDInit /ProcSet findresource begin
+12 dict begin
+
+begincmap
+/CIDSystemInfo
+<< /Registry (Adobe)
+/Ordering (UCS)
+/Supplement 0
+>> def
+
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+
+1 begincodespacerange
+<0000> <FFFF>
+endcodespacerange
+
+12 beginbfrange
+<0003> <0003> <0009>
+<0007> <000C> <0024>
+<000E> <001E> <002B>
+<0024> <003A> <0041>
+<003C> <003C> <0059>
+<0044> <005D> <0061>
+<0061> <0061> <007E>
+<021D> <021E> <2013>
+<0221> <0221> <2019>
+<0223> <0224> <201C>
+<0228> <0228> <2022>
+<022E> <022E> <2044>
+endbfrange
+
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end

@@ -1,0 +1,204 @@
+{
+ "documents": [
+  {
+   "decoded_bytes": 7215402,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "2023-annual-report.pdf",
+   "filters": {
+    "/DCTDecode": 1,
+    "/FlateDecode": 338
+   },
+   "header": "%PDF-1.7\r%âãÏÓ",
+   "id": "2023-annual-report",
+   "objects": 2270,
+   "pages": 222,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 2255266,
+   "stream_errors": [],
+   "streams_dumped": 120,
+   "streams_total": 341
+  },
+  {
+   "decoded_bytes": 3608188,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "2023-annual-report-truncated.pdf",
+   "filters": {
+    "/DCTDecode": 1,
+    "/FlateDecode": 172
+   },
+   "header": "%PDF-1.7\n%âãÏÓ\n1",
+   "id": "2023-annual-report-truncated",
+   "objects": 1170,
+   "pages": 50,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 1463411,
+   "stream_errors": [],
+   "streams_dumped": 120,
+   "streams_total": 174
+  },
+  {
+   "decoded_bytes": 6369469,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "attention-residuals.pdf",
+   "filters": {
+    "/FlateDecode": 104
+   },
+   "header": "%PDF-1.7\n%¿÷¢þ\n1",
+   "id": "attention-residuals",
+   "objects": 896,
+   "pages": 21,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 1065095,
+   "stream_errors": [],
+   "streams_dumped": 104,
+   "streams_total": 105
+  },
+  {
+   "decoded_bytes": 1706360,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "earthmover.pdf",
+   "filters": {
+    "/FlateDecode": 1068
+   },
+   "header": "%PDF-1.5\n%âãÏÓ\n2",
+   "id": "earthmover",
+   "objects": 1530,
+   "pages": 12,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 1036803,
+   "stream_errors": [],
+   "streams_dumped": 1069,
+   "streams_total": 1069
+  },
+  {
+   "decoded_bytes": 621673,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "four-lectures.pdf",
+   "filters": {
+    "/FlateDecode": 533
+   },
+   "header": "%PDF-1.4\n%Çì¢\n5",
+   "id": "four-lectures",
+   "objects": 735,
+   "pages": 53,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 310124,
+   "stream_errors": [],
+   "streams_dumped": 534,
+   "streams_total": 534
+  },
+  {
+   "decoded_bytes": 232484068,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "PRML.pdf",
+   "filters": {
+    "/ASCIIHexDecode": 1,
+    "/CCITTFaxDecode": 3,
+    "/DCTDecode": 64,
+    "/FlateDecode": 2375
+   },
+   "header": "%PDF-1.6\r%âãÏÓ",
+   "id": "prml",
+   "objects": 5767,
+   "pages": 758,
+   "predictors": {
+    "2": 3
+   },
+   "schema_version": 1,
+   "size": 18090775,
+   "stream_errors": [],
+   "streams_dumped": 20,
+   "streams_total": 2446
+  },
+  {
+   "decoded_bytes": 343041,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "q1-fy25-earnings.pdf",
+   "filters": {
+    "/FlateDecode": 45
+   },
+   "header": "%PDF-1.6\r%âãÏÓ",
+   "id": "q1-fy25-earnings",
+   "objects": 87,
+   "pages": 22,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 101417,
+   "stream_errors": [],
+   "streams_dumped": 45,
+   "streams_total": 45
+  },
+  {
+   "decoded_bytes": 835764,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "Regulation Best Interest_Interpretive release.pdf",
+   "filters": {
+    "/FlateDecode": 49
+   },
+   "header": "%PDF-1.6\r%âãÏÓ",
+   "id": "regulation-best-interest-interpretive",
+   "objects": 908,
+   "pages": 28,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 357253,
+   "stream_errors": [],
+   "streams_dumped": 50,
+   "streams_total": 50
+  },
+  {
+   "decoded_bytes": 4933291,
+   "encryption": {
+    "encrypted": false
+   },
+   "file": "Regulation Best Interest_proposed rule.pdf",
+   "filters": {
+    "/FlateDecode": 417
+   },
+   "header": "%PDF-1.5\r%âãÏÓ",
+   "id": "regulation-best-interest-proposed",
+   "objects": 13013,
+   "pages": 408,
+   "predictors": {},
+   "schema_version": 1,
+   "size": 1803860,
+   "stream_errors": [],
+   "streams_dumped": 120,
+   "streams_total": 418
+  }
+ ],
+ "generator": "tools/golden-dump/генератор_эталонов.py",
+ "phases": [
+  "objects",
+  "streams",
+  "docstats"
+ ],
+ "reference": "pypdf",
+ "schema_version": 1,
+ "tolerances": {
+  "floats": "repr(значение) из Python; сравнение как строк",
+  "order": "ключи отсортированы, объекты по возрастанию номера",
+  "strings": "hex-форма <...> для байтовых строк"
+ }
+}

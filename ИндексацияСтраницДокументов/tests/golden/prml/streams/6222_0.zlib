@@ -1,0 +1,1037 @@
+/Part <</MCID 0 >>BDC 
+q
+503.9600067 0 0 665.9400024 0 0 cm
+/Im0 Do
+Q
+EMC 
+BT
+/T1_0 1 Tf
+-0.0163 Tc 3 Tr 10.4 0 0 10.4 266.4144 612.57 Tm
+(12.1.)Tj
+0.0001 Tc 2.204 0 Td
+(Principal)Tj
+0.0018 Tc 4.242 0 Td
+(Component)Tj
+-0.0039 Tc 5.271 0 Td
+(Analysis)Tj
+0.05 Tc 10.6417 0 0 10.4 460.1924 612.57 Tm
+(565)Tj
+/T1_1 1 Tf
+0.0051 Tc 10.1 0 0 10.1 127.3949 581.13 Tm
+(minimize)Tj
+/T1_2 1 Tf
+0 Tc 9.9 0 0 9.9 169.8014 581.13 Tm
+(J)Tj
+/T1_1 1 Tf
+12 0 0 12 180.155 581.13 Tm
+(=)Tj
+0.05 Tc 9.8715 0 0 7.2 191.7241 581.13 Tm
+(UISU2')Tj
+0.0119 Tc 10.1 0 0 10.1 228.0721 581.13 Tm
+(subject)Tj
+-0.0143 Tc 3.22 0 Td
+(to)Tj
+-0.0029 Tc 1.093 0 Td
+(the)Tj
+0.0133 Tc 1.569 0 Td
+(normalization)Tj
+0.0134 Tc 6.051 0 Td
+(constraint)Tj
+0.05 Tc 13.0553 0 0 7.2 393.0962 581.13 Tm
+(uI)Tj
+7.5778 0 0 7.2 406.0478 581.13 Tm
+(U2)Tj
+0 Tc 12 0 0 12 420.875 581.13 Tm
+(=)Tj
+/T1_3 1 Tf
+-0.035 Tc 8.7843 0 0 9.4 432.8931 581.13 Tm
+(1.)Tj
+/T1_1 1 Tf
+0.0043 Tc 10.1 0 0 10.1 444.9237 581.13 Tm
+(Using)Tj
+0 Tc 2.771 0 Td
+(a)Tj
+0.0094 Tc -34.237 -1.164 Td
+(Lagrange)Tj
+0.0118 Tc 4.138 0 Td
+(multiplier)Tj
+/T1_4 1 Tf
+0.05 Tc 7.8945 0 0 7.6 212.9756 569.37 Tm
+(A2)Tj
+/T1_1 1 Tf
+-0.0143 Tc 10.1 0 0 10.1 225.5504 569.37 Tm
+(to)Tj
+0.015 Tc 1.061 0 Td
+(enforce)Tj
+-0.0029 Tc 3.382 0 Td
+(the)Tj
+0.0085 Tc 1.513 0 Td
+(constraint,)Tj
+-0.02 Tc 4.618 0 Td
+(we)Tj
+0.0183 Tc 1.441 0 Td
+(consider)Tj
+-0.0029 Tc 3.786 0 Td
+(the)Tj
+0.0153 Tc 1.521 0 Td
+(minimization)Tj
+0.05 Tc 10.2944 0 0 10.1 458.9959 569.37 Tm
+(of)Tj
+0.0043 Tc 10.1 0 0 10.1 446.9757 548.73 Tm
+(\(12.16\))Tj
+-0.048 -25.426 Td
+(\(12.18\))Tj
+/T1_4 1 Tf
+-0.0045 Tc 9.9 0 0 9.9 39.1667 386.01 Tm
+(Exercise)Tj
+-0.0033 Tc 4.023 0 Td
+(12.2)Tj
+0.0227 Tc -4.161 -34.497 Td
+(Appendix)Tj
+0 Tc 4.145 0 Td
+(A)Tj
+/T1_1 1 Tf
+0.0054 Tc 10.1 0 0 10.1 127.2306 529.53 Tm
+(Setting)Tj
+-0.0029 Tc 3.2 0 Td
+(the)Tj
+-0.0017 Tc 1.538 0 Td
+(derivative)Tj
+0.0035 Tc 4.333 0 Td
+(with)Tj
+0.0158 Tc 2.115 0 Td
+(respect)Tj
+-0.0143 Tc 3.231 0 Td
+(to)Tj
+0.05 Tc 7.5778 0 0 7.2 284.3678 529.53 Tm
+(U2)Tj
+-0.0143 Tc 10.1 0 0 10.1 298.0304 529.53 Tm
+(to)Tj
+-0.0024 Tc 1.114 0 Td
+(zero,)Tj
+-0.02 Tc 2.357 0 Td
+(we)Tj
+0.0132 Tc 1.489 0 Td
+(obtain)Tj
+0.05 Tc 8.853 0 0 7.2 377.574 529.53 Tm
+(SU2)Tj
+/T1_3 1 Tf
+0 Tc 8.5 0 0 8.5 398.9581 529.53 Tm
+(=)Tj
+/T1_4 1 Tf
+0.05 Tc 8.1381 0 0 7.6 410.9792 529.53 Tm
+(A2U2)Tj
+/T1_1 1 Tf
+-0.0321 Tc 10.1 0 0 10.1 435.4321 529.53 Tm
+(so)Tj
+0.0087 Tc 1.2 0 Td
+(that)Tj
+0.05 Tc 7.5778 0 0 7.2 466.5278 529.53 Tm
+(U2)Tj
+-0.032 Tc 10.1 0 0 10.1 127.3312 517.77 Tm
+(is)Tj
+-0.029 Tc 1.02 0 Td
+(an)Tj
+0.0066 Tc 1.259 0 Td
+(eigenvector)Tj
+0.05 Tc 10.2944 0 0 10.1 201.476 517.77 Tm
+(of)Tj
+0 Tc 10.1 0 0 10.1 213.8706 517.77 Tm
+(S)Tj
+-0.0044 Tc 0.967 0 Td
+(with)Tj
+0.0073 Tc 2.129 0 Td
+(eigenvalue)Tj
+/T1_4 1 Tf
+0.05 Tc 8.0812 0 0 7.6 293.8584 517.77 Tm
+(A2.)Tj
+/T1_1 1 Tf
+0.0124 Tc 10.1 0 0 10.1 311.6483 517.77 Tm
+(Thus)Tj
+-0.015 Tc 2.422 0 Td
+(any)Tj
+0.0113 Tc 1.782 0 Td
+(eigenvector)Tj
+-0.0013 Tc 5.118 0 Td
+(will)Tj
+-0.0031 Tc 1.94 0 Td
+(define)Tj
+0 Tc 2.875 0 Td
+(a)Tj
+-0.0049 Tc 0.78 0 Td
+(sta\255)Tj
+0 Tc -33.161 -1.188 Td
+(tionary)Tj
+0.0115 Tc 3.164 0 Td
+(point)Tj
+0.05 Tc 10.2944 0 0 10.1 183.9559 505.77 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 195.5504 505.77 Tm
+(the)Tj
+0.0084 Tc 1.561 0 Td
+(distortion)Tj
+0.0055 Tc 4.261 0 Td
+(measure.)Tj
+-0.035 Tc 9.7492 0 0 10.1 296.0515 505.77 Tm
+(To)Tj
+-0.0282 Tc 10.1 0 0 10.1 310.1831 505.77 Tm
+(find)Tj
+-0.0029 Tc 1.91 0 Td
+(the)Tj
+-0.0047 Tc 1.569 0 Td
+(value)Tj
+0.05 Tc 10.2944 0 0 10.1 370.6759 505.77 Tm
+(of)Tj
+/T1_2 1 Tf
+0 Tc 9.7 0 0 9.7 382.6834 505.77 Tm
+(J)Tj
+/T1_1 1 Tf
+0.0039 Tc 10.1 0 0 10.1 392.272 505.77 Tm
+(at)Tj
+-0.0029 Tc 1.03 0 Td
+(the)Tj
+0.0108 Tc 1.593 0 Td
+(minimum,)Tj
+0.0038 Tc 4.587 0 Td
+(we)Tj
+0.0083 Tc -33.455 -1.188 Td
+(back-substitute)Tj
+-0.0029 Tc 6.507 0 Td
+(the)Tj
+0.0087 Tc 1.58 0 Td
+(solution)Tj
+0.0133 Tc 3.591 0 Td
+(for)Tj
+0.05 Tc 7.5778 0 0 7.2 261.0878 493.77 Tm
+(U2)Tj
+0.0102 Tc 10.1 0 0 10.1 274.9312 493.77 Tm
+(into)Tj
+0.009 Tc 1.907 0 Td
+(the)Tj
+0.0111 Tc 1.585 0 Td
+(distortion)Tj
+0.0124 Tc 4.261 0 Td
+(measure)Tj
+-0.0143 Tc 3.754 0 Td
+(to)Tj
+-0.0061 Tc 1.111 0 Td
+(give)Tj
+/T1_2 1 Tf
+0 Tc 9.9 0 0 9.9 423.7214 493.77 Tm
+(J)Tj
+/T1_3 1 Tf
+8.5 0 0 8.5 433.9981 493.77 Tm
+(=)Tj
+/T1_4 1 Tf
+0.05 Tc 8.0812 0 0 7.6 446.2584 493.77 Tm
+(A2.)Tj
+/T1_1 1 Tf
+-0.035 Tc 9.9975 0 0 10.1 463.3805 493.77 Tm
+(We)Tj
+0.0041 Tc 10.1 0 0 10.1 127.1504 481.77 Tm
+(therefore)Tj
+0.0084 Tc 3.914 0 Td
+(obtain)Tj
+-0.0029 Tc 2.811 0 Td
+(the)Tj
+0.0186 Tc 1.474 0 Td
+(minimum)Tj
+-0.0047 Tc 4.277 0 Td
+(value)Tj
+0.05 Tc 10.2944 0 0 10.1 277.796 481.77 Tm
+(of)Tj
+/T1_2 1 Tf
+0 Tc 10.2 0 0 10.2 289.0784 481.77 Tm
+(J)Tj
+/T1_1 1 Tf
+0.0076 Tc 10.1 0 0 10.1 297.5874 481.77 Tm
+(by)Tj
+0.0135 Tc 1.272 0 Td
+(choosing)Tj
+0.05 Tc 7.5778 0 0 7.2 350.8478 481.77 Tm
+(U2)Tj
+-0.035 Tc 10.0588 0 0 10.1 364.0305 481.77 Tm
+(to)Tj
+-0.0067 Tc 10.1 0 0 10.1 374.3874 481.77 Tm
+(be)Tj
+-0.0029 Tc 1.208 0 Td
+(the)Tj
+0.0113 Tc 1.489 0 Td
+(eigenvector)Tj
+0.007 Tc 5.015 0 Td
+(corre\255)Tj
+0.0061 Tc -32.179 -1.164 Td
+(sponding)Tj
+-0.0143 Tc 3.98 0 Td
+(to)Tj
+-0.0029 Tc 1.046 0 Td
+(the)Tj
+0.0094 Tc 1.509 0 Td
+(smaller)Tj
+0.05 Tc 10.2944 0 0 10.1 226.196 470.01 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 237.3104 470.01 Tm
+(the)Tj
+-0.0117 Tc 1.521 0 Td
+(two)Tj
+0.0019 Tc 1.774 0 Td
+(eigenvalues.)Tj
+0.0124 Tc 5.372 0 Td
+(Thus)Tj
+-0.02 Tc 2.336 0 Td
+(we)Tj
+0.0089 Tc 1.461 0 Td
+(should)Tj
+0.0146 Tc 2.975 0 Td
+(choose)Tj
+-0.0029 Tc 3.12 0 Td
+(the)Tj
+0.0118 Tc 1.501 0 Td
+(principal)Tj
+0.0043 Tc -30.954 -1.188 Td
+(subspace)Tj
+-0.0143 Tc 3.909 0 Td
+(to)Tj
+-0.0067 Tc 1.025 0 Td
+(be)Tj
+0.0109 Tc 1.2 0 Td
+(aligned)Tj
+0.0035 Tc 3.264 0 Td
+(with)Tj
+0.009 Tc 2.066 0 Td
+(the)Tj
+0.0089 Tc 1.513 0 Td
+(eigenvector)Tj
+0.0081 Tc 4.976 0 Td
+(having)Tj
+-0.0029 Tc 3.041 0 Td
+(the)Tj
+/T1_4 1 Tf
+0.0151 Tc 9.9 0 0 9.9 354.5854 458.01 Tm
+(larger)Tj
+/T1_1 1 Tf
+0.003 Tc 10.1 0 0 10.1 382.4276 458.01 Tm
+(eigenvalue.)Tj
+0.0075 Tc 4.992 0 Td
+(This)Tj
+0.0125 Tc 2.075 0 Td
+(result)Tj
+0.0042 Tc -32.349 -1.188 Td
+(accords)Tj
+-0.0044 Tc 3.431 0 Td
+(with)Tj
+0.009 Tc 2.107 0 Td
+(our)Tj
+0.0096 Tc 1.641 0 Td
+(intuition)Tj
+-0.0025 Tc 3.784 0 Td
+(that,)Tj
+-0.0005 Tc 2.109 0 Td
+(in)Tj
+0.0184 Tc 1.092 0 Td
+(order)Tj
+-0.0143 Tc 2.478 0 Td
+(to)Tj
+0.0119 Tc 1.094 0 Td
+(minimize)Tj
+0.009 Tc 4.182 0 Td
+(the)Tj
+0.0071 Tc 1.561 0 Td
+(average)Tj
+0.0129 Tc 3.489 0 Td
+(squared)Tj
+0.013 Tc 3.485 0 Td
+(projection)Tj
+0.0005 Tc -30.451 -1.188 Td
+(distance,)Tj
+0.0038 Tc 3.976 0 Td
+(we)Tj
+0.0041 Tc 1.579 0 Td
+(should)Tj
+0.0098 Tc 3.07 0 Td
+(choose)Tj
+0.0209 Tc 3.191 0 Td
+(the)Tj
+0.0089 Tc 1.644 0 Td
+(principal)Tj
+0.0178 Tc 4.028 0 Td
+(component)Tj
+0.0111 Tc 4.962 0 Td
+(subspace)Tj
+-0.0143 Tc 4.075 0 Td
+(to)Tj
+0.0076 Tc 1.145 0 Td
+(pass)Tj
+0.0128 Tc 2.135 0 Td
+(through)Tj
+-0.0029 Tc 3.588 0 Td
+(the)Tj
+0.0013 Tc -33.386 -1.188 Td
+(mean)Tj
+0.0428 Tc 2.487 0 Td
+(of)Tj
+-0.0148 Tc 1.124 0 Td
+(the)Tj
+0.011 Tc 1.514 0 Td
+(data)Tj
+0.0027 Tc 1.983 0 Td
+(points)Tj
+-0.0031 Tc 2.792 0 Td
+(and)Tj
+0.0095 Tc 1.742 0 Td
+(to)Tj
+-0.0067 Tc 1.097 0 Td
+(be)Tj
+0.0109 Tc 1.248 0 Td
+(aligned)Tj
+0.0035 Tc 3.336 0 Td
+(with)Tj
+-0.0029 Tc 2.09 0 Td
+(the)Tj
+0.0095 Tc 1.538 0 Td
+(directions)Tj
+0.05 Tc 10.2944 0 0 10.1 382.6759 422.01 Tm
+(of)Tj
+0.0147 Tc 10.1 0 0 10.1 394.2749 422.01 Tm
+(maximum)Tj
+0.0011 Tc 4.467 0 Td
+(variance.)Tj
+0.0032 Tc -30.917 -1.188 Td
+(For)Tj
+-0.0029 Tc 1.713 0 Td
+(the)Tj
+0.0043 Tc 1.561 0 Td
+(case)Tj
+0.0085 Tc 2.099 0 Td
+(when)Tj
+-0.0029 Tc 2.542 0 Td
+(the)Tj
+0.0057 Tc 1.56 0 Td
+(eigenvalues)Tj
+-0.0099 Tc 5.157 0 Td
+(are)Tj
+0.0061 Tc 1.568 0 Td
+(equal,)Tj
+-0.015 Tc 2.852 0 Td
+(any)Tj
+0.0103 Tc 1.783 0 Td
+(choice)Tj
+0.05 Tc 10.2944 0 0 10.1 368.0359 410.01 Tm
+(of)Tj
+0.0118 Tc 10.1 0 0 10.1 379.9104 410.01 Tm
+[(principal)-344(direction)]TJ
+-0.0013 Tc 8.029 0 Td
+(will)Tj
+-0.014 Tc -33.06 -1.188 Td
+(give)Tj
+-0.0053 Tc 1.979 0 Td
+(rise)Tj
+-0.035 Tc 10.0588 0 0 10.1 164.5905 398.01 Tm
+(to)Tj
+-0.0029 Tc 10.1 0 0 10.1 175.1504 398.01 Tm
+(the)Tj
+0.0056 Tc 1.533 0 Td
+(same)Tj
+-0.0047 Tc 2.365 0 Td
+(value)Tj
+0.05 Tc 10.2944 0 0 10.1 239.396 398.01 Tm
+(of)Tj
+/T1_2 1 Tf
+0.0464 Tc 9.9 0 0 9.9 250.9214 398.01 Tm
+(J.)Tj
+/T1_1 1 Tf
+0.004 Tc 10.1 0 0 10.1 144.6083 386.01 Tm
+(The)Tj
+0.0077 Tc 1.83 0 Td
+(general)Tj
+0.0053 Tc 3.274 0 Td
+(solution)Tj
+-0.0143 Tc 3.505 0 Td
+(to)Tj
+0.0209 Tc 1.022 0 Td
+(the)Tj
+0.0132 Tc 1.521 0 Td
+(minimization)Tj
+0.05 Tc 10.5727 0 0 10.1 314.9931 386.01 Tm
+(of)Tj
+/T1_2 1 Tf
+0 Tc 9.9 0 0 9.9 326.5214 386.01 Tm
+(J)Tj
+/T1_1 1 Tf
+0.0015 Tc 10.1 0 0 10.1 335.1431 386.01 Tm
+(for)Tj
+0.0081 Tc 1.427 0 Td
+(arbitrary)Tj
+/T1_4 1 Tf
+0 Tc 9.9 0 0 9.9 388.1485 386.01 Tm
+(D)Tj
+/T1_1 1 Tf
+-0.0031 Tc 10.1 0 0 10.1 399.232 386.01 Tm
+(and)Tj
+0.0081 Tc 1.711 0 Td
+(arbitrary)Tj
+/T1_3 1 Tf
+0 Tc 9.8 0 0 9.8 454.8018 386.01 Tm
+(M)Tj
+/T1_1 1 Tf
+11.4 0 0 11.4 469.5982 386.01 Tm
+(<)Tj
+/T1_4 1 Tf
+9.9 0 0 9.9 127.2685 374.25 Tm
+(D)Tj
+/T1_1 1 Tf
+-0.032 Tc 10.1 0 0 10.1 137.8912 374.25 Tm
+(is)Tj
+0.0105 Tc 0.902 0 Td
+(obtained)Tj
+0.0076 Tc 3.742 0 Td
+(by)Tj
+0.0101 Tc 1.248 0 Td
+(choosing)Tj
+-0.0148 Tc 3.952 0 Td
+(the)Tj
+-0.0119 Tc 10.2 0 0 10.2 252.5172 374.25 Tm
+({Ui})Tj
+-0.0143 Tc 10.1 0 0 10.1 274.9904 374.25 Tm
+(to)Tj
+-0.0067 Tc 1.025 0 Td
+(be)Tj
+0.0073 Tc 1.176 0 Td
+(eigenvectors)Tj
+0.05 Tc 10.2944 0 0 10.1 351.7159 374.25 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 362.5904 374.25 Tm
+(the)Tj
+0.0075 Tc 1.49 0 Td
+(covariance)Tj
+0.007 Tc 4.665 0 Td
+(matrix)Tj
+-0.0048 Tc 2.916 0 Td
+(given)Tj
+-0.0161 Tc -32.402 -1.188 Td
+(by)Tj
+-0.019 Tc 10.2 0 0 10.2 276.7487 349.77 Tm
+(SUi)Tj
+/T1_3 1 Tf
+0 Tc 7.8 0 0 7.8 296.2498 349.77 Tm
+(=)Tj
+/T1_4 1 Tf
+0.05 Tc 8.9798 0 0 7.6 307.5515 349.77 Tm
+(AiUi)Tj
+/T1_2 1 Tf
+0.0252 Tc 8.9 0 0 8.9 446.6345 349.77 Tm
+(\(12.17\))Tj
+/T1_1 1 Tf
+-0.0032 Tc 10.1 0 0 10.1 127.1608 333.93 Tm
+(where)Tj
+/T1_3 1 Tf
+0 Tc 9.4 0 0 9.4 155.0727 333.93 Tm
+(i)Tj
+/T1_1 1 Tf
+12.3 0 0 12.3 162.6333 333.93 Tm
+(=)Tj
+-0.035 Tc 9.6955 0 0 10.1 174.3591 333.93 Tm
+(1,)Tj
+0.05 Tc 12.7818 0 0 10.1 184.0285 333.93 Tm
+(...)Tj
+/T1_4 1 Tf
+11.3497 0 0 10.6 198.2549 333.93 Tm
+(,D,)Tj
+/T1_1 1 Tf
+0.0088 Tc 10.1 0 0 10.1 216.592 333.93 Tm
+(and)Tj
+-0.035 Tc 10.077 0 0 10.1 234.5922 333.93 Tm
+(as)Tj
+0.0076 Tc 10.1 0 0 10.1 246.217 333.93 Tm
+(usual)Tj
+-0.0029 Tc 2.492 0 Td
+(the)Tj
+0.0073 Tc 1.56 0 Td
+(eigenvectors)Tj
+-0.0119 Tc 10.2 0 0 10.2 342.5172 333.93 Tm
+({Ui})Tj
+0.002 Tc 10.1 0 0 10.1 365.872 333.93 Tm
+(are)Tj
+0.0193 Tc 1.545 0 Td
+(chosen)Tj
+-0.0143 Tc 3.191 0 Td
+(to)Tj
+-0.0067 Tc 1.097 0 Td
+(be)Tj
+0.0058 Tc 1.272 0 Td
+(orthonor\255)Tj
+-0.0185 Tc -30.741 -1.164 Td
+(mal.)Tj
+0.004 Tc 2.084 0 Td
+(The)Tj
+0.0103 Tc 1.852 0 Td
+(corresponding)Tj
+0.0012 Tc 6.138 0 Td
+(value)Tj
+0.05 Tc 10.2944 0 0 10.1 254.0359 322.17 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 265.3904 322.17 Tm
+(the)Tj
+0.0084 Tc 1.514 0 Td
+(distortion)Tj
+0.0124 Tc 4.213 0 Td
+(measure)Tj
+-0.0083 Tc 3.701 0 Td
+(is)Tj
+0.0057 Tc 0.956 0 Td
+(then)Tj
+0.0012 Tc 2.061 0 Td
+(given)Tj
+0.0076 Tc 2.505 0 Td
+(by)Tj
+/T1_2 1 Tf
+0 Tc 7.2 0 0 7.2 303.004 305.37 Tm
+(D)Tj
+/T1_4 1 Tf
+0.05 Tc 13.5246 0 0 10.6 272.2787 290.25 Tm
+(J=)Tj
+/T1_2 1 Tf
+0 Tc 20.8 0 0 20.8 298.5302 290.25 Tm
+(L)Tj
+/T1_4 1 Tf
+0.05 Tc 8.4957 0 0 7.6 322.4245 290.25 Tm
+(Ai)Tj
+9.2117 0 0 7.7 292.1813 278.49 Tm
+(i=M+l)Tj
+/T1_1 1 Tf
+0.0025 Tc 10.1 0 0 10.1 126.9208 261.93 Tm
+(which)Tj
+-0.032 Tc 2.726 0 Td
+(is)Tj
+0.0076 Tc 0.945 0 Td
+(simply)Tj
+-0.0029 Tc 3.03 0 Td
+(the)Tj
+0.0113 Tc 1.533 0 Td
+(sum)Tj
+0.05 Tc 10.2944 0 0 10.1 229.7959 261.93 Tm
+(of)Tj
+0.009 Tc 10.1 0 0 10.1 240.9104 261.93 Tm
+(the)Tj
+0.0033 Tc 1.536 0 Td
+(eigenvalues)Tj
+0.05 Tc 10.5727 0 0 10.1 307.3131 261.93 Tm
+(of)Tj
+0.008 Tc 10.1 0 0 10.1 318.6704 261.93 Tm
+(those)Tj
+0.0073 Tc 2.416 0 Td
+(eigenvectors)Tj
+0.0166 Tc 5.426 0 Td
+(that)Tj
+-0.0099 Tc 1.822 0 Td
+(are)Tj
+0.0122 Tc 1.498 0 Td
+(orthogonal)Tj
+-0.0143 Tc -30.171 -1.188 Td
+(to)Tj
+-0.0148 Tc 1.069 0 Td
+(the)Tj
+0.0089 Tc 1.501 0 Td
+(principal)Tj
+0.0022 Tc 3.953 0 Td
+(subspace.)Tj
+-0.035 Tc 9.819 0 0 10.1 235.8612 249.93 Tm
+(We)Tj
+0.0101 Tc 10.1 0 0 10.1 252.4304 249.93 Tm
+(therefore)Tj
+0.0084 Tc 4.009 0 Td
+(obtain)Tj
+-0.0029 Tc 2.835 0 Td
+(the)Tj
+0.0146 Tc 1.545 0 Td
+(minimum)Tj
+-0.0047 Tc 4.301 0 Td
+(value)Tj
+0.05 Tc 10.2944 0 0 10.1 405.476 249.93 Tm
+(of)Tj
+/T1_2 1 Tf
+0 Tc 9.7 0 0 9.7 417.2434 249.93 Tm
+(J)Tj
+/T1_1 1 Tf
+-0.0161 Tc 10.1 0 0 10.1 426.4674 249.93 Tm
+(by)Tj
+0.008 Tc 1.315 0 Td
+(selecting)Tj
+-0.0015 Tc -30.998 -1.164 Td
+(these)Tj
+0.0052 Tc 2.416 0 Td
+(eigenvectors)Tj
+-0.0143 Tc 5.474 0 Td
+(to)Tj
+0.0171 Tc 1.12 0 Td
+(be)Tj
+0.0139 Tc 1.303 0 Td
+(those)Tj
+0.0033 Tc 2.544 0 Td
+(having)Tj
+-0.0029 Tc 3.112 0 Td
+(the)Tj
+/T1_4 1 Tf
+0 Tc 9.9 0 0 9.9 304.3885 238.17 Tm
+(D)Tj
+/T1_1 1 Tf
+1.215 0 Td
+(-)Tj
+10.1 0 0 10.1 327.0497 238.17 Tm
+(M)Tj
+0.0114 Tc 1.44 0 Td
+(smallest)Tj
+0.0041 Tc 3.71 0 Td
+(eigenvalues,)Tj
+0.0088 Tc 5.442 0 Td
+(and)Tj
+0.0068 Tc 1.815 0 Td
+(hence)Tj
+-0.0029 Tc -32.247 -1.188 Td
+(the)Tj
+0.003 Tc 1.584 0 Td
+(eigenvectors)Tj
+-0.0026 Tc 5.467 0 Td
+(defining)Tj
+-0.0029 Tc 3.69 0 Td
+(the)Tj
+0.0118 Tc 1.62 0 Td
+(principal)Tj
+0.0111 Tc 4.024 0 Td
+(subspace)Tj
+-0.0099 Tc 4.067 0 Td
+(are)Tj
+0.008 Tc 1.576 0 Td
+(those)Tj
+0.0143 Tc 2.511 0 Td
+(corresponding)Tj
+-0.0143 Tc 6.257 0 Td
+(to)Tj
+0.009 Tc 1.141 0 Td
+(the)Tj
+0 Tc 1.638 0 Td
+(M)Tj
+0.0064 Tc -33.58 -1.188 Td
+(largest)Tj
+-0.0002 Tc 2.968 0 Td
+(eigenvalues.)Tj
+0.0079 Tc -1.203 -1.212 Td
+(Although)Tj
+0.0038 Tc 4.23 0 Td
+(we)Tj
+-0.0095 Tc 1.568 0 Td
+(have)Tj
+0.0177 Tc 2.249 0 Td
+(considered)Tj
+0 Tc 4.877 0 Td
+(M)Tj
+11.4 0 0 11.4 291.5182 201.93 Tm
+(<)Tj
+/T1_4 1 Tf
+-0.002 Tc 10.6 0 0 10.6 304.1547 201.93 Tm
+(D,)Tj
+/T1_1 1 Tf
+-0.0029 Tc 10.1 0 0 10.1 319.1504 201.93 Tm
+(the)Tj
+0.0218 Tc 1.614 0 Td
+(PCA)Tj
+0.0069 Tc 2.394 0 Td
+(analysis)Tj
+0.0004 Tc 3.703 0 Td
+(still)Tj
+0.006 Tc 1.89 0 Td
+(holds)Tj
+0.05 Tc 10.4372 0 0 10.1 442.4483 201.93 Tm
+(if)Tj
+0 Tc 10.1 0 0 10.1 452.8097 201.93 Tm
+(M)Tj
+/T1_3 1 Tf
+7.8 0 0 7.8 468.8098 201.93 Tm
+(=)Tj
+/T1_2 1 Tf
+0.05 Tc 9.9927 0 0 9.7 126.8068 189.93 Tm
+(D,)Tj
+/T1_1 1 Tf
+-0.0005 Tc 10.1 0 0 10.1 141.4912 189.93 Tm
+(in)Tj
+0.0025 Tc 1.147 0 Td
+(which)Tj
+0.0043 Tc 2.819 0 Td
+(case)Tj
+0.0065 Tc 2.098 0 Td
+(there)Tj
+-0.032 Tc 2.394 0 Td
+(is)Tj
+-0.0224 Tc 1.029 0 Td
+(no)Tj
+0.0138 Tc 1.346 0 Td
+(dimensionality)Tj
+0.0126 Tc 6.495 0 Td
+(reduction)Tj
+0.0079 Tc 4.256 0 Td
+(but)Tj
+0.0076 Tc 1.648 0 Td
+(simply)Tj
+0 Tc 3.141 0 Td
+(a)Tj
+0.0145 Tc 0.769 0 Td
+(rotation)Tj
+0.05 Tc 10.2944 0 0 10.1 451.796 189.93 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 463.8704 189.93 Tm
+(the)Tj
+0.009 Tc -33.393 -1.188 Td
+(coordinate)Tj
+-0.0098 Tc 4.586 0 Td
+(axes)Tj
+-0.035 Tc 10.0588 0 0 10.1 193.8705 177.93 Tm
+(to)Tj
+0.0025 Tc 10.1 0 0 10.1 204.592 177.93 Tm
+(align)Tj
+0.0035 Tc 2.314 0 Td
+(with)Tj
+0.0148 Tc 2.07 0 Td
+(principal)Tj
+0.0097 Tc 3.957 0 Td
+(components.)Tj
+-0.0064 Tc -14.3 -1.188 Td
+(Finally,)Tj
+0.0087 Tc 3.323 0 Td
+(it)Tj
+-0.032 Tc 0.808 0 Td
+(is)Tj
+0.0062 Tc 0.934 0 Td
+(worth)Tj
+0.0079 Tc 2.614 0 Td
+(noting)Tj
+0.0166 Tc 2.874 0 Td
+(that)Tj
+0.0065 Tc 1.806 0 Td
+(there)Tj
+0.0004 Tc 2.297 0 Td
+(exists)Tj
+0 Tc 2.591 0 Td
+(a)Tj
+0.0111 Tc 0.666 0 Td
+(closely)Tj
+0.0108 Tc 3.169 0 Td
+(related)Tj
+0.0142 Tc 3.058 0 Td
+(linear)Tj
+0.0138 Tc 2.589 0 Td
+(dimensionality)Tj
+0.0066 Tc -28.483 -1.164 Td
+(reduction)Tj
+0.008 Tc 4.11 0 Td
+(technique)Tj
+0.0122 Tc 4.222 0 Td
+(called)Tj
+/T1_4 1 Tf
+0.0274 Tc 9.9 0 0 9.9 238.2188 154.17 Tm
+(canonical)Tj
+0.0149 Tc 4.436 0 Td
+(correlation)Tj
+0.015 Tc 4.947 0 Td
+(analysis,)Tj
+/T1_1 1 Tf
+0.0191 Tc 10.1 0 0 10.1 370.6779 154.17 Tm
+(or)Tj
+/T1_4 1 Tf
+-0.0088 Tc 9.9 0 0 9.9 382.0999 154.17 Tm
+(CCA)Tj
+/T1_1 1 Tf
+0.0083 Tc 10.1 0 0 10.1 404.7357 154.17 Tm
+(\(Hotelling,)Tj
+-0.0049 Tc 4.825 0 Td
+(1936;)Tj
+0.0123 Tc -32.358 -1.188 Td
+(Bach)Tj
+-0.0031 Tc 2.394 0 Td
+(and)Tj
+-0.0013 Tc 1.763 0 Td
+(Jordan,)Tj
+-0.0043 Tc 3.303 0 Td
+(2002\).)Tj
+0.0168 Tc 3.044 0 Td
+(Whereas)Tj
+0.0099 Tc 3.944 0 Td
+(PCA)Tj
+0.002 Tc 2.308 0 Td
+(works)Tj
+0.0035 Tc 2.804 0 Td
+(with)Tj
+0 Tc 2.13 0 Td
+(a)Tj
+0.0079 Tc 0.756 0 Td
+(single)Tj
+0.0168 Tc 2.745 0 Td
+(random)Tj
+0.0011 Tc 3.469 0 Td
+(variable,)Tj
+0.0175 Tc 3.865 0 Td
+(CCA)Tj
+0.006 Tc -32.53 -1.188 Td
+(considers)Tj
+-0.0117 Tc 4.261 0 Td
+(two)Tj
+-0.0033 Tc 1.915 0 Td
+(\(or)Tj
+-0.0013 Tc 1.578 0 Td
+(more\))Tj
+0.0045 Tc 2.851 0 Td
+(variables)Tj
+0.0088 Tc 4.079 0 Td
+(and)Tj
+0.0045 Tc 1.861 0 Td
+(tries)Tj
+-0.0143 Tc 2.162 0 Td
+(to)Tj
+-0.0203 Tc 1.203 0 Td
+(find)Tj
+0 Tc 1.997 0 Td
+(a)Tj
+0.0143 Tc 0.832 0 Td
+(corresponding)Tj
+0.016 Tc 6.308 0 Td
+(pair)Tj
+0.05 Tc 10.5727 0 0 10.1 440.0331 130.17 Tm
+(of)Tj
+0.0142 Tc 10.1 0 0 10.1 452.7698 130.17 Tm
+(linear)Tj
+0.0056 Tc -32.275 -1.188 Td
+(subspaces)Tj
+0.0087 Tc 4.313 0 Td
+(that)Tj
+-0.0016 Tc 1.759 0 Td
+(have)Tj
+0.0109 Tc 2.139 0 Td
+[(high)-261(cross-correlation,)]TJ
+-0.0083 Tc 9.54 0 Td
+(so)Tj
+0.0087 Tc 1.152 0 Td
+(that)Tj
+0.0147 Tc 1.774 0 Td
+(each)Tj
+0.0178 Tc 2.139 0 Td
+(component)Tj
+0.0083 Tc 4.856 0 Td
+(within)Tj
+0.0016 Tc 2.867 0 Td
+(one)Tj
+0.05 Tc 10.2944 0 0 10.1 452.756 118.17 Tm
+(of)Tj
+0.009 Tc 10.1 0 0 10.1 463.6304 118.17 Tm
+(the)Tj
+0.0056 Tc -33.374 -1.188 Td
+(subspaces)Tj
+-0.032 Tc 4.307 0 Td
+(is)Tj
+0.0128 Tc 0.878 0 Td
+(correlated)Tj
+0.0035 Tc 4.333 0 Td
+(with)Tj
+0 Tc 2.035 0 Td
+(a)Tj
+0.0079 Tc 0.685 0 Td
+(single)Tj
+0.0148 Tc 2.69 0 Td
+(component)Tj
+0.0034 Tc 4.799 0 Td
+(from)Tj
+-0.0029 Tc 2.219 0 Td
+(the)Tj
+0.0206 Tc 1.466 0 Td
+(other)Tj
+0.0022 Tc 2.372 0 Td
+(subspace.)Tj
+-0.005 Tc 4.261 0 Td
+(Its)Tj
+0.0087 Tc 1.276 0 Td
+(solution)Tj
+0.0061 Tc -31.338 -1.188 Td
+(can)Tj
+-0.0067 Tc 1.674 0 Td
+(be)Tj
+0.009 Tc 1.224 0 Td
+(expressed)Tj
+-0.0242 Tc 4.303 0 Td
+(in)Tj
+0.0043 Tc 1.051 0 Td
+(terms)Tj
+0.05 Tc 10.2944 0 0 10.1 235.5559 94.17 Tm
+(of)Tj
+0 Tc 10.1 0 0 10.1 246.832 94.17 Tm
+(a)Tj
+0.0118 Tc 0.738 0 Td
+(generalized)Tj
+0.0113 Tc 4.988 0 Td
+(eigenvector)Tj
+0.0092 Tc 5.026 0 Td
+(problem.)Tj
+/T1_5 1 Tf
+-0.0156 Tc 11.6 0 0 11.6 144.4247 73.05 Tm
+(12.1.3)Tj
+-0.0125 Tc 3.686 0 Td
+(Applications)Tj
+-0.0306 Tc 6.174 0 Td
+(of)Tj
+0.05 Tc 11.7758 0 0 11.6 273.1002 73.05 Tm
+(peA)Tj
+/T1_1 1 Tf
+-0.035 Tc 9.6405 0 0 10.1 144.1819 56.49 Tm
+(We)Tj
+0.0061 Tc 10.1 0 0 10.1 160.9164 56.49 Tm
+(can)Tj
+0.0097 Tc 1.736 0 Td
+(illustrate)Tj
+-0.0029 Tc 3.927 0 Td
+(the)Tj
+-0.0122 Tc 1.595 0 Td
+(use)Tj
+0.05 Tc 10.2944 0 0 10.1 251.396 56.49 Tm
+(of)Tj
+0.0218 Tc 10.1 0 0 10.1 263.4497 56.49 Tm
+(PCA)Tj
+0.0015 Tc 2.322 0 Td
+(for)Tj
+0.011 Tc 1.522 0 Td
+(data)Tj
+0.0149 Tc 2.043 0 Td
+(compression)Tj
+0.0076 Tc 5.548 0 Td
+(by)Tj
+0.0134 Tc 1.367 0 Td
+(considering)Tj
+-0.0029 Tc 5.164 0 Td
+(the)Tj
+-0.0097 Tc 1.585 0 Td
+(off\255)Tj
+-0.0028 Tc -33.124 -1.188 Td
+(line)Tj
+-0.0002 Tc 1.876 0 Td
+(digits)Tj
+0.0031 Tc 2.614 0 Td
+(data)Tj
+-0.0169 Tc 2.063 0 Td
+(set.)Tj
+0.0154 Tc 1.934 0 Td
+(Because)Tj
+0.0147 Tc 3.772 0 Td
+(each)Tj
+0.0089 Tc 2.257 0 Td
+(eigenvector)Tj
+0.05 Tc 10.2944 0 0 10.1 324.5959 44.49 Tm
+(of)Tj
+-0.0029 Tc 10.1 0 0 10.1 336.6704 44.49 Tm
+(the)Tj
+0.0101 Tc 1.585 0 Td
+(covariance)Tj
+0.007 Tc 4.808 0 Td
+(matrix)Tj
+-0.0083 Tc 3.012 0 Td
+(is)Tj
+0 Tc 1.044 0 Td
+(a)Tj
+0.0104 Tc 0.816 0 Td
+(vector)Tj
+ET

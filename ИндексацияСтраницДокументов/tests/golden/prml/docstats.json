@@ -1,0 +1,24 @@
+{
+ "decoded_bytes": 232484068,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "PRML.pdf",
+ "filters": {
+  "/ASCIIHexDecode": 1,
+  "/CCITTFaxDecode": 3,
+  "/DCTDecode": 64,
+  "/FlateDecode": 2375
+ },
+ "header": "%PDF-1.6\r%âãÏÓ",
+ "objects": 5767,
+ "pages": 758,
+ "predictors": {
+  "2": 3
+ },
+ "schema_version": 1,
+ "size": 18090775,
+ "stream_errors": [],
+ "streams_dumped": 20,
+ "streams_total": 2446
+}
