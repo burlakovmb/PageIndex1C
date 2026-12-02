@@ -1,0 +1,19 @@
+{
+ "decoded_bytes": 621673,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "four-lectures.pdf",
+ "filters": {
+  "/FlateDecode": 533
+ },
+ "header": "%PDF-1.4\n%Çì¢\n5",
+ "objects": 735,
+ "pages": 53,
+ "predictors": {},
+ "schema_version": 1,
+ "size": 310124,
+ "stream_errors": [],
+ "streams_dumped": 534,
+ "streams_total": 534
+}

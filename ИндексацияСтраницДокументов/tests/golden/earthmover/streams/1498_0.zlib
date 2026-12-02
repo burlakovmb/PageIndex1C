@@ -1,0 +1,45 @@
+TJ
+/T1_6 8.966 Tf
+188.3 0 Td
+(minimum-cost)Tj
+-188.3 -10.461 Td
+(\003ow)Tj
+/T1_5 8.966 Tf
+17.982 0 Td
+[(\(MCF\))-337.995(in)-339.01(a)-337.995(bipartite)-338.999(netw)10.004(ork,)-360.011(where)-338.999(each)-337.995(v)15(erte)15(x)-338.999(indicates)-338.006(a)]TJ
+-17.982 -10.461 Td
+[(histogram)-397.997(bin)-399.001(and)-398.008(edges)-397.997(connect)-399.001(bi)1.004(ns)-399.001(from)-397.997(dif)24.993(ferent)-397.997(object)-399.001(his-)]TJ
+0 -10.46 TD
+[(tograms.)-301.002(T)70.006(echniques)-222.007(from)-222.999(operations)-222.999(research)-221.995([1],)-228.007(such)-222.999(as)-222.999(netw)10.004(ork)]TJ
+0 -10.461 TD
+[(simple)15(x,)-216.006(primal-dual,)-214.992(successi)24.993(v)15(e)-207.999(short)1.004(est)-207.999(path,)-215.003(and)-207.999(cost-scali)1.004(ng)-208.01(can)]TJ
+T*
+[(be)-278.005(used)-277.993(t)0.993(o)-277.993(solv)15(e)-278.005(MCF.)-393.001(Ho)25.004(we)24.993(v)15(er)40.005(,)-284.997(these)-278.005(solutions)-277.001(do)-277.993(not)-278.005(scale)-277.993(well)]TJ
+T*
+[(with)-364.003(the)-364.996(number)-364.003(of)-364.996(histogram)-364.003(bins)-364.003(since)-364.996(their)-364.003(computations)-364.996(rely)]TJ
+0 -10.46 TD
+[(on)-340.995(a)-341.006(complete)-340.003(bipartite)-340.995(netw)10.004(ork.)-583.01(F)15(or)-340.995(e)15(xample,)-363(consider)-341.006(tw)10.004(o)-340.995(his-)]TJ
+0 -10.461 TD
+[(tograms)-369(ha)19.997(ving)-369.992(1K)-369(bins)-370.004(each,)-399.001(and)-369(the)-370.004(corresponding)-369(\003o)25.004(w)-370.004(graph)]TJ
+T*
+[(\(bipartite)-198.006(netw)10.004(ork\))-197.995(with)-198.006(1M)-197.995(\(1K)]TJ
+/T1_3 8.966 Tf
+116.364 0 Td
+(\002)Tj
+/T1_5 8.966 Tf
+8.943 0 Td
+[(1K\))-198.006(edges)-197.995(in)-197.995(total.)-293.005(Cons)1.004(tructing)]TJ
+-125.307 -10.461 Td
+[(and)-266.004(using)-265(this)-265.993(graph)-265(for)-266.004(solving)-265(MCF)-265.993(requires)-265(high)-266.004(computational)]TJ
+T*
+[(resources.)-542.001(T)79.999(o)-326.999(alle)25.004(viate)-328.002(this)-326.999(problem,)-346.003(we)-328.002(adapt)-326.999(a)]TJ
+/T1_6 8.966 Tf
+180.012 0 Td
+[(simpli\002ed)-326.999(gr)15(aph)]TJ
+-180.012 -10.46 Td
+[(incr)37.005(emental)-317.006(algorithm)]TJ
+/T1_5 8.966 Tf
+83.554 0 Td
+[(\(SIA\),)-317.006(originally)-316.995(proposed)-316.002(for)-316.995(assignment-)]TJ
+-83.554 -10.461 Td
+[(joins)-293.998(in)-293.998(spatial)-295.001(databases)-294.009([29],)-304.994(which)-293.998(incrementally)-294.009(constructs)-294.99(the)] 

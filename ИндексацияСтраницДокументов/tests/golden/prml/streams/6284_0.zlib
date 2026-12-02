@@ -1,0 +1,423 @@
+/Part <</MCID 0 >>BDC 
+q
+503.9600067 0 0 665.9400024 0 0 cm
+/Im0 Do
+Q
+EMC 
+BT
+/T1_0 1 Tf
+0.0171 Tc 3 Tr 10 0 0 10 37.8065 137.85 Tm
+(Appendix)Tj
+0 Tc 4.104 0 Td
+(A)Tj
+/T1_1 1 Tf
+-0.0183 Tc 10.2 0 0 10.2 126.1438 209.37 Tm
+(In)Tj
+0.0099 Tc 1.032 0 Td
+(Chapter)Tj
+-0.035 Tc 9.7378 0 0 10.2 171.7045 209.37 Tm
+(9,)Tj
+-0.0311 Tc 10.2 0 0 10.2 181.6406 209.37 Tm
+(we)Tj
+0.0077 Tc 1.38 0 Td
+(discussed)Tj
+0.0082 Tc 4.105 0 Td
+(probabilistic)Tj
+-0.0022 Tc 5.361 0 Td
+(models)Tj
+-0.002 Tc 3.154 0 Td
+(having)Tj
+0.0048 Tc 2.957 0 Td
+(discrete)Tj
+0.0067 Tc 3.389 0 Td
+(latent)Tj
+0.001 Tc 2.477 0 Td
+(variables,)Tj
+0.0017 Tc 4.176 0 Td
+(such)Tj
+-0.035 Tc 9.7717 0 0 10.2 126.3555 197.37 Tm
+(as)Tj
+-0.0088 Tc 10.2 0 0 10.2 137.7101 197.37 Tm
+(the)Tj
+0.0006 Tc 1.553 0 Td
+(mixture)Tj
+0.05 Tc 10.2944 0 0 10.2 188.756 197.37 Tm
+(of)Tj
+0.0021 Tc 10.2 0 0 10.2 200.5124 197.37 Tm
+(Gaussians.)Tj
+-0.035 Tc 9.9975 0 0 10.2 250.0205 197.37 Tm
+(We)Tj
+-0.0123 Tc 10.2 0 0 10.2 267.0821 197.37 Tm
+(now)Tj
+0.0059 Tc 2.038 0 Td
+(explore)Tj
+-0.0022 Tc 3.373 0 Td
+(models)Tj
+-0.0079 Tc 3.241 0 Td
+(in)Tj
+0.0024 Tc 1.113 0 Td
+(which)Tj
+-0.0011 Tc 2.811 0 Td
+(some,)Tj
+0.0109 Tc 2.734 0 Td
+(or)Tj
+-0.0198 Tc 1.176 0 Td
+(all,)Tj
+0.05 Tc 10.2944 0 0 10.2 451.5559 197.37 Tm
+(of)Tj
+0.0029 Tc 10.2 0 0 10.2 463.1501 197.37 Tm
+(the)Tj
+0.002 Tc -33.041 -1.176 Td
+(latent)Tj
+-0.0029 Tc 2.642 0 Td
+(variables)Tj
+-0.004 Tc 4.015 0 Td
+(are)Tj
+0.0043 Tc 1.624 0 Td
+(continuous.)Tj
+-0.0162 Tc 5.467 0 Td
+(An)Tj
+0.0106 Tc 1.617 0 Td
+(important)Tj
+0.0007 Tc 4.383 0 Td
+(motivation)Tj
+-0.0044 Tc 4.744 0 Td
+(for)Tj
+0.0017 Tc 1.597 0 Td
+(such)Tj
+0.0072 Tc 2.247 0 Td
+(models)Tj
+-0.035 Tc 10.1488 0 0 10.2 449.4108 185.37 Tm
+(is)Tj
+0.0116 Tc 10.2 0 0 10.2 460.2701 185.37 Tm
+(that)Tj
+-0.0169 Tc -32.729 -1.176 Td
+(many)Tj
+0.0055 Tc 2.534 0 Td
+(data)Tj
+-0.0125 Tc 2.042 0 Td
+(sets)Tj
+-0.0156 Tc 1.825 0 Td
+(have)Tj
+-0.0088 Tc 2.211 0 Td
+(the)Tj
+0.0083 Tc 1.58 0 Td
+(property)Tj
+0.0116 Tc 3.808 0 Td
+(that)Tj
+-0.0088 Tc 1.882 0 Td
+(the)Tj
+0.0055 Tc 1.569 0 Td
+(data)Tj
+0.0026 Tc 2.035 0 Td
+(points)Tj
+-0.0106 Tc 2.835 0 Td
+(all)Tj
+-0.0085 Tc 1.343 0 Td
+(lie)Tj
+0.0038 Tc 1.363 0 Td
+(close)Tj
+-0.0217 Tc 2.431 0 Td
+(to)Tj
+0 Tc 1.145 0 Td
+(a)Tj
+0.0097 Tc 0.785 0 Td
+(manifold)Tj
+0.05 Tc 10.2944 0 0 10.2 467.3959 173.37 Tm
+(of)Tj
+-0.0091 Tc 10.2 0 0 10.2 126.4346 161.37 Tm
+(much)Tj
+-0.0002 Tc 2.605 0 Td
+(lower)Tj
+0.0055 Tc 2.658 0 Td
+(dimensionality)Tj
+0.0078 Tc 6.431 0 Td
+(than)Tj
+0.0037 Tc 2.165 0 Td
+(that)Tj
+0.05 Tc 10.2944 0 0 10.2 287.3959 161.37 Tm
+(of)Tj
+-0.0088 Tc 10.2 0 0 10.2 299.9501 161.37 Tm
+(the)Tj
+0.0028 Tc 1.64 0 Td
+(original)Tj
+0.0055 Tc 3.553 0 Td
+(data)Tj
+-0.0038 Tc 2.089 0 Td
+(space.)Tj
+-0.035 Tc 9.7492 0 0 10.2 406.9315 161.37 Tm
+(To)Tj
+-0.0131 Tc 10.2 0 0 10.2 421.9906 161.37 Tm
+(see)Tj
+-0.0117 Tc 1.683 0 Td
+(why)Tj
+-0.0096 Tc 2.14 0 Td
+(this)Tj
+0.0007 Tc -32.8 -1.153 Td
+(might)Tj
+-0.0107 Tc 2.674 0 Td
+(arise,)Tj
+0.01 Tc 2.471 0 Td
+(consider)Tj
+-0.035 Tc 10.1678 0 0 10.2 217.5513 149.61 Tm
+(an)Tj
+-0.0031 Tc 10.2 0 0 10.2 230.5109 149.61 Tm
+(artificial)Tj
+0.0055 Tc 3.742 0 Td
+(data)Tj
+-0.0007 Tc 2.042 0 Td
+(set)Tj
+0.0097 Tc 1.416 0 Td
+(constructed)Tj
+-0.0257 Tc 5.046 0 Td
+(by)Tj
+0.0046 Tc 1.338 0 Td
+(taking)Tj
+-0.0054 Tc 2.887 0 Td
+(one)Tj
+0.05 Tc 10.5727 0 0 10.2 416.7531 149.61 Tm
+(of)Tj
+-0.0088 Tc 10.2 0 0 10.2 428.8301 149.61 Tm
+(the)Tj
+0.0018 Tc 1.569 0 Td
+(off-line)Tj
+-0.0062 Tc -31.223 -1.176 Td
+(digits,)Tj
+0.0055 Tc 2.737 0 Td
+(represented)Tj
+-0.0022 Tc 4.92 0 Td
+(by)Tj
+0 Tc 1.283 0 Td
+(a)Tj
+-0.0342 Tc 0.704 0 Td
+(64)Tj
+0 Tc 1.35 0 Td
+(x)Tj
+-0.0107 Tc 0.885 0 Td
+(64)Tj
+0.003 Tc 1.261 0 Td
+(pixel)Tj
+0.0014 Tc 2.296 0 Td
+(grey-level)Tj
+0.0017 Tc 4.33 0 Td
+[(image,)-329(and)]TJ
+0.0092 Tc 4.751 0 Td
+(embedding)Tj
+0.0033 Tc 4.802 0 Td
+(it)Tj
+-0.0079 Tc 0.824 0 Td
+(in)Tj
+0 Tc 1.057 0 Td
+(a)Tj
+0.0031 Tc 0.708 0 Td
+(larger)Tj
+0.0058 Tc -31.929 -1.176 Td
+(image)Tj
+0.05 Tc 10.2944 0 0 10.2 153.7159 125.61 Tm
+(of)Tj
+-0.007 Tc 10.2 0 0 10.2 164.7106 125.61 Tm
+(size)Tj
+-0.0202 Tc 1.815 0 Td
+(100)Tj
+0 Tc 1.702 0 Td
+(x)Tj
+-0.0202 Tc 0.792 0 Td
+(100)Tj
+-0.0022 Tc 1.683 0 Td
+(by)Tj
+0.0099 Tc 1.247 0 Td
+(padding)Tj
+-0.0023 Tc 3.55 0 Td
+(with)Tj
+-0.0001 Tc 2.003 0 Td
+(pixels)Tj
+-0.002 Tc 2.656 0 Td
+(having)Tj
+-0.0088 Tc 2.987 0 Td
+(the)Tj
+-0.0041 Tc 1.483 0 Td
+(value)Tj
+0.0031 Tc 2.396 0 Td
+(zero)Tj
+0.0084 Tc 1.994 0 Td
+(\(corresponding)Tj
+-0.035 Tc 10.0588 0 0 10.2 126.1905 113.61 Tm
+(to)Tj
+-0.0007 Tc 10.2 0 0 10.2 136.5206 113.61 Tm
+[(white)-255(pixels\))]TJ
+-0.0079 Tc 5.452 0 Td
+(in)Tj
+-0.0035 Tc 1.042 0 Td
+(which)Tj
+0.0029 Tc 2.681 0 Td
+(the)Tj
+0.0098 Tc 1.476 0 Td
+(location)Tj
+0.0017 Tc 3.551 0 Td
+(and)Tj
+0.007 Tc 1.718 0 Td
+(orientation)Tj
+0.05 Tc 10.5727 0 0 10.2 346.1931 113.61 Tm
+(of)Tj
+-0.0088 Tc 10.2 0 0 10.2 357.3101 113.61 Tm
+(the)Tj
+0.0092 Tc 1.475 0 Td
+(digit)Tj
+-0.035 Tc 10.1488 0 0 10.2 393.9708 113.61 Tm
+(is)Tj
+0.0054 Tc 10.2 0 0 10.2 403.1546 113.61 Tm
+(varied)Tj
+-0.0266 Tc 2.792 0 Td
+(at)Tj
+0.0025 Tc 0.95 0 Td
+(random,)Tj
+-0.035 Tc 10.077 0 0 10.2 126.1122 101.61 Tm
+(as)Tj
+0.0047 Tc 10.2 0 0 10.2 136.9303 101.61 Tm
+(illustrated)Tj
+-0.0079 Tc 4.282 0 Td
+(in)Tj
+0.004 Tc 1.016 0 Td
+(Figure)Tj
+-0.0174 Tc 2.958 0 Td
+(12.1.)Tj
+0.0213 Tc 2.264 0 Td
+(Each)Tj
+0.05 Tc 10.2944 0 0 10.2 267.7159 101.61 Tm
+(of)Tj
+0.0029 Tc 10.2 0 0 10.2 278.5901 101.61 Tm
+(the)Tj
+0.0042 Tc 1.483 0 Td
+(resulting)Tj
+0.0021 Tc 3.805 0 Td
+(images)Tj
+-0.035 Tc 10.1488 0 0 10.2 364.4508 101.61 Tm
+(is)Tj
+0.0102 Tc 10.2 0 0 10.2 373.6406 101.61 Tm
+(represented)Tj
+-0.0022 Tc 4.944 0 Td
+(by)Tj
+0 Tc 1.283 0 Td
+(a)Tj
+0.0123 Tc 0.647 0 Td
+(point)Tj
+-0.0079 Tc 2.343 0 Td
+(in)Tj
+-0.0088 Tc -33.5 -1.2 Td
+(the)Tj
+-0.0202 Tc 1.521 0 Td
+(100)Tj
+0 Tc 1.772 0 Td
+(x)Tj
+-0.0084 Tc 0.863 0 Td
+(100)Tj
+0 Tc 12.3 0 0 12.3 186.8733 89.37 Tm
+(=)Tj
+-0.0246 Tc 10.2 0 0 10.2 197.8614 89.37 Tm
+(10,)Tj
+-0.035 Tc 10.1314 0 0 10.2 212.5131 89.37 Tm
+(OOO-dimensional)Tj
+0.0055 Tc 10.2 0 0 10.2 284.9984 89.37 Tm
+(data)Tj
+-0.0038 Tc 1.948 0 Td
+(space.)Tj
+-0.0129 Tc 2.833 0 Td
+(However,)Tj
+-0.0031 Tc 4.159 0 Td
+(across)Tj
+0 Tc 2.776 0 Td
+(a)Tj
+0.0055 Tc 0.707 0 Td
+(data)Tj
+-0.0007 Tc 1.948 0 Td
+(set)Tj
+0.05 Tc 10.2944 0 0 10.2 445.5559 89.37 Tm
+(of)Tj
+0.0017 Tc 10.2 0 0 10.2 456.7906 89.37 Tm
+(such)Tj
+-0.0007 Tc -32.441 -1.153 Td
+(images,)Tj
+-0.0043 Tc 3.465 0 Td
+(there)Tj
+-0.0157 Tc 2.345 0 Td
+(are)Tj
+0.0027 Tc 1.53 0 Td
+(only)Tj
+-0.0043 Tc 2.125 0 Td
+(three)Tj
+/T1_0 1 Tf
+0.0034 Tc 10 0 0 10 246.1629 77.61 Tm
+(degrees)Tj
+0.05 Tc 11.6 0 0 10 281.1581 77.61 Tm
+(of)Tj
+0.0199 Tc 10 0 0 10 291.143 77.61 Tm
+(freedom)Tj
+/T1_1 1 Tf
+0.05 Tc 10.5727 0 0 10.2 329.1531 77.61 Tm
+(of)Tj
+-0.0039 Tc 10.2 0 0 10.2 340.9946 77.61 Tm
+(variability,)Tj
+0.0075 Tc 4.698 0 Td
+(corresponding)Tj
+-0.035 Tc 10.0588 0 0 10.2 451.8705 77.61 Tm
+(to)Tj
+-0.0088 Tc 10.2 0 0 10.2 463.1501 77.61 Tm
+(the)Tj
+-0.0033 Tc -33.058 -1.176 Td
+(vertical)Tj
+-0.0101 Tc 3.333 0 Td
+(and)Tj
+0.0027 Tc 1.726 0 Td
+(horizontal)Tj
+0.0051 Tc 4.423 0 Td
+(translations)Tj
+0.0017 Tc 5.028 0 Td
+(and)Tj
+-0.0088 Tc 1.749 0 Td
+(the)Tj
+0.0021 Tc 1.53 0 Td
+(rotations.)Tj
+0.0082 Tc 4.252 0 Td
+(The)Tj
+0.0134 Tc 1.881 0 Td
+(data)Tj
+0.0073 Tc 1.987 0 Td
+(points)Tj
+-0.0064 Tc 2.821 0 Td
+(will)Tj
+0.0056 Tc 1.881 0 Td
+(therefore)Tj
+-0.0155 Tc -30.618 -1.176 Td
+(live)Tj
+-0.0149 Tc 1.811 0 Td
+(on)Tj
+0 Tc 1.364 0 Td
+(a)Tj
+0.0026 Tc 0.796 0 Td
+(subspace)Tj
+0.05 Tc 10.2944 0 0 10.2 206.9959 53.61 Tm
+(of)Tj
+-0.0088 Tc 10.2 0 0 10.2 219.0701 53.61 Tm
+(the)Tj
+0.0134 Tc 1.569 0 Td
+(data)Tj
+-0.0011 Tc 2.089 0 Td
+(space)Tj
+-0.0021 Tc 2.601 0 Td
+(whose)Tj
+/T1_0 1 Tf
+0.012 Tc 10 0 0 10 312.8111 53.61 Tm
+(intrinsic)Tj
+0.017 Tc 3.799 0 Td
+(dimensionality)Tj
+/T1_1 1 Tf
+-0.0146 Tc 10.2 0 0 10.2 415.8104 53.61 Tm
+(is)Tj
+-0.0064 Tc 1.018 0 Td
+(three.)Tj
+0.0036 Tc 2.877 0 Td
+(Note)Tj
+/T1_2 1 Tf
+0.0243 Tc 11 0 0 11 458.5089 13.77 Tm
+(559)Tj
+ET

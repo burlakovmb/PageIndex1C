@@ -1,0 +1,299 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R694 0.12 Tf
+1 0 0 -1 105.48 671.16 Tm
+[(App)-4000.04(endix)]TJ
+72.3605 0 Td
+(A:)Tj
+21.4801 0 Td
+(The)Tj
+32.5199 0 Td
+(bare)Tj
+34.9199 0 Td
+[(In)4000.65(terpreter)]TJ
+/R129 0.12 Tf
+-178.8 54.7203 Td
+(\(*)Tj
+18.4801 0 Td
+(interp1.sml)Tj
+73.8 0 Td
+(:)Tj
+12.2398 0 Td
+(VERSION)Tj
+49.2 0 Td
+(1:)Tj
+18.4801 0 Td
+(the)Tj
+24.6 0 Td
+(bare)Tj
+30.8398 0 Td
+(interpreter)Tj
+73.8 0 Td
+(*\))Tj
+-301.44 29.8797 Td
+(signature)Tj
+61.4398 0 Td
+(INTERPRETER=)Tj
+-42.9602 15 Td
+(sig)Tj
+18.3602 15 Td
+(val)Tj
+24.6 0 Td
+(interpret:)Tj
+67.6801 0 Td
+(string)Tj
+43.0801 0 Td
+(->)Tj
+18.4801 0 Td
+(string)Tj
+-153.84 14.8801 Td
+(val)Tj
+24.6 0 Td
+(eval:)Tj
+36.9602 0 Td
+(bool)Tj
+30.7199 0 Td
+(ref)Tj
+-92.2801 15 Td
+(and)Tj
+24.6 0 Td
+(tc)Tj
+24.7199 0 Td
+(:)Tj
+12.2398 0 Td
+(bool)Tj
+30.7199 0 Td
+(ref)Tj
+-110.64 14.8801 Td
+(end;)Tj
+92.2801 29.8801 Td
+(\(*)Tj
+18.3602 0 Td
+(syntax)Tj
+43.0801 0 Td
+(*\))Tj
+-172.2 29.8801 Td
+(signature)Tj
+61.4398 0 Td
+(EXPRESSION)Tj
+67.6801 0 Td
+(=)Tj
+-110.64 15 Td
+(sig)Tj
+18.3602 14.8797 Td
+(datatype)Tj
+55.4398 0 Td
+(Expression)Tj
+67.6801 0 Td
+(=)Tj
+-104.64 15 Td
+(SUMexpr)Tj
+49.2 0 Td
+(of)Tj
+18.4801 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+79.9199 0 Td
+(|)Tj
+-227.64 14.8801 Td
+(DIFFexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+79.9199 0 Td
+(|)Tj
+-233.76 15 Td
+(PRODexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+79.9199 0 Td
+(|)Tj
+-233.76 14.8801 Td
+(BOOLexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(bool)Tj
+43.0801 0 Td
+(|)Tj
+-116.88 15 Td
+(EQexpr)Tj
+43.0801 0 Td
+(of)Tj
+18.4801 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.2398 0 Td
+(Expression)Tj
+80.0398 0 Td
+(|)Tj
+-221.52 15 Td
+(CONDexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.2398 0 Td
+(Expression)Tj
+80.0398 0 Td
+(|)Tj
+-313.8 14.8801 Td
+(CONSexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+79.9199 0 Td
+(|)Tj
+-233.76 15 Td
+(LISTexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(list)Tj
+43.0801 0 Td
+(|)Tj
+-184.56 14.8797 Td
+(DECLexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(string)Tj
+43.0801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.2398 0 Td
+(Expression)Tj
+80.0398 0 Td
+(|)Tj
+-289.2 15 Td
+(RECDECLexpr)Tj
+73.8 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+43.0801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.2398 0 Td
+(Expression)Tj
+80.0398 0 Td
+(|)Tj
+-307.68 14.8801 Td
+(IDENTexpr)Tj
+61.5602 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+55.3199 0 Td
+(|)Tj
+-135.36 15 Td
+(LAMBDAexpr)Tj
+67.6801 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+43.0801 0 Td
+(*)Tj
+12.2398 0 Td
+(Expression)Tj
+80.0398 0 Td
+(|)Tj
+-221.52 14.8801 Td
+(APPLexpr)Tj
+55.4398 0 Td
+(of)Tj
+18.3602 0 Td
+(Expression)Tj
+67.6801 0 Td
+(*)Tj
+12.3602 0 Td
+(Expression)Tj
+79.9199 0 Td
+(|)Tj
+-233.76 15 Td
+(NUMBERexpr)Tj
+67.6801 0 Td
+(of)Tj
+18.4801 0 Td
+(int)Tj
+-123 14.8801 Td
+(end)Tj
+67.6801 44.8801 Td
+(\(*)Tj
+18.3602 0 Td
+(parsing)Tj
+49.2 0 Td
+(*\))Tj
+-153.72 29.8797 Td
+(signature)Tj
+61.4398 0 Td
+(PARSER)Tj
+43.0801 0 Td
+(=)Tj
+-86.0402 15 Td
+(sig)Tj
+18.3602 14.8801 Td
+(structure)Tj
+61.5602 0 Td
+(E:)Tj
+18.4801 0 Td
+(EXPRESSION)Tj
+-80.0402 29.8801 Td
+(exception)Tj
+61.5602 0 Td
+(Lexical)Tj
+49.2 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+-129.24 15 Td
+(exception)Tj
+61.5602 0 Td
+(Syntax)Tj
+43.0801 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+/R12 0.12 Tf
+60.9598 35.8801 Td
+(43)Tj
+ET
+Q
+Q

@@ -1,0 +1,304 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R129 0.12 Tf
+1 0 0 -1 149.4 673.2 Tm
+(and)Tj
+24.7199 0 Td
+(Evaluator.Val)Tj
+86.0398 0 Td
+(=)Tj
+12.3602 0 Td
+(Value)Tj
+-166.08 15 Td
+(\):)Tj
+18.3602 0 Td
+(INTERPRETER=)Tj
+-36.8398 29.8801 Td
+(struct)Tj
+12.2398 14.8801 Td
+(val)Tj
+24.6 0 Td
+(eval=)Tj
+36.9602 0 Td
+(ref)Tj
+24.6 0 Td
+(true)Tj
+49.2 0 Td
+(\(*)Tj
+18.4801 0 Td
+(toggle)Tj
+43.0801 0 Td
+(for)Tj
+24.6 0 Td
+(evaluation)Tj
+67.6801 0 Td
+(*\))Tj
+-289.2 15 Td
+(and)Tj
+24.6 0 Td
+(tc)Tj
+24.6 0 Td
+(=)Tj
+12.3602 0 Td
+(ref)Tj
+24.6 0 Td
+(true)Tj
+49.2 0 Td
+(\(*)Tj
+18.4801 0 Td
+(toggle)Tj
+43.0801 0 Td
+(for)Tj
+24.6 0 Td
+(type)Tj
+30.7199 0 Td
+(checking)Tj
+55.4398 0 Td
+(*\))Tj
+-307.68 14.8797 Td
+(fun)Tj
+24.6 0 Td
+(interpret\(str\)=)Tj
+-12.2398 15 Td
+(let)Tj
+24.6 0 Td
+(val)Tj
+24.6 0 Td
+(abstsyn=)Tj
+55.3199 0 Td
+(Parser.parse)Tj
+80.0398 0 Td
+(str)Tj
+-159.96 14.8801 Td
+(val)Tj
+24.6 0 Td
+(typestr=)Tj
+55.3199 0 Td
+(if)Tj
+18.4801 0 Td
+(!tc)Tj
+24.6 0 Td
+(then)Tj
+-43.0801 15 Td
+[(Ty.prType\(TyCh.typechec)-1000.77(k)]TJ
+153.84 0 Td
+(abstsyn\))Tj
+-153.84 15 Td
+(else)Tj
+30.8398 0 Td
+("\(disabled\)")Tj
+-110.76 14.8801 Td
+(val)Tj
+24.6 0 Td
+(valuestr=)Tj
+61.5602 0 Td
+(if)Tj
+18.3602 0 Td
+(!eval)Tj
+36.9602 0 Td
+(then)Tj
+-79.9207 15 Td
+[(Value.printValue\(Evaluator)-998.739(.eva)-999.959(luat)-999.959(e)]TJ
+221.4 0 Td
+(abstsyn\))Tj
+-196.8 14.8801 Td
+(else)Tj
+30.7199 0 Td
+("\(disabled\)")Tj
+-141.48 29.8801 Td
+(in)Tj
+24.6 0 Td
+(valuestr)Tj
+55.3199 0 Td
+(^)Tj
+12.3602 0 Td
+(")Tj
+12.2398 0 Td
+(:)Tj
+12.3602 0 Td
+(")Tj
+12.2398 0 Td
+(^)Tj
+12.3602 0 Td
+(typestr)Tj
+-141.48 15 Td
+(end)Tj
+0 14.8797 Td
+(handle)Tj
+43.0801 0 Td
+(Evaluator.Unimplemented)Tj
+147.6 0 Td
+(=>)Tj
+-123 15 Td
+("Evaluator)Tj
+67.6801 0 Td
+(not)Tj
+24.6 0 Td
+(fully)Tj
+36.8398 0 Td
+(implemented")Tj
+-166.08 14.8801 Td
+(|)Tj
+12.3602 0 Td
+(TyCh.NotImplemented)Tj
+123 0 Td
+(msg)Tj
+24.6 0 Td
+(=>)Tj
+-123 15 Td
+("Typechecker)Tj
+79.9199 0 Td
+(not)Tj
+24.6 0 Td
+(fully)Tj
+36.9602 0 Td
+(implemented)Tj
+73.8 0 Td
+(")Tj
+12.3602 0 Td
+(^)Tj
+12.2398 0 Td
+(msg)Tj
+-276.84 14.8801 Td
+(|)Tj
+12.3602 0 Td
+(Value.Value)Tj
+86.0398 0 Td
+(=>)Tj
+18.4801 0 Td
+("Run-time)Tj
+61.5602 0 Td
+(error")Tj
+-178.44 15 Td
+(|)Tj
+12.3602 0 Td
+(Parser.Syntax)Tj
+86.0398 0 Td
+(msg)Tj
+24.7199 0 Td
+(=>)Tj
+18.3602 0 Td
+("Syntax)Tj
+49.2 0 Td
+(Error:)Tj
+43.0801 0 Td
+(")Tj
+12.3602 0 Td
+(^)Tj
+12.2398 0 Td
+(msg)Tj
+-258.36 14.8801 Td
+(|)Tj
+12.3602 0 Td
+(Parser.Lexical)Tj
+92.2801 0 Td
+(msg=>)Tj
+36.8398 0 Td
+("Lexical)Tj
+55.4398 0 Td
+(Error:)Tj
+43.0801 0 Td
+(")Tj
+12.2398 0 Td
+(^)Tj
+12.3602 0 Td
+(msg)Tj
+-264.6 15 Td
+(|)Tj
+12.3602 0 Td
+(TyCh.TypeError\(_,msg\)=>)Tj
+147.6 0 Td
+("Type)Tj
+36.9602 0 Td
+(Error:)Tj
+43.0801 0 Td
+(")Tj
+12.2398 0 Td
+(^)Tj
+12.3602 0 Td
+(msg)Tj
+-319.92 15 Td
+(end;)Tj
+123 29.8797 Td
+(\(*)Tj
+18.4801 0 Td
+(the)Tj
+24.6 0 Td
+(evaluator)Tj
+61.5602 0 Td
+(*\))Tj
+-227.64 29.8801 Td
+(functor)Tj
+49.2 0 Td
+(Evaluator)Tj
+-36.9602 14.8801 Td
+(\(structure)Tj
+67.6801 0 Td
+(Expression:)Tj
+73.8 0 Td
+(EXPRESSION)Tj
+-135.24 15 Td
+(structure)Tj
+61.4398 0 Td
+(Value:)Tj
+43.0801 0 Td
+(VALUE\):EVALUATOR=)Tj
+-104.52 29.8801 Td
+(struct)Tj
+18.3602 14.8801 Td
+(structure)Tj
+61.5602 0 Td
+(Exp=)Tj
+30.7199 0 Td
+(Expression)Tj
+-92.2801 15 Td
+(structure)Tj
+61.5602 0 Td
+(Val=)Tj
+30.7199 0 Td
+(Value)Tj
+-92.2801 14.8797 Td
+(exception)Tj
+61.5602 0 Td
+(Unimplemented)Tj
+-61.5602 29.8801 Td
+(local)Tj
+18.4801 15 Td
+(open)Tj
+30.8398 0 Td
+(Expression)Tj
+67.5602 0 Td
+(Value)Tj
+-98.4 15 Td
+(fun)Tj
+24.6 0 Td
+(evaluate)Tj
+55.4398 0 Td
+(exp)Tj
+24.6 0 Td
+(=)Tj
+-86.1598 14.8801 Td
+(case)Tj
+30.7199 0 Td
+(exp)Tj
+-18.3602 15 Td
+(of)Tj
+18.3602 0 Td
+(BOOLexpr)Tj
+55.4398 0 Td
+(b)Tj
+12.2398 0 Td
+(=>)Tj
+18.4801 0 Td
+(mkValueBool)Tj
+73.8 0 Td
+(b)Tj
+/R12 0.12 Tf
+-43.5598 32.8801 Td
+(46)Tj
+ET
+Q
+Q

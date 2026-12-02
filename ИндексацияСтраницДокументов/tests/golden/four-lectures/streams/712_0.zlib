@@ -1,0 +1,230 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R129 0.12 Tf
+1 0 0 -1 124.8 673.2 Tm
+(structure)Tj
+61.5602 0 Td
+(Exp:)Tj
+30.7199 0 Td
+(EXPRESSION)Tj
+-92.2801 15 Td
+(structure)Tj
+61.5602 0 Td
+(Val:)Tj
+30.7199 0 Td
+(VALUE)Tj
+-92.2801 14.8801 Td
+(exception)Tj
+61.5602 0 Td
+(Unimplemented)Tj
+-61.5602 15 Td
+(val)Tj
+24.6 0 Td
+(evaluate:)Tj
+61.5602 0 Td
+(Exp.Expression)Tj
+92.2801 0 Td
+(->)Tj
+18.4801 0 Td
+(Val.Value)Tj
+-215.28 14.8801 Td
+(end)Tj
+92.2801 29.8797 Td
+(\(*)Tj
+18.3602 0 Td
+(type)Tj
+30.8398 0 Td
+(checking)Tj
+55.3199 0 Td
+(*\))Tj
+-215.28 15 Td
+(signature)Tj
+61.4398 0 Td
+(TYPE)Tj
+30.8398 0 Td
+(=)Tj
+-73.8 14.8801 Td
+(sig)Tj
+18.3602 15 Td
+(type)Tj
+30.8398 0 Td
+(Type)Tj
+-67.6797 29.8801 Td
+(\(*constructors)Tj
+92.2801 0 Td
+(and)Tj
+24.6 0 Td
+(decstructors*\))Tj
+-80.0402 15 Td
+(exception)Tj
+61.5602 0 Td
+(Type)Tj
+-61.5602 14.8801 Td
+(val)Tj
+24.6 0 Td
+(mkTypeInt:)Tj
+67.6801 0 Td
+(unit)Tj
+30.8398 0 Td
+(->)Tj
+18.4801 0 Td
+(Type)Tj
+-117 15 Td
+(and)Tj
+24.7199 0 Td
+(unTypeInt:)Tj
+67.5602 0 Td
+(Type)Tj
+30.8398 0 Td
+(->)Tj
+18.4801 0 Td
+(unit)Tj
+-166.2 29.8801 Td
+(val)Tj
+24.6 0 Td
+(mkTypeBool:)Tj
+73.9199 0 Td
+(unit)Tj
+30.7199 0 Td
+(->)Tj
+18.4801 0 Td
+(Type)Tj
+-123.12 14.8797 Td
+(and)Tj
+24.7199 0 Td
+(unTypeBool:)Tj
+73.8 0 Td
+(Type)Tj
+30.7199 0 Td
+(->)Tj
+18.4801 0 Td
+(unit)Tj
+-172.32 29.8801 Td
+(val)Tj
+24.6 0 Td
+(prType:)Tj
+49.3199 0 Td
+(Type->string)Tj
+-92.2801 15 Td
+(end)Tj
+-18.4797 59.7602 Td
+(signature)Tj
+61.4398 0 Td
+(TYPECHECKER)Tj
+73.9199 0 Td
+(=)Tj
+-116.88 15 Td
+(sig)Tj
+18.3602 14.8797 Td
+(structure)Tj
+61.5602 0 Td
+(Exp:)Tj
+30.7199 0 Td
+(EXPRESSION)Tj
+-92.2801 15 Td
+(structure)Tj
+61.5602 0 Td
+(Type:)Tj
+36.9602 0 Td
+(TYPE)Tj
+-98.5203 14.8801 Td
+(exception)Tj
+61.5602 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+-172.32 15 Td
+(exception)Tj
+61.5602 0 Td
+(TypeError)Tj
+61.5602 0 Td
+(of)Tj
+18.4801 0 Td
+(Exp.Expression)Tj
+92.2801 0 Td
+(*)Tj
+12.2398 0 Td
+(string)Tj
+-246.12 14.8801 Td
+(val)Tj
+24.6 0 Td
+(typecheck:)Tj
+67.6801 0 Td
+(Exp.Expression)Tj
+92.2801 0 Td
+(->)Tj
+18.4801 0 Td
+(Type.Type)Tj
+-221.4 15 Td
+(end;)Tj
+92.2801 29.8801 Td
+(\(*)Tj
+18.3602 0 Td
+(the)Tj
+24.6 0 Td
+(interpreter*\))Tj
+-153.72 29.8801 Td
+(functor)Tj
+49.2 0 Td
+(Interpreter)Tj
+-30.7203 14.8797 Td
+(\(structure)Tj
+67.6801 0 Td
+(Ty:)Tj
+24.6 0 Td
+(TYPE)Tj
+-86.1598 15 Td
+(structure)Tj
+61.5602 0 Td
+(Value)Tj
+36.8398 0 Td
+(:)Tj
+12.3602 0 Td
+(VALUE)Tj
+-110.76 14.8801 Td
+(structure)Tj
+61.5602 0 Td
+(Parser:)Tj
+49.2 0 Td
+(PARSER)Tj
+-110.76 15 Td
+(structure)Tj
+61.5602 0 Td
+(TyCh:)Tj
+36.8398 0 Td
+(TYPECHECKER)Tj
+-98.4 15 Td
+(structure)Tj
+61.5602 0 Td
+(Evaluator:EVALUATOR)Tj
+-49.3203 14.8801 Td
+(sharing)Tj
+49.3199 0 Td
+(Parser.E)Tj
+55.3199 0 Td
+(=)Tj
+12.2398 0 Td
+(TyCh.Exp)Tj
+55.4398 0 Td
+(=)Tj
+12.2398 0 Td
+(Evaluator.Exp)Tj
+-159.959 15 Td
+(and)Tj
+24.7199 0 Td
+(TyCh.Type)Tj
+61.4398 0 Td
+(=)Tj
+12.3602 0 Td
+(Ty)Tj
+/R12 0.12 Tf
+60.9602 32.8801 Td
+(45)Tj
+ET
+Q
+Q

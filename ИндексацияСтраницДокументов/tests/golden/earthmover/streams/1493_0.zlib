@@ -1,0 +1,29 @@
+TJ
+T*
+[(tance.)-361.003(Despite)-268.001(its)-266.997(usefulness,)-271.001(EMD)-266.997(has)-267.008(a)-266.997(high)-268.001(computational)-266.997(cost;)]TJ
+0 -10.46 TD
+[(therefore,)-361.996(a)-340.003(number)-340.003(of)-338.999(ef)25.004(fecti)24.993(v)15(e)-340.003(\002ltering)-339.992(methods)-338.999(ha)19.997(v)15(e)-340.003(been)-340.003(pro-)]TJ
+0 -10.461 TD
+[(posed,)-289.001(to)-281.997(reduce)-281.005(the)-281.997(pairs)-281.005(of)-281.997(histogram)1.004(s)-281.997(for)-281.005(which)-281.997(the)-281.005(e)15(xact)-281.997(EMD)]TJ
+T*
+[(has)-361.003(to)-360.992(be)-361.003(computed,)-388.997(during)-361.003(si)0.993(milarity)-360.992(search.)-643.001(Still,)-388.997(EMD)-361.003(calcu-)]TJ
+T*
+[(lations)-344.999(in)-344.999(the)-344.007(re\002nement)-344.999(step)-344.999(remain)-344.999(the)-343.995(bottleneck)-344.999(of)-344.999(the)-344.999(whole)]TJ
+T*
+[(similarity)-236.003(search)-235.992(process.)-305.005(In)-236.996(thi)0.993(s)-236.996(paper)40.005(,)-238(we)-237.007(focus)-236.003(on)-235.992(optimizing)-236.003(the)]TJ
+0 -10.46 TD
+[(re\002nement)-334.002(phase)-334.002(of)-333.991(EMD-based)-334.002(similarity)-334.002(search)-334.002(by)-333.991(\(i\))-334.002(adapting)]TJ
+0 -10.461 TD
+[(an)-302.005(ef)25.004(\002cient)-301.002(min-cost)-301.994(\003o)24.993(w)-301.994(algorithm)-302.005(\(SIA\))-301.002(for)-301.994(EMD)-302.005(computation,)]TJ
+0 -10.461 TD
+[(\(ii\))-251.996(proposing)-252.007(a)-253(dynamic)-251.996(distance)-251.996(bound,)-253(which)-252.007(can)-251.996(be)-251.996(used)-253(to)-252.007(ter)20.008(-)]TJ
+0 -10.461 TD
+[(minate)-236.996(an)-238(EMD)-237.007(re\002nement)-236.996(early)64.998(,)-239.996(and)-237.007(\(iii\))-238(proposing)-236.996(a)-237.007(dynamic)-238(re-)]TJ
+0 -10.46 TD
+[(\002nement)-305.005(order)-304.994(for)-304.002(the)-304.994(candidates)-305.005(which,)-317.998(paired)-305.005(with)-304.994(a)-305.005(concurrent)]TJ
+0 -10.461 TD
+[(EMD)-284.005(re\002nement)-283.994(strate)15(gy)64.998(,)-292.001(reduces)-284.005(the)-283.994(amount)-284.005(of)-283.994(needless)-284.005(compu-)]TJ
+T*
+[(tations.)-308.998(Our)-247(proposed)-247(techniques)-248.004(are)-247(orthogonal)-247(to)-247(and)-247(can)-248.004(be)-247(eas-)]TJ
+T*
+[(ily)-212.003(inte)15(grated)-212.003(with)-211.991(the)-212.003(state-of-the-art)-212.003(\002ltering)-212.003(techniques,)-219.999(reducing)] 

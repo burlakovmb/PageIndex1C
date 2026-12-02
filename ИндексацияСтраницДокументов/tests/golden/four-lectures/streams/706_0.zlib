@@ -1,0 +1,236 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R129 0.12 Tf
+1 0 0 -1 124.8 658.2 Tm
+(val)Tj
+24.6 0 Td
+(parse:)Tj
+43.0801 0 Td
+(string)Tj
+43.0801 0 Td
+(->)Tj
+18.4801 0 Td
+(E.Expression)Tj
+-147.6 14.8801 Td
+(end)Tj
+129.12 44.8801 Td
+(\(*)Tj
+18.4801 0 Td
+(environments)Tj
+79.9199 0 Td
+(*\))Tj
+-246 29.8797 Td
+(signature)Tj
+61.4398 0 Td
+(ENVIRONMENT)Tj
+73.9199 0 Td
+(=)Tj
+-116.88 14.8801 Td
+(sig)Tj
+18.3602 15 Td
+(type)Tj
+30.8398 0 Td
+('object)Tj
+49.2 0 Td
+(Environment)Tj
+-80.0398 29.8801 Td
+(exception)Tj
+61.5602 0 Td
+(Retrieve)Tj
+55.3199 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+-135.36 29.8801 Td
+(val)Tj
+24.6 0 Td
+(emptyEnv:)Tj
+61.5602 0 Td
+('object)Tj
+49.2 0 Td
+(Environment)Tj
+-135.36 15 Td
+(val)Tj
+24.6 0 Td
+(declare:)Tj
+55.4398 0 Td
+(string)Tj
+43.0801 0 Td
+(*)Tj
+12.2398 0 Td
+('object)Tj
+49.2 0 Td
+(*)Tj
+12.3602 0 Td
+('object)Tj
+49.2 0 Td
+(Environment)Tj
+-221.52 14.8801 Td
+(->)Tj
+18.4801 0 Td
+('object)Tj
+49.2 0 Td
+(Environment)Tj
+-92.2801 15 Td
+(val)Tj
+24.6 0 Td
+(retrieve:)Tj
+61.5602 0 Td
+(string)Tj
+43.0801 0 Td
+(*)Tj
+12.3602 0 Td
+('object)Tj
+49.2 0 Td
+(Environment)Tj
+73.8 0 Td
+(->)Tj
+18.4801 0 Td
+('object)Tj
+-301.441 14.8797 Td
+(end)Tj
+129.12 29.8801 Td
+(\(*)Tj
+18.4801 0 Td
+(evaluation)Tj
+67.6801 0 Td
+(*\))Tj
+-233.76 15 Td
+(signature)Tj
+61.4398 0 Td
+(VALUE)Tj
+36.9602 0 Td
+(=)Tj
+-79.9203 14.8801 Td
+(sig)Tj
+18.3602 15 Td
+(type)Tj
+30.8398 0 Td
+(Value)Tj
+-30.8398 14.8801 Td
+(exception)Tj
+61.5602 0 Td
+(Value)Tj
+-61.5602 30 Td
+(val)Tj
+24.6 0 Td
+(mkValueNumber:)Tj
+92.2801 0 Td
+(int)Tj
+24.7199 0 Td
+(->)Tj
+18.3602 0 Td
+(Value)Tj
+-135.36 14.8797 Td
+(and)Tj
+24.7199 0 Td
+(unValueNumber:)Tj
+92.2801 0 Td
+(Value)Tj
+36.8398 0 Td
+(->)Tj
+18.4801 0 Td
+(int)Tj
+-196.92 29.8801 Td
+(val)Tj
+24.6 0 Td
+(mkValueBool:)Tj
+80.0398 0 Td
+(bool)Tj
+30.7199 0 Td
+(->)Tj
+18.4801 0 Td
+(Value)Tj
+-129.24 15 Td
+(and)Tj
+24.7199 0 Td
+(unValueBool:)Tj
+79.9199 0 Td
+(Value)Tj
+36.9602 0 Td
+(->)Tj
+18.3602 0 Td
+(bool)Tj
+-184.56 29.8801 Td
+(val)Tj
+24.6 0 Td
+(ValueNil:)Tj
+61.5602 0 Td
+(Value)Tj
+-86.1602 14.8801 Td
+(val)Tj
+24.6 0 Td
+(mkValueCons:)Tj
+80.0398 0 Td
+(Value)Tj
+36.9602 0 Td
+(*)Tj
+12.2398 0 Td
+(Value)Tj
+36.9602 0 Td
+(->)Tj
+18.3602 0 Td
+(Value)Tj
+-184.56 15 Td
+(and)Tj
+24.7199 0 Td
+(unValueHead:)Tj
+79.9199 0 Td
+(Value)Tj
+36.9602 0 Td
+(->)Tj
+18.3602 0 Td
+(Value)Tj
+-159.96 14.8801 Td
+(and)Tj
+24.7199 0 Td
+(unValueTail:)Tj
+79.9199 0 Td
+(Value)Tj
+36.9602 0 Td
+(->)Tj
+18.3602 0 Td
+(Value)Tj
+-184.56 29.8797 Td
+(val)Tj
+24.6 0 Td
+(eqValue:)Tj
+55.4398 0 Td
+(Value)Tj
+36.8398 0 Td
+(*)Tj
+12.3602 0 Td
+(Value)Tj
+36.9602 0 Td
+(->)Tj
+18.3602 0 Td
+(bool)Tj
+-184.56 15 Td
+(val)Tj
+24.6 0 Td
+(printValue:)Tj
+73.9199 0 Td
+(Value)Tj
+36.8398 0 Td
+(->)Tj
+18.4801 0 Td
+(string)Tj
+-172.2 14.8801 Td
+(end)Tj
+-18.4797 44.8801 Td
+(signature)Tj
+61.4398 0 Td
+(EVALUATOR)Tj
+61.5602 0 Td
+(=)Tj
+-104.52 15 Td
+(sig)Tj
+/R12 0.12 Tf
+202.44 32.8801 Td
+(44)Tj
+ET
+Q
+Q

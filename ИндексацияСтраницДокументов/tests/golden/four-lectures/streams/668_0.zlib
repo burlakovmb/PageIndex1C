@@ -1,0 +1,392 @@
+q 0.1 0 0 0.1 0 0 cm
+/R7 gs
+0 g
+q
+10 0 0 10 0 0 cm BT
+/R129 0.12 Tf
+1 0 0 -1 100.2 673.2 Tm
+(exception)Tj
+61.5602 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+(of)Tj
+18.4801 0 Td
+(string)Tj
+-172.32 15 Td
+(exception)Tj
+61.5602 0 Td
+(TypeError)Tj
+61.5602 0 Td
+(of)Tj
+18.3602 0 Td
+(Ex.Expression)Tj
+86.1602 0 Td
+(*)Tj
+12.3602 0 Td
+(string)Tj
+-240.001 29.8801 Td
+(fun)Tj
+24.6 0 Td
+(tc)Tj
+18.4801 0 Td
+(\(TE:)Tj
+30.8398 0 Td
+(Ty.TypeScheme)Tj
+86.0398 0 Td
+(TE.Environment,)Tj
+98.5199 0 Td
+(exp:)Tj
+30.7199 0 Td
+(Ex.Expression\):)Tj
+98.4 0 Td
+(Ty.Type)Tj
+49.2 0 Td
+(=)Tj
+-430.56 14.8801 Td
+(\(case)Tj
+36.8398 0 Td
+(exp)Tj
+24.6 0 Td
+(of)Tj
+-43.0797 15 Td
+(Ex.BOOLexpr)Tj
+73.9199 0 Td
+(b)Tj
+12.2398 0 Td
+(=>)Tj
+18.4801 0 Td
+(Ty.mkTypeBool\(\))Tj
+-116.88 14.8797 Td
+(|)Tj
+12.2398 0 Td
+(Ex.NUMBERexpr)Tj
+86.1602 0 Td
+(_)Tj
+12.3602 0 Td
+(=>)Tj
+18.3602 0 Td
+(Ty.mkTypeInt\(\))Tj
+-129.12 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.SUMexpr\(e1,e2\))Tj
+116.88 0 Td
+(=>)Tj
+18.4801 0 Td
+(checkIntBin\(TE,e1,e2\))Tj
+-147.6 14.8801 Td
+(|)Tj
+12.2398 0 Td
+(Ex.DIFFexpr\(e1,e2\))Tj
+116.88 0 Td
+(=>)Tj
+18.4801 0 Td
+(checkIntBin\(TE,e1,e2\))Tj
+-147.6 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.PRODexpr\(e1,e2\))Tj
+116.88 0 Td
+(=>)Tj
+18.4801 0 Td
+(checkIntBin\(TE,e1,e2\))Tj
+-147.6 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.LISTexpr)Tj
+73.9199 0 Td
+([])Tj
+18.3602 0 Td
+(=>)Tj
+-73.8 14.8801 Td
+(let)Tj
+24.6 0 Td
+(val)Tj
+24.6 0 Td
+(new)Tj
+24.6 0 Td
+(=)Tj
+12.3602 0 Td
+(Ty.freshTyvar)Tj
+86.1602 0 Td
+(\(\))Tj
+-166.2 15 Td
+(in)Tj
+18.4801 0 Td
+[(Ty.mkTypeList\(Ty.mkTypeT)-1000.16(yvar)]TJ
+184.56 0 Td
+(new\))Tj
+-209.16 14.8801 Td
+(end)Tj
+-30.7199 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.LISTexpr\(e::es\))Tj
+116.88 0 Td
+(=>)Tj
+18.4801 0 Td
+(tc)Tj
+18.4801 0 Td
+(\(TE,)Tj
+30.7199 0 Td
+[(Ex.CONSexpr\(e,Ex.LISTex)-1000.57(pr)]TJ
+159.96 0 Td
+(es\)\))Tj
+-356.76 14.8801 Td
+(|)Tj
+12.2398 0 Td
+(Ex.CONSexpr\(e1,e2\))Tj
+116.88 0 Td
+(=>)Tj
+-104.52 15 Td
+(let)Tj
+24.6 0 Td
+(val)Tj
+24.6 0 Td
+(t1)Tj
+18.4801 0 Td
+(=)Tj
+12.2398 0 Td
+(tc\(TE,)Tj
+43.0801 0 Td
+(e1\))Tj
+-98.4 14.8797 Td
+(val)Tj
+24.6 0 Td
+(t2)Tj
+18.4801 0 Td
+(=)Tj
+12.2398 0 Td
+(tc\(TE,)Tj
+43.0801 0 Td
+(e2\))Tj
+-98.4 15 Td
+(val)Tj
+24.6 0 Td
+(new)Tj
+24.6 0 Td
+(=)Tj
+12.3602 0 Td
+(Ty.freshTyvar)Tj
+86.0398 0 Td
+(\(\))Tj
+-147.6 14.8801 Td
+(val)Tj
+24.6 0 Td
+(newt=)Tj
+36.9602 0 Td
+(Ty.mkTypeTyvar)Tj
+92.2801 0 Td
+(new)Tj
+-153.84 15 Td
+(val)Tj
+24.6 0 Td
+(t2')Tj
+24.6 0 Td
+(=)Tj
+12.3602 0 Td
+(Ty.mkTypeList)Tj
+86.0398 0 Td
+(newt)Tj
+-147.6 14.8801 Td
+(val)Tj
+24.6 0 Td
+(S1)Tj
+18.4801 0 Td
+(=)Tj
+12.2398 0 Td
+(Unify.unify\(t2,)Tj
+98.5199 0 Td
+(t2'\))Tj
+-98.5199 15 Td
+(handle)Tj
+43.0801 0 Td
+(Unify.Unify=>)Tj
+-43.0801 14.8801 Td
+(raise)Tj
+36.9602 0 Td
+(TypeError\(e2,"expected)Tj
+141.48 0 Td
+(list)Tj
+30.7199 0 Td
+(type"\))Tj
+-264.48 30 Td
+(val)Tj
+24.6 0 Td
+(S2)Tj
+18.4801 0 Td
+(=)Tj
+12.2398 0 Td
+(Unify.unify\(S1)Tj
+92.2801 0 Td
+(on)Tj
+18.4801 0 Td
+(newt,S1)Tj
+49.2 0 Td
+(on)Tj
+18.4801 0 Td
+(t1\))Tj
+-178.44 14.8797 Td
+(handle)Tj
+43.0801 0 Td
+(Unify.Unify=>)Tj
+-43.0801 15 Td
+(raise)Tj
+36.9602 0 Td
+(TypeError\(exp,"element)Tj
+141.48 0 Td
+(and)Tj
+24.6 0 Td
+(list)Tj
+30.8398 0 Td
+(have)Tj
+30.7199 0 Td
+(different)Tj
+61.5602 0 Td
+(types"\))Tj
+-399.96 14.8801 Td
+(in)Tj
+18.4801 0 Td
+(S2)Tj
+18.4801 0 Td
+(on)Tj
+18.4801 0 Td
+(\(S1)Tj
+24.6 0 Td
+(on)Tj
+18.3602 0 Td
+(t2\))Tj
+-104.52 15 Td
+(end)Tj
+-24.6 14.8801 Td
+(|)Tj
+12.2398 0 Td
+(Ex.EQexpr)Tj
+61.5602 0 Td
+(_)Tj
+12.3602 0 Td
+(=>)Tj
+18.3602 0 Td
+(raise)Tj
+36.9602 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+("\(equality\)")Tj
+-233.761 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.CONDexpr)Tj
+73.9199 0 Td
+(_)Tj
+12.2398 0 Td
+(=>)Tj
+18.4801 0 Td
+(raise)Tj
+36.9602 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+("\(conditional\)")Tj
+-246.12 14.8801 Td
+(|)Tj
+12.2398 0 Td
+(Ex.DECLexpr\(x,e1,e2\))Tj
+129.24 0 Td
+(=>)Tj
+-110.76 15 Td
+(let)Tj
+24.6 0 Td
+(val)Tj
+24.6 0 Td
+(t1)Tj
+18.4801 0 Td
+(=)Tj
+12.3602 0 Td
+(tc\(TE,e1\);)Tj
+-55.4402 14.8801 Td
+(val)Tj
+24.6 0 Td
+(typeScheme)Tj
+67.6801 0 Td
+(=)Tj
+12.3602 0 Td
+(Ty.close\(t1\))Tj
+-123.12 15 Td
+(in)Tj
+18.4801 0 Td
+[(tc\(TE.declare\(x,typeSche)-1000.16(me,T)-999.959(E\),)]TJ
+196.92 0 Td
+(e2\))Tj
+-221.52 14.8797 Td
+(end)Tj
+-30.7199 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.RECDECLexpr)Tj
+92.2801 0 Td
+(_)Tj
+12.3602 0 Td
+(=>)Tj
+18.4801 0 Td
+(raise)Tj
+36.8398 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+("\(rec)Tj
+36.9602 0 Td
+(decl\)")Tj
+-301.44 14.8801 Td
+(|)Tj
+12.2398 0 Td
+(Ex.IDENTexpr)Tj
+80.0398 0 Td
+(x)Tj
+24.6 0 Td
+(=>)Tj
+-86.1598 15 Td
+[(\(Ty.instance\(TE.retrieve)-1000.16(\(x,T)-999.959(E\)\))]TJ
+0 15 Td
+(handle)Tj
+43.0801 0 Td
+(TE.Retrieve)Tj
+73.8 0 Td
+(_)Tj
+12.3602 0 Td
+(=>)Tj
+-123.12 14.8801 Td
+(raise)Tj
+36.9602 0 Td
+(TypeError\(exp,"identifier)Tj
+159.96 0 Td
+(")Tj
+12.3602 0 Td
+(^)Tj
+12.2398 0 Td
+(x)Tj
+12.3602 0 Td
+(^)Tj
+12.2398 0 Td
+(")Tj
+12.3602 0 Td
+(not)Tj
+24.6 0 Td
+(declared"\)\))Tj
+-319.92 15 Td
+(|)Tj
+12.2398 0 Td
+(Ex.LAMBDAexpr)Tj
+86.1602 0 Td
+(_)Tj
+18.4801 0 Td
+(=>)Tj
+18.4801 0 Td
+(raise)Tj
+36.8398 0 Td
+(NotImplemented)Tj
+92.2801 0 Td
+("\(function\)")Tj
+/R12 0.12 Tf
+-68.1602 32.8801 Td
+(40)Tj
+ET
+Q
+Q

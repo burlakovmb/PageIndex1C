@@ -1,0 +1,148 @@
+0 g 0 G
+1 0 0 1 260.637 747.371 cm
+q
+.01218 0 0 .01218 0 0 cm
+q
+1 0 0 1 0 0 cm
+/Im1 Do
+Q
+Q
+1 0 0 1 -260.637 -747.371 cm
+BT
+/F162 9.9626 Tf 272.49 748.493 Td [(Attention)-250(Residuals)]TJ/F162 8.9664 Tf [-12264(T)]TJ/F162 7.1731 Tf [-63(E)-61(C)-62(H)-62(N)-62(I)-62(C)-61(A)-62(L)]TJ/F162 8.9664 Tf [-299(R)]TJ/F162 7.1731 Tf [-63(E)-61(P)-62(O)-61(R)-2(T)]TJ
+ET
+q
+1 0 0 1 72 744.707 cm
+[]0 d 0 J 0.398 w 0 0 m 468 0 l S
+Q
+0 g 0 G
+BT
+/F171 9.9626 Tf 0.989 0 0 1 72 710.037 Tm [(Prior)-255(Residuals)-254(as)-255(Depth-W)18(ise)-254(Linear)-255(Attention)]TJ/F162 9.9626 Tf [-1011(The)-255(structured-matrix)-254(perspecti)25(v)15(e)-254(further)-255(relates)-255(to)-254(the)-255(sequence-)]TJ 1.003 0 0 1 72 699.128 Tm [(depth)-249(duali)1(ty)-249(by)-249(sho)25(wing)-248(that)-249(e)15(xisting)-248(residual)-249(v)25(ariants)-248(are,)-249(in)-248(ef)25(fect,)-249(instances)-248(of)]TJ/F182 9.9626 Tf [-249(linear)]TJ/F162 9.9626 Tf [-271(attention)-249(o)15(v)15(er)-249(the)-248(depth)-249(axis.)]TJ 1.008 0 0 1 72 688.219 Tm [(F)15(or)-248(e)15(xample,)-248(the)-248(unrolled)-248(\050m\051HC)-248(weight)]TJ/F65 9.9626 Tf 1 0 0 1 238.657 688.219 Tm [(M)]TJ/F34 6.9738 Tf 10.876 -1.494 Td [(i)]TJ/F37 6.9738 Tf [(!)]TJ/F34 6.9738 Tf [(l)]TJ/F32 9.9626 Tf 16.587 1.494 Td [(=)]TJ/F68 9.9626 Tf [-278(\014)]TJ/F37 6.9738 Tf 17.428 3.616 Td [(>)]TJ/F34 6.9738 Tf -0.339 -6.209 Td [(i)]TJ/F65 9.9626 Tf 7.064 2.593 Td [(A)]TJ/F37 6.9738 Tf 8.662 4.262 Td [(\002)]TJ/F34 6.9738 Tf 0 -7.267 Td [(i)]TJ/F31 6.9738 Tf [(+1)]TJ/F37 6.9738 Tf [(!)]TJ/F34 6.9738 Tf [(l)]TJ/F68 9.9626 Tf 23.906 3.005 Td [(\013)]TJ/F34 6.9738 Tf 7.578 -1.494 Td [(l)]TJ/F162 9.9626 Tf 1.008 0 0 1 335.969 688.219 Tm [(\050Eq.)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-248(10)]TJ
+0 g 0 G
+ [(\051)-248(admits)-248(a)-248(natural)-248(attention)-248(interpretation)-248(in)]TJ 1.02 0 0 1 71.641 677.31 Tm [(which)]TJ/F68 9.9626 Tf 1 0 0 1 99.023 677.31 Tm [(\013)]TJ/F34 6.9738 Tf 7.578 -1.494 Td [(l)]TJ/F162 9.9626 Tf 1.02 0 0 1 112.205 677.31 Tm [(plays)-251(the)-250(role)-251(of)-250(a)-251(query)-250(issued)-251(by)-250(layer)]TJ/F35 9.9626 Tf 1 0 0 1 276.786 677.31 Tm [(l)]TJ/F162 9.9626 Tf 1.02 0 0 1 279.954 677.31 Tm [(,)]TJ/F68 9.9626 Tf 1 0 0 1 285.055 677.31 Tm [(\014)]TJ/F34 6.9738 Tf 6.572 -1.494 Td [(i)]TJ/F162 9.9626 Tf 1.02 0 0 1 297.49 677.31 Tm [(serv)15(es)-251(as)-250(a)-251(k)10(e)15(y)-251(summarizing)-250(the)-251(contrib)20(ution)-251(of)-250(layer)]TJ/F35 9.9626 Tf 1 0 0 1 516.794 677.31 Tm [(i)]TJ/F162 9.9626 Tf 1.02 0 0 1 520.226 677.31 Tm [(,)-252(and)]TJ 0.995 0 0 1 72 666.401 Tm [(the)-251(cumulati)25(v)15(e)-251(transition)]TJ/F65 9.9626 Tf 1 0 0 1 172.682 666.401 Tm [(A)]TJ/F37 6.9738 Tf 8.662 4.262 Td [(\002)]TJ/F34 6.9738 Tf 0 -7.267 Td [(i)]TJ/F31 6.9738 Tf [(+1)]TJ/F37 6.9738 Tf [(!)]TJ/F34 6.9738 Tf [(l)]TJ/F162 9.9626 Tf 0.995 0 0 1 207.738 666.401 Tm [(acts)-251(as)-251(a)-251(depth-relati)25(v)15(e)-251(positional)-251(operator)-251([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(69)]TJ
+0 g 0 G
+ [(])-251(go)15(v)15(erning)-251(the)-251(query\226k)10(e)16(y)-252(int)1(eraction)]TJ 1 0 0 1 72 655.492 Tm [(across)-251(interv)15(ening)-251(layers.)-312(Notably)65(,)-251(the)]TJ/F35 9.9626 Tf [-251(m)]TJ/F162 9.9626 Tf [-251(parallel)-250(streams)-251(correspond)-251(to)-251(state)-251(e)15(xpansion)-250([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(40)]TJ
+0 g 0 G
+ [(,)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-251(29)]TJ
+0 g 0 G
+ [(])-251(along)-251(the)-251(depth)-251(axis,)]TJ 1.02 0 0 1 72 644.583 Tm [(e)15(xpanding)-276(the)-276(recurrent)-276(state)-276(from)]TJ/F35 9.9626 Tf 1 0 0 1 215.678 644.583 Tm [(d)]TJ/F162 9.9626 Tf 1.02 0 0 1 223.667 644.583 Tm [(to)]TJ/F35 9.9626 Tf 1 0 0 1 234.377 644.583 Tm [(d)]TJ/F38 9.9626 Tf [(\002)]TJ/F35 9.9626 Tf [-167(m)]TJ/F162 9.9626 Tf 1.02 0 0 1 260.523 644.583 Tm [(and)-276(thereby)-276(increasing)-276(the)-276(semiseparable)-276(rank)-276(of)]TJ/F65 9.9626 Tf 1 0 0 1 463.572 644.583 Tm [(M)]TJ/F162 9.9626 Tf 1.02 0 0 1 474.448 644.583 Tm [(.)-396([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(58)]TJ
+0 g 0 G
+ [(])-276(sho)24(w)-276(that)]TJ 0.982 0 0 1 72 633.674 Tm [(replacing)]TJ/F65 9.9626 Tf 1 0 0 1 110.882 633.674 Tm [(A)]TJ/F37 6.9738 Tf 8.662 4.262 Td [(\002)]TJ/F34 6.9738 Tf 0 -7.268 Td [(i)]TJ/F31 6.9738 Tf [(+1)]TJ/F37 6.9738 Tf [(!)]TJ/F34 6.9738 Tf [(l)]TJ/F162 9.9626 Tf 0.982 0 0 1 145.93 633.674 Tm [(with)-253(the)-254(identity)-253(matrix)-254(s)1(till)-254(yields)-253(competiti)25(v)16(e)-254(performance,)-253(highlighting)-254(the)-253(role)-254(of)-253(state)-253(e)15(xpansion.)]TJ 0.983 0 0 1 71.691 622.765 Tm [(Through)-254(this)-253(lens,)-254(methods)-253(lik)10(e)-254(\050m\051HC)-253(thus)-254(act)-253(as)-254(depth-wise)]TJ/F182 9.9626 Tf [-253(linear)]TJ/F162 9.9626 Tf [-277(attention)-254(with)-253(matrix-v)25(alued)-253(states,)-254(while)-254(AttnRes)]TJ 1 0 0 1 72 611.856 Tm [(acts)-250(as)-250(depth-wise)]TJ/F32 9.9626 Tf [-250(softmax)]TJ/F162 9.9626 Tf [-250(attention.)]TJ/F171 11.9552 Tf 0 -28.042 Td [(7)-1000(Related)-250(W)75(ork)]TJ/F171 9.9626 Tf 1.02 0 0 1 72 561.053 Tm [(Normalization,)-284(Scaling,)-283(and)-276(Depth)-276(Stability)69(.)]TJ/F162 9.9626 Tf [-981(The)-276(standard)-275(residual)-276(update)]TJ/F68 9.9626 Tf 1 0 0 1 394.865 561.053 Tm [(h)]TJ/F34 6.9738 Tf 6.651 -1.495 Td [(l)]TJ/F31 6.9738 Tf [-6(+1)]TJ/F32 9.9626 Tf 16.493 1.495 Td [(=)]TJ/F68 9.9626 Tf [-336(h)]TJ/F34 6.9738 Tf 17.747 -1.495 Td [(l)]TJ/F32 9.9626 Tf 5.503 1.495 Td [(+)]TJ/F35 9.9626 Tf [-246(f)]TJ/F34 6.9738 Tf 15.072 -1.495 Td [(l)]TJ/F32 9.9626 Tf 3.058 1.495 Td [(\050)]TJ/F68 9.9626 Tf [(h)]TJ/F34 6.9738 Tf 10.526 -1.495 Td [(l)]TJ/F32 9.9626 Tf 3.058 1.495 Td [(\051)]TJ/F162 9.9626 Tf 1.02 0 0 1 479.651 561.053 Tm [([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(12)]TJ
+0 g 0 G
+ [(])-276(presents)-276(a)]TJ 1.004 0 0 1 72 550.144 Tm [(fundamental)-250(tension)-251(bet)1(ween)]TJ/F182 9.9626 Tf [-251(normalization)-250(placement)]TJ/F162 9.9626 Tf [-268(and)]TJ/F182 9.9626 Tf [-250(gr)14(adient)-250(pr)45(opa)10(gation)]TJ/F162 9.9626 Tf [(.)-313(PostNorm)-250([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(52)]TJ
+0 g 0 G
+ [(])-250(maintains)-250(bounded)]TJ 0.99 0 0 1 72 539.235 Tm [(magnitudes)-254(b)21(ut)-254(distorts)-254(gradients,)-254(as)-254(repeat)1(ed)-254(normalization)-254(on)-254(the)-253(residual)-254(path)-254(compounds)-253(into)-254(gradient)-254(v)26(anishing)-254(at)]TJ 1.013 0 0 1 72 528.325 Tm [(depth)-247([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(60)]TJ
+0 g 0 G
+ [(].)-306(PreNorm)-246([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(34)]TJ
+0 g 0 G
+ [(,)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-247(60)]TJ
+0 g 0 G
+ [(])-247(restores)-247(a)-246(clean)-247(identity)-247(path)-247(yet)-246(introduces)-247(unbounded)-247(magnitude)-247(gro)25(wth:)-306(since)]TJ/F38 9.9626 Tf 1 0 0 1 520.328 528.325 Tm [(k)]TJ/F68 9.9626 Tf [(h)]TJ/F34 6.9738 Tf 11.633 -1.494 Td [(l)]TJ/F38 9.9626 Tf 3.058 1.494 Td [(k)]TJ/F162 9.9626 Tf 1.02 0 0 1 72 517.416 Tm [(gro)25(ws)-290(as)]TJ/F35 9.9626 Tf 1 0 0 1 110.933 517.416 Tm [(O)]TJ/F32 9.9626 Tf [-28(\050)]TJ/F35 9.9626 Tf [(L)]TJ/F32 9.9626 Tf [(\051)]TJ/F162 9.9626 Tf 1.02 0 0 1 133.338 517.416 Tm [(,)-300(each)-290(layer')54(s)-289(relati)24(v)15(e)-289(contrib)19(ution)-289(shrinks,)-301(compelling)-289(deeper)-289(layers)-290(to)-289(produce)-290(e)25(v)15(er)19(-lar)18(ger)-289(outputs)]TJ 1.02 0 0 1 72 506.507 Tm [(and)-249(limiting)-250(ef)25(fecti)25(v)15(e)-250(depth)-249([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(27)]TJ
+0 g 0 G
+ [(].)-317(Subsequent)-249(w)10(ork)-250(reconciles)-249(both)-249(desiderata)-250(via)-249(scaled)-249(residual)-250(paths)-249([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(54)]TJ
+0 g 0 G
+ [(],)-250(h)5(ybrid)]TJ 0.988 0 0 1 72 495.598 Tm [(normalization)-251([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(73)]TJ
+0 g 0 G
+ [(],)-252(ampli\002ed)-252(skip)-251(connections)-252([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(4)]TJ
+0 g 0 G
+ [(],)-252(or)-251(learned)-252(element-wise)-251(g)5(ates)-252([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(45)]TJ
+0 g 0 G
+ [(])-251(\050see)-252(T)81(able)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-251(5)]TJ
+0 g 0 G
+ [(\051.)-314(AttnRes)-251(sidesteps)]TJ 0.98 0 0 1 72 484.689 Tm [(this)-215(tension)-216(by)-215(replacing)-216(the)-215(additi)25(v)16(e)-216(recurrence)-215(with)-216(select)1(i)25(v)15(e)-215(aggre)15(g)5(ation)-215(o)15(v)15(er)-215(indi)26(vidual)-216(earlier)21(-layer)-216(outputs,)-223(a)20(v)21(oiding)]TJ 1 0 0 1 72 473.78 Tm [(both)-250(the)-250(cumulati)25(v)15(e)-250(magnitude)-250(gro)25(wth)-250(of)-250(PreNorm)-250(and)-250(the)-250(repeated)-250(scale)-250(contraction)-250(of)-250(PostNorm.)]TJ/F171 9.9626 Tf 1.02 0 0 1 72 451.019 Tm [(Multi-State)-302(Recurr)18(ence.)]TJ/F162 9.9626 Tf [-980(All)-302(single-state)-302(methods)-301(abo)14(v)15(e)-302(condition)-301(layer)]TJ/F35 9.9626 Tf 1 0 0 1 382.059 451.019 Tm [(l)]TJ/F162 9.9626 Tf 1.02 0 0 1 388.293 451.019 Tm [(only)-302(on)]TJ/F68 9.9626 Tf 1 0 0 1 422.654 451.019 Tm [(h)]TJ/F34 6.9738 Tf 6.651 -1.495 Td [(l)]TJ/F37 6.9738 Tf [-6(\000)]TJ/F31 6.9738 Tf [(1)]TJ/F162 9.9626 Tf 1.02 0 0 1 442.561 451.019 Tm [(,)-316(from)-302(which)-301(indi)24(vidual)]TJ 1.02 0 0 1 72 440.11 Tm [(earlier)20(-layer)-253(contrib)19(utions)-252(cannot)-253(be)-253(selecti)24(v)15(ely)-253(retrie)25(v)14(ed.)-327(Se)25(v)14(eral)-252(methods)-253(address)-253(this)-253(by)-253(widening)-253(the)-253(recurr)1(ence)]TJ 1.02 0 0 1 72 429.2 Tm [(to)-270(multiple)-270(parallel)-269(streams:)-354(Hyper)20(-Connections)-270([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(72)]TJ
+0 g 0 G
+ [(])-270(and)-270(its)-269(stabilized)-270(v)24(ariant)-270(mHC)-269([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(59)]TJ
+0 g 0 G
+ [(])-270(maintain)]TJ/F35 9.9626 Tf 1 0 0 1 476.657 429.2 Tm [(m)]TJ/F162 9.9626 Tf 1.02 0 0 1 488.146 429.2 Tm [(streams)-270(with)]TJ 1.02 0 0 1 72 418.291 Tm [(learned)-317(mixing)-318(matrices;)-353(DDL)-318([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(67)]TJ
+0 g 0 G
+ [(])-317(maintains)-317(a)-318(matrix)-317(state)-317(updated)-318(via)-317(a)-317(delta-rule)-318(erase-and-write)-317(mechanism;)]TJ 1.007 0 0 1 72 407.382 Tm [(SiameseNorm)-249([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(27)]TJ
+0 g 0 G
+ [(])-249(maintains)-248(tw)10(o)-249(parameter)20(-shared)-249(streams\227one)-249(PreNorm)-249(and)-248(one)-249(PostNorm\227to)-249(preserv)15(e)-249(identity)]TJ 1.018 0 0 1 72 396.473 Tm [(gradients)-247(and)-246(bounded)-247(representations.)-308(While)-247(these)-247(methods)-246(alle)24(viate)-247(information)-246(compression,)-247(the)14(y)-246(still)-247(condition)]TJ 1.02 0 0 1 72 385.564 Tm [(on)-307(the)-307(immediate)-307(predecessor')54(s)-307(state;)-338(Att)1(nRes)-307(is)-307(orthogonal,)-323(pro)15(viding)-307(selecti)25(v)14(e)-307(access)-307(t)1(o)-307(indi)24(vidual)-307(earlier)20(-layer)]TJ 1.02 0 0 1 72 374.655 Tm [(outputs)-249(while)-248(remaining)-249(compatible)-249(with)-248(an)14(y)-248(normalization)-249(or)-249(g)5(ating)-249(scheme.)-314(W)78(e)-249(discuss)-248(the)-249(formal)-249(connection)-248(to)]TJ 1 0 0 1 72 363.746 Tm [(Hyper)20(-Connections)-250(in)-250(\247)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-250(6.2)]TJ
+0 g 0 G
+ [(.)]TJ/F171 9.9626 Tf 1.001 0 0 1 72 340.985 Tm [(Cr)18(oss-Lay)10(er)-250(Connecti)10(vity)70(.)]TJ/F162 9.9626 Tf [-999(A)-250(separate)-250(line)-250(of)-250(w)10(ork)-250(bypasses)-249(the)-250(single-state)-250(bottleneck)-250(by)-250(gi)25(ving)-250(each)-250(layer)-250(direct)]TJ 1.01 0 0 1 72 330.076 Tm [(access)-248(to)-248(indi)25(vidual)-248(earlier)20(-layer)-248(outputs.)-309(The)-248(simplest)-248(approach)-248(uses)-248(static)-248(weights:)-308(DenseNet)-248([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(17)]TJ
+0 g 0 G
+ [(])-248(concatenates)-248(all)]TJ 1.02 0 0 1 72 319.166 Tm [(preceding)-244(feature)-245(maps;)-244(ELMo)-245([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(38)]TJ
+0 g 0 G
+ [(])-244(computes)-245(a)]TJ/F32 9.9626 Tf 1 0 0 1 268.867 319.166 Tm [(softmax)]TJ/F162 9.9626 Tf 1.02 0 0 1 303.238 319.166 Tm [(-weighted)-244(sum)-245(of)-244(layer)-245(representations)-244(with)-244(learned)-245(scalar)]TJ 1.02 0 0 1 71.641 308.257 Tm [(weights;)-363(DenseF)15(ormer)-324([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(36)]TJ
+0 g 0 G
+ [(])-324(and)-324(ANCRe)-324([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(68)]TJ
+0 g 0 G
+ [(])-324(assign)-323(learned)-324(per)19(-layer)-324(sca)1(lar)-324(coef)24(\002)1(cients)-324(\002x)15(ed)-324(after)-324(training.)-540(F)15(or)]TJ 1.007 0 0 1 72 297.348 Tm [(input-dependent)-247(aggre)15(g)5(ation,)-247(MUDDF)15(ormer)-246([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(56)]TJ
+0 g 0 G
+ [(])-247(generates)-246(position-dependent)-247(weights)-246(via)-247(a)-246(small)-247(MLP)-246(across)-247(four)]TJ 1.02 0 0 1 72 286.439 Tm [(decoupled)-275(streams;)-289(MRLA)-275([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(10)]TJ
+0 g 0 G
+ [(])-275(applies)-275(element-wise)-275(sigmoid)-274(g)5(ating)-275(o)14(v)15(er)-275(all)-274(pre)24(vious)-275(layers,)-282(though)-275(its)-275(separable)]TJ 0.98 0 0 1 72 275.53 Tm [(query\226k)10(e)16(y)-242(product)-242(is)-242(closer)-241(to)-242(linear)-242(attention)-241(than)]TJ/F32 9.9626 Tf 1 0 0 1 272.305 275.53 Tm [(softmax)]TJ/F162 9.9626 Tf 0.98 0 0 1 306.677 275.53 Tm [(-based)-242(retrie)26(v)25(al.)-311(Other)-242(methods)-242(trade)-242(full)-241(cross-layer)-242(access)]TJ 1.007 0 0 1 72 264.621 Tm [(for)-247(more)-247(tar)18(geted)-247(designs:)-307(V)110(alue)-246(Residual)-247(Learning)-247([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(71)]TJ
+0 g 0 G
+ [(])-247(accesses)-247(only)-247(a)-246(single)-247(earlier)-247(layer;)-247(LAuReL)-247([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(30)]TJ
+0 g 0 G
+ [(])-247(augments)]TJ 0.99 0 0 1 72 253.712 Tm [(the)-254(residual)-254(with)-254(lo)25(w-rank)-254(projec)1(tions)-254(o)15(v)15(er)-254(the)-254(pre)25(vious)]TJ/F35 9.9626 Tf 1 0 0 1 295.039 253.712 Tm [(k)]TJ/F162 9.9626 Tf 0.99 0 0 1 303.044 253.712 Tm [(acti)25(v)26(ations;)-255(Dreamer)-254([)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [(24)]TJ
+0 g 0 G
+ [(])-254(combines)-254(sequence)-254(attention)-254(with)]TJ 1.02 0 0 1 72 242.803 Tm [(depth)-252(attention)-251(and)-252(sparse)-252(e)15(xperts.)-324(AttnRes)-252(combines)]TJ/F32 9.9626 Tf 1 0 0 1 292.856 242.803 Tm [(softmax)]TJ/F162 9.9626 Tf 1.02 0 0 1 327.227 242.803 Tm [(-normalized,)-253(input-dependent)-252(weights)-252(with)-252(selecti)25(v)15(e)]TJ 0.998 0 0 1 72 231.894 Tm [(access)-251(to)-251(all)-251(preceding)-251(layers)-251(through)-251(a)-251(single)]TJ/F35 9.9626 Tf 1 0 0 1 257.079 231.894 Tm [(d)]TJ/F162 9.9626 Tf 0.998 0 0 1 262.265 231.894 Tm [(-dimensional)-251(pseudo-query)-251(per)-251(layer)40(,)-251(and)-251(introduces)-251(a)-251(block)-251(structure)]TJ 1.02 0 0 1 72 220.985 Tm [(reducing)-267(cost)-267(from)]TJ/F35 9.9626 Tf 1 0 0 1 151.815 220.985 Tm [(O)]TJ/F32 9.9626 Tf [-28(\050)]TJ/F35 9.9626 Tf [(L)]TJ/F31 6.9738 Tf 18.53 3.615 Td [(2)]TJ/F32 9.9626 Tf 4.47 -3.615 Td [(\051)]TJ/F162 9.9626 Tf 1.02 0 0 1 181.4 220.985 Tm [(to)]TJ/F35 9.9626 Tf 1 0 0 1 192.017 220.985 Tm [(O)]TJ/F32 9.9626 Tf [-28(\050)]TJ/F35 9.9626 Tf [(LN)]TJ/F32 9.9626 Tf [-109(\051)]TJ/F162 9.9626 Tf 1.02 0 0 1 223.513 220.985 Tm [(.)-369(Cache-based)-267(pipeline)-267(communicat)1(ion)-267(and)-267(a)-267(tw)10(o-phase)-267(computation)-267(strate)15(gy)]TJ 1 0 0 1 71.671 210.076 Tm [(\050\247)]TJ
+0.09 0.5 0.99 rg 0.09 0.5 0.99 RG
+ [-250(4)]TJ
+0 g 0 G
+ [(\051)-250(mak)10(e)-250(Block)-250(AttnRes)-250(practical)-250(at)-250(scale)-250(with)-250(ne)15(gligible)-250(o)15(v)15(erhead.)]TJ/F171 11.9552 Tf 0.329 -28.042 Td [(Conclusion)]TJ/F162 9.9626 Tf 1.02 0 0 1 72 159.273 Tm [(Inspired)-269(by)-269(the)-269(dual)1(ity)-269(between)-269(sequence)-269(and)-269(depth,)-275(we)-268(introduce)-269(AttnRes,)-275(which)-269(replaces)-269(\002x)15(ed,)-275(uniform)-269(residual)]TJ 0.987 0 0 1 72 148.364 Tm [(accumulation)-255(with)-254(learned,)-255(input-dependent)-255(depth-wise)-254(attention.)-318(W)81(e)-255(v)25(alidate)-254(the)-255(method)-255(through)-254(ablation)-255(studies)-254(and)]TJ 1.005 0 0 1 72 137.455 Tm [(scaling)-248(la)15(w)-248(e)15(xperiments,)-249(sho)25(wing)-248(that)-248(its)-248(g)5(ains)-248(persist)-248(across)-248(scales.)-308(Because)-249(Ful)1(l)-249(AttnRes)-248(must)-248(access)-248(all)-248(preceding)]TJ 1.02 0 0 1 72 126.545 Tm [(layer)-271(outputs)-270(at)-271(e)25(v)14(ery)-270(layer)39(,)-277(the)-271(m)1(emory)-271(footprint)-271(of)-270(cross-layer)-271(aggre)15(g)5(ation)-271(gro)25(ws)-271(as)]TJ/F35 9.9626 Tf 1 0 0 1 425.74 126.545 Tm [(O)]TJ/F32 9.9626 Tf [-28(\050)]TJ/F35 9.9626 Tf [(Ld)]TJ/F32 9.9626 Tf [(\051)]TJ/F162 9.9626 Tf 1.02 0 0 1 453.33 126.545 Tm [(,)-277(which)-271(is)-270(prohibiti)24(v)15(e)]TJ 1.02 0 0 1 72 115.636 Tm [(for)-273(lar)17(ge-scale)-273(models)-273(on)-273(current)-274(hardw)10(are.)-388(W)78(e)-273(therefore)-273(introduce)-273(Block)-274(AttnRes,)-280(which)-273(partitions)-273(layers)-274(into)]TJ/F35 9.9626 Tf 1 0 0 1 530.909 115.636 Tm [(N)]TJ/F162 9.9626 Tf 0.98 0 0 1 72 104.727 Tm [(blocks)-244(and)-245(attends)-244(o)15(v)15(er)-244(block-le)26(v)15(el)-244(representations.)-313(Empirically)66(,)-246(using)-245(about)-244(8)-244(blocks)-245(reco)15(v)16(ers)-245(most)-244(of)-244(the)-245(g)5(ains)-244(of)-244(Full)]TJ 0.98 0 0 1 71.641 93.818 Tm [(AttnRes,)-249(while)-248(\002ner)20(-grained)-247(blocking)-248(remains)-248(a)-248(promising)-247(direction)-248(as)-248(future)-248(hardw)10(are)-247(constraints)-248(relax.)-314(T)82(ogether)-248(with)]TJ 0.991 0 0 1 72 82.909 Tm [(cross-stage)-253(caching)-253(and)-253(a)-254(t)1(w)10(o-phase)-254(computati)1(on)-254(strate)16(gy)65(,)-253(Block)-253(AttnRes)-253(is)-254(practical)-253(at)-253(scale,)-253(incurring)-253(only)-253(mar)18(ginal)]TJ 1 0 0 1 72 72 Tm [(training)-250(o)15(v)15(erhead)-250(and)-250(minimal)-250(inference)-250(o)15(v)15(erhead.)]TJ
+0 g 0 G
+ 228.645 -29.888 Td [(16)]TJ
+0 g 0 G
+ET

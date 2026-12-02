@@ -1,0 +1,47 @@
+TJ
+0 -10.46 TD
+[(tual)-375(EMD.)-686.006(Ho)25.004(we)25.004(v)15(er)39.994(,)-406.997(the)-375(ef)25.004(fecti)24.993(v)15(eness)-375(of)-376.004(a)-375(lo)25.004(wer)-375(bound)-376.004(lar)18.001(gely)]TJ
+0 -10.461 TD
+[(depends)-343.995(on)-344.999(v)24.993(arious)-343.995(f)9.993(actors,)-367.996(such)-343.995(as)-344.999(the)-344.007(dimensionality)-343.995(and)-344.999(gran-)]TJ
+T*
+[(ularity)-326.006(of)-324.991(histograms,)-344.999(the)-325.002(data)-326.006(distrib)20.008(ution,)-344.007(and)-325.995(the)-325.002(parameters)-326.006(of)]TJ
+T*
+[(the)-278.997(similarity)-278.005(query)-278.997(\(e.g.,)]TJ
+/T1_8 8.966 Tf
+93.983 0 Td
+(k)Tj
+/T1_5 8.966 Tf
+5.06 0 Td
+[(\).)-396.001(In)-278.997(particular)39.994(,)-284.997(for)-278.997(lar)18.001(ge-scale)-278.997(datasets)]TJ
+-99.043 -10.461 Td
+[(\(e.g.,)-235(1M)-230.996(cardinality)-231.007(and/or)-230.996(1K)-231.999(hist)0.993(ogram)-231.999(dimensionality\),)-235(the)-230.996(cur)19.997(-)]TJ
+0 -10.46 TD
+[(rent)-231.999(state-of-the-art)-231.999(solution)-233.003([25])-231.999(is)-231.999(not)-231.999(feasible,)-236.003(due)-231.999(to)-231.999(the)-233.003(e)15(xtreme)]TJ
+0 -10.461 TD
+[(cost)-251.996(of)-253(the)-252.007(re\002nement)-253(step.)-316.995(F)15(or)-252.007(instance,)-253(based)-253(on)-251.996(the)-253(e)15(xperiments)]TJ
+T*
+[(in)-271.001([25],)-277.001(it)-271.001(may)-271.993(tak)9.993(e)-271.001(10)-271.001(minutes)]TJ
+/T1_5 5.978 Tf
+111.436 3.809 Td
+(2)Tj
+/T1_5 8.966 Tf
+5.919 -3.809 Td
+[(to)-271.001(complete)-272.004(one)]TJ
+/T1_8 8.966 Tf
+60.092 0 Td
+(k)Tj
+/T1_5 8.966 Tf
+5.061 0 Td
+[(-NN)-271.001(query)-272.004(on)-271.001(a)]TJ
+-182.508 -10.461 Td
+[(dataset)-250(with)-250(1M)-250(objects)-250(e)25.004(v)15(en)-250(when)-250(99%)-250(of)-250(objects)-250(are)-250(\002ltered)-250(out.)]TJ
+8.966 -10.46 Td
+[(In)-394.997(vie)24.993(w)-393.993(of)-395.008(this,)-429.994(we)-394.997(focus)-395.008(on)-393.993(optimizing)-395.008(the)]TJ
+/T1_6 8.966 Tf
+168.166 0 Td
+[(r)37.005(e\002nement)-395.008(phase)]TJ
+/T1_5 8.966 Tf
+-177.132 -10.461 Td
+[(of)-379.996(EMD-based)-379.004(similarity)-379.996(search.)-698.998(Calculating)-380.008(t)1.004(he)-379.996(EMD)-380.008(between)]TJ
+T*
+[(tw)10.004(o)-383.008(object)-381.993(histograms)-383.008(is)-381.993(equi)24.993(v)25.004(alent)-382.997(to)-383.008(\002nding)-381.993(the)] 

@@ -1,0 +1,19 @@
+{
+ "decoded_bytes": 4933291,
+ "encryption": {
+  "encrypted": false
+ },
+ "file": "Regulation Best Interest_proposed rule.pdf",
+ "filters": {
+  "/FlateDecode": 417
+ },
+ "header": "%PDF-1.5\r%âãÏÓ",
+ "objects": 13013,
+ "pages": 408,
+ "predictors": {},
+ "schema_version": 1,
+ "size": 1803860,
+ "stream_errors": [],
+ "streams_dumped": 120,
+ "streams_total": 418
+}
