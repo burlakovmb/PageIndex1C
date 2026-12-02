@@ -104,7 +104,9 @@ def _значение_json(obj, ссылки: set[int], глубина: int = 0)
         имя = str(obj)
         return имя if имя.startswith("/") else "/" + имя
     if isinstance(obj, BooleanObject):
-        return bool(obj)
+        # BooleanObject не определяет __bool__, поэтому bool(obj) всегда True:
+        # значение берётся из obj.value.
+        return bool(obj.value)
     if isinstance(obj, (NumberObject, FloatObject, int, float)):
         return _число_json(obj)
     if isinstance(obj, ByteStringObject):

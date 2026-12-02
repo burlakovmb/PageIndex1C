@@ -15,6 +15,7 @@ LZWDecode, шифрование, битый startxref.
 from __future__ import annotations
 
 import pathlib
+import re
 import sys
 import zlib
 
@@ -327,6 +328,136 @@ def документ_многодиапазонный_index() -> bytes:
     return bytes(вывод)
 
 
+def документ_битый_заголовок() -> bytes:
+    """Файл без «%PDF-» в первых 1024 байтах - ветка PDF_ЗАГОЛОВОК_НЕВЕРЕН."""
+    данные = bytearray(документ_классический())
+    данные[0:5] = b"PDF-1"
+    return bytes(данные)
+
+
+def документ_поврежденный_xref() -> bytes:
+    """Запись xref-таблицы с нечисловым смещением - ветка PDF_XREF_ПОВРЕЖДЕН."""
+    данные = документ_классический()
+    return re.sub(rb"(\d{10})( 00000 n )", rb"0x0y0z0000\2", данные, count=1)
+
+
+def документ_обрезанный_поток() -> bytes:
+    """Поток без маркера endstream - ветка PDF_ПОТОК_ОБРЕЗАН."""
+    объекты = {
+        1: obj(Type=b"/Catalog", Pages=b"2 0 R"),
+        2: obj(Type=b"/Pages", Kids=b"[3 0 R]", Count=b"1", MediaBox=b"[0 0 100 100]"),
+        3: obj(Type=b"/Page", Parent=b"2 0 R", Contents=b"4 0 R"),
+        4: b"<< /Length 4096 >>\nstream\nBT (truncated) Tj ET",
+    }
+    return собрать_с_таблицей(объекты, корень=1, версия="1.4")
+
+
+def документ_глубина() -> bytes:
+    """Вложенность массивов больше лимита 64 - ветка PDF_ПРЕВЫШЕН_ЛИМИТ."""
+    вложенность = b"[" * 70 + b"1" + b"]" * 70
+    содержимое = b"BT (deep) Tj ET"
+    объекты = {
+        1: obj(Type=b"/Catalog", Pages=b"2 0 R", Extra=вложенность),
+        2: obj(Type=b"/Pages", Kids=b"[3 0 R]", Count=b"1", MediaBox=b"[0 0 100 100]"),
+        3: obj(Type=b"/Page", Parent=b"2 0 R", Contents=b"4 0 R"),
+        4: b"<< /Length " + str(len(содержимое)).encode() + b" >>\nstream\n" + содержимое + b"\nendstream",
+    }
+    return собрать_с_таблицей(объекты, корень=1, версия="1.4")
+
+
+def документ_dct() -> bytes:
+    """Поток изображения с фильтром DCTDecode - ветка PDF_ФИЛЬТР_НЕПОДДЕРЖАН."""
+    картинка = b"\xff\xd8\xff\xe0\x00\x10JFIF\x00\x01\x01\x00\x00\x01\x00\x01\x00\x00\xff\xd9"
+    объекты = {
+        1: obj(Type=b"/Catalog", Pages=b"2 0 R"),
+        2: obj(Type=b"/Pages", Kids=b"[3 0 R]", Count=b"1", MediaBox=b"[0 0 100 100]"),
+        3: obj(
+            Type=b"/Page",
+            Parent=b"2 0 R",
+            Contents=b"5 0 R",
+            Resources=b"<< /XObject << /Im1 4 0 R >> >>",
+        ),
+        4: (
+            b"<< /Type /XObject /Subtype /Image /Width 1 /Height 1 /ColorSpace /DeviceGray"
+            b" /BitsPerComponent 8 /Filter /DCTDecode /Length "
+            + str(len(картинка)).encode()
+            + b" >>\nstream\n"
+            + картинка
+            + b"\nendstream"
+        ),
+        5: b"<< /Length 29 >>\nstream\nq 100 0 0 100 0 0 cm /Im1 Do Q\nendstream",
+    }
+    return собрать_с_таблицей(объекты, корень=1, версия="1.4")
+
+
+def документ_циклы_xref() -> bytes:
+    """XRef-поток, у которого /Prev указывает на него же - ветка PDF_ПРЕВЫШЕН_ЛИМИТ."""
+    вывод = bytearray(b"%PDF-1.5\n%\xe2\xe3\xcf\xd3\n")
+    смещения: dict[int, int] = {}
+    for номер, тело in (
+        (1, b"<< /Type /Catalog /Pages 2 0 R >>"),
+        (2, b"<< /Type /Pages /Kids [3 0 R] /Count 1 /MediaBox [0 0 100 100] >>"),
+        (3, b"<< /Type /Page /Parent 2 0 R >>"),
+    ):
+        смещения[номер] = len(вывод)
+        вывод += f"{номер} 0 obj\n".encode() + тело + b"\nendobj\n"
+
+    собственное = len(вывод)
+    записи = bytearray()
+    записи += bytes([0]) + (0).to_bytes(4, "big") + (65535).to_bytes(2, "big")
+    for номер in (1, 2, 3):
+        записи += bytes([1]) + смещения[номер].to_bytes(4, "big") + (0).to_bytes(2, "big")
+    записи += bytes([1]) + собственное.to_bytes(4, "big") + (0).to_bytes(2, "big")
+    сжатые = zlib.compress(bytes(записи), 9)
+    вывод += b"4 0 obj\n<< /Type /XRef /Size 5 /W [1 4 2] /Root 1 0 R /Prev "
+    вывод += str(собственное).encode() + b" /Filter /FlateDecode /Length "
+    вывод += str(len(сжатые)).encode() + b" >>\nstream\n" + сжатые + b"\nendstream\nendobj\n"
+    вывод += b"startxref\n" + str(собственное).encode() + b"\n%%EOF\n"
+    return bytes(вывод)
+
+
+def документ_битый_objstm() -> bytes:
+    """Объектный поток с /First за пределами данных - ветка PDF_OBJSTM_ПОВРЕЖДЕН."""
+    содержимое = поток_сжатый(b"BT (objstm) Tj ET")
+    части = [
+        (1, b"<< /Type /Catalog /Pages 2 0 R >>"),
+        (2, b"<< /Type /Pages /Kids [3 0 R] /Count 1 /MediaBox [0 0 200 300] >>"),
+        (3, b"<< /Type /Page /Parent 2 0 R /Contents 4 0 R >>"),
+    ]
+    шапка = bytearray()
+    тела = bytearray()
+    for номер, тело in части:
+        шапка += f"{номер} {len(тела)} ".encode()
+        тела += тело + b" "
+    данные_потока = bytes(шапка) + bytes(тела)
+    сжатые = zlib.compress(данные_потока, 9)
+
+    вывод = bytearray(b"%PDF-1.5\n%\xe2\xe3\xcf\xd3\n")
+    смещения: dict[int, int] = {}
+    смещения[4] = len(вывод)
+    вывод += b"4 0 obj\n<< /Length " + str(len(содержимое)).encode() + b" /Filter /FlateDecode >>\nstream\n"
+    вывод += содержимое + b"\nendstream\nendobj\n"
+    смещения[5] = len(вывод)
+    # /First намеренно указывает за пределы данных потока
+    вывод += b"5 0 obj\n<< /Type /ObjStm /N 3 /First 10000"
+    вывод += b" /Filter /FlateDecode /Length " + str(len(сжатые)).encode()
+    вывод += b" >>\nstream\n" + сжатые + b"\nendstream\nendobj\n"
+    смещение_xref = len(вывод)
+    записи = bytearray()
+    записи += bytes([0]) + (0).to_bytes(4, "big") + (65535).to_bytes(2, "big")
+    for индекс in range(3):
+        записи += bytes([2]) + (5).to_bytes(4, "big") + индекс.to_bytes(2, "big")
+    записи += bytes([1]) + смещения[4].to_bytes(4, "big") + (0).to_bytes(2, "big")
+    записи += bytes([1]) + смещения[5].to_bytes(4, "big") + (0).to_bytes(2, "big")
+    записи += bytes([1]) + смещение_xref.to_bytes(4, "big") + (0).to_bytes(2, "big")
+    сжатые_xref = zlib.compress(bytes(записи), 9)
+    вывод += b"6 0 obj\n<< /Type /XRef /Size 7 /W [1 4 2] /Root 1 0 R"
+    вывод += b" /Filter /FlateDecode /Length " + str(len(сжатые_xref)).encode()
+    вывод += b" >>\nstream\n" + сжатые_xref + b"\nendstream\nendobj\n"
+    вывод += b"startxref\n" + str(смещение_xref).encode() + b"\n%%EOF\n"
+    return bytes(вывод)
+
+
 КОРПУС = {
     "классический": документ_классический,
     "xref-поток": документ_xref_поток,
@@ -337,6 +468,24 @@ def документ_многодиапазонный_index() -> bytes:
     "шифрование": документ_шифрованный,
     "битый-xref": документ_битый_xref,
     "index-диапазоны": документ_многодиапазонный_index,
+    "битый-заголовок": документ_битый_заголовок,
+    "поврежденный-xref": документ_поврежденный_xref,
+    "обрезанный-поток": документ_обрезанный_поток,
+    "глубина": документ_глубина,
+    "циклы-xref": документ_циклы_xref,
+    "dct": документ_dct,
+    "битый-objstm": документ_битый_objstm,
+}
+
+
+ИМЕНА_BSL = {
+    "битый-заголовок": "ДокументБитыйЗаголовок",
+    "поврежденный-xref": "ДокументПоврежденныйXref",
+    "обрезанный-поток": "ДокументОбрезанныйПоток",
+    "глубина": "ДокументГлубина",
+    "циклы-xref": "ДокументЦиклыXref",
+    "dct": "ДокументDCT",
+    "битый-objstm": "ДокументБитыйObjstm",
 }
 
 
@@ -362,7 +511,7 @@ def main(каталог: str, файл_bsl: str) -> None:
     строки.append("// Синтетический корпус: вложения документов (этап 02).")
     строки.append("//")
     for идентификатор, данные in собрано.items():
-        имя = "Документ" + идентификатор.replace("-", "").title().replace("-", "")
+        имя = ИМЕНА_BSL.get(идентификатор) or ("Документ" + идентификатор.replace("-", "").title().replace("-", ""))
         строки.append(f"// {идентификатор}.pdf, {len(данные)} байт.")
         строки.append(f"Функция {имя}() Экспорт")
         строки.append("\t")

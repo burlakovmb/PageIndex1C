@@ -34370,11 +34370,11 @@
   },
   "2017": {
    "value": {
-    "/AIS": true,
+    "/AIS": false,
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/TK": true,
     "/Type": "/ExtGState",
     "/UCR2": "/Default"
@@ -34382,9 +34382,9 @@
   },
   "2018": {
    "value": {
-    "/AIS": true,
+    "/AIS": false,
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
     "/SA": true,
     "/TK": true,
@@ -48008,7 +48008,7 @@
   "2352": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "2353": {
@@ -52071,10 +52071,10 @@
   },
   "2434": {
    "value": {
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "2435": {
@@ -52406,11 +52406,11 @@
   },
   "2441": {
    "value": {
-    "/AIS": true,
+    "/AIS": false,
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
-    "/SA": true,
+    "/SA": false,
     "/TK": true,
     "/Type": "/ExtGState",
     "/UCR2": "/Default"

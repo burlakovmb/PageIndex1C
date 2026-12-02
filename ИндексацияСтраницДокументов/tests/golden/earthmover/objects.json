@@ -9716,14 +9716,14 @@
   },
   "125": {
    "value": {
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "1250": {
@@ -53048,7 +53048,7 @@
     ],
     "/Filter": "/FlateDecode",
     "/Height": 32,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Subtype": "/Image",
     "/Type": "/XObject",
     "/Width": 32
@@ -53416,7 +53416,7 @@
     ],
     "/Filter": "/FlateDecode",
     "/Height": 32,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Subtype": "/Image",
     "/Type": "/XObject",
     "/Width": 32
@@ -53568,7 +53568,7 @@
     ],
     "/Filter": "/FlateDecode",
     "/Height": 32,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Subtype": "/Image",
     "/Type": "/XObject",
     "/Width": 32
@@ -53915,7 +53915,7 @@
     ],
     "/Filter": "/FlateDecode",
     "/Height": 32,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Subtype": "/Image",
     "/Type": "/XObject",
     "/Width": 32

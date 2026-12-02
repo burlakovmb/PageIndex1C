@@ -8453,11 +8453,11 @@
   },
   "19": {
    "value": {
-    "/AIS": true,
+    "/AIS": false,
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
-    "/SA": true,
+    "/SA": false,
     "/TK": true,
     "/Type": "/ExtGState",
     "/UCR2": "/Default"
@@ -30396,10 +30396,10 @@
   },
   "8": {
    "value": {
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "80": {
@@ -36495,7 +36495,7 @@
   "98": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "980": {

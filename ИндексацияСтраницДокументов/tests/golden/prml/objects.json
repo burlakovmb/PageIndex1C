@@ -4527,7 +4527,7 @@
   "1125": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -6113,15 +6113,15 @@
   "1267": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "1268": {
@@ -10428,13 +10428,13 @@
   "1372": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "1373": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -15206,9 +15206,9 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
-    "/SA": true,
+    "/SA": false,
     "/SM": 1,
     "/Type": "/ExtGState",
     "/UCR2": {
@@ -15217,7 +15217,7 @@
       0
      ]
     },
-    "/op": true
+    "/op": false
    }
   },
   "1473": {
@@ -15237,9 +15237,9 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -15250,7 +15250,7 @@
       0
      ]
     },
-    "/op": true
+    "/op": false
    }
   },
   "1475": {
@@ -15265,7 +15265,7 @@
     },
     "/Filter": "/FlateDecode",
     "/Height": 273,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Name": "/X",
     "/Subtype": "/Image",
     "/Type": "/XObject",
@@ -16654,15 +16654,15 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "1494": {
@@ -21226,15 +21226,15 @@
   "1577": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "1578": {
@@ -25822,7 +25822,7 @@
   "1689": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "169": {
@@ -26001,7 +26001,7 @@
   "1690": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -32501,7 +32501,7 @@
   "1813": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -32852,15 +32852,15 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "1821": {
@@ -39563,15 +39563,15 @@
   "1930": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "1931": {
@@ -42630,7 +42630,7 @@
   "20": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -43886,7 +43886,7 @@
   "2029": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "203": {
@@ -44020,7 +44020,7 @@
   "2031": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -61417,15 +61417,15 @@
   "2376": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "2377": {
@@ -64854,7 +64854,7 @@
   "2466": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "2467": {
@@ -64866,7 +64866,7 @@
   "2468": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -66805,7 +66805,7 @@
   "2507": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -68124,9 +68124,9 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
-    "/SA": true,
+    "/SA": false,
     "/SM": 1,
     "/Type": "/ExtGState",
     "/UCR2": {
@@ -68135,7 +68135,7 @@
       0
      ]
     },
-    "/op": true
+    "/op": false
    }
   },
   "2538": {
@@ -68150,15 +68150,15 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "254": {
@@ -68277,7 +68277,7 @@
     },
     "/Filter": "/FlateDecode",
     "/Height": 279,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Name": "/X",
     "/Subtype": "/Image",
     "/Type": "/XObject",
@@ -75555,15 +75555,15 @@
   "2656": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "2657": {
@@ -78529,7 +78529,7 @@
   "2729": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "273": {
@@ -78546,7 +78546,7 @@
   "2731": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -80150,7 +80150,7 @@
   "2769": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -88207,15 +88207,15 @@
   "2956": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "2957": {
@@ -91172,7 +91172,7 @@
   "3024": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "3025": {
@@ -91184,7 +91184,7 @@
   "3026": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -109221,15 +109221,15 @@
   "3381": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "3382": {
@@ -113004,7 +113004,7 @@
   "3485": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "3486": {
@@ -113016,7 +113016,7 @@
   "3487": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -122820,15 +122820,15 @@
   "3686": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "3687": {
@@ -127480,13 +127480,13 @@
   "3811": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "3812": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -141853,15 +141853,15 @@
   "4092": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "4093": {
@@ -142969,13 +142969,13 @@
   "4122": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "4123": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -154427,15 +154427,15 @@
   "4399": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "44": {
@@ -158504,7 +158504,7 @@
   "4489": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "449": {
@@ -158570,7 +158570,7 @@
   "4490": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -170918,15 +170918,15 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "4733": {
@@ -171288,15 +171288,15 @@
   "4746": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "4747": {
@@ -174558,15 +174558,15 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "4828": {
@@ -176065,9 +176065,9 @@
       0
      ]
     },
-    "/OP": true,
+    "/OP": false,
     "/OPM": 0,
-    "/SA": true,
+    "/SA": false,
     "/SM": 1,
     "/Type": "/ExtGState",
     "/UCR2": {
@@ -176076,7 +176076,7 @@
       0
      ]
     },
-    "/op": true
+    "/op": false
    }
   },
   "4863": {
@@ -176807,7 +176807,7 @@
     },
     "/Filter": "/FlateDecode",
     "/Height": 306,
-    "/Interpolate": true,
+    "/Interpolate": false,
     "/Name": "/X",
     "/Subtype": "/Image",
     "/Type": "/XObject",
@@ -177923,13 +177923,13 @@
   "4890": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "4891": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -183891,15 +183891,15 @@
   "4993": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "4994": {
@@ -190735,13 +190735,13 @@
   "5155": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "5156": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
@@ -197714,7 +197714,7 @@
   "5297": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.020004"
     },
@@ -219621,7 +219621,7 @@
   "611": {
    "value": {
     "/Type": "/ExtGState",
-    "/op": true
+    "/op": false
    }
   },
   "6110": {
@@ -223673,15 +223673,15 @@
   "628": {
    "value": {
     "/BG2": "/Default",
-    "/OP": true,
+    "/OP": false,
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
     "/Type": "/ExtGState",
     "/UCR2": "/Default",
-    "/op": true
+    "/op": false
    }
   },
   "6280": {
@@ -244551,7 +244551,7 @@
   "724": {
    "value": {
     "/OPM": 1,
-    "/SA": true,
+    "/SA": false,
     "/SM": {
      "float": "0.02"
     },
