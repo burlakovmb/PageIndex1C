@@ -1,0 +1,273 @@
+{
+"schema": "blocks-1",
+"document": "prml",
+"page_count": 758,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": []
+},
+{
+"page": 2,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Information Science and Statistics",
+"line_count": 1,
+"top": 626.13,
+"bottom": 609.728,
+"left": 41.929,
+"right": 290.989,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 0,
+"text": "Series Editors:",
+"line_count": 1,
+"top": 590.672,
+"bottom": 581.679,
+"left": 41.929,
+"right": 102.035,
+"marks": []
+},
+{
+"order": 2,
+"kind": 1,
+"text": "M. Jordan J. Kleinberg B. Scho¨lkopf",
+"line_count": 3,
+"top": 578.714,
+"bottom": 545.659,
+"left": 41.929,
+"right": 95.131,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 379,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "8 Graphical Models",
+"line_count": 3,
+"top": 582.52,
+"bottom": 436.001,
+"left": 216.333,
+"right": 381.781,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 0,
+"text": "Probabilities play a central role in modern pattern recognition. We have seen in Chapter 1 that probability theory can be expressed in terms of two simple equations corresponding to the sum rule and the product rule. All of the probabilistic infer- ence and learning manipulations discussed in this book, no matter how complex, amount to repeated application of these two equations. We could therefore proceed to formulate and solve complicated probabilistic models purely by algebraic ma- nipulation. However, we shall ﬁnd it highly advantageous to augment the analysis using diagrammatic representations of probability distributions, calledprobabilistic graphical models. These offer several useful properties:",
+"line_count": 9,
+"top": 220.159,
+"bottom": 114.943,
+"left": 121.572,
+"right": 472.654,
+"marks": []
+},
+{
+"order": 2,
+"kind": 1,
+"text": "1. They provide a simple way to visualize the structure of a probabilistic model and can be used to design and motivate new models.",
+"line_count": 2,
+"top": 104.6,
+"bottom": 83.057,
+"left": 133.65,
+"right": 472.657,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "2. Insights into the properties of the model, including conditional independence properties, can be obtained by inspection of the graph.",
+"line_count": 2,
+"top": 72.713,
+"bottom": 51.178,
+"left": 133.65,
+"right": 472.611,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "359",
+"line_count": 1,
+"top": 25.364,
+"bottom": 15.688,
+"left": 455.121,
+"right": 472.57,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 758,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "738",
+"line_count": 1,
+"top": 624.278,
+"bottom": 614.602,
+"left": 30.807,
+"right": 48.255,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "INDEX",
+"line_count": 1,
+"top": 624.079,
+"bottom": 614.623,
+"left": 82.269,
+"right": 115.973,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "trellis diagram,seelattice diagram triangulated graph, 416 type 2 maximum likelihood,seeevidence approxi- mation",
+"line_count": 4,
+"top": 592.525,
+"bottom": 547.079,
+"left": 30.807,
+"right": 246.339,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 0,
+"text": "undetermined multiplier,seeLagrange multiplier undirected graph,seeMarkov random ﬁeld uniform distribution, 692 uniform sampling, 534 uniquenesses, 584 unobserved variable,seelatent variable unsupervised learning, 3 utility function, 41",
+"line_count": 8,
+"top": 534.746,
+"bottom": 441.482,
+"left": 30.805,
+"right": 236.381,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "validation set, 11,32 Vapnik-Chervonenkis dimension, 344 variance,20, 24, 149 variational inference, 315,462, 635 for Gaussian mixture, 474 for hidden Markov model, 625 local, 493",
+"line_count": 7,
+"top": 429.14,
+"bottom": 347.828,
+"left": 30.804,
+"right": 188.978,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "see",
+"line_count": 1,
+"top": 345.458,
+"bottom": 336.001,
+"left": 102.228,
+"right": 115.586,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "VC dimension,",
+"line_count": 1,
+"top": 345.458,
+"bottom": 335.876,
+"left": 30.804,
+"right": 96.58,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "Vapnik-Chervonenkis dimen-",
+"line_count": 1,
+"top": 345.458,
+"bottom": 335.876,
+"left": 120.624,
+"right": 246.339,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "sion vector quantization, 429 vertex,seenode visualization, 3 Viterbi algorithm, 415,629 von Mises distribution,108, 693",
+"line_count": 6,
+"top": 333.497,
+"bottom": 264.144,
+"left": 30.804,
+"right": 166.387,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "wavelets, 139 weak learner, 657 weight decay, 10,144, 257 weight parameter, 227 weight sharing, 268 soft, 269 weight vector, 181 weight-space symmetry,231, 281 weighted least squares, 668 well-determined parameters, 170 whitening, 299,568",
+"line_count": 11,
+"top": 251.802,
+"bottom": 122.67,
+"left": 30.803,
+"right": 171.615,
+"marks": []
+},
+{
+"order": 10,
+"kind": 1,
+"text": "Wishart distribution,102, 693 within-class covariance, 189 Woodbury identity, 696 wrapped distribution, 110",
+"line_count": 4,
+"top": 120.291,
+"bottom": 74.843,
+"left": 30.803,
+"right": 155.999,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 11,
+"kind": 1,
+"text": "Yellowstone National Park, 110,681",
+"line_count": 1,
+"top": 62.51,
+"bottom": 52.928,
+"left": 30.803,
+"right": 184.492,
+"marks": [
+"Колонтитул"
+]
+}
+]
+}
+]
+}

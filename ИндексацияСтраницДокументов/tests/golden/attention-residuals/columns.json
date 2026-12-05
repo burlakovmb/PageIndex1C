@@ -1,0 +1,270 @@
+{
+"schema": "columns-1",
+"document": "attention-residuals",
+"page_count": 21,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 32,
+"right": 52,
+"lines": 34
+},
+{
+"left": 171.708,
+"right": 440.291,
+"lines": 4
+},
+{
+"left": 107.507,
+"right": 505.79,
+"lines": 49
+},
+{
+"left": 95.977,
+"right": 177.159,
+"lines": 1
+},
+{
+"left": 221.214,
+"right": 321.593,
+"lines": 1
+},
+{
+"left": 401.034,
+"right": 505.451,
+"lines": 1
+},
+{
+"left": 71.704,
+"right": 541.572,
+"lines": 4
+}
+]
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 272.49,
+"right": 351.364,
+"lines": 1
+},
+{
+"left": 461.328,
+"right": 539.782,
+"lines": 2
+},
+{
+"left": 72,
+"right": 154.814,
+"lines": 1
+},
+{
+"left": 71.641,
+"right": 541.742,
+"lines": 27
+},
+{
+"left": 71.532,
+"right": 540.347,
+"lines": 21
+},
+{
+"left": 72,
+"right": 131.586,
+"lines": 1
+},
+{
+"left": 72,
+"right": 75.487,
+"lines": 2
+},
+{
+"left": 80.11,
+"right": 540.259,
+"lines": 10
+},
+{
+"left": 303.509,
+"right": 308.49,
+"lines": 1
+}
+]
+},
+{
+"page": 11,
+"columns": [
+{
+"left": 272.49,
+"right": 351.364,
+"lines": 1
+},
+{
+"left": 461.328,
+"right": 539.782,
+"lines": 1
+},
+{
+"left": 71.722,
+"right": 282.958,
+"lines": 58
+},
+{
+"left": 306,
+"right": 539.934,
+"lines": 17
+},
+{
+"left": 417.293,
+"right": 469.251,
+"lines": 4
+},
+{
+"left": 474.38,
+"right": 532.673,
+"lines": 14
+},
+{
+"left": 72,
+"right": 75.487,
+"lines": 3
+},
+{
+"left": 80.109,
+"right": 541.247,
+"lines": 19
+},
+{
+"left": 80.468,
+"right": 536.855,
+"lines": 5
+},
+{
+"left": 80.468,
+"right": 350.923,
+"lines": 1
+},
+{
+"left": 71.641,
+"right": 540.671,
+"lines": 9
+},
+{
+"left": 72,
+"right": 541.247,
+"lines": 94
+},
+{
+"left": 71.532,
+"right": 539.997,
+"lines": 15
+}
+]
+},
+{
+"page": 21,
+"columns": [
+{
+"left": 272.49,
+"right": 351.364,
+"lines": 1
+},
+{
+"left": 461.328,
+"right": 539.782,
+"lines": 2
+},
+{
+"left": 72,
+"right": 79.974,
+"lines": 1
+},
+{
+"left": 91.929,
+"right": 362.392,
+"lines": 1
+},
+{
+"left": 71.641,
+"right": 540.002,
+"lines": 13
+},
+{
+"left": 71.641,
+"right": 541.743,
+"lines": 32
+},
+{
+"left": 71.641,
+"right": 540.67,
+"lines": 6
+},
+{
+"left": 176.964,
+"right": 435.036,
+"lines": 1
+},
+{
+"left": 524.071,
+"right": 540.669,
+"lines": 6
+},
+{
+"left": 72,
+"right": 442.06,
+"lines": 4
+},
+{
+"left": 72,
+"right": 249.713,
+"lines": 1
+},
+{
+"left": 72,
+"right": 311.775,
+"lines": 1
+},
+{
+"left": 72,
+"right": 235.212,
+"lines": 2
+},
+{
+"left": 72,
+"right": 344.629,
+"lines": 2
+},
+{
+"left": 366.208,
+"right": 436.489,
+"lines": 1
+},
+{
+"left": 135.145,
+"right": 368.745,
+"lines": 1
+},
+{
+"left": 390.334,
+"right": 476.85,
+"lines": 2
+},
+{
+"left": 239.89,
+"right": 372.108,
+"lines": 1
+},
+{
+"left": 301.019,
+"right": 310.982,
+"lines": 1
+}
+]
+}
+]
+}

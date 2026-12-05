@@ -1,0 +1,125 @@
+{
+"schema": "columns-1",
+"document": "q1-fy25-earnings",
+"page_count": 22,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 49.5,
+"right": 174.924,
+"lines": 1
+},
+{
+"left": 49.5,
+"right": 550.028,
+"lines": 15
+},
+{
+"left": 49.5,
+"right": 556.044,
+"lines": 29
+},
+{
+"left": 49.5,
+"right": 554.224,
+"lines": 6
+},
+{
+"left": 303.47,
+"right": 308.54,
+"lines": 1
+}
+]
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 49.5,
+"right": 552.996,
+"lines": 36
+},
+{
+"left": 49.5,
+"right": 564.996,
+"lines": 9
+},
+{
+"left": 49.5,
+"right": 560.367,
+"lines": 7
+},
+{
+"left": 303.47,
+"right": 308.54,
+"lines": 1
+}
+]
+},
+{
+"page": 11,
+"columns": [
+{
+"left": 49.5,
+"right": 483.488,
+"lines": 12
+},
+{
+"left": 510.22,
+"right": 549.772,
+"lines": 2
+},
+{
+"left": 49.5,
+"right": 550.314,
+"lines": 6
+},
+{
+"left": 49.5,
+"right": 561.776,
+"lines": 30
+},
+{
+"left": 49.5,
+"right": 564.036,
+"lines": 83
+}
+]
+},
+{
+"page": 22,
+"columns": [
+{
+"left": 49.5,
+"right": 562.44,
+"lines": 5
+},
+{
+"left": 49.5,
+"right": 106.356,
+"lines": 1
+},
+{
+"left": 49.5,
+"right": 183.828,
+"lines": 3
+},
+{
+"left": 49.5,
+"right": 137.22,
+"lines": 3
+},
+{
+"left": 300.94,
+"right": 311.07,
+"lines": 1
+}
+]
+}
+]
+}

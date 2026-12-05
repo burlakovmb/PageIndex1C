@@ -1,0 +1,2501 @@
+{
+"schema": "blocks-1",
+"document": "earthmover",
+"page_count": 12,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Earth Mover’s Distance based Similarity Search at Scale",
+"line_count": 1,
+"top": 720.521,
+"bottom": 703.682,
+"left": 66.459,
+"right": 543.262,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Yu Tangy, Leong Hou Uz, Yilun Caiy, Nikos Mamoulisy, Reynold Chengy",
+"line_count": 1,
+"top": 675.487,
+"bottom": 664.429,
+"left": 122.083,
+"right": 494.569,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "yThe University of Hong Kong",
+"line_count": 1,
+"top": 657.429,
+"bottom": 647.014,
+"left": 192.977,
+"right": 323.616,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "zUniversity of Macau",
+"line_count": 1,
+"top": 657.429,
+"bottom": 647.014,
+"left": 336.344,
+"right": 427.499,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "yfytang, ylcai, nikos, ckchengg@cs.hku.hk",
+"line_count": 1,
+"top": 641.736,
+"bottom": 630.678,
+"left": 140.095,
+"right": 360.552,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 1,
+"text": "zryanlhu@umac.mo",
+"line_count": 1,
+"top": 641.736,
+"bottom": 630.678,
+"left": 375.834,
+"right": 480.376,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 0,
+"text": "ABSTRACT",
+"line_count": 1,
+"top": 584.06,
+"bottom": 573.312,
+"left": 53.798,
+"right": 118.235,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "EMD-based similarity search has been extensively studied in [5, 25,30,32]. Given a query histogramqand a database of histogram objectsD, the objective is to ﬁnd theknearest neighbors ofqin D. All these works adopt theﬁlter-and-reﬁnementframework; to evaluate a query, unpromising objects (or object groups) are ﬁl- tered out, by utilizing various effective EMD lower bound estima- tions, based on centroids and projections [7], dimensionality re- duction [30], primal-dual space [32], normal distributions [25], etc. Actual EMD calculations1are applied only betweenqand all ob- jects that survive the ﬁlter step. Thus, the primary focus of previous research has been in tightening the lower bounds such that more ob- jects can be pruned at the ﬁlter step. For instance, [25] demonstrate that the projection-based lower bound can be up to 90% of the ac- tual EMD. However, the effectiveness of a lower bound largely depends on various factors, such as the dimensionality and gran- ularity of histograms, the data distribution, and the parameters of the similarity query (e.g.,k). In particular, for large-scale datasets (e.g., 1M cardinality and/or 1K histogram dimensionality), the cur- rent state-of-the-art solution [25] is not feasible, due to the extreme cost of the reﬁnement step. For instance, based on the experiments in [25], it may take 10 minutes2to complete onek-NN query on a dataset with 1M objects even when 99% of objects are ﬁltered out. In view of this, we focus on optimizing thereﬁnement phase of EMD-based similarity search. Calculating the EMD between two object histograms is equivalent to ﬁnding theminimum-cost ﬂow(MCF) in a bipartite network, where each vertex indicates a histogram bin and edges connect bins from different object his- tograms. Techniques from operations research [1], such as network simplex, primal-dual, successive shortest path, and cost-scaling can be used to solve MCF. However, these solutions do not scale well with the number of histogram bins since their computations rely on a complete bipartite network. For example, consider two his- tograms having 1K bins each, and the corresponding ﬂow graph (bipartite network) with 1M (1K 1K) edges in total. Constructing and using this graph for solving MCF requires high computational resources. To alleviate this problem, we adapt asimpliﬁed graph incremental algorithm(SIA), originally proposed for assignment- joins in spatial databases [29], which incrementally constructs the ﬂow graph during the ﬂow calculations based on the edge weights. Our adaptation signiﬁcantly reduces the EMD computation time. Min-cost ﬂow algorithms, such as SIA, only aim at efﬁciently evaluating a single EMD computation but they do not exploit the execution plan of EMD-based similarity queries. In other words, by integrating SIA into the ﬁlter-and-reﬁnement framework as a black-box module, the number of EMD calculations is not affected,",
+"line_count": 46,
+"top": 581.89,
+"bottom": 113.599,
+"left": 316.812,
+"right": 555.917,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "Earth Mover’s Distance (EMD), as a similarity measure, has re- ceived a lot of attention in the ﬁelds of multimedia and probabilis- tic databases, computer vision, image retrieval, machine learning, etc. EMD on multidimensional histograms provides better distin- guishability between the objects approximated by the histograms (e.g., images), compared to classic measures like Euclidean dis- tance. Despite its usefulness, EMD has a high computational cost; therefore, a number of effective ﬁltering methods have been pro- posed, to reduce the pairs of histograms for which the exact EMD has to be computed, during similarity search. Still, EMD calcu- lations in the reﬁnement step remain the bottleneck of the whole similarity search process. In this paper, we focus on optimizing the reﬁnement phase of EMD-based similarity search by (i) adapting an efﬁcient min-cost ﬂow algorithm (SIA) for EMD computation, (ii) proposing a dynamic distance bound, which can be used to ter- minate an EMD reﬁnement early, and (iii) proposing a dynamic re- ﬁnement order for the candidates which, paired with a concurrent EMD reﬁnement strategy, reduces the amount of needless compu- tations. Our proposed techniques are orthogonal to and can be eas- ily integrated with the state-of-the-art ﬁltering techniques, reducing the cost of EMD-based similarity queries by orders of magnitude.",
+"line_count": 21,
+"top": 567.444,
+"bottom": 350.212,
+"left": 53.798,
+"right": 292.894,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "1.INTRODUCTION",
+"line_count": 1,
+"top": 333.93,
+"bottom": 323.182,
+"left": 53.798,
+"right": 170.001,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "Given two histograms (e.g., probability distributions), their",
+"line_count": 1,
+"top": 318.809,
+"bottom": 310.793,
+"left": 62.765,
+"right": 292.895,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "Earth Mover’s Distance(EMD) is deﬁned as the minimum amount of work to transform one histogram into the other. EMD is robust to outliers and small shifts of values among histogram bins [20], improving the quality of similarity search in different domain ar- eas, such as computer vision [19, 21], machine learning [6, 9], in- formation retrieval [23, 24], probabilistic [25, 32] and multimedia databases [5, 30]. Typically, the EMD between two histograms is modeled and solved as a linear optimization problem, themin-cost ﬂow problem, which requires super-cubic time. The high compu- tational cost of EMD restricts its applicability to datasets of low- scale. For example, in computer vision applications, the quality of results is typically compromised by the use of low-granularity his- tograms, to render EMD-based similarity retrieval feasible [22,30].",
+"line_count": 13,
+"top": 308.348,
+"bottom": 174.802,
+"left": 53.798,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 12,
+"kind": 1,
+"text": "This work is licensed under the Creative Commons Attribution- NonCommercial-NoDerivs 3.0 Unported License. To view a copy of this li- cense, visit http://creativecommons.org/licenses/by-nc-nd/3.0/. Obtain per- mission prior to any use beyond those covered by the license. Contact copyright holder by emailing info@vldb.org. Articles from this volume were invited to present their results at the 40th International Conference on Very Large Data Bases, September 1st - 5th 2014, Hangzhou, China.",
+"line_count": 7,
+"top": 149.633,
+"bottom": 88.709,
+"left": 53.798,
+"right": 292.898,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 13,
+"kind": 1,
+"text": "1ByEMD calculationwe refer to the entire run of an algorithmic process that computes the EMD between two histograms. 2A linear estimation derived from the IRMA experiment in [25].",
+"line_count": 3,
+"top": 102.094,
+"bottom": 72.753,
+"left": 316.812,
+"right": 555.905,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 14,
+"kind": 1,
+"text": "Proceedings of the VLDB Endowment,Vol. 7, No. 4 Copyright 2013 VLDB Endowment 2150-8097/13/12.",
+"line_count": 2,
+"top": 86.869,
+"bottom": 70.776,
+"left": 53.798,
+"right": 226.867,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 15,
+"kind": 1,
+"text": "313",
+"line_count": 1,
+"top": 39.52,
+"bottom": 27.85,
+"left": 297.66,
+"right": 314.34,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "emd(q;p)is the minimum cost needed to transformqtop; to do so, we distribute the ﬂow (i.e., earth) from each binqito a set of initially empty bins forp, such that the resulting histogram will be equal top. As moving earthfi;jfromqito thej-th bin of pbears a costfi;jci;j, the objective is to ﬁnd the ﬂow distribution that results in the minimum total cost. Note thatemd(q;p)is equal toemd(p;q)when the cost matrixCis symmetric. We demonstrate the calculation and applicability of EMD via a real example from web data analysis. Figure 1(a) and 1(b) illustrate the download rates of four music genres by two customers,qand p, in an online store. The rates are normalized such that all values of each histogram sum to 10. To calculate the distanceemd(q;p) between the two customers, we should identify the minimum work to transform genre distributionqto distributionp. Assume that the cost matrixCof the music genres is as shown in Table 1, where indices1,2,3,4denote the four music genres (i.e.,R&B,Samba, Jazz, andHouse, respectively). Figure 1(c) illustrates the best trans- formation ofqtopin terms of the total cost among all feasible transformations. For instance, there are 3 units inq’sR&Bgenre. In the transformation,f1;1= 2units are moved top’sR&B(with cost2",
+"line_count": 21,
+"top": 734.461,
+"bottom": 517.087,
+"left": 316.812,
+"right": 555.918,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "and every calculation is still conducted at itsentirety. In our study, we observe that it is possible to incrementally derive and tighten arunning lower boundfor the EMD during the SIA calculation. Based on this, we introduce aprogressive bounding(PB) technique, which can terminate the SIA calculations early for histograms that are no longer promising to the similarity query. In addition, we propose adynamic reﬁnement ordering(DRO) technique, which concurrently handles and dynamically re-orders multiple EMD cal- culations. These two techniques greatly reduce the computations at the reﬁnement phase of EMD-based similarity search, boosting the search performance. PB and DRO can be seamlessly integrated with any existing (and future) ﬁltering techniques. We show by experimentation that our techniques can compute EMD-based similarity queries one to two orders of magnitude faster, compared to the current state-of-the- art [25]. To the best of our knowledge, ours is the ﬁrst study on this subject that considers datasets of million-scale on the object cardinality and thousand-scale on the histogram dimensionality. The rest of the paper is organized as follows. Section 2 formally deﬁnes EMD, presents a min-cost ﬂow algorithm for its compu- tation, and discusses the standard ﬁlter-and-reﬁnement framework used for EMD-based similarity queries. Section 3 describes SIA, an optimized implementation of the successive shortest path MCF al- gorithm. Section 4 presents our progressive bounding and dynamic reﬁnement ordering techniques. Section 5 includes an extensive ex- perimental evaluation which demonstrates the effectiveness of our techniques. Related work is presented in Section 6. Finally, Sec- tion 7 concludes the paper with a discussion about future work.",
+"line_count": 28,
+"top": 734.318,
+"bottom": 443.861,
+"left": 53.798,
+"right": 292.902,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 0,
+"text": "c1;1= 0) andf1;3= 1unit is moved top’sJazz(with cost 1c1;3= 0:1). Thus, based on the best transformation,emd(q;p) is0:1+2:4+0+0 = 2:5, providing a quantitative measure for the dissimilarity between these two customers. This example demon- strates an application of EMD to viral marketing analysis, which enables enterprises to derive similarities between customers in or- der to promote their products.",
+"line_count": 7,
+"top": 525.246,
+"bottom": 454.322,
+"left": 316.812,
+"right": 555.915,
+"marks": []
+},
+{
+"order": 3,
+"kind": 0,
+"text": "2.PRELIMINARIES",
+"line_count": 1,
+"top": 431.038,
+"bottom": 420.29,
+"left": 53.798,
+"right": 172.117,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "TheEarth Mover’s Distance(EMD), ﬁrst introduced by the com- puter vision community in [23,24], is a distance function that mea- sures the dissimilarity of two histograms (e.g., probability or fea- ture distributions). Given two histogramsq= (q1; : : : ; qn)and p= (p1; : : : ; pn), each havingnbins, aﬂow matrixF, wherefi;j indicates ﬂow (i.e., earth) to move fromqitopj, and acost matrix C, whereci;jmodels cost of moving ﬂow from thei-th bin to the j-th bin, we can deﬁne the total cost of moving unit ﬂow according toFandCbetweenqandpas",
+"line_count": 9,
+"top": 415.917,
+"bottom": 324.214,
+"left": 53.798,
+"right": 292.904,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "(a)q’s distribution",
+"line_count": 1,
+"top": 350.75,
+"bottom": 342.591,
+"left": 322.72,
+"right": 390.706,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "(b)p’s distribution",
+"line_count": 1,
+"top": 350.75,
+"bottom": 342.591,
+"left": 401.971,
+"right": 470.755,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "(c)emd(q;p)",
+"line_count": 1,
+"top": 350.75,
+"bottom": 342.591,
+"left": 489.549,
+"right": 542.477,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "Figure 1: A concrete example of online music library analysis",
+"line_count": 1,
+"top": 326.355,
+"bottom": 318.294,
+"left": 319.08,
+"right": 553.64,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "d(q;p) =nXnX i=1j=1fi;jci;j",
+"line_count": 2,
+"top": 318.464,
+"bottom": 291.56,
+"left": 125.526,
+"right": 220.329,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "(1)",
+"line_count": 1,
+"top": 309.186,
+"bottom": 301.17,
+"left": 282.447,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "Table 1: Cost matrixCof 4 music genres",
+"line_count": 1,
+"top": 286.982,
+"bottom": 278.886,
+"left": 357.798,
+"right": 514.927,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "The cost matrix (a.k.a., ground distance)Ccan be designed by domain experts and/or derived from a mathematical formula [25, 32]. Intuitively,ci;i= 0and the larger the distance betweeniand is.3 Assuming thatqandpare",
+"line_count": 5,
+"top": 284.109,
+"bottom": 244.567,
+"left": 53.798,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "p2",
+"line_count": 1,
+"top": 276.796,
+"bottom": 268.998,
+"left": 431.061,
+"right": 438.977,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "p3",
+"line_count": 1,
+"top": 276.796,
+"bottom": 268.998,
+"left": 451.783,
+"right": 459.699,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "p4",
+"line_count": 1,
+"top": 276.796,
+"bottom": 268.998,
+"left": 472.505,
+"right": 480.421,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "p1 0 0.9 0.1 0.7",
+"line_count": 5,
+"top": 276.796,
+"bottom": 230.29,
+"left": 409.564,
+"right": 419.527,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "q1 q2 q3 q4",
+"line_count": 4,
+"top": 265.638,
+"bottom": 229.745,
+"left": 389.06,
+"right": 396.494,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "0.9 0 0.6 0.9",
+"line_count": 4,
+"top": 265.511,
+"bottom": 230.29,
+"left": 430.286,
+"right": 440.249,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "0.1 0.6 0 0.3",
+"line_count": 4,
+"top": 265.511,
+"bottom": 230.29,
+"left": 451.009,
+"right": 460.972,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "0.7 0.9 0.3 0",
+"line_count": 4,
+"top": 265.511,
+"bottom": 230.29,
+"left": 471.731,
+"right": 481.694,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "jin the bin space, the largerci;j",
+"line_count": 1,
+"top": 252.726,
+"bottom": 244.348,
+"left": 53.798,
+"right": 173.424,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "normalizedsuch thatPni=1qi=Pni=1pi, the EMD betweenq andpis formally deﬁned as follows:",
+"line_count": 2,
+"top": 244.454,
+"bottom": 223.646,
+"left": 53.798,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "emd(q;p) = mind(q;p); F",
+"line_count": 2,
+"top": 205.356,
+"bottom": 192.378,
+"left": 100.079,
+"right": 198.264,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "8i; j2[1; n] :fi;j",
+"line_count": 1,
+"top": 187.96,
+"bottom": 179.078,
+"left": 149.741,
+"right": 217.18,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "0;",
+"line_count": 1,
+"top": 187.457,
+"bottom": 179.496,
+"left": 230.312,
+"right": 237.479,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "such that",
+"line_count": 1,
+"top": 187.314,
+"bottom": 179.298,
+"left": 110.89,
+"right": 143.015,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "8i2[1; n] :nXj=1fi;j=qi;",
+"line_count": 1,
+"top": 174.69,
+"bottom": 147.787,
+"left": 149.741,
+"right": 246.621,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "8j2[1; n] :nXi=1fi;j=pj",
+"line_count": 1,
+"top": 143.382,
+"bottom": 116.479,
+"left": 149.741,
+"right": 245.594,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "and",
+"line_count": 1,
+"top": 134.104,
+"bottom": 126.088,
+"left": 130.069,
+"right": 143.016,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "(2)",
+"line_count": 1,
+"top": 134.104,
+"bottom": 126.088,
+"left": 282.447,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 31,
+"kind": 1,
+"text": "(a) Flow graph",
+"line_count": 1,
+"top": 117.374,
+"bottom": 109.358,
+"left": 330.828,
+"right": 384.687,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 32,
+"kind": 1,
+"text": "(b) Min-cost ﬂow",
+"line_count": 1,
+"top": 117.374,
+"bottom": 109.358,
+"left": 404.447,
+"right": 468.276,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 33,
+"kind": 1,
+"text": "(c) Feasible path",
+"line_count": 1,
+"top": 117.374,
+"bottom": 109.358,
+"left": 484.688,
+"right": 545.244,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 34,
+"kind": 1,
+"text": "3The motivating example of [32] partitions a 2-dimensional feature space (humidity and temperature) into 4 4 cells based on the range of domain values. The costci;jbetween binsiandjis represented by their Euclidean distance of the corresponding cells.",
+"line_count": 4,
+"top": 109.451,
+"bottom": 72.753,
+"left": 53.798,
+"right": 292.903,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 35,
+"kind": 1,
+"text": "Figure 2: The ﬂow network of the music example",
+"line_count": 1,
+"top": 93.423,
+"bottom": 85.362,
+"left": 342.626,
+"right": 530.096,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 36,
+"kind": 1,
+"text": "314",
+"line_count": 1,
+"top": 39.52,
+"bottom": 27.85,
+"left": 297.66,
+"right": 314.34,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 6,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "(CORRECTNESS OFemd",
+"line_count": 1,
+"top": 734.461,
+"bottom": 726.302,
+"left": 373.658,
+"right": 465.261,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "LEMMA2",
+"line_count": 1,
+"top": 734.318,
+"bottom": 726.302,
+"left": 326.999,
+"right": 363.742,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": ").",
+"line_count": 1,
+"top": 734.318,
+"bottom": 726.302,
+"left": 471.74,
+"right": 477.415,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "current costand leads to an early termination of SIA for EMD cal- culations. In this example, the running lower boundemd reaches",
+"line_count": 3,
+"top": 734.318,
+"bottom": 715.841,
+"left": 53.798,
+"right": 292.901,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "The running lower",
+"line_count": 1,
+"top": 734.228,
+"bottom": 726.509,
+"left": 482.123,
+"right": 555.913,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 1,
+"text": "boundemd greater thanemd(q;p)throughout the EMD calculation.",
+"line_count": 2,
+"top": 724,
+"bottom": 705.578,
+"left": 316.812,
+"right": 524.619,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 1,
+"text": "is monotonically non-decreasing and always not",
+"line_count": 1,
+"top": 723.767,
+"bottom": 716.048,
+"left": 371.433,
+"right": 555.908,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 7,
+"kind": 1,
+"text": "after augmenting 61% iterations which take",
+"line_count": 1,
+"top": 713.397,
+"bottom": 705.381,
+"left": 138.136,
+"right": 292.898,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 8,
+"kind": 1,
+"text": "the pruning threshold only 2.84% of the total execution time. This result demonstrates the effectiveness ofemd in boosting EMD-based similarity search. We now formally deﬁneemd . First, Lemma 1 shows that the",
+"line_count": 6,
+"top": 713.397,
+"bottom": 673.998,
+"left": 53.798,
+"right": 292.894,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "PROOF. Trivial, due to the monotonicity of the shortest path costs from any vertexqi(Lemma 1) and due to the fact that all",
+"line_count": 2,
+"top": 698.931,
+"bottom": 680.235,
+"left": 316.812,
+"right": 555.91,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 10,
+"kind": 1,
+"text": "atqishould be augmented in paths",
+"line_count": 1,
+"top": 678.153,
+"bottom": 669.775,
+"left": 424.182,
+"right": 555.907,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 11,
+"kind": 1,
+"text": "fqi",
+"line_count": 1,
+"top": 678.153,
+"bottom": 668.708,
+"left": 409.252,
+"right": 419.794,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 12,
+"kind": 1,
+"text": "remaining ﬂowcapqi originating atqi.",
+"line_count": 2,
+"top": 678.153,
+"bottom": 659.314,
+"left": 316.812,
+"right": 395.24,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 13,
+"kind": 1,
+"text": "costs of the minimum-cost feasible paths being augmented from a vertex are monotonically non-decreasing, which forms a basis for the deﬁnition of the bound.",
+"line_count": 3,
+"top": 671.553,
+"bottom": 642.616,
+"left": 53.798,
+"right": 292.894,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 14,
+"kind": 0,
+"text": "LEMMA1",
+"line_count": 1,
+"top": 634.995,
+"bottom": 626.979,
+"left": 63.985,
+"right": 100.729,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "(COSTMONOTONICITY OFFEASIBLEPATHS).",
+"line_count": 1,
+"top": 634.995,
+"bottom": 626.979,
+"left": 110.645,
+"right": 284.766,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "Table 2: Four augmented paths and their costs",
+"line_count": 1,
+"top": 632.207,
+"bottom": 624.146,
+"left": 347.328,
+"right": 525.393,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "mi",
+"line_count": 1,
+"top": 624.678,
+"bottom": 616.299,
+"left": 281.621,
+"right": 292.404,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "Given a ﬂow graph for which there is a sequence of",
+"line_count": 1,
+"top": 624.445,
+"bottom": 616.726,
+"left": 53.798,
+"right": 275.653,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "f(spi)",
+"line_count": 1,
+"top": 622.055,
+"bottom": 614.149,
+"left": 474.763,
+"right": 497.637,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "cf(spi) 0.0 0.0 0.0 0.6",
+"line_count": 5,
+"top": 622.055,
+"bottom": 575.549,
+"left": 437.635,
+"right": 464.004,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "iteration",
+"line_count": 1,
+"top": 621.928,
+"bottom": 614.802,
+"left": 326.927,
+"right": 353.491,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "feasible path",
+"line_count": 1,
+"top": 621.928,
+"bottom": 614.802,
+"left": 376.208,
+"right": 416.712,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "current cost",
+"line_count": 1,
+"top": 621.928,
+"bottom": 614.802,
+"left": 508.397,
+"right": 545.8,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "spqi;1; : : : ; spqi;mi",
+"line_count": 1,
+"top": 614.217,
+"bottom": 604.772,
+"left": 168.023,
+"right": 237.36,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "minimum-cost feasible paths",
+"line_count": 1,
+"top": 613.984,
+"bottom": 606.265,
+"left": 53.798,
+"right": 162.654,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "from a node",
+"line_count": 1,
+"top": 613.984,
+"bottom": 606.265,
+"left": 243.722,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "sp1=he(q1; p1)i sp2=he(q3; p3)i sp3=he(q2; p2)i sp4=he(q2; p3)i",
+"line_count": 4,
+"top": 611.344,
+"bottom": 575.004,
+"left": 366.044,
+"right": 426.875,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "1 2 3 4",
+"line_count": 4,
+"top": 610.897,
+"bottom": 575.725,
+"left": 338.092,
+"right": 342.326,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "2 2 1 2",
+"line_count": 4,
+"top": 610.77,
+"bottom": 575.549,
+"left": 484.208,
+"right": 488.193,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "0.0 0.0 0.0 1.2",
+"line_count": 4,
+"top": 610.77,
+"bottom": 575.549,
+"left": 522.117,
+"right": 532.08,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "2qalready been augmented in this order, the cost of",
+"line_count": 1,
+"top": 604.259,
+"bottom": 595.795,
+"left": 69.222,
+"right": 292.89,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "qi",
+"line_count": 1,
+"top": 603.756,
+"bottom": 595.378,
+"left": 53.798,
+"right": 60.58,
+"marks": []
+},
+{
+"order": 33,
+"kind": 0,
+"text": "qi",
+"line_count": 1,
+"top": 593.295,
+"bottom": 584.917,
+"left": 128.896,
+"right": 135.678,
+"marks": []
+},
+{
+"order": 34,
+"kind": 0,
+"text": "these paths from",
+"line_count": 1,
+"top": 593.062,
+"bottom": 585.343,
+"left": 53.798,
+"right": 121.993,
+"marks": []
+},
+{
+"order": 35,
+"kind": 0,
+"text": "is monotonically non-decreasing, i.e.,",
+"line_count": 1,
+"top": 593.062,
+"bottom": 585.343,
+"left": 143.079,
+"right": 292.892,
+"marks": []
+},
+{
+"order": 36,
+"kind": 0,
+"text": "cf(spqi;k);81",
+"line_count": 1,
+"top": 583.338,
+"bottom": 573.323,
+"left": 103.675,
+"right": 155.757,
+"marks": []
+},
+{
+"order": 37,
+"kind": 0,
+"text": "j < k",
+"line_count": 1,
+"top": 582.835,
+"bottom": 574.874,
+"left": 168.044,
+"right": 189.406,
+"marks": []
+},
+{
+"order": 38,
+"kind": 0,
+"text": "mi.",
+"line_count": 1,
+"top": 582.835,
+"bottom": 574.456,
+"left": 201.961,
+"right": 215.483,
+"marks": []
+},
+{
+"order": 39,
+"kind": 0,
+"text": "cf(spqi;j)",
+"line_count": 1,
+"top": 582.835,
+"bottom": 573.389,
+"left": 53.798,
+"right": 91.388,
+"marks": []
+},
+{
+"order": 40,
+"kind": 0,
+"text": "PROOF. To prove the statement, it sufﬁces to show that the cost of the shortest path from anyqi2qto anypj2pis monotonically non-decreasing throughout the entire ﬂow augmentation process; 1(qi i.e.,ctf",
+"line_count": 5,
+"top": 569.844,
+"bottom": 528.645,
+"left": 53.798,
+"right": 292.903,
+"marks": []
+},
+{
+"order": 41,
+"kind": 0,
+"text": "Using Deﬁnition 3, we can computeemd costan estimated lower bound for all remaining feasible paths orig- inating at each vertexqi, based on the node’s remaining capacity (i.e.,capqi",
+"line_count": 4,
+"top": 561.714,
+"bottom": 520.886,
+"left": 316.812,
+"right": 555.91,
+"marks": []
+},
+{
+"order": 42,
+"kind": 0,
+"text": "by adding tocurrent",
+"line_count": 1,
+"top": 561.571,
+"bottom": 553.555,
+"left": 482.905,
+"right": 555.914,
+"marks": []
+},
+{
+"order": 43,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 540.34,
+"bottom": 529.366,
+"left": 141.267,
+"right": 160.396,
+"marks": []
+},
+{
+"order": 44,
+"kind": 0,
+"text": "pj), wherectf shortest path fromqitopjaftertaugmentations. If this holds, then the cost of the minimum-cost feasible paths fromqimust be monotonically non-decreasing, because at each iteration, SIA picks forqithe path with the minimum cost, and there is always a feasible path between any pair of nodes with remaining capacity. We prove this by contradiction. Assume that the monotonicity of the shortest path cost fromqito a vertexpjdoes not hold, i.e., 1(qi",
+"line_count": 9,
+"top": 540.34,
+"bottom": 446.54,
+"left": 53.798,
+"right": 292.899,
+"marks": []
+},
+{
+"order": 45,
+"kind": 0,
+"text": "pj)",
+"line_count": 1,
+"top": 538.604,
+"bottom": 530.226,
+"left": 114.319,
+"right": 126.432,
+"marks": []
+},
+{
+"order": 46,
+"kind": 0,
+"text": "is the cost of the",
+"line_count": 1,
+"top": 538.461,
+"bottom": 530.445,
+"left": 231.45,
+"right": 292.903,
+"marks": []
+},
+{
+"order": 47,
+"kind": 0,
+"text": "fqi) and the cost of the last augmented feasible path fromqi. Lemma 2 proves the correctness of the bound. The exam- ple of Figure 8 illustrates the computation ofemd . There are 4 paths already augmented; their costs and iteration order are shown in Table 2. The current cost is 1.2 (=cf(sp4)f(sp4) = 0:6 2) and the estimated cost of the remaining ﬂows (computed using the nodes ofqin the dashed-line region) is 0.6 (=cf(sp4)(capq2",
+"line_count": 8,
+"top": 530.331,
+"bottom": 458.231,
+"left": 316.812,
+"right": 555.915,
+"marks": []
+},
+{
+"order": 48,
+"kind": 0,
+"text": "3)). Thereby,emd",
+"line_count": 1,
+"top": 457.106,
+"bottom": 448.947,
+"left": 381.343,
+"right": 448.384,
+"marks": []
+},
+{
+"order": 49,
+"kind": 0,
+"text": "fq2) = 0:6 (4 compared to just using thecurrent costas the lower bound. Note that the time of updatingemd during SIA is negligible.",
+"line_count": 4,
+"top": 457.106,
+"bottom": 428.025,
+"left": 316.812,
+"right": 555.915,
+"marks": []
+},
+{
+"order": 50,
+"kind": 0,
+"text": "is 1.8 which is much tighter",
+"line_count": 1,
+"top": 456.963,
+"bottom": 448.947,
+"left": 456.782,
+"right": 555.91,
+"marks": []
+},
+{
+"order": 51,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 456.764,
+"bottom": 444.959,
+"left": 53.798,
+"right": 61.379,
+"marks": []
+},
+{
+"order": 52,
+"kind": 0,
+"text": "pj)> ctf(qi",
+"line_count": 1,
+"top": 456.654,
+"bottom": 445.68,
+"left": 99.77,
+"right": 147.574,
+"marks": []
+},
+{
+"order": 53,
+"kind": 0,
+"text": "pj), and assume that no path vio-",
+"line_count": 1,
+"top": 454.918,
+"bottom": 446.54,
+"left": 166.433,
+"right": 292.898,
+"marks": []
+},
+{
+"order": 54,
+"kind": 0,
+"text": "lates the monotonicity property until thet-th iteration. In addition, among all paths that violate the monotonicity property at thet-th iteration,ctf(qi",
+"line_count": 3,
+"top": 444.457,
+"bottom": 414.297,
+"left": 53.798,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 55,
+"kind": 0,
+"text": "Whenever a new feasible pathspfrom a vertexqiis augmented (i.e., at each iteration of SIA), we reﬁneemd by: (i) adding the augmentation cost ofsp(cf(sp)f(sp)) to the current cost compo- nent ofemd ; (ii) subtracting the previous estimated cost forqiin the estimated cost component; (iii) adding the new estimated cost ofqi. Each of these three increments takes constant time (in fact, (ii) is already cached), so the update ofemd takesO(1)time.",
+"line_count": 10,
+"top": 425.724,
+"bottom": 354.8,
+"left": 316.812,
+"right": 555.916,
+"marks": []
+},
+{
+"order": 56,
+"kind": 0,
+"text": "pj)has the minimum cost. Suppose thatqkis the preceding vertex ofpjin the shortest path, we have",
+"line_count": 2,
+"top": 423.536,
+"bottom": 404.697,
+"left": 53.798,
+"right": 292.901,
+"marks": []
+},
+{
+"order": 57,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 399.669,
+"bottom": 388.475,
+"left": 66.629,
+"right": 85.758,
+"marks": []
+},
+{
+"order": 58,
+"kind": 0,
+"text": "pj) =ctf(qi",
+"line_count": 1,
+"top": 399.669,
+"bottom": 388.475,
+"left": 100.341,
+"right": 143.87,
+"marks": []
+},
+{
+"order": 59,
+"kind": 0,
+"text": "qk) +ctf(qk; pj)",
+"line_count": 1,
+"top": 399.669,
+"bottom": 388.475,
+"left": 158.453,
+"right": 219.237,
+"marks": []
+},
+{
+"order": 60,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 399.669,
+"bottom": 388.475,
+"left": 231.524,
+"right": 250.653,
+"marks": []
+},
+{
+"order": 61,
+"kind": 0,
+"text": "qk):",
+"line_count": 1,
+"top": 397.435,
+"bottom": 388.99,
+"left": 265.236,
+"right": 280.071,
+"marks": []
+},
+{
+"order": 62,
+"kind": 0,
+"text": "In addition, based on our assumption, no vertex violates the monotonicity property before thet-th augmentation. Thereby,",
+"line_count": 2,
+"top": 381.651,
+"bottom": 363.175,
+"left": 53.798,
+"right": 292.894,
+"marks": []
+},
+{
+"order": 63,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 357.927,
+"bottom": 347.315,
+"left": 129.824,
+"right": 144.34,
+"marks": []
+},
+{
+"order": 64,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 357.927,
+"bottom": 346.734,
+"left": 183.485,
+"right": 202.614,
+"marks": []
+},
+{
+"order": 65,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 357.927,
+"bottom": 346.123,
+"left": 117.228,
+"right": 124.808,
+"marks": []
+},
+{
+"order": 66,
+"kind": 0,
+"text": "qk)",
+"line_count": 1,
+"top": 355.693,
+"bottom": 347.249,
+"left": 158.924,
+"right": 171.198,
+"marks": []
+},
+{
+"order": 67,
+"kind": 0,
+"text": "qk)",
+"line_count": 1,
+"top": 355.693,
+"bottom": 347.248,
+"left": 217.198,
+"right": 229.472,
+"marks": []
+},
+{
+"order": 68,
+"kind": 0,
+"text": "Summing up, ourprogressive bounding(PB) approach, during the EMD calculation for a candidate, progressively maintains and tightens the running lower boundemd and prunes the object as soon as the intermediateemd reaches the pruning threshold .",
+"line_count": 6,
+"top": 352.355,
+"bottom": 312.957,
+"left": 316.812,
+"right": 555.916,
+"marks": []
+},
+{
+"order": 69,
+"kind": 0,
+"text": "By combining the equations, we get",
+"line_count": 1,
+"top": 339.91,
+"bottom": 331.894,
+"left": 62.764,
+"right": 191.767,
+"marks": []
+},
+{
+"order": 70,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 326.647,
+"bottom": 316.034,
+"left": 67.72,
+"right": 82.236,
+"marks": []
+},
+{
+"order": 71,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 326.647,
+"bottom": 316.034,
+"left": 250.202,
+"right": 264.718,
+"marks": []
+},
+{
+"order": 72,
+"kind": 0,
+"text": "pj)> ctf(qi",
+"line_count": 1,
+"top": 326.647,
+"bottom": 315.453,
+"left": 96.82,
+"right": 140.348,
+"marks": []
+},
+{
+"order": 73,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 326.647,
+"bottom": 315.453,
+"left": 179.331,
+"right": 198.46,
+"marks": []
+},
+{
+"order": 74,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 326.647,
+"bottom": 314.842,
+"left": 55.123,
+"right": 62.704,
+"marks": []
+},
+{
+"order": 75,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 326.647,
+"bottom": 314.842,
+"left": 237.605,
+"right": 245.186,
+"marks": []
+},
+{
+"order": 76,
+"kind": 0,
+"text": "pj)",
+"line_count": 1,
+"top": 324.412,
+"bottom": 316.034,
+"left": 154.932,
+"right": 167.044,
+"marks": []
+},
+{
+"order": 77,
+"kind": 0,
+"text": "qk)",
+"line_count": 1,
+"top": 324.412,
+"bottom": 315.968,
+"left": 213.044,
+"right": 225.318,
+"marks": []
+},
+{
+"order": 78,
+"kind": 0,
+"text": "qk)",
+"line_count": 1,
+"top": 324.412,
+"bottom": 315.968,
+"left": 279.301,
+"right": 291.576,
+"marks": []
+},
+{
+"order": 79,
+"kind": 0,
+"text": "PB saves unnecessary computations at the latter (expensive) stages of SIA for candidate objects that do not make it to thek-NN result (i.e., conducting only the necessary portion of the entire ﬂow cal- culation), and thus reduces the cost of each individual reﬁnement.",
+"line_count": 4,
+"top": 310.512,
+"bottom": 271.114,
+"left": 316.812,
+"right": 555.916,
+"marks": []
+},
+{
+"order": 80,
+"kind": 0,
+"text": "1, then:",
+"line_count": 1,
+"top": 308.96,
+"bottom": 299.128,
+"left": 162.417,
+"right": 190.972,
+"marks": []
+},
+{
+"order": 81,
+"kind": 0,
+"text": "Ife(qk; pj)is feasible inGt",
+"line_count": 1,
+"top": 308.96,
+"bottom": 298.78,
+"left": 53.798,
+"right": 156.66,
+"marks": []
+},
+{
+"order": 82,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 293.818,
+"bottom": 283.206,
+"left": 75.314,
+"right": 89.83,
+"marks": []
+},
+{
+"order": 83,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 293.818,
+"bottom": 283.206,
+"left": 141.41,
+"right": 155.926,
+"marks": []
+},
+{
+"order": 84,
+"kind": 0,
+"text": "1(qk; pj)",
+"line_count": 1,
+"top": 293.818,
+"bottom": 283.139,
+"left": 206.644,
+"right": 239.277,
+"marks": []
+},
+{
+"order": 85,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 293.818,
+"bottom": 282.014,
+"left": 62.718,
+"right": 70.298,
+"marks": []
+},
+{
+"order": 86,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 293.818,
+"bottom": 282.014,
+"left": 128.814,
+"right": 136.394,
+"marks": []
+},
+{
+"order": 87,
+"kind": 0,
+"text": "qk) +ctf",
+"line_count": 1,
+"top": 293.818,
+"bottom": 282.014,
+"left": 170.51,
+"right": 201.628,
+"marks": []
+},
+{
+"order": 88,
+"kind": 0,
+"text": "pj)",
+"line_count": 1,
+"top": 291.584,
+"bottom": 283.206,
+"left": 104.414,
+"right": 116.527,
+"marks": []
+},
+{
+"order": 89,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 278.498,
+"bottom": 267.305,
+"left": 128.814,
+"right": 147.942,
+"marks": []
+},
+{
+"order": 90,
+"kind": 0,
+"text": "qk) +ctf(qk; pj) =ctf(qi",
+"line_count": 1,
+"top": 278.498,
+"bottom": 267.305,
+"left": 162.526,
+"right": 254.725,
+"marks": []
+},
+{
+"order": 91,
+"kind": 0,
+"text": "pj);",
+"line_count": 1,
+"top": 276.264,
+"bottom": 267.886,
+"left": 269.309,
+"right": 283.982,
+"marks": []
+},
+{
+"order": 92,
+"kind": 0,
+"text": "4.3Sensitivity to Reﬁnement Order",
+"line_count": 1,
+"top": 263.263,
+"bottom": 252.515,
+"left": 316.812,
+"right": 505.964,
+"marks": []
+},
+{
+"order": 93,
+"kind": 0,
+"text": "1):",
+"line_count": 1,
+"top": 261.025,
+"bottom": 251.193,
+"left": 195.78,
+"right": 205.902,
+"marks": []
+},
+{
+"order": 94,
+"kind": 0,
+"text": "otherwise (e(pj; qk)is feasible inGt",
+"line_count": 1,
+"top": 261.025,
+"bottom": 250.844,
+"left": 53.798,
+"right": 190.023,
+"marks": []
+},
+{
+"order": 95,
+"kind": 0,
+"text": "So far, we have discussed how to terminate a single EMD cal- culation early by theprogressive boundingtechnique. Still, the performance of ak-NN query does not depend only on individual EMD calculations but also on the amount and progresses of EMD calculations. According to Algorithm 1, the EMD for an objectp is essentially reﬁned if all estimated lower boundslbp(at the ﬁlter phase) are smaller than the pruning threshold (line 6 of Algo- is thek-th best-so-far EMD value. rithm 1), where Figure 9 shows the EMD values of the accessed objects during a4-NN query execution using Algorithm 1. For each candidatep, a bar shows the real EMD valueemd(q;p), the best lower bound lbpfrom the ﬁlter phase, and the pruning threshold at the time of",
+"line_count": 15,
+"top": 248.141,
+"bottom": 124.837,
+"left": 316.812,
+"right": 555.917,
+"marks": []
+},
+{
+"order": 96,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 245.883,
+"bottom": 235.27,
+"left": 75.233,
+"right": 89.749,
+"marks": []
+},
+{
+"order": 97,
+"kind": 0,
+"text": "1(qi",
+"line_count": 1,
+"top": 245.883,
+"bottom": 235.27,
+"left": 141.491,
+"right": 156.007,
+"marks": []
+},
+{
+"order": 98,
+"kind": 0,
+"text": "1(qk; pj)",
+"line_count": 1,
+"top": 245.883,
+"bottom": 235.204,
+"left": 206.563,
+"right": 239.197,
+"marks": []
+},
+{
+"order": 99,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 245.883,
+"bottom": 234.078,
+"left": 62.637,
+"right": 70.217,
+"marks": []
+},
+{
+"order": 100,
+"kind": 0,
+"text": "ctf",
+"line_count": 1,
+"top": 245.883,
+"bottom": 234.078,
+"left": 128.895,
+"right": 136.475,
+"marks": []
+},
+{
+"order": 101,
+"kind": 0,
+"text": "pj) +ctf",
+"line_count": 1,
+"top": 245.883,
+"bottom": 234.078,
+"left": 170.591,
+"right": 201.547,
+"marks": []
+},
+{
+"order": 102,
+"kind": 0,
+"text": "qk)",
+"line_count": 1,
+"top": 243.649,
+"bottom": 235.204,
+"left": 104.333,
+"right": 116.608,
+"marks": []
+},
+{
+"order": 103,
+"kind": 0,
+"text": "> ctf(qi",
+"line_count": 1,
+"top": 230.563,
+"bottom": 219.369,
+"left": 119.167,
+"right": 148.023,
+"marks": []
+},
+{
+"order": 104,
+"kind": 0,
+"text": "pj) +ctf(qk; pj)",
+"line_count": 1,
+"top": 230.563,
+"bottom": 219.369,
+"left": 162.607,
+"right": 223.229,
+"marks": []
+},
+{
+"order": 105,
+"kind": 0,
+"text": "ctf(qi",
+"line_count": 1,
+"top": 230.563,
+"bottom": 219.369,
+"left": 235.516,
+"right": 254.645,
+"marks": []
+},
+{
+"order": 106,
+"kind": 0,
+"text": "qk):",
+"line_count": 1,
+"top": 228.329,
+"bottom": 219.884,
+"left": 269.228,
+"right": 284.063,
+"marks": []
+},
+{
+"order": 107,
+"kind": 0,
+"text": "Both cases contradict our assumptions.",
+"line_count": 1,
+"top": 212.546,
+"bottom": 204.53,
+"left": 53.798,
+"right": 193.506,
+"marks": []
+},
+{
+"order": 108,
+"kind": 0,
+"text": "(RUNNINGLOWERBOUND,emd",
+"line_count": 1,
+"top": 197.052,
+"bottom": 188.893,
+"left": 126.542,
+"right": 250.88,
+"marks": []
+},
+{
+"order": 109,
+"kind": 0,
+"text": "DEFINITION3",
+"line_count": 1,
+"top": 196.909,
+"bottom": 188.893,
+"left": 63.985,
+"right": 116.626,
+"marks": []
+},
+{
+"order": 110,
+"kind": 0,
+"text": ").",
+"line_count": 1,
+"top": 196.909,
+"bottom": 188.893,
+"left": 257.36,
+"right": 263.035,
+"marks": []
+},
+{
+"order": 111,
+"kind": 0,
+"text": "Consider a ﬂow graph, such that for each nodeqi2q, there is a set ofmiaugmented pathsspqi;1; : : : ; spqi;mi. The running lower boundemd is deﬁned as",
+"line_count": 4,
+"top": 187.094,
+"bottom": 157.709,
+"left": 53.798,
+"right": 292.898,
+"marks": []
+},
+{
+"order": 112,
+"kind": 1,
+"text": "=Xqi2qmiXj=1cf(spqi;j) qi2qcf(spqi;mi) (capqiX",
+"line_count": 2,
+"top": 152,
+"bottom": 97.583,
+"left": 86.471,
+"right": 186.314,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 113,
+"kind": 0,
+"text": "emd",
+"line_count": 1,
+"top": 142.401,
+"bottom": 134.44,
+"left": 60.479,
+"right": 77.656,
+"marks": []
+},
+{
+"order": 114,
+"kind": 0,
+"text": "f(spqi;j) +",
+"line_count": 1,
+"top": 142.401,
+"bottom": 132.955,
+"left": 171.721,
+"right": 215.404,
+"marks": []
+},
+{
+"order": 115,
+"kind": 0,
+"text": "(current cost)",
+"line_count": 1,
+"top": 142.366,
+"bottom": 134.305,
+"left": 234.35,
+"right": 286.218,
+"marks": []
+},
+{
+"order": 116,
+"kind": 1,
+"text": "p’s veriﬁcation. Every reﬁned candidate can potentially decrease the pruning threshold if it replaces another object in the current",
+"line_count": 3,
+"top": 122.755,
+"bottom": 104.135,
+"left": 316.812,
+"right": 555.905,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 117,
+"kind": 1,
+"text": "fqi);",
+"line_count": 1,
+"top": 116.388,
+"bottom": 106.943,
+"left": 198.573,
+"right": 216.256,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 118,
+"kind": 1,
+"text": "(estimated cost)",
+"line_count": 1,
+"top": 116.353,
+"bottom": 108.292,
+"left": 226.218,
+"right": 286.218,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 119,
+"kind": 1,
+"text": "k-NN setH. For instance,",
+"line_count": 1,
+"top": 101.833,
+"bottom": 93.674,
+"left": 316.812,
+"right": 411.588,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 120,
+"kind": 1,
+"text": "is decreased after accessing and reﬁn- ing the 6-th object. Observe that the order by which the objects are accessed is not consistent with their real EMD values. On the other",
+"line_count": 3,
+"top": 101.69,
+"bottom": 72.753,
+"left": 316.812,
+"right": 555.911,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 121,
+"kind": 1,
+"text": "wherecapvindicates the total ﬂow capacity of nodev, andfvin- dicates the ﬂow units already augmented fromvso far.",
+"line_count": 2,
+"top": 91.373,
+"bottom": 72.951,
+"left": 53.798,
+"right": 292.901,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 122,
+"kind": 1,
+"text": "318",
+"line_count": 1,
+"top": 39.52,
+"bottom": 27.85,
+"left": 297.66,
+"right": 314.34,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 12,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "For example, the choice of ground distance could be application- dependent [19, 22, 24]. Note that our proposed techniques do not have any of the above restrictions. Moreover, there is no study on ﬁltering bounds and indexing structures on top of these approxi- mation techniques. Therefore, using the approximation methods, a similarity query may have to compute EMDs between the query and all the objects in the database, which is not scalable for large datasets. Finally, the acceleration of EMD under Manhattan net- work when usingL1as the ground distance is studied in [18].",
+"line_count": 9,
+"top": 734.318,
+"bottom": 642.397,
+"left": 53.798,
+"right": 292.894,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "[6] M. H. Coen, M. H. Ansari, and N. Fillmore. Comparing clusterings in space. InICML, pages 231–238, 2010.",
+"line_count": 2,
+"top": 733.643,
+"bottom": 717.551,
+"left": 320.797,
+"right": 549.305,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "[7] S. Cohen and L. Guibas. The earth mover”s distance: Lower bounds and invariance under translation. Technical report, Stanford University, 1997.",
+"line_count": 3,
+"top": 714.714,
+"bottom": 689.655,
+"left": 320.797,
+"right": 552.198,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "[8] T. Dasu and J. M. Loh. Statistical distortion: Consequences of data cleaning.PVLDB, 5(11):1674–1683, 2012.",
+"line_count": 2,
+"top": 686.819,
+"bottom": 670.726,
+"left": 320.797,
+"right": 547.862,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "[9] N. Ferns, P. S. Castro, D. Precup, and P. Panangaden. Methods for computing state similarity in markov decision processes. InUAI, pages 174–181, 2006.",
+"line_count": 3,
+"top": 667.89,
+"bottom": 642.831,
+"left": 320.797,
+"right": 545.153,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 0,
+"text": "[10] A. Y. Fu, L. Wenyin, and X. Deng. Detecting phishing web pages with visual similarity assessment based on earth mover’s distance (EMD).IEEE Trans. Dependable Sec. Comput., 3(4):301–311, 2006. [11] K. Grauman and T. Darrell. Fast contour matching using approximate earth mover’s distance. InCVPR (1), pages 220–227, 2004.",
+"line_count": 5,
+"top": 639.994,
+"bottom": 596.006,
+"left": 316.812,
+"right": 555.912,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "7.CONCLUSION",
+"line_count": 1,
+"top": 626.633,
+"bottom": 615.885,
+"left": 53.798,
+"right": 155.75,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "In this paper, we studied the efﬁcient evaluation of similarity queries using Earth Mover’s Distance (EMD). First, we showed how we can adapt SIA, an algorithm originally proposed for spatial matching problems, to compute the EMD between two histograms efﬁciently. Then, we proposed a progressive reﬁnement strategy, which updates a lower bound for EMD during its computation, in order to abandon early a partial EMD reﬁnement, if the object can- not make it in the query result. Finally, we proposed a technique which concurrently handles the reﬁnement of multiple candidates, by dynamically reordering them and computing upper bounds that help to tighten the pruning threshold early. Our experiments show that our methods are very effective in practice, decreasing the over- all cost of EMD-based similarity queries by up to two orders of magnitude, compared to the state-of-the-art solution [25]. Note that although our discussion assumes that the histograms are normalized to sum up to the same values, EMD can also be ap- plied in cases where histograms are not normalized (in this case, a slightly different deﬁnition than that of Equation 2 is used to reﬂect the maximum ﬂow that could be sent fromqtop). In addition, it is not necessary that the two histograms have the same number or locations of bins. Our framework and solutions are not sensitive to these problem variants. Finally, note that our solution can also be used for evaluatingrangesimilarity queries, where the objective is to retrieve objects whose EMD toqdoes not exceed a given thresh- old . In this case, SIA and PB can directly be applied, however, DRO is not relevant because the threshold is ﬁxed and insensitive to the execution order. In the future, we plan to study the optimization of the reﬁnement step in similarity queries based on other expensive distance mea- sures (such as dynamic time warping).",
+"line_count": 30,
+"top": 611.512,
+"bottom": 300.133,
+"left": 53.798,
+"right": 292.903,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "[12] F. S. Hillier and G. J. Lieberman.Introduction to Mathematical Programming. McGraw-Hill, 1990.",
+"line_count": 2,
+"top": 593.17,
+"bottom": 577.077,
+"left": 316.812,
+"right": 536.358,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "[13] M.-H. Jang, S.-W. Kim, C. Faloutsos, and S. Park. A linear-time approximation of the earth mover’s distance. InCIKM, pages 505–514, 2011.",
+"line_count": 3,
+"top": 574.241,
+"bottom": 549.182,
+"left": 316.812,
+"right": 539.318,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "[14] H. J. Karloff, S. Khot, A. Mehta, and Y. Rabani. On earthmover distance, metric labeling, and 0-extension. InSTOC, pages 547–556, 2006.",
+"line_count": 3,
+"top": 546.345,
+"bottom": 521.287,
+"left": 316.812,
+"right": 553.239,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "[15] E. Levina and P. J. Bickel. The earth mover’s distance is the mallows distance: Some insights from statistics. InICCV, pages 251–256, 2001.",
+"line_count": 3,
+"top": 518.45,
+"bottom": 493.391,
+"left": 316.812,
+"right": 553.888,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "[16] N. Li, T. Li, and S. Venkatasubramanian. t-closeness: Privacy beyond k-anonymity and l-diversity. InICDE, pages 106–115, 2007.",
+"line_count": 2,
+"top": 490.555,
+"bottom": 474.462,
+"left": 316.812,
+"right": 555.84,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "[17] P. Li, Q. Wang, and L. Zhang. A novel earth mover’s distance methodology for image matching with gaussian mixture models. In",
+"line_count": 2,
+"top": 471.626,
+"bottom": 455.533,
+"left": 316.812,
+"right": 549.046,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "ICCV, 2013 (to appear).",
+"line_count": 1,
+"top": 453.693,
+"bottom": 446.567,
+"left": 334.573,
+"right": 411.38,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "[18] H. Ling and K. Okada. An efﬁcient earth mover’s distance algorithm for robust histogram comparison.IEEE Trans. Pattern Anal. Mach. Intell., 29(5):840–853, 2007.",
+"line_count": 3,
+"top": 443.73,
+"bottom": 418.671,
+"left": 316.812,
+"right": 553.489,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "[19] O. Pele and M. Werman. Fast and robust earth mover’s distances. In",
+"line_count": 1,
+"top": 415.835,
+"bottom": 408.709,
+"left": 316.812,
+"right": 551.002,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "ICCV, pages 460–467, 2009.",
+"line_count": 1,
+"top": 406.868,
+"bottom": 399.742,
+"left": 334.573,
+"right": 426.666,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "[20] J. Puzicha, Y. Rubner, C. Tomasi, and J. M. Buhmann. Empirical evaluation of dissimilarity measures for color and texture. InICCV, pages 1165–1172, 1999.",
+"line_count": 3,
+"top": 396.906,
+"bottom": 371.847,
+"left": 316.812,
+"right": 549.437,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "[21] Z. Ren, J. Yuan, and Z. Zhang. Robust hand gesture recognition based on ﬁnger-earth mover’s distance with a commodity depth camera. InACM Multimedia, pages 1093–1096, 2011.",
+"line_count": 3,
+"top": 369.01,
+"bottom": 343.952,
+"left": 316.812,
+"right": 537.621,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "[22] Y. Rubner and C. Tomasi.Perceptual Metrics for Image Database Navigation. Kluwer Academic Publishers, 2001.",
+"line_count": 2,
+"top": 341.115,
+"bottom": 325.023,
+"left": 316.812,
+"right": 544.767,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "[23] Y. Rubner, C. Tomasi, and L. J. Guibas. A metric for distributions with applications to image databases. InICCV, pages 59–66, 1998. [24] Y. Rubner, C. Tomasi, and L. J. Guibas. The earth mover’s distance as a metric for image retrieval.International Journal of Computer Vision, 40(2):99–121, 2000.",
+"line_count": 5,
+"top": 322.186,
+"bottom": 278.198,
+"left": 316.812,
+"right": 548.835,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "8.ACKNOWLEDGMENT",
+"line_count": 1,
+"top": 284.151,
+"bottom": 273.403,
+"left": 53.798,
+"right": 199.661,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "[25] B. E. Ruttenberg and A. K. Singh. Indexing the earth mover’s distance using normal distributions.PVLDB, 5(3):205–216, 2011. [26] R. Sandler and M. Lindenbaum. Nonnegative matrix factorization with earth mover’s distance metric. InCVPR, pages 1873–1880, 2009.",
+"line_count": 5,
+"top": 275.362,
+"bottom": 231.374,
+"left": 316.812,
+"right": 544.3,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "This work is supported by grants HKU 714212E, 711110, and 711309E from Hong Kong RGC. Leong Hou U is supported by grant MYRG109(Y1-L3)-FST12-ULH. We would like to thank Brian Ruttenberg for providing part of his code on [25] and the anonymous reviewers for their insightful comments.",
+"line_count": 5,
+"top": 269.029,
+"bottom": 219.17,
+"left": 53.798,
+"right": 292.895,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "[27] S. Shirdhonkar and D. W. Jacobs. Approximate earth mover’s distance in linear time. InCVPR, pages 1–8, 2008.",
+"line_count": 2,
+"top": 228.537,
+"bottom": 212.445,
+"left": 316.812,
+"right": 531.046,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "[28] R. Typke, P. Giannopoulos, R. C. Veltkamp, F. Wiering, and R. van Oostrum. Using transportation distances for measuring melodic similarity. InISMIR, pages 107–114, 2003.",
+"line_count": 3,
+"top": 209.608,
+"bottom": 184.549,
+"left": 316.812,
+"right": 548.548,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "9.REFERENCES",
+"line_count": 1,
+"top": 203.188,
+"bottom": 192.44,
+"left": 53.798,
+"right": 155.093,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "[1] R. K. Ahuja, T. L. Magnanti, and J. B. Orlin.Network ﬂows: theory, algorithms and applications. Prentice Hall, 1993.",
+"line_count": 2,
+"top": 191.675,
+"bottom": 175.583,
+"left": 57.783,
+"right": 288.846,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "[29] L. H. U, K. Mouratidis, M. L. Yiu, and N. Mamoulis. Optimal matching between spatial datasets under capacity constraints.ACM Trans. Database Syst., 35(2), 2010.",
+"line_count": 3,
+"top": 181.713,
+"bottom": 156.654,
+"left": 316.812,
+"right": 548.601,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "[2] A. Andoni, K. D. Ba, P. Indyk, and D. P. Woodruff. Efﬁcient sketches for earth-mover distance, with applications. InFOCS, pages 324–330, 2009.",
+"line_count": 3,
+"top": 172.746,
+"bottom": 147.688,
+"left": 57.783,
+"right": 292.898,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "[30] M. Wichterich, I. Assent, P. Kranen, and T. Seidl. Efﬁcient EMD-based similarity search in multimedia databases via ﬂexible dimensionality reduction. InSIGMOD, pages 199–212, 2008.",
+"line_count": 3,
+"top": 153.817,
+"bottom": 128.759,
+"left": 316.812,
+"right": 544.527,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "[3] A. Andoni, P. Indyk, and R. Krauthgamer. Earth mover distance over high-dimensional spaces. InSODA, pages 343–352, 2008.",
+"line_count": 2,
+"top": 144.851,
+"bottom": 128.759,
+"left": 57.783,
+"right": 291.065,
+"marks": []
+},
+{
+"order": 33,
+"kind": 1,
+"text": "[4] D. Applegate, T. Dasu, S. Krishnan, and S. Urbanek. Unsupervised clustering of multidimensional distributions using earth mover distance. InKDD, pages 636–644, 2011.",
+"line_count": 3,
+"top": 125.922,
+"bottom": 100.863,
+"left": 57.783,
+"right": 285.295,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 34,
+"kind": 1,
+"text": "[31] J. Xu, Q. Bai, Y. Gu, A. K. H. Tung, G. Wang, G. Yu, and Z. Zhang. EUDEMON: A system for online video frame copy detection by earth mover’s distance. InICDE, pages 1233–1236, 2012.",
+"line_count": 3,
+"top": 125.922,
+"bottom": 100.863,
+"left": 316.812,
+"right": 551.688,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 35,
+"kind": 1,
+"text": "[32] J. Xu, Z. Zhang, A. K. H. Tung, and G. Yu. Efﬁcient and effective similarity search over probabilistic data based on earth mover’s distance.PVLDB, 3(1):758–769, 2010.",
+"line_count": 3,
+"top": 98.027,
+"bottom": 72.968,
+"left": 316.812,
+"right": 544.435,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 36,
+"kind": 1,
+"text": "[5] I. Assent, A. Wenning, and T. Seidl. Approximation techniques for indexing the earth mover’s distance in multimedia databases. In",
+"line_count": 2,
+"top": 98.026,
+"bottom": 81.934,
+"left": 57.783,
+"right": 284.386,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 37,
+"kind": 1,
+"text": "ICDE, page 11, 2006.",
+"line_count": 1,
+"top": 80.094,
+"bottom": 72.968,
+"left": 71.56,
+"right": 141.066,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 38,
+"kind": 1,
+"text": "324",
+"line_count": 1,
+"top": 39.52,
+"bottom": 27.85,
+"left": 297.66,
+"right": 314.34,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+}
+]
+}

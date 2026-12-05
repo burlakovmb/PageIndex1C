@@ -1,0 +1,84 @@
+{
+"schema": "columns-1",
+"document": "prml",
+"page_count": 758,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": []
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 41.929,
+"right": 290.989,
+"lines": 1
+},
+{
+"left": 41.929,
+"right": 102.035,
+"lines": 4
+}
+]
+},
+{
+"page": 379,
+"columns": [
+{
+"left": 216.333,
+"right": 381.781,
+"lines": 3
+},
+{
+"left": 121.572,
+"right": 472.654,
+"lines": 9
+},
+{
+"left": 133.65,
+"right": 472.657,
+"lines": 4
+},
+{
+"left": 455.121,
+"right": 472.57,
+"lines": 1
+}
+]
+},
+{
+"page": 758,
+"columns": [
+{
+"left": 30.807,
+"right": 48.255,
+"lines": 1
+},
+{
+"left": 82.269,
+"right": 115.973,
+"lines": 1
+},
+{
+"left": 30.807,
+"right": 246.339,
+"lines": 34
+},
+{
+"left": 30.803,
+"right": 171.615,
+"lines": 15
+},
+{
+"left": 30.803,
+"right": 184.492,
+"lines": 1
+}
+]
+}
+]
+}

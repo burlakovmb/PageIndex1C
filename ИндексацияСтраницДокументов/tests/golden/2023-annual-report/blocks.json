@@ -1,0 +1,1212 @@
+{
+"schema": "blocks-1",
+"document": "2023-annual-report",
+"page_count": 222,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "REPORT TO CONGRESS",
+"line_count": 1,
+"top": 689.331,
+"bottom": 675.362,
+"left": 161.643,
+"right": 329.279,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 0,
+"text": "110th",
+"line_count": 1,
+"top": 608.254,
+"bottom": 590.293,
+"left": 71.841,
+"right": 125.206,
+"marks": []
+},
+{
+"order": 2,
+"kind": 0,
+"text": "Annual Report of the Board of Governors of the Federal Reserve System",
+"line_count": 2,
+"top": 586.917,
+"bottom": 539.023,
+"left": 71.841,
+"right": 518.013,
+"marks": []
+},
+{
+"order": 3,
+"kind": 1,
+"text": "2023",
+"line_count": 1,
+"top": 144.28,
+"bottom": 126.319,
+"left": 71.841,
+"right": 119.138,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM",
+"line_count": 1,
+"top": 67.774,
+"bottom": 58.794,
+"left": 71.841,
+"right": 351.954,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": []
+},
+{
+"page": 111,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Federal Reserve System Organization 105",
+"line_count": 1,
+"top": 752.511,
+"bottom": 743.531,
+"left": 374.622,
+"right": 544.795,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Division of Financial Stability",
+"line_count": 1,
+"top": 694.511,
+"bottom": 683.536,
+"left": 89.802,
+"right": 230.762,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 0,
+"text": "Andreas W. Lehnert",
+"line_count": 1,
+"top": 660.843,
+"bottom": 650.865,
+"left": 89.802,
+"right": 177.558,
+"marks": []
+},
+{
+"order": 3,
+"kind": 0,
+"text": "Skander J. Van den Heuvel",
+"line_count": 1,
+"top": 660.843,
+"bottom": 650.865,
+"left": 237.475,
+"right": 355.514,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Ceyhun Durdu",
+"line_count": 1,
+"top": 660.843,
+"bottom": 650.865,
+"left": 385.149,
+"right": 447.013,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "Director",
+"line_count": 1,
+"top": 648.499,
+"bottom": 640.516,
+"left": 89.802,
+"right": 117.101,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "Associate Director",
+"line_count": 1,
+"top": 648.499,
+"bottom": 640.516,
+"left": 237.475,
+"right": 301.172,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 648.499,
+"bottom": 640.516,
+"left": 385.149,
+"right": 447.409,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "Michael T. Kiley",
+"line_count": 1,
+"top": 630.91,
+"bottom": 620.932,
+"left": 89.802,
+"right": 160.746,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "Seung Jung Lee",
+"line_count": 1,
+"top": 630.91,
+"bottom": 620.932,
+"left": 237.475,
+"right": 307.321,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "Alfonso Ventoso",
+"line_count": 1,
+"top": 630.91,
+"bottom": 620.932,
+"left": 385.149,
+"right": 456.991,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "Deputy Director",
+"line_count": 1,
+"top": 618.565,
+"bottom": 610.582,
+"left": 89.802,
+"right": 143.6,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "Deputy Associate Director",
+"line_count": 1,
+"top": 618.565,
+"bottom": 610.582,
+"left": 237.475,
+"right": 327.671,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "Assistant Director (as of March 26, 2023)",
+"line_count": 2,
+"top": 618.565,
+"bottom": 599.607,
+"left": 385.149,
+"right": 469.755,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "William F. Bassett",
+"line_count": 1,
+"top": 600.976,
+"bottom": 590.998,
+"left": 89.802,
+"right": 170.773,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "Chiara Scotti",
+"line_count": 1,
+"top": 600.976,
+"bottom": 590.998,
+"left": 237.475,
+"right": 296.145,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "Adele Cecile Morris",
+"line_count": 1,
+"top": 590,
+"bottom": 580.022,
+"left": 385.149,
+"right": 472.903,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 588.631,
+"bottom": 580.649,
+"left": 89.802,
+"right": 178.241,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "Deputy Associate Director (through February 16, 2023)",
+"line_count": 2,
+"top": 588.631,
+"bottom": 569.673,
+"left": 237.475,
+"right": 358.8,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 577.655,
+"bottom": 569.673,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "Elizabeth C. Klee",
+"line_count": 1,
+"top": 571.042,
+"bottom": 561.064,
+"left": 89.802,
+"right": 165.634,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "David Arseneau",
+"line_count": 1,
+"top": 560.066,
+"bottom": 550.088,
+"left": 237.475,
+"right": 306.82,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "Todd Vermilyea",
+"line_count": 1,
+"top": 560.066,
+"bottom": 550.088,
+"left": 385.149,
+"right": 452.349,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 558.697,
+"bottom": 550.715,
+"left": 89.802,
+"right": 178.241,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 547.721,
+"bottom": 539.739,
+"left": 237.475,
+"right": 299.735,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 547.721,
+"bottom": 539.739,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "John W. Schindler",
+"line_count": 1,
+"top": 541.108,
+"bottom": 531.13,
+"left": 89.802,
+"right": 168.677,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "Jose Berrospide",
+"line_count": 1,
+"top": 530.132,
+"bottom": 520.154,
+"left": 237.475,
+"right": 308.266,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "Andrew M. Cohen",
+"line_count": 1,
+"top": 530.132,
+"bottom": 520.154,
+"left": 385.149,
+"right": 464.275,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "Senior Associate Director (through February 1, 2023)",
+"line_count": 2,
+"top": 528.763,
+"bottom": 509.806,
+"left": 89.802,
+"right": 209.37,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "Adviser",
+"line_count": 1,
+"top": 517.788,
+"bottom": 509.806,
+"left": 385.149,
+"right": 410.373,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "Assistant Director (as of July 30, 2023)",
+"line_count": 2,
+"top": 517.788,
+"bottom": 498.83,
+"left": 237.475,
+"right": 322.081,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "Namirembe E. Mukasa",
+"line_count": 1,
+"top": 500.198,
+"bottom": 490.22,
+"left": 89.802,
+"right": 190.579,
+"marks": []
+},
+{
+"order": 33,
+"kind": 0,
+"text": "Fang Cai",
+"line_count": 1,
+"top": 489.223,
+"bottom": 479.245,
+"left": 237.475,
+"right": 276.391,
+"marks": []
+},
+{
+"order": 34,
+"kind": 0,
+"text": "Associate Director and Chief of Staff",
+"line_count": 2,
+"top": 487.854,
+"bottom": 468.896,
+"left": 89.802,
+"right": 168.822,
+"marks": []
+},
+{
+"order": 35,
+"kind": 0,
+"text": "Assistant Director (as of July 30, 2023)",
+"line_count": 2,
+"top": 476.878,
+"bottom": 457.92,
+"left": 237.475,
+"right": 322.081,
+"marks": []
+},
+{
+"order": 36,
+"kind": 0,
+"text": "Division of Monetary Affairs",
+"line_count": 1,
+"top": 427.338,
+"bottom": 416.362,
+"left": 89.802,
+"right": 224.254,
+"marks": []
+},
+{
+"order": 37,
+"kind": 0,
+"text": "Trevor A. Reeve",
+"line_count": 1,
+"top": 393.768,
+"bottom": 383.79,
+"left": 89.802,
+"right": 159.7,
+"marks": []
+},
+{
+"order": 38,
+"kind": 0,
+"text": "Christopher J. Gust",
+"line_count": 1,
+"top": 393.768,
+"bottom": 383.79,
+"left": 237.475,
+"right": 322.886,
+"marks": []
+},
+{
+"order": 39,
+"kind": 0,
+"text": "Dan Li",
+"line_count": 1,
+"top": 393.768,
+"bottom": 383.79,
+"left": 385.149,
+"right": 413.087,
+"marks": []
+},
+{
+"order": 40,
+"kind": 0,
+"text": "Director",
+"line_count": 1,
+"top": 381.424,
+"bottom": 373.441,
+"left": 89.802,
+"right": 117.101,
+"marks": []
+},
+{
+"order": 41,
+"kind": 0,
+"text": "Associate Director",
+"line_count": 1,
+"top": 381.424,
+"bottom": 373.441,
+"left": 237.475,
+"right": 301.172,
+"marks": []
+},
+{
+"order": 42,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 381.424,
+"bottom": 373.441,
+"left": 385.149,
+"right": 447.409,
+"marks": []
+},
+{
+"order": 43,
+"kind": 0,
+"text": "James A. Clouse",
+"line_count": 1,
+"top": 363.835,
+"bottom": 353.857,
+"left": 89.802,
+"right": 163.439,
+"marks": []
+},
+{
+"order": 44,
+"kind": 0,
+"text": "Katherine Sickbert",
+"line_count": 1,
+"top": 363.835,
+"bottom": 353.857,
+"left": 237.475,
+"right": 321.589,
+"marks": []
+},
+{
+"order": 45,
+"kind": 0,
+"text": "Elizabeth L. Marx",
+"line_count": 1,
+"top": 363.835,
+"bottom": 353.857,
+"left": 385.149,
+"right": 462.578,
+"marks": []
+},
+{
+"order": 46,
+"kind": 0,
+"text": "Deputy Director",
+"line_count": 1,
+"top": 351.49,
+"bottom": 343.507,
+"left": 89.802,
+"right": 143.6,
+"marks": []
+},
+{
+"order": 47,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 351.49,
+"bottom": 343.507,
+"left": 385.149,
+"right": 447.409,
+"marks": []
+},
+{
+"order": 48,
+"kind": 0,
+"text": "Associate Director (as of March 27, 2023)",
+"line_count": 2,
+"top": 351.49,
+"bottom": 332.532,
+"left": 237.475,
+"right": 323.518,
+"marks": []
+},
+{
+"order": 49,
+"kind": 0,
+"text": "Rochelle M. Edge",
+"line_count": 1,
+"top": 333.901,
+"bottom": 323.923,
+"left": 89.802,
+"right": 168.428,
+"marks": []
+},
+{
+"order": 50,
+"kind": 0,
+"text": "Andrew C. Meldrum",
+"line_count": 1,
+"top": 333.901,
+"bottom": 323.923,
+"left": 385.149,
+"right": 473.254,
+"marks": []
+},
+{
+"order": 51,
+"kind": 0,
+"text": "Karen L. Brooks",
+"line_count": 1,
+"top": 322.925,
+"bottom": 312.947,
+"left": 237.475,
+"right": 308.718,
+"marks": []
+},
+{
+"order": 52,
+"kind": 0,
+"text": "Deputy Director",
+"line_count": 1,
+"top": 321.556,
+"bottom": 313.574,
+"left": 89.802,
+"right": 143.6,
+"marks": []
+},
+{
+"order": 53,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 321.556,
+"bottom": 313.574,
+"left": 385.149,
+"right": 447.409,
+"marks": []
+},
+{
+"order": 54,
+"kind": 0,
+"text": "Deputy Associate Director",
+"line_count": 1,
+"top": 310.58,
+"bottom": 302.598,
+"left": 237.475,
+"right": 327.671,
+"marks": []
+},
+{
+"order": 55,
+"kind": 0,
+"text": "Nellisha Ramdass",
+"line_count": 1,
+"top": 303.967,
+"bottom": 293.989,
+"left": 89.802,
+"right": 169.226,
+"marks": []
+},
+{
+"order": 56,
+"kind": 0,
+"text": "Jane E. Ihrig",
+"line_count": 1,
+"top": 303.967,
+"bottom": 293.989,
+"left": 385.149,
+"right": 440.028,
+"marks": []
+},
+{
+"order": 57,
+"kind": 0,
+"text": "Laura Lipscomb",
+"line_count": 1,
+"top": 292.991,
+"bottom": 283.013,
+"left": 237.475,
+"right": 307.321,
+"marks": []
+},
+{
+"order": 58,
+"kind": 0,
+"text": "Deputy Director",
+"line_count": 1,
+"top": 291.622,
+"bottom": 283.64,
+"left": 89.802,
+"right": 143.6,
+"marks": []
+},
+{
+"order": 59,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 291.622,
+"bottom": 283.64,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 60,
+"kind": 0,
+"text": "Deputy Associate Director",
+"line_count": 1,
+"top": 280.646,
+"bottom": 272.664,
+"left": 237.475,
+"right": 327.671,
+"marks": []
+},
+{
+"order": 61,
+"kind": 0,
+"text": "Joshua Gallin",
+"line_count": 1,
+"top": 274.033,
+"bottom": 264.055,
+"left": 89.802,
+"right": 148.472,
+"marks": []
+},
+{
+"order": 62,
+"kind": 0,
+"text": "Don H. Kim",
+"line_count": 1,
+"top": 274.033,
+"bottom": 264.055,
+"left": 385.149,
+"right": 435.238,
+"marks": []
+},
+{
+"order": 63,
+"kind": 0,
+"text": "Zeynep Senyuz",
+"line_count": 1,
+"top": 263.057,
+"bottom": 253.079,
+"left": 237.475,
+"right": 304.079,
+"marks": []
+},
+{
+"order": 64,
+"kind": 0,
+"text": "Secretary of the FOMC",
+"line_count": 1,
+"top": 261.688,
+"bottom": 253.706,
+"left": 89.802,
+"right": 168.578,
+"marks": []
+},
+{
+"order": 65,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 261.688,
+"bottom": 253.706,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 66,
+"kind": 0,
+"text": "Deputy Associate Director",
+"line_count": 1,
+"top": 250.713,
+"bottom": 242.731,
+"left": 237.475,
+"right": 327.671,
+"marks": []
+},
+{
+"order": 67,
+"kind": 0,
+"text": "David H. Bowman",
+"line_count": 1,
+"top": 244.099,
+"bottom": 234.121,
+"left": 89.802,
+"right": 168.178,
+"marks": []
+},
+{
+"order": 68,
+"kind": 0,
+"text": "Edward M. Nelson",
+"line_count": 1,
+"top": 244.099,
+"bottom": 234.121,
+"left": 385.149,
+"right": 465.574,
+"marks": []
+},
+{
+"order": 69,
+"kind": 0,
+"text": "Rebecca E. Zarutskie",
+"line_count": 1,
+"top": 233.123,
+"bottom": 223.145,
+"left": 237.475,
+"right": 334.46,
+"marks": []
+},
+{
+"order": 70,
+"kind": 0,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 231.754,
+"bottom": 223.772,
+"left": 89.802,
+"right": 178.241,
+"marks": []
+},
+{
+"order": 71,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 231.754,
+"bottom": 223.772,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 72,
+"kind": 0,
+"text": "Deputy Associate Director",
+"line_count": 1,
+"top": 220.779,
+"bottom": 212.797,
+"left": 237.475,
+"right": 327.671,
+"marks": []
+},
+{
+"order": 73,
+"kind": 0,
+"text": "Margaret G. DeBoer",
+"line_count": 1,
+"top": 214.165,
+"bottom": 204.187,
+"left": 89.802,
+"right": 179.204,
+"marks": []
+},
+{
+"order": 74,
+"kind": 0,
+"text": "Robert J. Tetlow",
+"line_count": 1,
+"top": 214.165,
+"bottom": 204.187,
+"left": 385.149,
+"right": 457.889,
+"marks": []
+},
+{
+"order": 75,
+"kind": 0,
+"text": "Brian Bonis",
+"line_count": 1,
+"top": 203.19,
+"bottom": 193.212,
+"left": 237.475,
+"right": 288.762,
+"marks": []
+},
+{
+"order": 76,
+"kind": 0,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 201.821,
+"bottom": 193.839,
+"left": 89.802,
+"right": 178.241,
+"marks": []
+},
+{
+"order": 77,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 201.821,
+"bottom": 193.839,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 78,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 190.845,
+"bottom": 182.863,
+"left": 237.475,
+"right": 299.735,
+"marks": []
+},
+{
+"order": 79,
+"kind": 0,
+"text": "J. David Lopez-Salido",
+"line_count": 1,
+"top": 184.232,
+"bottom": 174.254,
+"left": 89.802,
+"right": 182.347,
+"marks": []
+},
+{
+"order": 80,
+"kind": 0,
+"text": "Annette Vissing-Jorgensen",
+"line_count": 1,
+"top": 184.232,
+"bottom": 174.254,
+"left": 385.149,
+"right": 503.338,
+"marks": []
+},
+{
+"order": 81,
+"kind": 0,
+"text": "Giovanni Favara",
+"line_count": 1,
+"top": 173.256,
+"bottom": 163.278,
+"left": 237.475,
+"right": 307.525,
+"marks": []
+},
+{
+"order": 82,
+"kind": 0,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 171.887,
+"bottom": 163.905,
+"left": 89.802,
+"right": 178.241,
+"marks": []
+},
+{
+"order": 83,
+"kind": 0,
+"text": "Senior Adviser",
+"line_count": 1,
+"top": 171.887,
+"bottom": 163.905,
+"left": 385.149,
+"right": 435.116,
+"marks": []
+},
+{
+"order": 84,
+"kind": 0,
+"text": "Assistant Director",
+"line_count": 1,
+"top": 160.911,
+"bottom": 152.929,
+"left": 237.475,
+"right": 299.735,
+"marks": []
+},
+{
+"order": 85,
+"kind": 1,
+"text": "Matthew M. Luecke",
+"line_count": 1,
+"top": 154.298,
+"bottom": 144.32,
+"left": 89.802,
+"right": 179.305,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 86,
+"kind": 1,
+"text": "Mark A. Carlson",
+"line_count": 1,
+"top": 154.298,
+"bottom": 144.32,
+"left": 385.149,
+"right": 457.786,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 87,
+"kind": 1,
+"text": "Benjamin Johannsen",
+"line_count": 1,
+"top": 143.322,
+"bottom": 133.344,
+"left": 237.475,
+"right": 328.673,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 88,
+"kind": 1,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 141.953,
+"bottom": 133.971,
+"left": 89.802,
+"right": 178.241,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 89,
+"kind": 1,
+"text": "Adviser",
+"line_count": 1,
+"top": 141.953,
+"bottom": 133.971,
+"left": 385.149,
+"right": 410.373,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 90,
+"kind": 1,
+"text": "Assistant Director (as of March 12, 2023)",
+"line_count": 2,
+"top": 130.977,
+"bottom": 112.019,
+"left": 237.475,
+"right": 322.081,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 91,
+"kind": 1,
+"text": "Min Wei",
+"line_count": 1,
+"top": 124.364,
+"bottom": 114.386,
+"left": 89.802,
+"right": 126.124,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 92,
+"kind": 1,
+"text": "Senior Associate Director",
+"line_count": 1,
+"top": 112.019,
+"bottom": 104.037,
+"left": 89.802,
+"right": 178.241,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 93,
+"kind": 1,
+"text": "Keith Kudrycki",
+"line_count": 1,
+"top": 102.412,
+"bottom": 92.434,
+"left": 237.475,
+"right": 303.083,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 94,
+"kind": 1,
+"text": "Eric C. Engstrom",
+"line_count": 1,
+"top": 94.43,
+"bottom": 84.452,
+"left": 89.802,
+"right": 165.035,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 95,
+"kind": 1,
+"text": "Assistant Director (as of May 7, 2023)",
+"line_count": 2,
+"top": 90.068,
+"bottom": 71.11,
+"left": 237.475,
+"right": 322.081,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 96,
+"kind": 1,
+"text": "Associate Director",
+"line_count": 1,
+"top": 82.085,
+"bottom": 74.103,
+"left": 89.802,
+"right": 153.498,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 222,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Find other Federal Reserve Board publications at www.federalreserve.gov/publications/default.htm, or visit our website to learn more about the Board and how to connect with us on social media.",
+"line_count": 2,
+"top": 168.865,
+"bottom": 150.905,
+"left": 131.669,
+"right": 479.124,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "www.federalreserve.gov 0824",
+"line_count": 2,
+"top": 79.063,
+"bottom": 59.108,
+"left": 264.334,
+"right": 346.354,
+"marks": [
+"Колонтитул"
+]
+}
+]
+}
+]
+}

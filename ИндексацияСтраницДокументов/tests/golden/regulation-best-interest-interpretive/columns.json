@@ -1,0 +1,85 @@
+{
+"schema": "columns-1",
+"document": "regulation-best-interest-interpretive",
+"page_count": 28,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 72,
+"right": 571.418,
+"lines": 25
+}
+]
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 72,
+"right": 235.164,
+"lines": 1
+},
+{
+"left": 72,
+"right": 90.804,
+"lines": 3
+},
+{
+"left": 108,
+"right": 529.188,
+"lines": 14
+},
+{
+"left": 72,
+"right": 594.504,
+"lines": 54
+},
+{
+"left": 294.72,
+"right": 312,
+"lines": 1
+}
+]
+},
+{
+"page": 14,
+"columns": [
+{
+"left": 72,
+"right": 594.18,
+"lines": 18
+},
+{
+"left": 72,
+"right": 599.08,
+"lines": 10
+},
+{
+"left": 294.72,
+"right": 315,
+"lines": 1
+}
+]
+},
+{
+"page": 28,
+"columns": [
+{
+"left": 72,
+"right": 205.152,
+"lines": 3
+},
+{
+"left": 294.72,
+"right": 315,
+"lines": 1
+}
+]
+}
+]
+}

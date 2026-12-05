@@ -1,0 +1,149 @@
+{
+"schema": "docstats-1",
+"document": "four-lectures",
+"page_count": 53,
+"tolerance": {
+"float_relative": 0.000000001
+},
+"stats": {
+"symbols": 386,
+"categories": [
+0,
+44,
+31,
+256,
+0,
+0,
+9,
+0,
+29,
+17,
+0,
+0
+],
+"percentiles": {
+"median": 0.1,
+"p25": 0.1,
+"p75": 0.1,
+"p90": 0.1
+},
+"baseline": 0.12,
+"line_spacing": 13.5001,
+"lines": 380,
+"blocks": 380
+},
+"pages": [
+{
+"page": 1,
+"symbols": 70,
+"categories": [
+0,
+6,
+12,
+51,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"percentiles": {
+"median": 0.12,
+"p25": 0.12,
+"p75": 0.12,
+"p90": 0.12
+},
+"baseline": 0.12,
+"line_spacing": 15,
+"lines": 70,
+"blocks": 70
+},
+{
+"page": 2,
+"symbols": 140,
+"categories": [
+0,
+4,
+10,
+118,
+0,
+0,
+0,
+0,
+8,
+0,
+0,
+0
+],
+"percentiles": {
+"median": 0.12,
+"p25": 0.12,
+"p75": 0.12,
+"p90": 0.12
+},
+"baseline": 0.12,
+"line_spacing": 13.5001,
+"lines": 137,
+"blocks": 137
+},
+{
+"page": 27,
+"symbols": 147,
+"categories": [
+0,
+33,
+5,
+64,
+0,
+0,
+8,
+0,
+20,
+17,
+0,
+0
+],
+"percentiles": {
+"median": 0.12,
+"p25": 0.12,
+"p75": 0.12,
+"p90": 0.12
+},
+"baseline": 0.12,
+"line_spacing": 6.419955,
+"lines": 145,
+"blocks": 145
+},
+{
+"page": 53,
+"symbols": 29,
+"categories": [
+0,
+1,
+4,
+23,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0
+],
+"percentiles": {
+"median": 0.12,
+"p25": 0.12,
+"p75": 0.12,
+"p90": 0.12
+},
+"baseline": 0.12,
+"line_spacing": 24.8402,
+"lines": 28,
+"blocks": 28
+}
+]
+}

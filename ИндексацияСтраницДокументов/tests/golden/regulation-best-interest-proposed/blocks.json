@@ -1,0 +1,566 @@
+{
+"schema": "blocks-1",
+"document": "regulation-best-interest-proposed",
+"page_count": 408,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Conformed to Federal Register version",
+"line_count": 1,
+"top": 721.344,
+"bottom": 705.276,
+"left": 347.4,
+"right": 543,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "SECURITIES AND EXCHANGE COMMISSION",
+"line_count": 1,
+"top": 693.672,
+"bottom": 677.676,
+"left": 72,
+"right": 336.36,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "17 CFR Part 240",
+"line_count": 1,
+"top": 666.072,
+"bottom": 650.076,
+"left": 72,
+"right": 164.28,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 0,
+"text": "Release No. 34-83062; File No. S7-07-18 RIN: 3235-AM35",
+"line_count": 2,
+"top": 638.472,
+"bottom": 594.876,
+"left": 72,
+"right": 277.92,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Regulation Best Interest",
+"line_count": 1,
+"top": 583.272,
+"bottom": 567.276,
+"left": 72,
+"right": 198.96,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "AGENCY:Securities and Exchange Commission.",
+"line_count": 1,
+"top": 555.912,
+"bottom": 539.916,
+"left": 72,
+"right": 327.6,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "ACTION:Proposed rule.",
+"line_count": 1,
+"top": 528.312,
+"bottom": 512.316,
+"left": 72,
+"right": 202.32,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "SUMMARY:We are proposing a new rule under the Securities Exchange Act of 1934 (“Exchange Act”) establishing a standard of conduct for broker-dealers and natural persons who are associated persons of a broker-dealer when making a recommendation of any securities transaction or investment strategy involving securities to a retail customer.  The proposed standard of conduct is to act in the best interest of the retail customer at the time a",
+"line_count": 5,
+"top": 500.712,
+"bottom": 374.316,
+"left": 72,
+"right": 536.76,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "recommendation is made without placing the financial or other interest of the broker-dealer or natural person who is an associated person making the recommendation ahead of the interest of the retail customer (“Regulation Best Interest”).",
+"line_count": 3,
+"top": 362.484,
+"bottom": 291.516,
+"left": 72,
+"right": 532.92,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "DATES:Comments should be received on or before August 7, 2018.",
+"line_count": 1,
+"top": 279.912,
+"bottom": 263.916,
+"left": 72,
+"right": 411.36,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "ADDRESSES:Comments may be submitted by any of the following methods: Electronic Comments:",
+"line_count": 2,
+"top": 252.312,
+"bottom": 208.716,
+"left": 72,
+"right": 458.761,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "Use the Commission’s Internet comment form",
+"line_count": 1,
+"top": 195.924,
+"bottom": 180.156,
+"left": 108,
+"right": 333.84,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 195.9,
+"bottom": 181.2,
+"left": 72,
+"right": 80.52,
+"marks": []
+},
+{
+"order": 13,
+"kind": 1,
+"text": "(http://www.sec.gov/rules/proposed.shtml); or",
+"line_count": 1,
+"top": 167.484,
+"bottom": 151.716,
+"left": 108,
+"right": 333,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 14,
+"kind": 1,
+"text": "Send an e-mail to rule-comments@sec.gov.  Please include File Number S7-07-18 on the subject line.",
+"line_count": 2,
+"top": 138.924,
+"bottom": 94.716,
+"left": 108,
+"right": 540,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 15,
+"kind": 1,
+"text": "•",
+"line_count": 1,
+"top": 138.9,
+"bottom": 124.2,
+"left": 72,
+"right": 80.52,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Paper Comments:",
+"line_count": 1,
+"top": 721.284,
+"bottom": 705.516,
+"left": 72,
+"right": 160.68,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Send paper comments to Brent J. Fields, Secretary, Securities and Exchange",
+"line_count": 1,
+"top": 692.724,
+"bottom": 676.956,
+"left": 108,
+"right": 477.239,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "•",
+"line_count": 1,
+"top": 692.7,
+"bottom": 678,
+"left": 72,
+"right": 80.52,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "Commission, 100 F Street, NE, Washington, DC 20549-1090. All submissions should refer to File Number S7-07-18. This file number should be included on the subject line if e-mail is used.  To help the Commission process and review your comments more efficiently, please use only one method.  The Commission will post all comments on the Commission’s Internet website (http://www.sec.gov/rules/proposed.shtml). Comments also are available for website viewing and printing in the Commission’s Public Reference Room, 100 F Street, NE, Washington, DC 20549, on official business days between the hours of 10:00 am and 3:00 pm.  All comments received will be posted without change. Persons submitting comments are cautioned that we do not redact or edit personal identifying information from comment submissions.  You should submit only information that you wish to make publicly available.",
+"line_count": 11,
+"top": 664.284,
+"bottom": 372.516,
+"left": 72,
+"right": 534.12,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Studies, memoranda, or other substantive items may be added by the Commission or staff to the comment file during this rulemaking.  A notification of the inclusion in the comment file of any such materials will be made available on the Commission’s website.  To ensure direct electronic receipt of such notifications, sign up through the “Stay Connected” option at www.sec.gov to receive notifications by e-mail.",
+"line_count": 5,
+"top": 360.684,
+"bottom": 234.516,
+"left": 72,
+"right": 541.92,
+"marks": []
+},
+{
+"order": 5,
+"kind": 1,
+"text": "FOR FURTHER INFORMATION CONTACT:Lourdes Gonzalez, Assistant Chief Counsel – Office of Sales Practices; Emily Westerberg Russell, Senior Special Counsel; Alicia Goldin, Senior Special Counsel; Bradford Bartels, Special Counsel; Geeta Dhingra, Special Counsel; and Stacy Puente, Special Counsel, Office of Chief Counsel, Division of Trading and Markets, at",
+"line_count": 4,
+"top": 222.912,
+"bottom": 124.116,
+"left": 72,
+"right": 543,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 1,
+"text": "2",
+"line_count": 1,
+"top": 64.884,
+"bottom": 49.116,
+"left": 303,
+"right": 312,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 204,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "exercise investment discretion on a temporary or limited basis.356",
+"line_count": 1,
+"top": 722.816,
+"bottom": 705.516,
+"left": 72,
+"right": 385.62,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Although we did not adopt our 2007 proposal, many commenters were generally",
+"line_count": 1,
+"top": 693.684,
+"bottom": 677.916,
+"left": 108,
+"right": 498.12,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "supportive of our approach.357We believe that much of the financial industry has treated broker- dealers as not excluded from the Advisers Act for any accounts over which they exercise more than temporary or limited investment discretion.  Most commenters to the Chairman’s recent request for comment, including broker-dealers, have indicated that financial firms generally treat discretionary accounts as advisory accounts.358",
+"line_count": 5,
+"top": 667.616,
+"bottom": 539.916,
+"left": 72,
+"right": 539.761,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 0,
+"text": "356",
+"line_count": 1,
+"top": 500.816,
+"bottom": 490.252,
+"left": 72,
+"right": 84.18,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "The Commission stated that it would view a broker-dealer’s discretion to be temporary or limited within the meaning of proposed rule 202(a)(11)-1(d) when the broker-dealer was given discretion: (i) as to the price at which or the time to execute an order given by a customer for the purchase or sale of a definite amount or quantity of a specified security; (ii) on an isolated or infrequent basis, to purchase or sell a security or type of security when a customer is unavailable for a limited period of time not to exceed a few months; (iii) as to cash management, such as to exchange a position in a money market fund for another money market fund or cash equivalent; (iv) to purchase or sell securities to satisfy margin requirements; (v) to sell specific bonds and purchase similar bonds in order to permit a customer to take a tax loss on the original position; (vi) to purchase a bond with a specified credit rating and maturity; and (vii) to purchase or sell a security or type of security limited by specific parameters established by the customer.See2005 Proposing Release; 2005 Adopting Release; 2007 Proposing Release.  In the 2005 Adopting Release, we noted that accounts in which broker-dealers exercised such investment discretion would continue to be subject to the existing Exchange Act and SRO rules concerning broker-dealer exercise of investment discretion.See2005 Adopting Release.",
+"line_count": 17,
+"top": 499.284,
+"bottom": 262.716,
+"left": 108,
+"right": 541.079,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "357",
+"line_count": 1,
+"top": 260.216,
+"bottom": 249.652,
+"left": 72,
+"right": 84.18,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "See, e.g., Letter of the Consumer Federation of America and Fund Democracy (Nov. 2, 2007); Letter of the Investment Adviser Association (Nov. 2, 2007); Letter of Charles McKeown (Oct. 30, 2007); and Letter of the Securities Industry and Financial Markets Association (Nov. 2, 2007).",
+"line_count": 4,
+"top": 258.876,
+"bottom": 201.516,
+"left": 108,
+"right": 529.08,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "358",
+"line_count": 1,
+"top": 199.016,
+"bottom": 188.452,
+"left": 72,
+"right": 84.18,
+"marks": []
+},
+{
+"order": 8,
+"kind": 1,
+"text": "SeeT. Rowe Letter; Stifel Letter (“In simple terms, Brokerage relationships are non- discretionary, commission-based accounts, through which a financial professional provides episodic investment advice incidental to each transaction.  By contrast, in an Advisory relationship, a financial professional generally provides ongoing investment advice and monitoring and charges a level fee, generally based on assets.);seeICI August 2017 Letter (“broker-dealers typically do not exercise discretionary authority over customer accounts”); Vanguard Letter (“The investment advisory business model is significantly different from that of a broker-dealer.  Advisers generally provide ongoing",
+"line_count": 8,
+"top": 197.676,
+"bottom": 85.116,
+"left": 108,
+"right": 542.76,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "204",
+"line_count": 1,
+"top": 64.884,
+"bottom": 49.116,
+"left": 297,
+"right": 318,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 408,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "(ii) For purposes of this paragraph (a)(25), the neglect, refusal, or inability of the retail customer to provide or update any information required under paragraph (a)(25)(i) of this section shall excuse the broker, dealer, or associated person from obtaining that required information.",
+"line_count": 4,
+"top": 721.284,
+"bottom": 622.716,
+"left": 180,
+"right": 539.4,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 0,
+"text": "* * * * *",
+"line_count": 1,
+"top": 610.884,
+"bottom": 595.116,
+"left": 180,
+"right": 225,
+"marks": []
+},
+{
+"order": 2,
+"kind": 0,
+"text": "4.",
+"line_count": 1,
+"top": 583.284,
+"bottom": 567.516,
+"left": 72,
+"right": 84,
+"marks": []
+},
+{
+"order": 3,
+"kind": 0,
+"text": "Amend § 240.17a-4 by revising paragraph (e)(5) to read as follows:",
+"line_count": 1,
+"top": 583.284,
+"bottom": 567.516,
+"left": 108,
+"right": 435.84,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "§ 240.17a-4  Records to be preserved by certain exchange members, brokers and dealers.",
+"line_count": 1,
+"top": 555.672,
+"bottom": 539.676,
+"left": 72,
+"right": 529.08,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "* * * * * (e)***",
+"line_count": 2,
+"top": 528.084,
+"bottom": 484.716,
+"left": 108,
+"right": 153,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "(5)  All account record information required pursuant to § 240.17a-3(a)(17) and all records required pursuant to § 240.17a-3(a)(25), in each caseuntil at least six years after the earlier of the date the account was closed or the date on which the information was collected, provided, replaced, or updated.",
+"line_count": 4,
+"top": 472.884,
+"bottom": 374.316,
+"left": 108,
+"right": 535.44,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "* * * * *",
+"line_count": 1,
+"top": 362.484,
+"bottom": 346.716,
+"left": 303,
+"right": 348,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "By the Commission.",
+"line_count": 1,
+"top": 327.204,
+"bottom": 311.436,
+"left": 72,
+"right": 173.4,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "Dated: April 18, 2018",
+"line_count": 1,
+"top": 284.004,
+"bottom": 268.236,
+"left": 72,
+"right": 180.36,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "Brent J. Fields Secretary",
+"line_count": 2,
+"top": 220.884,
+"bottom": 191.316,
+"left": 288,
+"right": 360.72,
+"marks": []
+},
+{
+"order": 11,
+"kind": 1,
+"text": "408",
+"line_count": 1,
+"top": 64.884,
+"bottom": 49.116,
+"left": 297,
+"right": 318,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+}
+]
+}

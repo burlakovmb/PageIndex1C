@@ -1,0 +1,4376 @@
+{
+"schema": "blocks-1",
+"document": "four-lectures",
+"page_count": 53,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "T",
+"line_count": 1,
+"top": 673.296,
+"bottom": 673.176,
+"left": 434.88,
+"right": 434.889,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "h",
+"line_count": 1,
+"top": 673.296,
+"bottom": 673.176,
+"left": 468.267,
+"right": 468.273,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "F",
+"line_count": 1,
+"top": 658.296,
+"bottom": 658.176,
+"left": 369.24,
+"right": 369.248,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 643.416,
+"bottom": 643.296,
+"left": 370.257,
+"right": 370.262,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 628.416,
+"bottom": 628.296,
+"left": 488.447,
+"right": 488.453,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 0,
+"text": "F",
+"line_count": 1,
+"top": 549.336,
+"bottom": 549.216,
+"left": 173.76,
+"right": 173.773,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 480.096,
+"bottom": 479.976,
+"left": 222.855,
+"right": 222.86,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 480.096,
+"bottom": 479.976,
+"left": 264.485,
+"right": 264.491,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 480.096,
+"bottom": 479.976,
+"left": 264.839,
+"right": 264.845,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 445.176,
+"bottom": 445.056,
+"left": 235.44,
+"right": 235.446,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 445.176,
+"bottom": 445.056,
+"left": 275.889,
+"right": 275.896,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 445.176,
+"bottom": 445.056,
+"left": 276.24,
+"right": 276.249,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "V",
+"line_count": 1,
+"top": 430.296,
+"bottom": 430.176,
+"left": 195.48,
+"right": 195.488,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 430.296,
+"bottom": 430.176,
+"left": 448.26,
+"right": 448.264,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 146.778,
+"right": 146.783,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 147.132,
+"right": 147.138,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 174.6,
+"right": 174.606,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 286.799,
+"right": 286.805,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 287.165,
+"right": 287.17,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 302.816,
+"right": 302.821,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 415.296,
+"bottom": 415.176,
+"left": 382.211,
+"right": 382.217,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "3",
+"line_count": 1,
+"top": 400.416,
+"bottom": 400.296,
+"left": 294.48,
+"right": 294.485,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 400.416,
+"bottom": 400.296,
+"left": 371.759,
+"right": 371.766,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 400.416,
+"bottom": 400.296,
+"left": 372.125,
+"right": 372.131,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 385.416,
+"bottom": 385.296,
+"left": 130.8,
+"right": 130.806,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 385.416,
+"bottom": 385.296,
+"left": 500.16,
+"right": 500.167,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 385.416,
+"bottom": 385.296,
+"left": 500.526,
+"right": 500.532,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 370.536,
+"bottom": 370.416,
+"left": 117.24,
+"right": 117.247,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "4",
+"line_count": 1,
+"top": 370.536,
+"bottom": 370.416,
+"left": 293.16,
+"right": 293.165,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 355.536,
+"bottom": 355.416,
+"left": 324.734,
+"right": 324.739,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 297.816,
+"bottom": 297.696,
+"left": 103.714,
+"right": 103.719,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 297.816,
+"bottom": 297.696,
+"left": 104.888,
+"right": 104.893,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "L",
+"line_count": 1,
+"top": 297.816,
+"bottom": 297.696,
+"left": 105.481,
+"right": 105.488,
+"marks": []
+},
+{
+"order": 33,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 297.816,
+"bottom": 297.696,
+"left": 146.4,
+"right": 146.406,
+"marks": []
+},
+{
+"order": 34,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 282.816,
+"bottom": 282.696,
+"left": 274.22,
+"right": 274.228,
+"marks": []
+},
+{
+"order": 35,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 107.053,
+"right": 107.059,
+"marks": []
+},
+{
+"order": 36,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 149.048,
+"right": 149.054,
+"marks": []
+},
+{
+"order": 37,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 149.401,
+"right": 149.408,
+"marks": []
+},
+{
+"order": 38,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 164.895,
+"right": 164.902,
+"marks": []
+},
+{
+"order": 39,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 165.25,
+"right": 165.256,
+"marks": []
+},
+{
+"order": 40,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 267.936,
+"bottom": 267.816,
+"left": 165.601,
+"right": 165.61,
+"marks": []
+},
+{
+"order": 41,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 103.714,
+"right": 103.72,
+"marks": []
+},
+{
+"order": 42,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 104.888,
+"right": 104.894,
+"marks": []
+},
+{
+"order": 43,
+"kind": 0,
+"text": "L",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 105.481,
+"right": 105.488,
+"marks": []
+},
+{
+"order": 44,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 146.761,
+"right": 146.767,
+"marks": []
+},
+{
+"order": 45,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 364.501,
+"right": 364.506,
+"marks": []
+},
+{
+"order": 46,
+"kind": 0,
+"text": "A",
+"line_count": 1,
+"top": 252.936,
+"bottom": 252.816,
+"left": 532.682,
+"right": 532.69,
+"marks": []
+},
+{
+"order": 47,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 103.714,
+"right": 103.72,
+"marks": []
+},
+{
+"order": 48,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 104.889,
+"right": 104.894,
+"marks": []
+},
+{
+"order": 49,
+"kind": 0,
+"text": "L",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 105.481,
+"right": 105.489,
+"marks": []
+},
+{
+"order": 50,
+"kind": 0,
+"text": "3",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 147.121,
+"right": 147.127,
+"marks": []
+},
+{
+"order": 51,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 188.761,
+"right": 188.767,
+"marks": []
+},
+{
+"order": 52,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 223.056,
+"bottom": 222.936,
+"left": 275.076,
+"right": 275.08,
+"marks": []
+},
+{
+"order": 53,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 208.056,
+"bottom": 207.936,
+"left": 171.262,
+"right": 171.267,
+"marks": []
+},
+{
+"order": 54,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 208.056,
+"bottom": 207.936,
+"left": 171.962,
+"right": 171.97,
+"marks": []
+},
+{
+"order": 55,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 103.714,
+"right": 103.72,
+"marks": []
+},
+{
+"order": 56,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 104.888,
+"right": 104.894,
+"marks": []
+},
+{
+"order": 57,
+"kind": 0,
+"text": "L",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 105.481,
+"right": 105.489,
+"marks": []
+},
+{
+"order": 58,
+"kind": 0,
+"text": "4",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 146.881,
+"right": 146.887,
+"marks": []
+},
+{
+"order": 59,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 204.601,
+"right": 204.607,
+"marks": []
+},
+{
+"order": 60,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 236.293,
+"right": 236.299,
+"marks": []
+},
+{
+"order": 61,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 362.297,
+"right": 362.302,
+"marks": []
+},
+{
+"order": 62,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 407.435,
+"right": 407.44,
+"marks": []
+},
+{
+"order": 63,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 193.176,
+"bottom": 193.056,
+"left": 466.976,
+"right": 466.982,
+"marks": []
+},
+{
+"order": 64,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 178.176,
+"bottom": 178.056,
+"left": 142.921,
+"right": 142.927,
+"marks": []
+},
+{
+"order": 65,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 178.176,
+"bottom": 178.056,
+"left": 252.5,
+"right": 252.508,
+"marks": []
+},
+{
+"order": 66,
+"kind": 1,
+"text": "T",
+"line_count": 1,
+"top": 74.856,
+"bottom": 74.736,
+"left": 269.521,
+"right": 269.53,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 67,
+"kind": 1,
+"text": "V",
+"line_count": 1,
+"top": 74.856,
+"bottom": 74.736,
+"left": 484.081,
+"right": 484.09,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 68,
+"kind": 1,
+"text": "F",
+"line_count": 1,
+"top": 59.856,
+"bottom": 59.736,
+"left": 269.761,
+"right": 269.769,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 69,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 44.976,
+"bottom": 44.856,
+"left": 131.448,
+"right": 131.454,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 671.256,
+"bottom": 671.136,
+"left": 55.08,
+"right": 55.09,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 671.256,
+"bottom": 671.136,
+"left": 146.04,
+"right": 146.049,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 658.296,
+"bottom": 658.176,
+"left": 480,
+"right": 480.006,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "P",
+"line_count": 1,
+"top": 643.416,
+"bottom": 643.296,
+"left": 389.4,
+"right": 389.408,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 641.736,
+"bottom": 641.616,
+"left": 100.688,
+"right": 100.693,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 1,
+"text": "w",
+"line_count": 1,
+"top": 641.736,
+"bottom": 641.616,
+"left": 101.04,
+"right": 101.048,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 1,
+"text": "w",
+"line_count": 1,
+"top": 641.736,
+"bottom": 641.616,
+"left": 118.32,
+"right": 118.328,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 7,
+"kind": 1,
+"text": "w",
+"line_count": 1,
+"top": 641.736,
+"bottom": 641.616,
+"left": 159.257,
+"right": 159.265,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 8,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 641.736,
+"bottom": 641.616,
+"left": 188.52,
+"right": 188.526,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 628.416,
+"bottom": 628.296,
+"left": 294.361,
+"right": 294.367,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 10,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 626.736,
+"bottom": 626.616,
+"left": 55.462,
+"right": 55.467,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 11,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 613.056,
+"bottom": 612.936,
+"left": 517.44,
+"right": 517.446,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 12,
+"kind": 1,
+"text": "w",
+"line_count": 1,
+"top": 611.856,
+"bottom": 611.736,
+"left": 55.079,
+"right": 55.088,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 13,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 611.856,
+"bottom": 611.736,
+"left": 115.446,
+"right": 115.45,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 14,
+"kind": 1,
+"text": ",",
+"line_count": 1,
+"top": 598.056,
+"bottom": 597.936,
+"left": 419.786,
+"right": 419.789,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 15,
+"kind": 1,
+"text": "b",
+"line_count": 1,
+"top": 596.856,
+"bottom": 596.736,
+"left": 91.68,
+"right": 91.686,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 16,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 596.856,
+"bottom": 596.736,
+"left": 92.046,
+"right": 92.051,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 17,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 583.176,
+"bottom": 583.056,
+"left": 294.36,
+"right": 294.367,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 583.176,
+"bottom": 583.056,
+"left": 294.726,
+"right": 294.732,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "te",
+"line_count": 1,
+"top": 538.296,
+"bottom": 538.176,
+"left": 347.521,
+"right": 347.543,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 523.296,
+"bottom": 523.176,
+"left": 393.503,
+"right": 393.509,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": ",",
+"line_count": 1,
+"top": 522.216,
+"bottom": 522.096,
+"left": 141.24,
+"right": 141.243,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 522.216,
+"bottom": 522.096,
+"left": 148.679,
+"right": 148.685,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 522.216,
+"bottom": 522.096,
+"left": 197.52,
+"right": 197.526,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 522.216,
+"bottom": 522.096,
+"left": 229.32,
+"right": 229.326,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 508.415,
+"bottom": 508.295,
+"left": 387.601,
+"right": 387.607,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "c",
+"line_count": 1,
+"top": 507.216,
+"bottom": 507.096,
+"left": 68.76,
+"right": 68.765,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 507.216,
+"bottom": 507.096,
+"left": 127.342,
+"right": 127.348,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 507.216,
+"bottom": 507.096,
+"left": 128.04,
+"right": 128.05,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 507.216,
+"bottom": 507.096,
+"left": 159.253,
+"right": 159.258,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 492.935,
+"bottom": 492.815,
+"left": 305.777,
+"right": 305.783,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 492.336,
+"bottom": 492.216,
+"left": 122.88,
+"right": 122.888,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 478.056,
+"bottom": 477.936,
+"left": 517.441,
+"right": 517.446,
+"marks": []
+},
+{
+"order": 33,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 463.056,
+"bottom": 462.936,
+"left": 480.241,
+"right": 480.247,
+"marks": []
+},
+{
+"order": 34,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 463.056,
+"bottom": 462.936,
+"left": 490.327,
+"right": 490.335,
+"marks": []
+},
+{
+"order": 35,
+"kind": 0,
+"text": "p",
+"line_count": 1,
+"top": 463.056,
+"bottom": 462.936,
+"left": 491.161,
+"right": 491.167,
+"marks": []
+},
+{
+"order": 36,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 462.456,
+"bottom": 462.336,
+"left": 55.08,
+"right": 55.087,
+"marks": []
+},
+{
+"order": 37,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 462.456,
+"bottom": 462.336,
+"left": 217.463,
+"right": 217.469,
+"marks": []
+},
+{
+"order": 38,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 462.456,
+"bottom": 462.336,
+"left": 218.161,
+"right": 218.171,
+"marks": []
+},
+{
+"order": 39,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 462.456,
+"bottom": 462.336,
+"left": 253.081,
+"right": 253.088,
+"marks": []
+},
+{
+"order": 40,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 448.176,
+"bottom": 448.056,
+"left": 294.361,
+"right": 294.368,
+"marks": []
+},
+{
+"order": 41,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 448.176,
+"bottom": 448.056,
+"left": 371.4,
+"right": 371.406,
+"marks": []
+},
+{
+"order": 42,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 433.176,
+"bottom": 433.056,
+"left": 294.36,
+"right": 294.366,
+"marks": []
+},
+{
+"order": 43,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 433.176,
+"bottom": 433.056,
+"left": 304.567,
+"right": 304.574,
+"marks": []
+},
+{
+"order": 44,
+"kind": 0,
+"text": "p",
+"line_count": 1,
+"top": 433.176,
+"bottom": 433.056,
+"left": 305.4,
+"right": 305.407,
+"marks": []
+},
+{
+"order": 45,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 433.176,
+"bottom": 433.056,
+"left": 359.198,
+"right": 359.206,
+"marks": []
+},
+{
+"order": 46,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 433.176,
+"bottom": 433.056,
+"left": 447.36,
+"right": 447.366,
+"marks": []
+},
+{
+"order": 47,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 418.295,
+"bottom": 418.175,
+"left": 397.439,
+"right": 397.445,
+"marks": []
+},
+{
+"order": 48,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 418.295,
+"bottom": 418.175,
+"left": 458.886,
+"right": 458.894,
+"marks": []
+},
+{
+"order": 49,
+"kind": 0,
+"text": "p",
+"line_count": 1,
+"top": 418.295,
+"bottom": 418.175,
+"left": 459.72,
+"right": 459.726,
+"marks": []
+},
+{
+"order": 50,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 416.256,
+"bottom": 416.136,
+"left": 180.6,
+"right": 180.608,
+"marks": []
+},
+{
+"order": 51,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 416.256,
+"bottom": 416.136,
+"left": 233.057,
+"right": 233.062,
+"marks": []
+},
+{
+"order": 52,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 416.256,
+"bottom": 416.136,
+"left": 257.76,
+"right": 257.768,
+"marks": []
+},
+{
+"order": 53,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 403.295,
+"bottom": 403.175,
+"left": 329.054,
+"right": 329.063,
+"marks": []
+},
+{
+"order": 54,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 401.256,
+"bottom": 401.136,
+"left": 156.24,
+"right": 156.245,
+"marks": []
+},
+{
+"order": 55,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 401.256,
+"bottom": 401.136,
+"left": 251.76,
+"right": 251.766,
+"marks": []
+},
+{
+"order": 56,
+"kind": 0,
+"text": "te",
+"line_count": 1,
+"top": 401.256,
+"bottom": 401.136,
+"left": 261.48,
+"right": 261.503,
+"marks": []
+},
+{
+"order": 57,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 388.415,
+"bottom": 388.295,
+"left": 317.519,
+"right": 317.524,
+"marks": []
+},
+{
+"order": 58,
+"kind": 0,
+"text": "k",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 54.382,
+"right": 54.388,
+"marks": []
+},
+{
+"order": 59,
+"kind": 0,
+"text": "c",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 55.08,
+"right": 55.085,
+"marks": []
+},
+{
+"order": 60,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 94.944,
+"right": 94.95,
+"marks": []
+},
+{
+"order": 61,
+"kind": 0,
+"text": "c",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 127.92,
+"right": 127.925,
+"marks": []
+},
+{
+"order": 62,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 181.833,
+"right": 181.839,
+"marks": []
+},
+{
+"order": 63,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 386.256,
+"bottom": 386.136,
+"left": 182.76,
+"right": 182.766,
+"marks": []
+},
+{
+"order": 64,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 371.376,
+"bottom": 371.256,
+"left": 55.08,
+"right": 55.086,
+"marks": []
+},
+{
+"order": 65,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 371.376,
+"bottom": 371.256,
+"left": 211.44,
+"right": 211.447,
+"marks": []
+},
+{
+"order": 66,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 356.376,
+"bottom": 356.256,
+"left": 78.142,
+"right": 78.15,
+"marks": []
+},
+{
+"order": 67,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 341.496,
+"bottom": 341.376,
+"left": 55.079,
+"right": 55.085,
+"marks": []
+},
+{
+"order": 68,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 341.496,
+"bottom": 341.376,
+"left": 127.698,
+"right": 127.703,
+"marks": []
+},
+{
+"order": 69,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 341.496,
+"bottom": 341.376,
+"left": 128.052,
+"right": 128.058,
+"marks": []
+},
+{
+"order": 70,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 341.496,
+"bottom": 341.376,
+"left": 186.741,
+"right": 186.747,
+"marks": []
+},
+{
+"order": 71,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 341.496,
+"bottom": 341.376,
+"left": 219.383,
+"right": 219.389,
+"marks": []
+},
+{
+"order": 72,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 327.095,
+"bottom": 326.975,
+"left": 402.528,
+"right": 402.533,
+"marks": []
+},
+{
+"order": 73,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 327.095,
+"bottom": 326.975,
+"left": 507.359,
+"right": 507.365,
+"marks": []
+},
+{
+"order": 74,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 312.215,
+"bottom": 312.095,
+"left": 294.003,
+"right": 294.012,
+"marks": []
+},
+{
+"order": 75,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 312.215,
+"bottom": 312.095,
+"left": 294.359,
+"right": 294.363,
+"marks": []
+},
+{
+"order": 76,
+"kind": 0,
+"text": "Y",
+"line_count": 1,
+"top": 312.215,
+"bottom": 312.095,
+"left": 477.359,
+"right": 477.368,
+"marks": []
+},
+{
+"order": 77,
+"kind": 0,
+"text": "te",
+"line_count": 1,
+"top": 312.215,
+"bottom": 312.095,
+"left": 500.879,
+"right": 500.902,
+"marks": []
+},
+{
+"order": 78,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 311.616,
+"bottom": 311.496,
+"left": 54.735,
+"right": 54.743,
+"marks": []
+},
+{
+"order": 79,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 311.616,
+"bottom": 311.496,
+"left": 105.24,
+"right": 105.248,
+"marks": []
+},
+{
+"order": 80,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 297.215,
+"bottom": 297.095,
+"left": 294.359,
+"right": 294.365,
+"marks": []
+},
+{
+"order": 81,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 296.616,
+"bottom": 296.496,
+"left": 54.745,
+"right": 54.749,
+"marks": []
+},
+{
+"order": 82,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 296.616,
+"bottom": 296.496,
+"left": 104.652,
+"right": 104.66,
+"marks": []
+},
+{
+"order": 83,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 282.336,
+"bottom": 282.216,
+"left": 425.285,
+"right": 425.291,
+"marks": []
+},
+{
+"order": 84,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 282.336,
+"bottom": 282.216,
+"left": 425.638,
+"right": 425.645,
+"marks": []
+},
+{
+"order": 85,
+"kind": 0,
+"text": "P",
+"line_count": 1,
+"top": 281.736,
+"bottom": 281.616,
+"left": 55.079,
+"right": 55.087,
+"marks": []
+},
+{
+"order": 86,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 281.736,
+"bottom": 281.616,
+"left": 134.542,
+"right": 134.548,
+"marks": []
+},
+{
+"order": 87,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 281.736,
+"bottom": 281.616,
+"left": 251.88,
+"right": 251.885,
+"marks": []
+},
+{
+"order": 88,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 281.736,
+"bottom": 281.616,
+"left": 260.88,
+"right": 260.886,
+"marks": []
+},
+{
+"order": 89,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 267.336,
+"bottom": 267.216,
+"left": 437.165,
+"right": 437.171,
+"marks": []
+},
+{
+"order": 90,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 267.336,
+"bottom": 267.216,
+"left": 437.518,
+"right": 437.525,
+"marks": []
+},
+{
+"order": 91,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 266.736,
+"bottom": 266.616,
+"left": 102.12,
+"right": 102.126,
+"marks": []
+},
+{
+"order": 92,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 266.736,
+"bottom": 266.616,
+"left": 102.486,
+"right": 102.491,
+"marks": []
+},
+{
+"order": 93,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 237.456,
+"bottom": 237.336,
+"left": 336.605,
+"right": 336.611,
+"marks": []
+},
+{
+"order": 94,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 237.456,
+"bottom": 237.336,
+"left": 336.959,
+"right": 336.965,
+"marks": []
+},
+{
+"order": 95,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 222.095,
+"bottom": 221.975,
+"left": 305.167,
+"right": 305.173,
+"marks": []
+},
+{
+"order": 96,
+"kind": 0,
+"text": "T",
+"line_count": 1,
+"top": 222.095,
+"bottom": 221.975,
+"left": 306.118,
+"right": 306.127,
+"marks": []
+},
+{
+"order": 97,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 222.095,
+"bottom": 221.975,
+"left": 325.094,
+"right": 325.099,
+"marks": []
+},
+{
+"order": 98,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 222.095,
+"bottom": 221.975,
+"left": 351.599,
+"right": 351.604,
+"marks": []
+},
+{
+"order": 99,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 221.976,
+"bottom": 221.856,
+"left": 233.205,
+"right": 233.21,
+"marks": []
+},
+{
+"order": 100,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 207.095,
+"bottom": 206.975,
+"left": 402.727,
+"right": 402.732,
+"marks": []
+},
+{
+"order": 101,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 207.095,
+"bottom": 206.975,
+"left": 403.079,
+"right": 403.087,
+"marks": []
+},
+{
+"order": 102,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 207.095,
+"bottom": 206.975,
+"left": 452.158,
+"right": 452.167,
+"marks": []
+},
+{
+"order": 103,
+"kind": 0,
+"text": "c",
+"line_count": 1,
+"top": 206.976,
+"bottom": 206.856,
+"left": 84.839,
+"right": 84.844,
+"marks": []
+},
+{
+"order": 104,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 192.096,
+"bottom": 191.976,
+"left": 176.166,
+"right": 176.172,
+"marks": []
+},
+{
+"order": 105,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 192.096,
+"bottom": 191.976,
+"left": 176.519,
+"right": 176.526,
+"marks": []
+},
+{
+"order": 106,
+"kind": 0,
+"text": ";",
+"line_count": 1,
+"top": 192.096,
+"bottom": 191.976,
+"left": 261.479,
+"right": 261.482,
+"marks": []
+},
+{
+"order": 107,
+"kind": 0,
+"text": "A",
+"line_count": 1,
+"top": 177.215,
+"bottom": 177.095,
+"left": 476.518,
+"right": 476.527,
+"marks": []
+},
+{
+"order": 108,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 162.336,
+"bottom": 162.216,
+"left": 310.558,
+"right": 310.564,
+"marks": []
+},
+{
+"order": 109,
+"kind": 0,
+"text": ",",
+"line_count": 1,
+"top": 162.336,
+"bottom": 162.216,
+"left": 443.278,
+"right": 443.281,
+"marks": []
+},
+{
+"order": 110,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 162.216,
+"bottom": 162.096,
+"left": 85.08,
+"right": 85.086,
+"marks": []
+},
+{
+"order": 111,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 162.216,
+"bottom": 162.096,
+"left": 97.44,
+"right": 97.446,
+"marks": []
+},
+{
+"order": 112,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 162.216,
+"bottom": 162.096,
+"left": 139.952,
+"right": 139.958,
+"marks": []
+},
+{
+"order": 113,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 162.216,
+"bottom": 162.096,
+"left": 198.24,
+"right": 198.246,
+"marks": []
+},
+{
+"order": 114,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 147.216,
+"bottom": 147.096,
+"left": 55.08,
+"right": 55.087,
+"marks": []
+},
+{
+"order": 115,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 147.216,
+"bottom": 147.096,
+"left": 55.446,
+"right": 55.452,
+"marks": []
+},
+{
+"order": 116,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 147.216,
+"bottom": 147.096,
+"left": 252.96,
+"right": 252.966,
+"marks": []
+},
+{
+"order": 117,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 132.216,
+"bottom": 132.096,
+"left": 102.36,
+"right": 102.366,
+"marks": []
+},
+{
+"order": 118,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 132.216,
+"bottom": 132.096,
+"left": 102.726,
+"right": 102.731,
+"marks": []
+},
+{
+"order": 119,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 132.216,
+"bottom": 132.096,
+"left": 252.959,
+"right": 252.965,
+"marks": []
+},
+{
+"order": 120,
+"kind": 0,
+"text": "7",
+"line_count": 1,
+"top": 122.736,
+"bottom": 122.616,
+"left": 391.8,
+"right": 391.806,
+"marks": []
+},
+{
+"order": 121,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 117.336,
+"bottom": 117.216,
+"left": 106.92,
+"right": 106.926,
+"marks": []
+},
+{
+"order": 122,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 117.336,
+"bottom": 117.216,
+"left": 107.286,
+"right": 107.291,
+"marks": []
+},
+{
+"order": 123,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 117.336,
+"bottom": 117.216,
+"left": 124.799,
+"right": 124.806,
+"marks": []
+},
+{
+"order": 124,
+"kind": 0,
+"text": "@",
+"line_count": 1,
+"top": 116.616,
+"bottom": 116.496,
+"left": 397.56,
+"right": 397.57,
+"marks": []
+},
+{
+"order": 125,
+"kind": 0,
+"text": "@",
+"line_count": 1,
+"top": 106.776,
+"bottom": 106.656,
+"left": 407.4,
+"right": 407.41,
+"marks": []
+},
+{
+"order": 126,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 102.336,
+"bottom": 102.216,
+"left": 132.12,
+"right": 132.126,
+"marks": []
+},
+{
+"order": 127,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 102.336,
+"bottom": 102.216,
+"left": 239.4,
+"right": 239.406,
+"marks": []
+},
+{
+"order": 128,
+"kind": 0,
+"text": "9",
+"line_count": 1,
+"top": 94.416,
+"bottom": 94.296,
+"left": 420.12,
+"right": 420.126,
+"marks": []
+},
+{
+"order": 129,
+"kind": 1,
+"text": "@",
+"line_count": 1,
+"top": 88.296,
+"bottom": 88.176,
+"left": 425.88,
+"right": 425.89,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 130,
+"kind": 1,
+"text": "@",
+"line_count": 1,
+"top": 78.456,
+"bottom": 78.336,
+"left": 435.72,
+"right": 435.73,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 131,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 72.456,
+"bottom": 72.336,
+"left": 54.734,
+"right": 54.739,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 132,
+"kind": 1,
+"text": "v",
+"line_count": 1,
+"top": 57.576,
+"bottom": 57.456,
+"left": 105.48,
+"right": 105.486,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 133,
+"kind": 1,
+"text": "h",
+"line_count": 1,
+"top": 57.576,
+"bottom": 57.456,
+"left": 141.143,
+"right": 141.15,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 134,
+"kind": 1,
+"text": "b",
+"line_count": 1,
+"top": 57.576,
+"bottom": 57.456,
+"left": 198.72,
+"right": 198.726,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 135,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 57.576,
+"bottom": 57.456,
+"left": 199.086,
+"right": 199.091,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 136,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 12.696,
+"bottom": 12.576,
+"left": 286.2,
+"right": 286.206,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 27,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "F",
+"line_count": 1,
+"top": 673.296,
+"bottom": 673.176,
+"left": 340.2,
+"right": 340.21,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 657.816,
+"bottom": 657.696,
+"left": 187.92,
+"right": 187.927,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "n",
+"line_count": 1,
+"top": 641.136,
+"bottom": 641.016,
+"left": 91.92,
+"right": 91.925,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 641.136,
+"bottom": 641.016,
+"left": 97.08,
+"right": 97.085,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 634.176,
+"bottom": 634.056,
+"left": 425.28,
+"right": 425.286,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 1,
+"text": "(",
+"line_count": 1,
+"top": 631.296,
+"bottom": 631.176,
+"left": 392.04,
+"right": 392.043,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 1,
+"text": "m",
+"line_count": 1,
+"top": 631.296,
+"bottom": 631.176,
+"left": 395.28,
+"right": 395.287,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 7,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 631.296,
+"bottom": 631.176,
+"left": 402.719,
+"right": 402.724,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 8,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 627.936,
+"bottom": 627.816,
+"left": 147.12,
+"right": 147.126,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 626.136,
+"bottom": 626.016,
+"left": 135.36,
+"right": 135.363,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 10,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 626.136,
+"bottom": 626.016,
+"left": 138.36,
+"right": 138.365,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 11,
+"kind": 1,
+"text": "m",
+"line_count": 1,
+"top": 615.696,
+"bottom": 615.576,
+"left": 312.839,
+"right": 312.847,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 12,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 615.696,
+"bottom": 615.576,
+"left": 320.279,
+"right": 320.283,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 13,
+"kind": 1,
+"text": ".",
+"line_count": 1,
+"top": 613.056,
+"bottom": 612.936,
+"left": 58.92,
+"right": 58.924,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 14,
+"kind": 1,
+"text": ".",
+"line_count": 1,
+"top": 613.056,
+"bottom": 612.936,
+"left": 64.2,
+"right": 64.204,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 15,
+"kind": 1,
+"text": ".",
+"line_count": 1,
+"top": 613.056,
+"bottom": 612.936,
+"left": 69.481,
+"right": 69.484,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 16,
+"kind": 1,
+"text": "s",
+"line_count": 1,
+"top": 601.056,
+"bottom": 600.936,
+"left": 359.999,
+"right": 360.003,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 17,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 601.056,
+"bottom": 600.936,
+"left": 363.96,
+"right": 363.964,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 18,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 573.336,
+"bottom": 573.216,
+"left": 147.24,
+"right": 147.243,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 568.176,
+"bottom": 568.056,
+"left": 166.32,
+"right": 166.329,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "(",
+"line_count": 1,
+"top": 566.256,
+"bottom": 566.136,
+"left": 175.32,
+"right": 175.324,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 566.256,
+"bottom": 566.136,
+"left": 178.56,
+"right": 178.568,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "(",
+"line_count": 1,
+"top": 559.056,
+"bottom": 558.936,
+"left": 380.639,
+"right": 380.645,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 559.056,
+"bottom": 558.936,
+"left": 408.599,
+"right": 408.605,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": ")",
+"line_count": 1,
+"top": 559.056,
+"bottom": 558.936,
+"left": 455.999,
+"right": 456.005,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 559.056,
+"bottom": 558.936,
+"left": 465.959,
+"right": 465.968,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "(",
+"line_count": 1,
+"top": 557.256,
+"bottom": 557.136,
+"left": 475.079,
+"right": 475.083,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 557.256,
+"bottom": 557.136,
+"left": 478.319,
+"right": 478.327,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 557.256,
+"bottom": 557.136,
+"left": 485.759,
+"right": 485.763,
+"marks": []
+},
+{
+"order": 29,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 551.376,
+"bottom": 551.256,
+"left": 91.92,
+"right": 91.927,
+"marks": []
+},
+{
+"order": 30,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 551.376,
+"bottom": 551.256,
+"left": 99.36,
+"right": 99.364,
+"marks": []
+},
+{
+"order": 31,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 542.376,
+"bottom": 542.256,
+"left": 331.319,
+"right": 331.326,
+"marks": []
+},
+{
+"order": 32,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 542.376,
+"bottom": 542.256,
+"left": 338.759,
+"right": 338.763,
+"marks": []
+},
+{
+"order": 33,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 538.296,
+"bottom": 538.176,
+"left": 167.64,
+"right": 167.646,
+"marks": []
+},
+{
+"order": 34,
+"kind": 0,
+"text": "n",
+"line_count": 1,
+"top": 535.416,
+"bottom": 535.296,
+"left": 153.96,
+"right": 153.965,
+"marks": []
+},
+{
+"order": 35,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 535.416,
+"bottom": 535.296,
+"left": 159.12,
+"right": 159.124,
+"marks": []
+},
+{
+"order": 36,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 529.176,
+"bottom": 529.056,
+"left": 379.799,
+"right": 379.805,
+"marks": []
+},
+{
+"order": 37,
+"kind": 0,
+"text": "s",
+"line_count": 1,
+"top": 527.376,
+"bottom": 527.256,
+"left": 367.199,
+"right": 367.203,
+"marks": []
+},
+{
+"order": 38,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 527.376,
+"bottom": 527.256,
+"left": 371.159,
+"right": 371.163,
+"marks": []
+},
+{
+"order": 39,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 523.296,
+"bottom": 523.176,
+"left": 152.04,
+"right": 152.046,
+"marks": []
+},
+{
+"order": 40,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 521.496,
+"bottom": 521.376,
+"left": 114.12,
+"right": 114.123,
+"marks": []
+},
+{
+"order": 41,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 521.496,
+"bottom": 521.376,
+"left": 117.12,
+"right": 117.124,
+"marks": []
+},
+{
+"order": 42,
+"kind": 0,
+"text": "r",
+"line_count": 1,
+"top": 521.496,
+"bottom": 521.376,
+"left": 136.2,
+"right": 136.204,
+"marks": []
+},
+{
+"order": 43,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 514.296,
+"bottom": 514.176,
+"left": 403.679,
+"right": 403.682,
+"marks": []
+},
+{
+"order": 44,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 508.416,
+"bottom": 508.296,
+"left": 123.84,
+"right": 123.843,
+"marks": []
+},
+{
+"order": 45,
+"kind": 0,
+"text": "r",
+"line_count": 1,
+"top": 508.416,
+"bottom": 508.296,
+"left": 174.6,
+"right": 174.605,
+"marks": []
+},
+{
+"order": 46,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 499.296,
+"bottom": 499.176,
+"left": 357.479,
+"right": 357.482,
+"marks": []
+},
+{
+"order": 47,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 499.296,
+"bottom": 499.176,
+"left": 362.759,
+"right": 362.762,
+"marks": []
+},
+{
+"order": 48,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 499.296,
+"bottom": 499.176,
+"left": 368.039,
+"right": 368.042,
+"marks": []
+},
+{
+"order": 49,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 493.416,
+"bottom": 493.296,
+"left": 138,
+"right": 138.006,
+"marks": []
+},
+{
+"order": 50,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 493.416,
+"bottom": 493.296,
+"left": 173.4,
+"right": 173.406,
+"marks": []
+},
+{
+"order": 51,
+"kind": 0,
+"text": "r",
+"line_count": 1,
+"top": 493.416,
+"bottom": 493.296,
+"left": 183.48,
+"right": 183.485,
+"marks": []
+},
+{
+"order": 52,
+"kind": 0,
+"text": "[",
+"line_count": 1,
+"top": 493.416,
+"bottom": 493.296,
+"left": 200.76,
+"right": 200.766,
+"marks": []
+},
+{
+"order": 53,
+"kind": 0,
+"text": "]",
+"line_count": 1,
+"top": 493.416,
+"bottom": 493.296,
+"left": 213,
+"right": 213.006,
+"marks": []
+},
+{
+"order": 54,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 491.616,
+"bottom": 491.496,
+"left": 104.04,
+"right": 104.043,
+"marks": []
+},
+{
+"order": 55,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 491.616,
+"bottom": 491.496,
+"left": 107.04,
+"right": 107.044,
+"marks": []
+},
+{
+"order": 56,
+"kind": 0,
+"text": "r",
+"line_count": 1,
+"top": 491.616,
+"bottom": 491.496,
+"left": 126,
+"right": 126.004,
+"marks": []
+},
+{
+"order": 57,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 453.816,
+"bottom": 453.696,
+"left": 218.16,
+"right": 218.162,
+"marks": []
+},
+{
+"order": 58,
+"kind": 0,
+"text": "0n",
+"line_count": 1,
+"top": 453.816,
+"bottom": 445.536,
+"left": 149.16,
+"right": 149.165,
+"marks": []
+},
+{
+"order": 59,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 448.656,
+"bottom": 448.536,
+"left": 162.96,
+"right": 162.966,
+"marks": []
+},
+{
+"order": 60,
+"kind": 0,
+"text": "8",
+"line_count": 1,
+"top": 445.656,
+"bottom": 445.536,
+"left": 154.32,
+"right": 154.324,
+"marks": []
+},
+{
+"order": 61,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 423.816,
+"bottom": 423.696,
+"left": 218.16,
+"right": 218.162,
+"marks": []
+},
+{
+"order": 62,
+"kind": 0,
+"text": "0n",
+"line_count": 1,
+"top": 423.816,
+"bottom": 415.656,
+"left": 149.16,
+"right": 149.165,
+"marks": []
+},
+{
+"order": 63,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 421.416,
+"bottom": 421.296,
+"left": 403.56,
+"right": 403.566,
+"marks": []
+},
+{
+"order": 64,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 421.416,
+"bottom": 421.296,
+"left": 403.926,
+"right": 403.932,
+"marks": []
+},
+{
+"order": 65,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 421.416,
+"bottom": 421.296,
+"left": 444.96,
+"right": 444.965,
+"marks": []
+},
+{
+"order": 66,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 421.416,
+"bottom": 421.296,
+"left": 493.343,
+"right": 493.349,
+"marks": []
+},
+{
+"order": 67,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 418.776,
+"bottom": 418.656,
+"left": 162.96,
+"right": 162.966,
+"marks": []
+},
+{
+"order": 68,
+"kind": 0,
+"text": "9",
+"line_count": 1,
+"top": 415.776,
+"bottom": 415.656,
+"left": 154.32,
+"right": 154.324,
+"marks": []
+},
+{
+"order": 69,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 387.967,
+"right": 387.973,
+"marks": []
+},
+{
+"order": 70,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 388.319,
+"right": 388.328,
+"marks": []
+},
+{
+"order": 71,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 472.087,
+"right": 472.092,
+"marks": []
+},
+{
+"order": 72,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 472.439,
+"right": 472.447,
+"marks": []
+},
+{
+"order": 73,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 489.377,
+"right": 489.383,
+"marks": []
+},
+{
+"order": 74,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 489.731,
+"right": 489.737,
+"marks": []
+},
+{
+"order": 75,
+"kind": 0,
+"text": "a",
+"line_count": 1,
+"top": 406.416,
+"bottom": 406.296,
+"left": 517.439,
+"right": 517.445,
+"marks": []
+},
+{
+"order": 76,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 391.536,
+"bottom": 391.416,
+"left": 344.17,
+"right": 344.177,
+"marks": []
+},
+{
+"order": 77,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 376.536,
+"bottom": 376.416,
+"left": 322.703,
+"right": 322.709,
+"marks": []
+},
+{
+"order": 78,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 376.536,
+"bottom": 376.416,
+"left": 356.53,
+"right": 356.535,
+"marks": []
+},
+{
+"order": 79,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 361.656,
+"bottom": 361.536,
+"left": 351.611,
+"right": 351.616,
+"marks": []
+},
+{
+"order": 80,
+"kind": 0,
+"text": "W",
+"line_count": 1,
+"top": 361.656,
+"bottom": 361.536,
+"left": 352.559,
+"right": 352.571,
+"marks": []
+},
+{
+"order": 81,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 387.607,
+"right": 387.612,
+"marks": []
+},
+{
+"order": 82,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 387.959,
+"right": 387.967,
+"marks": []
+},
+{
+"order": 83,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 405.019,
+"right": 405.024,
+"marks": []
+},
+{
+"order": 84,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 405.719,
+"right": 405.727,
+"marks": []
+},
+{
+"order": 85,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 511.319,
+"right": 511.325,
+"marks": []
+},
+{
+"order": 86,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 331.776,
+"bottom": 331.656,
+"left": 511.685,
+"right": 511.69,
+"marks": []
+},
+{
+"order": 87,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 316.776,
+"bottom": 316.656,
+"left": 418.843,
+"right": 418.847,
+"marks": []
+},
+{
+"order": 88,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 310.176,
+"bottom": 310.056,
+"left": 134.787,
+"right": 134.794,
+"marks": []
+},
+{
+"order": 89,
+"kind": 0,
+"text": "h",
+"line_count": 1,
+"top": 301.896,
+"bottom": 301.776,
+"left": 319.464,
+"right": 319.471,
+"marks": []
+},
+{
+"order": 90,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 286.176,
+"bottom": 286.056,
+"left": 344.663,
+"right": 344.668,
+"marks": []
+},
+{
+"order": 91,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 286.176,
+"bottom": 286.056,
+"left": 345.017,
+"right": 345.023,
+"marks": []
+},
+{
+"order": 92,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 286.176,
+"bottom": 286.056,
+"left": 345.371,
+"right": 345.377,
+"marks": []
+},
+{
+"order": 93,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 286.176,
+"bottom": 286.056,
+"left": 427.687,
+"right": 427.692,
+"marks": []
+},
+{
+"order": 94,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 286.176,
+"bottom": 286.056,
+"left": 428.039,
+"right": 428.047,
+"marks": []
+},
+{
+"order": 95,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 285.336,
+"bottom": 285.216,
+"left": 89.88,
+"right": 89.883,
+"marks": []
+},
+{
+"order": 96,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 285.336,
+"bottom": 285.216,
+"left": 141.48,
+"right": 141.483,
+"marks": []
+},
+{
+"order": 97,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 280.296,
+"bottom": 280.176,
+"left": 96.6,
+"right": 96.606,
+"marks": []
+},
+{
+"order": 98,
+"kind": 0,
+"text": ";",
+"line_count": 1,
+"top": 280.296,
+"bottom": 280.176,
+"left": 144.24,
+"right": 144.243,
+"marks": []
+},
+{
+"order": 99,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 271.176,
+"bottom": 271.056,
+"left": 433.559,
+"right": 433.569,
+"marks": []
+},
+{
+"order": 100,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 271.176,
+"bottom": 271.056,
+"left": 443.759,
+"right": 443.765,
+"marks": []
+},
+{
+"order": 101,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 270.456,
+"bottom": 270.336,
+"left": 89.88,
+"right": 89.883,
+"marks": []
+},
+{
+"order": 102,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 270.456,
+"bottom": 270.336,
+"left": 183.12,
+"right": 183.122,
+"marks": []
+},
+{
+"order": 103,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 265.296,
+"bottom": 265.176,
+"left": 94.68,
+"right": 94.683,
+"marks": []
+},
+{
+"order": 104,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 265.296,
+"bottom": 265.176,
+"left": 138.24,
+"right": 138.247,
+"marks": []
+},
+{
+"order": 105,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 265.296,
+"bottom": 265.176,
+"left": 187.8,
+"right": 187.803,
+"marks": []
+},
+{
+"order": 106,
+"kind": 0,
+"text": ";",
+"line_count": 1,
+"top": 265.296,
+"bottom": 265.176,
+"left": 228.72,
+"right": 228.723,
+"marks": []
+},
+{
+"order": 107,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 256.296,
+"bottom": 256.176,
+"left": 362.999,
+"right": 363.002,
+"marks": []
+},
+{
+"order": 108,
+"kind": 0,
+"text": "s",
+"line_count": 1,
+"top": 256.296,
+"bottom": 256.176,
+"left": 404.279,
+"right": 404.284,
+"marks": []
+},
+{
+"order": 109,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 256.296,
+"bottom": 256.176,
+"left": 409.799,
+"right": 409.805,
+"marks": []
+},
+{
+"order": 110,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 255.456,
+"bottom": 255.336,
+"left": 118.32,
+"right": 118.322,
+"marks": []
+},
+{
+"order": 111,
+"kind": 0,
+"text": "0",
+"line_count": 1,
+"top": 255.456,
+"bottom": 255.336,
+"left": 202.56,
+"right": 202.562,
+"marks": []
+},
+{
+"order": 112,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 250.416,
+"bottom": 250.296,
+"left": 123.12,
+"right": 123.123,
+"marks": []
+},
+{
+"order": 113,
+"kind": 0,
+"text": "=",
+"line_count": 1,
+"top": 250.416,
+"bottom": 250.296,
+"left": 157.68,
+"right": 157.686,
+"marks": []
+},
+{
+"order": 114,
+"kind": 0,
+"text": ":",
+"line_count": 1,
+"top": 250.416,
+"bottom": 250.296,
+"left": 207.36,
+"right": 207.363,
+"marks": []
+},
+{
+"order": 115,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 250.416,
+"bottom": 250.296,
+"left": 238.08,
+"right": 238.083,
+"marks": []
+},
+{
+"order": 116,
+"kind": 0,
+"text": "t",
+"line_count": 1,
+"top": 226.416,
+"bottom": 226.296,
+"left": 343.344,
+"right": 343.348,
+"marks": []
+},
+{
+"order": 117,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 226.416,
+"bottom": 226.296,
+"left": 377.297,
+"right": 377.302,
+"marks": []
+},
+{
+"order": 118,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 226.416,
+"bottom": 226.296,
+"left": 377.65,
+"right": 377.657,
+"marks": []
+},
+{
+"order": 119,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 294.358,
+"right": 294.364,
+"marks": []
+},
+{
+"order": 120,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 447.118,
+"right": 447.128,
+"marks": []
+},
+{
+"order": 121,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 457.318,
+"right": 457.324,
+"marks": []
+},
+{
+"order": 122,
+"kind": 0,
+"text": "s",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 493.078,
+"right": 493.083,
+"marks": []
+},
+{
+"order": 123,
+"kind": 0,
+"text": "1",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 498.598,
+"right": 498.604,
+"marks": []
+},
+{
+"order": 124,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 509.646,
+"right": 509.651,
+"marks": []
+},
+{
+"order": 125,
+"kind": 0,
+"text": "w",
+"line_count": 1,
+"top": 211.416,
+"bottom": 211.296,
+"left": 509.998,
+"right": 510.006,
+"marks": []
+},
+{
+"order": 126,
+"kind": 0,
+"text": "m",
+"line_count": 1,
+"top": 196.536,
+"bottom": 196.416,
+"left": 483.838,
+"right": 483.848,
+"marks": []
+},
+{
+"order": 127,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 196.536,
+"bottom": 196.416,
+"left": 494.038,
+"right": 494.044,
+"marks": []
+},
+{
+"order": 128,
+"kind": 0,
+"text": "s",
+"line_count": 1,
+"top": 181.536,
+"bottom": 181.416,
+"left": 294.358,
+"right": 294.363,
+"marks": []
+},
+{
+"order": 129,
+"kind": 0,
+"text": "2",
+"line_count": 1,
+"top": 181.536,
+"bottom": 181.416,
+"left": 299.878,
+"right": 299.883,
+"marks": []
+},
+{
+"order": 130,
+"kind": 0,
+"text": ".",
+"line_count": 1,
+"top": 181.536,
+"bottom": 181.416,
+"left": 343.342,
+"right": 343.345,
+"marks": []
+},
+{
+"order": 131,
+"kind": 0,
+"text": "b",
+"line_count": 1,
+"top": 181.536,
+"bottom": 181.416,
+"left": 343.558,
+"right": 343.564,
+"marks": []
+},
+{
+"order": 132,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 181.536,
+"bottom": 181.416,
+"left": 343.924,
+"right": 343.93,
+"marks": []
+},
+{
+"order": 133,
+"kind": 1,
+"text": "A",
+"line_count": 1,
+"top": 132.816,
+"bottom": 132.696,
+"left": 353.64,
+"right": 353.649,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 134,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 132.816,
+"bottom": 132.696,
+"left": 401.28,
+"right": 401.286,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 135,
+"kind": 1,
+"text": "n",
+"line_count": 1,
+"top": 131.016,
+"bottom": 130.896,
+"left": 387.48,
+"right": 387.485,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 136,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 131.016,
+"bottom": 130.896,
+"left": 392.64,
+"right": 392.644,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 137,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 117.816,
+"bottom": 117.696,
+"left": 411.12,
+"right": 411.126,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 138,
+"kind": 1,
+"text": "R",
+"line_count": 1,
+"top": 72.936,
+"bottom": 72.816,
+"left": 353.64,
+"right": 353.648,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 139,
+"kind": 1,
+"text": "=",
+"line_count": 1,
+"top": 72.936,
+"bottom": 72.816,
+"left": 399.839,
+"right": 399.846,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 140,
+"kind": 1,
+"text": "(",
+"line_count": 1,
+"top": 72.936,
+"bottom": 72.816,
+"left": 449.159,
+"right": 449.165,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 141,
+"kind": 1,
+"text": "A",
+"line_count": 1,
+"top": 72.936,
+"bottom": 72.816,
+"left": 455.279,
+"right": 455.288,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 142,
+"kind": 1,
+"text": ")",
+"line_count": 1,
+"top": 72.936,
+"bottom": 72.816,
+"left": 487.799,
+"right": 487.805,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 143,
+"kind": 1,
+"text": "n",
+"line_count": 1,
+"top": 71.136,
+"bottom": 71.016,
+"left": 386.039,
+"right": 386.045,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 144,
+"kind": 1,
+"text": "2",
+"line_count": 1,
+"top": 71.136,
+"bottom": 71.016,
+"left": 391.2,
+"right": 391.204,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 53,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "v",
+"line_count": 1,
+"top": 629.376,
+"bottom": 629.256,
+"left": 221.646,
+"right": 221.652,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "a",
+"line_count": 1,
+"top": 629.376,
+"bottom": 629.256,
+"left": 222,
+"right": 222.006,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "V",
+"line_count": 1,
+"top": 604.536,
+"bottom": 604.416,
+"left": 196.56,
+"right": 196.569,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 604.536,
+"bottom": 604.416,
+"left": 238.321,
+"right": 238.326,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 4,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 579.576,
+"bottom": 579.456,
+"left": 340.68,
+"right": 340.686,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "V",
+"line_count": 1,
+"top": 554.736,
+"bottom": 554.616,
+"left": 409.08,
+"right": 409.089,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 529.776,
+"bottom": 529.656,
+"left": 392.041,
+"right": 392.047,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "o",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 104.529,
+"right": 104.535,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "T",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 105.481,
+"right": 105.489,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "V",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 152.521,
+"right": 152.53,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": ",",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 205.698,
+"right": 205.701,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 206.651,
+"right": 206.658,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 229.441,
+"right": 229.447,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "te",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 251.401,
+"right": 251.424,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 402.361,
+"right": 402.367,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "e",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 423.74,
+"right": 423.745,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "v",
+"line_count": 1,
+"top": 479.976,
+"bottom": 479.856,
+"left": 424.093,
+"right": 424.1,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "y",
+"line_count": 1,
+"top": 465.096,
+"bottom": 464.976,
+"left": 87.961,
+"right": 87.967,
+"marks": []
+},
+{
+"order": 18,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 379.416,
+"bottom": 379.296,
+"left": 343.441,
+"right": 343.447,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 19,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 379.416,
+"bottom": 379.296,
+"left": 365.66,
+"right": 365.665,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 20,
+"kind": 1,
+"text": "e",
+"line_count": 1,
+"top": 379.416,
+"bottom": 379.296,
+"left": 392.66,
+"right": 392.665,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 21,
+"kind": 1,
+"text": "v",
+"line_count": 1,
+"top": 379.416,
+"bottom": 379.296,
+"left": 393.014,
+"right": 393.02,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 22,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 364.416,
+"bottom": 364.296,
+"left": 247.802,
+"right": 247.808,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 23,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 364.416,
+"bottom": 364.296,
+"left": 339.142,
+"right": 339.147,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 24,
+"kind": 1,
+"text": "w",
+"line_count": 1,
+"top": 364.416,
+"bottom": 364.296,
+"left": 339.841,
+"right": 339.85,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 25,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 364.416,
+"bottom": 364.296,
+"left": 411.481,
+"right": 411.487,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 26,
+"kind": 1,
+"text": "y",
+"line_count": 1,
+"top": 349.536,
+"bottom": 349.416,
+"left": 118.562,
+"right": 118.568,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 27,
+"kind": 1,
+"text": "t",
+"line_count": 1,
+"top": 349.536,
+"bottom": 349.416,
+"left": 140.694,
+"right": 140.698,
+"marks": [
+"Колонтитул"
+]
+}
+]
+}
+]
+}

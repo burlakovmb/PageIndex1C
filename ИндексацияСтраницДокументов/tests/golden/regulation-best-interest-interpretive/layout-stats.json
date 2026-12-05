@@ -1,0 +1,149 @@
+{
+"schema": "docstats-1",
+"document": "regulation-best-interest-interpretive",
+"page_count": 28,
+"tolerance": {
+"float_relative": 0.000000001
+},
+"stats": {
+"symbols": 3663,
+"categories": [
+0,
+100,
+217,
+1809,
+918,
+0,
+28,
+24,
+215,
+8,
+113,
+231
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 27.6,
+"lines": 91,
+"blocks": 48
+},
+"pages": [
+{
+"page": 1,
+"symbols": 1012,
+"categories": [
+0,
+19,
+116,
+462,
+247,
+0,
+6,
+7,
+63,
+3,
+37,
+52
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 27.6,
+"lines": 25,
+"blocks": 14
+},
+{
+"page": 2,
+"symbols": 1096,
+"categories": [
+0,
+32,
+57,
+545,
+273,
+0,
+10,
+8,
+70,
+0,
+31,
+70
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 27.6,
+"lines": 33,
+"blocks": 17
+},
+{
+"page": 14,
+"symbols": 1513,
+"categories": [
+0,
+49,
+38,
+786,
+387,
+0,
+11,
+9,
+77,
+5,
+44,
+107
+],
+"percentiles": {
+"median": 12,
+"p25": 10.180285714285714285714285714285714285778571428571428571428571428571428571599999999999999999999999999785714285714285714285714285757142857142857142857142857,
+"p75": 12,
+"p90": 12
+},
+"baseline": 11.937777777777777777777777777777777777848765432098765432098765432098765432,
+"line_spacing": 27.6,
+"lines": 29,
+"blocks": 15
+},
+{
+"page": 28,
+"symbols": 42,
+"categories": [
+0,
+0,
+6,
+16,
+11,
+0,
+1,
+0,
+5,
+0,
+1,
+2
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 27.6,
+"lines": 4,
+"blocks": 2
+}
+]
+}
