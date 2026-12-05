@@ -1,0 +1,1037 @@
+{
+"schema": "blocks-1",
+"document": "q1-fy25-earnings",
+"page_count": 22,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "FOR\u0009IMMEDIATE\u0009RELEASE",
+"line_count": 1,
+"top": 774.176,
+"bottom": 759.492,
+"left": 49.5,
+"right": 174.924,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "February\u00095,\u00092025",
+"line_count": 1,
+"top": 751.676,
+"bottom": 736.992,
+"left": 49.5,
+"right": 131.988,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "THE\u0009WALT\u0009DISNEY\u0009COMPANY\u0009REPORTS FIRST\u0009QUARTER\u0009EARNINGS\u0009FOR\u0009FISCAL\u00092025",
+"line_count": 2,
+"top": 731.276,
+"bottom": 702.134,
+"left": 196.44,
+"right": 415.576,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "BURBANK,\u0009Calif.\u0009–\u0009The\u0009Walt\u0009Disney\u0009Company\u0009today\u0009reported\u0009earnings\u0009for\u0009its\u0009first\u0009fiscal\u0009quarter ended\u0009December\u000928,\u00092024.",
+"line_count": 2,
+"top": 696.476,
+"bottom": 667.392,
+"left": 49.5,
+"right": 532.828,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Financial\u0009Results\u0009for\u0009the\u0009Quarter:",
+"line_count": 1,
+"top": 661.676,
+"bottom": 646.934,
+"left": 49.5,
+"right": 214.08,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "• • • •",
+"line_count": 4,
+"top": 641.276,
+"bottom": 565.392,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "Revenues\u0009increased\u00095%\u0009for\u0009Q1\u0009to\u0009$24.7\u0009billion\u0009from\u0009$23.5\u0009billion\u0009in\u0009Q1\u0009fiscal\u00092024 Income\u0009before\u0009income\u0009taxes\u0009increased\u000927%\u0009for\u0009Q1\u0009to\u0009$3.7\u0009billion\u0009from\u0009$2.9\u0009billion\u0009in\u0009Q1\u0009fiscal\u00092024 Diluted\u0009earnings\u0009per\u0009share\u0009(EPS)\u0009increased\u000935%\u0009for\u0009Q1\u0009to\u0009$1.40\u0009from\u0009$1.04\u0009in\u0009Q1\u0009fiscal\u00092024 Total\u0009segment\u0009operating\u0009income(1)increased\u000931%\u0009for\u0009Q1\u0009to\u0009$5.1\u0009billion\u0009from\u0009$3.9\u0009billion\u0009in\u0009Q1\u0009fiscal 2024\u0009and\u0009adjusted\u0009EPS(1)increased\u000944%\u0009for\u0009Q1\u0009to\u0009$1.76\u0009from\u0009$1.22\u0009in\u0009Q1\u0009fiscal\u00092024",
+"line_count": 5,
+"top": 641.276,
+"bottom": 550.992,
+"left": 67.5,
+"right": 550.028,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "Key\u0009Points:",
+"line_count": 1,
+"top": 542.276,
+"bottom": 527.534,
+"left": 49.5,
+"right": 104.976,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 521.876,
+"bottom": 507.192,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "Entertainment:\u0009Segment\u0009operating\u0009income\u0009increased\u0009$0.8\u0009billion\u0009to\u0009$1.7\u0009billion",
+"line_count": 1,
+"top": 521.876,
+"bottom": 507.192,
+"left": 67.5,
+"right": 452.16,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "◦ ◦",
+"line_count": 2,
+"top": 501.769,
+"bottom": 464.963,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "Direct-to-Consumer\u0009operating\u0009income\u0009increased\u0009$431\u0009million\u0009to\u0009$293\u0009million Direct-to-Consumer\u0009advertising\u0009revenue\u0009declined\u00092%;\u0009excluding\u0009the\u0009Disney+\u0009Hotstar\u0009service\u0009in India(2),\u0009Direct-to-Consumer\u0009advertising\u0009revenue\u0009was\u0009up\u000916%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"line_count": 3,
+"top": 501.476,
+"bottom": 451.992,
+"left": 85.5,
+"right": 543.336,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "◦ ◦ ◦",
+"line_count": 3,
+"top": 446.569,
+"bottom": 389.363,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "178\u0009million\u0009Disney+\u0009and\u0009Hulu\u0009subscriptions,\u0009an\u0009increase\u0009of\u00090.9\u0009million\u0009vs.\u0009Q4\u0009fiscal\u00092024 125\u0009million\u0009Disney+\u0009subscribers,\u0009a\u0009decrease\u0009of\u00090.7\u0009million\u0009vs.\u0009Q4\u0009fiscal\u00092024",
+"line_count": 2,
+"top": 446.276,
+"bottom": 411.192,
+"left": 85.5,
+"right": 509.412,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "Content\u0009Sales/Licensing\u0009and\u0009Other\u0009operating\u0009income\u0009increased\u0009$536\u0009million\u0009to\u0009$312\u0009million driven\u0009by\u0009the\u0009performance\u0009ofMoana\u00092",
+"line_count": 2,
+"top": 405.476,
+"bottom": 376.392,
+"left": 85.5,
+"right": 530.952,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 370.676,
+"bottom": 355.992,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "Sports:\u0009Segment\u0009operating\u0009income\u0009increased\u0009$350\u0009million\u0009to\u0009$247\u0009million",
+"line_count": 1,
+"top": 370.676,
+"bottom": 355.992,
+"left": 67.5,
+"right": 424.848,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "◦",
+"line_count": 1,
+"top": 350.569,
+"bottom": 334.163,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "Domestic\u0009ESPN\u0009advertising\u0009revenue\u0009up\u000915%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"line_count": 1,
+"top": 350.276,
+"bottom": 335.592,
+"left": 85.5,
+"right": 384.552,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 329.876,
+"bottom": 315.192,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "Experiences:\u0009Segment\u0009operating\u0009income\u0009of\u0009$3.1\u0009billion\u0009comparable\u0009to\u0009Q1\u0009fiscal\u00092024,\u0009reflecting\u0009a\u00096 percentage-point\u0009adverse\u0009impact\u0009to\u0009year-over-year\u0009growth\u0009due\u0009to\u0009Hurricanes\u0009Milton\u0009and\u0009Helene (~$120\u0009million\u0009impact)\u0009and\u0009pre-opening\u0009expenses\u0009(~$75\u0009million\u0009impact\u0009in\u0009Q1\u0009fiscal\u00092025)\u0009driven\u0009by the\u0009launch\u0009of\u0009the\u0009Disney\u0009Treasure",
+"line_count": 4,
+"top": 329.876,
+"bottom": 271.992,
+"left": 67.5,
+"right": 547.08,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "◦",
+"line_count": 1,
+"top": 266.569,
+"bottom": 250.163,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "Domestic\u0009Parks\u0009&\u0009Experiences\u0009operating\u0009income\u0009declined\u00095%,\u0009reflecting\u0009a\u00099\u0009percentage-point adverse\u0009impact\u0009to\u0009year-over-year\u0009growth\u0009due\u0009to\u0009the\u0009hurricanes\u0009and\u0009cruise\u0009pre-opening\u0009expenses International\u0009Parks\u0009&\u0009Experiences\u0009operating\u0009income\u0009increased\u000928%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"line_count": 3,
+"top": 266.276,
+"bottom": 216.792,
+"left": 85.5,
+"right": 556.044,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "◦",
+"line_count": 1,
+"top": 231.769,
+"bottom": 215.363,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 24,
+"kind": 1,
+"text": "(1)Total\u0009segment\u0009operating\u0009income\u0009and\u0009diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009(also\u0009referred\u0009to\u0009as\u0009adjusted\u0009EPS)\u0009are\u0009non-GAAP\u0009financial measures.\u0009The\u0009most\u0009comparable\u0009GAAP\u0009measures\u0009are\u0009income\u0009before\u0009income\u0009taxes\u0009and\u0009diluted\u0009EPS,\u0009respectively.\u0009See\u0009the\u0009discussion\u0009on pages\u000917\u0009through\u000920\u0009for\u0009how\u0009we\u0009define\u0009and\u0009calculate\u0009these\u0009measures\u0009and\u0009a\u0009quantitative\u0009reconciliation\u0009thereof\u0009to\u0009the\u0009most\u0009directly comparable\u0009GAAP\u0009measures. (2)The\u0009Disney+\u0009Hotstar\u0009service\u0009in\u0009India\u0009had\u0009advertising\u0009revenue\u0009of\u0009approximately\u0009$15\u0009million\u0009in\u0009Q1\u0009fiscal\u00092025\u0009and\u0009$165\u0009million\u0009in\u0009Q1\u0009fiscal 2024.",
+"line_count": 6,
+"top": 110.655,
+"bottom": 44.357,
+"left": 49.5,
+"right": 554.224,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 25,
+"kind": 1,
+"text": "1",
+"line_count": 1,
+"top": 25.521,
+"bottom": 13.285,
+"left": 303.47,
+"right": 308.54,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Guidance\u0009and\u0009Outlook:",
+"line_count": 1,
+"top": 751.676,
+"bottom": 736.934,
+"left": 50,
+"right": 164.708,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Star\u0009India\u0009deconsolidated\u0009in\u0009Q1(1):",
+"line_count": 1,
+"top": 732.99,
+"bottom": 716.592,
+"left": 67.5,
+"right": 231.766,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "•",
+"line_count": 1,
+"top": 731.276,
+"bottom": 716.592,
+"left": 49.5,
+"right": 55.476,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "◦",
+"line_count": 1,
+"top": 711.169,
+"bottom": 694.763,
+"left": 67.5,
+"right": 71.604,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "Our\u0009India\u0009business\u0009will\u0009contribute\u0009$73\u0009million\u0009to\u0009Entertainment\u0009segment\u0009operating\u0009income\u0009in fiscal\u00092025,\u0009compared\u0009to\u0009$254\u0009million\u0009in\u0009the\u0009prior\u0009year;\u0009and\u0009$9\u0009million\u0009to\u0009Sports\u0009segment operating\u0009income,\u0009compared\u0009to\u0009a\u0009$636\u0009million\u0009loss\u0009in\u0009the\u0009prior\u0009year",
+"line_count": 3,
+"top": 710.876,
+"bottom": 667.392,
+"left": 85.5,
+"right": 537.708,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 0,
+"text": "◦",
+"line_count": 1,
+"top": 661.969,
+"bottom": 645.563,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "Equity\u0009loss\u0009from\u0009the\u0009India\u0009JV\u0009of\u0009$33\u0009million\u0009in\u0009Q1\u0009primarily\u0009due\u0009to\u0009the\u0009impact\u0009of\u0009purchase accounting;\u0009for\u0009the\u0009full\u0009year\u0009we\u0009expect\u0009an\u0009equity\u0009loss\u0009of\u0009roughly\u0009$300\u0009million\u0009driven\u0009by\u0009purchase accounting",
+"line_count": 3,
+"top": 661.676,
+"bottom": 618.192,
+"left": 85.5,
+"right": 552.996,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 612.476,
+"bottom": 597.792,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 8,
+"kind": 0,
+"text": "Q2\u0009Fiscal\u00092025:",
+"line_count": 1,
+"top": 612.476,
+"bottom": 597.792,
+"left": 67.5,
+"right": 141.156,
+"marks": []
+},
+{
+"order": 9,
+"kind": 0,
+"text": "◦ ◦",
+"line_count": 2,
+"top": 592.369,
+"bottom": 555.563,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 10,
+"kind": 0,
+"text": "Entertainment\u0009Direct-to-Consumer:\u0009Modest\u0009decline\u0009in\u0009Disney+\u0009subscribers\u0009compared\u0009to\u0009Q1 Sports:\u0009Segment\u0009operating\u0009income\u0009adversely\u0009impacted\u0009by\u0009approximately\u0009$100\u0009million\u0009due\u0009to college\u0009sports\u0009and\u0009one\u0009additional\u0009NFL\u0009game,\u0009and\u0009about\u0009$50\u0009million\u0009from\u0009exiting\u0009the\u0009Venu\u0009Sports JV",
+"line_count": 4,
+"top": 592.076,
+"bottom": 528.192,
+"left": 85.5,
+"right": 552.648,
+"marks": []
+},
+{
+"order": 11,
+"kind": 0,
+"text": "◦",
+"line_count": 1,
+"top": 522.769,
+"bottom": 506.363,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "Experiences:\u0009Disney\u0009Cruise\u0009Line\u0009pre-opening\u0009expense\u0009of\u0009approximately\u0009$40\u0009million",
+"line_count": 1,
+"top": 522.476,
+"bottom": 507.792,
+"left": 85.5,
+"right": 486.204,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "•",
+"line_count": 1,
+"top": 502.076,
+"bottom": 487.392,
+"left": 49.5,
+"right": 55.476,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "Fiscal\u0009Year\u00092025:",
+"line_count": 1,
+"top": 502.076,
+"bottom": 487.392,
+"left": 67.5,
+"right": 148.752,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "High-single\u0009digit\u0009adjusted\u0009EPS(2)growth\u0009compared\u0009to\u0009fiscal\u00092024 Approximately\u0009$15\u0009billion\u0009in\u0009cash\u0009provided\u0009by\u0009operations",
+"line_count": 2,
+"top": 483.39,
+"bottom": 446.592,
+"left": 85.5,
+"right": 394.874,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "◦ ◦ ◦",
+"line_count": 3,
+"top": 481.969,
+"bottom": 424.763,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "Entertainment:\u0009Double-digit\u0009percentage\u0009segment\u0009operating\u0009income\u0009growth,\u0009with\u0009an\u0009increase\u0009in Entertainment\u0009Direct-to-Consumer\u0009operating\u0009income\u0009of\u0009approximately\u0009$875\u0009million(3)",
+"line_count": 2,
+"top": 440.876,
+"bottom": 411.792,
+"left": 85.5,
+"right": 549.18,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "◦ ◦ ◦",
+"line_count": 3,
+"top": 406.369,
+"bottom": 349.163,
+"left": 67.5,
+"right": 71.604,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "Sports:\u000913%\u0009segment\u0009operating\u0009income\u0009growth Experiences:\u00096%\u0009to\u00098%\u0009segment\u0009operating\u0009income\u0009growth Disney\u0009Cruise\u0009Line\u0009pre-opening\u0009expense\u0009of\u0009~$200\u0009million",
+"line_count": 3,
+"top": 406.076,
+"bottom": 350.592,
+"left": 85.5,
+"right": 366.156,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "Message\u0009From\u0009Our\u0009CEO:",
+"line_count": 1,
+"top": 331.076,
+"bottom": 316.334,
+"left": 49.5,
+"right": 169.8,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "“Our\u0009results\u0009this\u0009quarter\u0009demonstrate\u0009Disney’s\u0009creative\u0009and\u0009financial\u0009strength\u0009as\u0009we\u0009advanced\u0009the strategic\u0009initiatives\u0009set\u0009in\u0009motion\u0009over\u0009the\u0009past\u0009two\u0009years,”\u0009said\u0009Robert\u0009A.\u0009Iger,\u0009Chief\u0009Executive\u0009Officer, The\u0009Walt\u0009Disney\u0009Company.\u0009“In\u0009fiscal\u0009Q1\u0009we\u0009saw\u0009outstanding\u0009box\u0009office\u0009performance\u0009from\u0009our\u0009studios, which\u0009had\u0009the\u0009top\u0009three\u0009movies\u0009of\u00092024;\u0009we\u0009further\u0009improved\u0009the\u0009profitability\u0009of\u0009our\u0009Entertainment\u0009DTC streaming\u0009businesses;\u0009we\u0009took\u0009an\u0009important\u0009step\u0009to\u0009advance\u0009ESPN’s\u0009digital\u0009strategy\u0009by\u0009adding\u0009an\u0009ESPN tile\u0009on\u0009Disney+;\u0009and\u0009our\u0009Experiences\u0009segment\u0009demonstrated\u0009its\u0009enduring\u0009appeal\u0009as\u0009we\u0009continue\u0009investing strategically\u0009across\u0009the\u0009globe.\u0009Overall,\u0009this\u0009quarter\u0009proved\u0009to\u0009be\u0009a\u0009strong\u0009start\u0009to\u0009the\u0009fiscal\u0009year,\u0009and\u0009we remain\u0009confident\u0009in\u0009our\u0009strategy\u0009for\u0009continued\u0009growth.”",
+"line_count": 8,
+"top": 310.676,
+"bottom": 195.192,
+"left": 49.5,
+"right": 564.996,
+"marks": []
+},
+{
+"order": 22,
+"kind": 1,
+"text": "(1)Q1\u0009fiscal\u00092025\u0009included\u0009approximately\u0009one\u0009and\u0009a\u0009half\u0009months\u0009of\u0009Star\u0009India\u0009operating\u0009results,\u0009whereas\u0009fiscal\u00092024\u0009included\u0009a\u0009full\u0009year\u0009of results.\u0009After\u0009November\u000914,\u00092024,\u0009we\u0009began\u0009recognizing\u0009our\u0009share\u0009of\u0009the\u0009India\u0009JV\u0009in\u0009“Equity\u0009in\u0009the\u0009income\u0009of\u0009investees.” (2)Diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009(also\u0009referred\u0009to\u0009as\u0009adjusted\u0009EPS)\u0009is\u0009a\u0009non-GAAP\u0009financial\u0009measure.\u0009The\u0009most\u0009comparable\u0009GAAP measure\u0009is\u0009diluted\u0009EPS.\u0009See\u0009the\u0009discussion\u0009on\u0009pages\u000917\u0009through\u000920\u0009for\u0009how\u0009we\u0009define\u0009and\u0009calculate\u0009this\u0009measure\u0009and\u0009why\u0009the\u0009Company\u0009is not\u0009providing\u0009the\u0009forward-looking\u0009quantitative\u0009reconciliation\u0009of\u0009diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009to\u0009the\u0009most\u0009comparable\u0009GAAP measure. (3)Including\u0009a\u0009comparison\u0009to\u0009an\u0009adverse\u0009impact\u0009of\u0009the\u0009Disney+\u0009Hotstar\u0009service\u0009in\u0009India\u0009of\u0009approximately\u0009$200\u0009million\u0009in\u0009the\u0009prior\u0009year.",
+"line_count": 7,
+"top": 123.355,
+"bottom": 46.257,
+"left": 49.5,
+"right": 560.367,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 23,
+"kind": 1,
+"text": "2",
+"line_count": 1,
+"top": 25.521,
+"bottom": 13.285,
+"left": 303.47,
+"right": 308.54,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 11,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Noncontrolling\u0009Interests",
+"line_count": 1,
+"top": 751.676,
+"bottom": 736.934,
+"left": 49.5,
+"right": 170.592,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009was\u0009as\u0009follows:",
+"line_count": 1,
+"top": 734.276,
+"bottom": 719.592,
+"left": 72,
+"right": 397.608,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "Quarter\u0009Ended",
+"line_count": 1,
+"top": 716.126,
+"bottom": 701.442,
+"left": 378.43,
+"right": 450.37,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 1,
+"text": "December\u000928, 2024",
+"line_count": 2,
+"top": 699.674,
+"bottom": 675.214,
+"left": 345.59,
+"right": 408.235,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "December\u000930, 2023",
+"line_count": 2,
+"top": 699.674,
+"bottom": 675.214,
+"left": 420.59,
+"right": 483.235,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 5,
+"kind": 1,
+"text": "Change",
+"line_count": 1,
+"top": 688.674,
+"bottom": 675.214,
+"left": 510.22,
+"right": 543.55,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 6,
+"kind": 1,
+"text": "($\u0009in\u0009millions) Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests",
+"line_count": 2,
+"top": 688.674,
+"bottom": 657.942,
+"left": 52.13,
+"right": 301.85,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 7,
+"kind": 1,
+"text": "$",
+"line_count": 1,
+"top": 672.626,
+"bottom": 657.942,
+"left": 343.88,
+"right": 352.676,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 8,
+"kind": 1,
+"text": "(90)\u0009 $",
+"line_count": 1,
+"top": 672.626,
+"bottom": 657.942,
+"left": 386.324,
+"right": 427.676,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "(240)",
+"line_count": 1,
+"top": 672.626,
+"bottom": 657.942,
+"left": 455.252,
+"right": 483.488,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 10,
+"kind": 1,
+"text": "63\u0009\u0009\u0009%",
+"line_count": 1,
+"top": 672.626,
+"bottom": 657.942,
+"left": 523.6,
+"right": 549.772,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 11,
+"kind": 0,
+"text": "The\u0009decrease\u0009in\u0009net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009was\u0009due\u0009to\u0009the\u0009comparison\u0009to accretion\u0009of\u0009NBC\u0009Universal’s\u0009interest\u0009in\u0009Hulu\u0009in\u0009the\u0009prior-year\u0009quarter.",
+"line_count": 2,
+"top": 648.126,
+"bottom": 619.042,
+"left": 49.5,
+"right": 550.314,
+"marks": []
+},
+{
+"order": 12,
+"kind": 0,
+"text": "Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009is\u0009determined\u0009on\u0009income\u0009after\u0009royalties\u0009and management\u0009fees,\u0009financing\u0009costs\u0009and\u0009income\u0009taxes,\u0009as\u0009applicable.",
+"line_count": 2,
+"top": 616.326,
+"bottom": 587.242,
+"left": 49.5,
+"right": 540.684,
+"marks": []
+},
+{
+"order": 13,
+"kind": 0,
+"text": "Cash\u0009from\u0009Operations",
+"line_count": 1,
+"top": 578.526,
+"bottom": 563.784,
+"left": 49.5,
+"right": 158.232,
+"marks": []
+},
+{
+"order": 14,
+"kind": 0,
+"text": "Cash\u0009provided\u0009by\u0009operations\u0009and\u0009free\u0009cash\u0009flow\u0009were\u0009as\u0009follows:Quarter\u0009Ended",
+"line_count": 1,
+"top": 561.126,
+"bottom": 528.292,
+"left": 72,
+"right": 450.37,
+"marks": []
+},
+{
+"order": 15,
+"kind": 0,
+"text": "December\u000928, 2024",
+"line_count": 2,
+"top": 526.524,
+"bottom": 502.064,
+"left": 345.59,
+"right": 408.235,
+"marks": []
+},
+{
+"order": 16,
+"kind": 0,
+"text": "December\u000930, 2023",
+"line_count": 2,
+"top": 526.524,
+"bottom": 502.064,
+"left": 420.59,
+"right": 483.235,
+"marks": []
+},
+{
+"order": 17,
+"kind": 0,
+"text": "Change",
+"line_count": 1,
+"top": 515.524,
+"bottom": 502.064,
+"left": 510.22,
+"right": 543.55,
+"marks": []
+},
+{
+"order": 18,
+"kind": 0,
+"text": "($\u0009in\u0009millions) Cash\u0009provided\u0009by\u0009operations Investments\u0009in\u0009parks,\u0009resorts\u0009and\u0009other\u0009property Free\u0009cash\u0009flow(1)",
+"line_count": 4,
+"top": 515.524,
+"bottom": 450.292,
+"left": 52.13,
+"right": 288.806,
+"marks": []
+},
+{
+"order": 19,
+"kind": 0,
+"text": "$",
+"line_count": 1,
+"top": 499.476,
+"bottom": 484.792,
+"left": 343.88,
+"right": 352.676,
+"marks": []
+},
+{
+"order": 20,
+"kind": 0,
+"text": "3,205\u0009\u0009\u0009 $ (2,466) 739 $",
+"line_count": 4,
+"top": 499.476,
+"bottom": 450.292,
+"left": 371.756,
+"right": 427.676,
+"marks": []
+},
+{
+"order": 21,
+"kind": 0,
+"text": "2,185\u0009\u0009\u0009 $ (1,299) 886 $",
+"line_count": 4,
+"top": 499.476,
+"bottom": 450.292,
+"left": 446.756,
+"right": 502.676,
+"marks": []
+},
+{
+"order": 22,
+"kind": 0,
+"text": "1,020 (1,167) (147)",
+"line_count": 3,
+"top": 499.476,
+"bottom": 450.292,
+"left": 521.756,
+"right": 561.776,
+"marks": []
+},
+{
+"order": 23,
+"kind": 0,
+"text": "$",
+"line_count": 1,
+"top": 464.976,
+"bottom": 450.292,
+"left": 343.88,
+"right": 352.676,
+"marks": []
+},
+{
+"order": 24,
+"kind": 0,
+"text": "(1)",
+"line_count": 1,
+"top": 441.5,
+"bottom": 433.546,
+"left": 72,
+"right": 79.235,
+"marks": []
+},
+{
+"order": 25,
+"kind": 0,
+"text": "Free\u0009cash\u0009flow\u0009is\u0009not\u0009a\u0009financial\u0009measure\u0009defined\u0009by\u0009GAAP.\u0009The\u0009most\u0009comparable\u0009GAAP\u0009measure\u0009is\u0009cash\u0009provided\u0009by operations.\u0009See\u0009the\u0009discussion\u0009on\u0009pages\u000917\u0009through\u000920.",
+"line_count": 2,
+"top": 440.071,
+"bottom": 415.835,
+"left": 85.5,
+"right": 558.05,
+"marks": []
+},
+{
+"order": 26,
+"kind": 0,
+"text": "Cash\u0009provided\u0009by\u0009operations\u0009increased\u0009$1.0\u0009billion\u0009to\u0009$3.2\u0009billion\u0009in\u0009the\u0009current\u0009quarter\u0009from\u0009$2.2 billion\u0009in\u0009the\u0009prior-year\u0009quarter\u0009driven\u0009by:",
+"line_count": 2,
+"top": 410.476,
+"bottom": 381.392,
+"left": 49.5,
+"right": 549.018,
+"marks": []
+},
+{
+"order": 27,
+"kind": 0,
+"text": "• Lower\u0009tax\u0009payments\u0009in\u0009the\u0009current\u0009quarter\u0009compared\u0009to\u0009the\u0009prior-year\u0009quarter\u0009due\u0009to\u0009payment\u0009of fiscal\u00092023\u0009U.S.\u0009federal\u0009and\u0009California\u0009state\u0009income\u0009taxes\u0009in\u0009the\u0009prior-year\u0009quarter\u0009that\u0009had\u0009been deferred\u0009pursuant\u0009to\u0009relief\u0009provided\u0009by\u0009the\u0009Internal\u0009Revenue\u0009Service\u0009and\u0009California\u0009Board\u0009of Equalization\u0009as\u0009a\u0009result\u0009of\u0009the\u00092023\u0009winter\u0009storms\u0009in\u0009California",
+"line_count": 4,
+"top": 378.676,
+"bottom": 320.792,
+"left": 72,
+"right": 564.036,
+"marks": []
+},
+{
+"order": 28,
+"kind": 0,
+"text": "• Higher\u0009operating\u0009income\u0009at\u0009Entertainment • Higher\u0009film\u0009and\u0009television\u0009production\u0009spending\u0009and\u0009the\u0009timing\u0009of\u0009payments\u0009for\u0009sports\u0009rights",
+"line_count": 2,
+"top": 318.076,
+"bottom": 285.992,
+"left": 72,
+"right": 530.964,
+"marks": []
+},
+{
+"order": 29,
+"kind": 1,
+"text": "11",
+"line_count": 1,
+"top": 25.521,
+"bottom": 13.285,
+"left": 300.94,
+"right": 311.07,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+},
+{
+"page": 22,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "PREPARED\u0009EARNINGS\u0009REMARKS\u0009AND\u0009CONFERENCE\u0009CALL\u0009INFORMATION",
+"line_count": 1,
+"top": 751.676,
+"bottom": 736.934,
+"left": 49.5,
+"right": 407.532,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "In\u0009conjunction\u0009with\u0009this\u0009release,\u0009The\u0009Walt\u0009Disney\u0009Company\u0009will\u0009post\u0009prepared\u0009management\u0009remarks (Executive\u0009Commentary)\u0009at\u0009www.disney.com/investors\u0009and\u0009will\u0009host\u0009a\u0009conference\u0009call\u0009today,\u0009February\u00095, 2025,\u0009at\u00098:30\u0009AM\u0009EST/5:30\u0009AM\u0009PST\u0009via\u0009a\u0009live\u0009Webcast.\u0009To\u0009access\u0009the\u0009Webcast\u0009go\u0009to\u0009www.disney.com/ investors.\u0009The\u0009Webcast\u0009replay\u0009will\u0009also\u0009be\u0009available\u0009on\u0009the\u0009site.",
+"line_count": 4,
+"top": 734.276,
+"bottom": 676.392,
+"left": 49.5,
+"right": 562.44,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 0,
+"text": "CONTACTS:",
+"line_count": 1,
+"top": 658.676,
+"bottom": 643.934,
+"left": 49.5,
+"right": 106.356,
+"marks": []
+},
+{
+"order": 3,
+"kind": 0,
+"text": "David\u0009Jefferson Corporate\u0009Communications 818-560-4832",
+"line_count": 3,
+"top": 629.876,
+"bottom": 586.392,
+"left": 49.5,
+"right": 183.828,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Carlos\u0009Gomez Investor\u0009Relations 818-560-1933",
+"line_count": 3,
+"top": 557.876,
+"bottom": 514.392,
+"left": 49.5,
+"right": 137.22,
+"marks": []
+},
+{
+"order": 5,
+"kind": 1,
+"text": "22",
+"line_count": 1,
+"top": 25.521,
+"bottom": 13.285,
+"left": 300.94,
+"right": 311.07,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+}
+]
+}
+]
+}

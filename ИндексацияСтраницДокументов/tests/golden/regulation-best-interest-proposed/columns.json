@@ -1,0 +1,120 @@
+{
+"schema": "columns-1",
+"document": "regulation-best-interest-proposed",
+"page_count": 408,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 72,
+"right": 543,
+"lines": 25
+}
+]
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 72,
+"right": 543,
+"lines": 23
+},
+{
+"left": 303,
+"right": 312,
+"lines": 1
+}
+]
+},
+{
+"page": 204,
+"columns": [
+{
+"left": 72,
+"right": 385.62,
+"lines": 1
+},
+{
+"left": 108,
+"right": 498.12,
+"lines": 1
+},
+{
+"left": 72,
+"right": 539.196,
+"lines": 1
+},
+{
+"left": 72,
+"right": 529.078,
+"lines": 1
+},
+{
+"left": 72,
+"right": 520.441,
+"lines": 1
+},
+{
+"left": 72,
+"right": 539.761,
+"lines": 1
+},
+{
+"left": 72,
+"right": 297.66,
+"lines": 1
+},
+{
+"left": 72,
+"right": 84.18,
+"lines": 3
+},
+{
+"left": 108,
+"right": 542.76,
+"lines": 29
+},
+{
+"left": 297,
+"right": 318,
+"lines": 1
+}
+]
+},
+{
+"page": 408,
+"columns": [
+{
+"left": 72,
+"right": 539.4,
+"lines": 15
+},
+{
+"left": 72,
+"right": 173.4,
+"lines": 1
+},
+{
+"left": 72,
+"right": 180.36,
+"lines": 1
+},
+{
+"left": 288,
+"right": 360.72,
+"lines": 2
+},
+{
+"left": 297,
+"right": 318,
+"lines": 1
+}
+]
+}
+]
+}

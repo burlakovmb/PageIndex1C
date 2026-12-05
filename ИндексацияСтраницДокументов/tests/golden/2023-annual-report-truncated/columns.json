@@ -1,0 +1,109 @@
+{
+"schema": "columns-1",
+"document": "2023-annual-report-truncated",
+"page_count": 50,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 161.643,
+"right": 329.279,
+"lines": 1
+},
+{
+"left": 71.841,
+"right": 518.013,
+"lines": 3
+},
+{
+"left": 71.841,
+"right": 119.138,
+"lines": 1
+},
+{
+"left": 71.841,
+"right": 351.954,
+"lines": 1
+}
+]
+},
+{
+"page": 2,
+"columns": []
+},
+{
+"page": 25,
+"columns": [
+{
+"left": 452.226,
+"right": 520.877,
+"lines": 1
+},
+{
+"left": 534.019,
+"right": 544.795,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 517.006,
+"lines": 5
+},
+{
+"left": 89.802,
+"right": 519.548,
+"lines": 93
+}
+]
+},
+{
+"page": 50,
+"columns": [
+{
+"left": 65.855,
+"right": 207.669,
+"lines": 1
+},
+{
+"left": 89.802,
+"right": 368.109,
+"lines": 1
+},
+{
+"left": 89.802,
+"right": 515.762,
+"lines": 4
+},
+{
+"left": 89.802,
+"right": 496.704,
+"lines": 4
+},
+{
+"left": 89.802,
+"right": 517.857,
+"lines": 14
+},
+{
+"left": 89.802,
+"right": 508.976,
+"lines": 7
+},
+{
+"left": 89.802,
+"right": 510.518,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 503.17,
+"lines": 2
+}
+]
+}
+]
+}

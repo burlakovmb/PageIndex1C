@@ -1,0 +1,1580 @@
+{
+"schema": "lines-1",
+"document": "q1-fy25-earnings",
+"page_count": 22,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": [
+{
+"text": "FOR\u0009IMMEDIATE\u0009RELEASE",
+"x": 49.5,
+"y": 762.75,
+"w": 125.424,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "February\u00095,\u00092025",
+"x": 49.5,
+"y": 740.25,
+"w": 82.488,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "THE\u0009WALT\u0009DISNEY\u0009COMPANY\u0009REPORTS",
+"x": 209.04,
+"y": 719.85,
+"w": 194.04,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "FIRST\u0009QUARTER\u0009EARNINGS\u0009FOR\u0009FISCAL\u00092025",
+"x": 196.44,
+"y": 705.45,
+"w": 219.136,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "BURBANK,\u0009Calif.\u0009–\u0009The\u0009Walt\u0009Disney\u0009Company\u0009today\u0009reported\u0009earnings\u0009for\u0009its\u0009first\u0009fiscal\u0009quarter",
+"x": 72,
+"y": 685.05,
+"w": 460.828,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "ended\u0009December\u000928,\u00092024.",
+"x": 49.5,
+"y": 670.65,
+"w": 134.596,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Financial\u0009Results\u0009for\u0009the\u0009Quarter:",
+"x": 49.5,
+"y": 650.25,
+"w": 164.58,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 629.85,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Revenues\u0009increased\u00095%\u0009for\u0009Q1\u0009to\u0009$24.7\u0009billion\u0009from\u0009$23.5\u0009billion\u0009in\u0009Q1\u0009fiscal\u00092024",
+"x": 67.5,
+"y": 629.85,
+"w": 395.804,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 609.45,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Income\u0009before\u0009income\u0009taxes\u0009increased\u000927%\u0009for\u0009Q1\u0009to\u0009$3.7\u0009billion\u0009from\u0009$2.9\u0009billion\u0009in\u0009Q1\u0009fiscal\u00092024",
+"x": 67.5,
+"y": 609.45,
+"w": 480.984,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 589.05,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Diluted\u0009earnings\u0009per\u0009share\u0009(EPS)\u0009increased\u000935%\u0009for\u0009Q1\u0009to\u0009$1.40\u0009from\u0009$1.04\u0009in\u0009Q1\u0009fiscal\u00092024",
+"x": 67.5,
+"y": 589.05,
+"w": 445.514,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Total\u0009segment\u0009operating\u0009income(1)increased\u000931%\u0009for\u0009Q1\u0009to\u0009$5.1\u0009billion\u0009from\u0009$3.9\u0009billion\u0009in\u0009Q1\u0009fiscal",
+"x": 67.5,
+"y": 568.65,
+"w": 482.528,
+"h": 16.398,
+"size": 11.925,
+"spans": 3
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 568.65,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "2024\u0009and\u0009adjusted\u0009EPS(1)increased\u000944%\u0009for\u0009Q1\u0009to\u0009$1.76\u0009from\u0009$1.22\u0009in\u0009Q1\u0009fiscal\u00092024",
+"x": 67.5,
+"y": 554.25,
+"w": 408.858,
+"h": 16.398,
+"size": 11.898,
+"spans": 3
+},
+{
+"text": "Key\u0009Points:",
+"x": 49.5,
+"y": 530.85,
+"w": 55.476,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 510.45,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Entertainment:\u0009Segment\u0009operating\u0009income\u0009increased\u0009$0.8\u0009billion\u0009to\u0009$1.7\u0009billion",
+"x": 67.5,
+"y": 510.45,
+"w": 384.66,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 490.05,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Direct-to-Consumer\u0009operating\u0009income\u0009increased\u0009$431\u0009million\u0009to\u0009$293\u0009million",
+"x": 85.5,
+"y": 490.05,
+"w": 374.22,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 469.65,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Direct-to-Consumer\u0009advertising\u0009revenue\u0009declined\u00092%;\u0009excluding\u0009the\u0009Disney+\u0009Hotstar\u0009service\u0009in",
+"x": 85.5,
+"y": 469.65,
+"w": 457.836,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "India(2),\u0009Direct-to-Consumer\u0009advertising\u0009revenue\u0009was\u0009up\u000916%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 455.25,
+"w": 382.212,
+"h": 16.398,
+"size": 11.904,
+"spans": 3
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 434.85,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "178\u0009million\u0009Disney+\u0009and\u0009Hulu\u0009subscriptions,\u0009an\u0009increase\u0009of\u00090.9\u0009million\u0009vs.\u0009Q4\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 434.85,
+"w": 423.912,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 414.45,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "125\u0009million\u0009Disney+\u0009subscribers,\u0009a\u0009decrease\u0009of\u00090.7\u0009million\u0009vs.\u0009Q4\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 414.45,
+"w": 365.016,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 394.05,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Content\u0009Sales/Licensing\u0009and\u0009Other\u0009operating\u0009income\u0009increased\u0009$536\u0009million\u0009to\u0009$312\u0009million",
+"x": 85.5,
+"y": 394.05,
+"w": 445.452,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "driven\u0009by\u0009the\u0009performance\u0009ofMoana\u00092",
+"x": 85.5,
+"y": 379.65,
+"w": 189.436,
+"h": 14.684,
+"size": 12,
+"spans": 2
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 359.25,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Sports:\u0009Segment\u0009operating\u0009income\u0009increased\u0009$350\u0009million\u0009to\u0009$247\u0009million",
+"x": 67.5,
+"y": 359.25,
+"w": 357.348,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 338.85,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Domestic\u0009ESPN\u0009advertising\u0009revenue\u0009up\u000915%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 338.85,
+"w": 299.052,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 318.45,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Experiences:\u0009Segment\u0009operating\u0009income\u0009of\u0009$3.1\u0009billion\u0009comparable\u0009to\u0009Q1\u0009fiscal\u00092024,\u0009reflecting\u0009a\u00096",
+"x": 67.5,
+"y": 318.45,
+"w": 479.58,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "percentage-point\u0009adverse\u0009impact\u0009to\u0009year-over-year\u0009growth\u0009due\u0009to\u0009Hurricanes\u0009Milton\u0009and\u0009Helene",
+"x": 67.5,
+"y": 304.05,
+"w": 470.316,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(~$120\u0009million\u0009impact)\u0009and\u0009pre-opening\u0009expenses\u0009(~$75\u0009million\u0009impact\u0009in\u0009Q1\u0009fiscal\u00092025)\u0009driven\u0009by",
+"x": 67.5,
+"y": 289.65,
+"w": 478.476,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "the\u0009launch\u0009of\u0009the\u0009Disney\u0009Treasure",
+"x": 67.5,
+"y": 275.25,
+"w": 163.996,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 254.85,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Domestic\u0009Parks\u0009&\u0009Experiences\u0009operating\u0009income\u0009declined\u00095%,\u0009reflecting\u0009a\u00099\u0009percentage-point",
+"x": 85.5,
+"y": 254.85,
+"w": 453.456,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "adverse\u0009impact\u0009to\u0009year-over-year\u0009growth\u0009due\u0009to\u0009the\u0009hurricanes\u0009and\u0009cruise\u0009pre-opening\u0009expenses",
+"x": 85.5,
+"y": 240.45,
+"w": 470.544,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 220.05,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "International\u0009Parks\u0009&\u0009Experiences\u0009operating\u0009income\u0009increased\u000928%\u0009vs.\u0009Q1\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 220.05,
+"w": 413.328,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(1)Total\u0009segment\u0009operating\u0009income\u0009and\u0009diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009(also\u0009referred\u0009to\u0009as\u0009adjusted\u0009EPS)\u0009are\u0009non-GAAP\u0009financial",
+"x": 49.5,
+"y": 105.085,
+"w": 483.385,
+"h": 12.298,
+"size": 8.96,
+"spans": 2
+},
+{
+"text": "measures.\u0009The\u0009most\u0009comparable\u0009GAAP\u0009measures\u0009are\u0009income\u0009before\u0009income\u0009taxes\u0009and\u0009diluted\u0009EPS,\u0009respectively.\u0009See\u0009the\u0009discussion\u0009on",
+"x": 60.3,
+"y": 90,
+"w": 488.457,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "pages\u000917\u0009through\u000920\u0009for\u0009how\u0009we\u0009define\u0009and\u0009calculate\u0009these\u0009measures\u0009and\u0009a\u0009quantitative\u0009reconciliation\u0009thereof\u0009to\u0009the\u0009most\u0009directly",
+"x": 60.3,
+"y": 79.2,
+"w": 477.396,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "comparable\u0009GAAP\u0009measures.",
+"x": 60.3,
+"y": 68.4,
+"w": 105.867,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "(2)The\u0009Disney+\u0009Hotstar\u0009service\u0009in\u0009India\u0009had\u0009advertising\u0009revenue\u0009of\u0009approximately\u0009$15\u0009million\u0009in\u0009Q1\u0009fiscal\u00092025\u0009and\u0009$165\u0009million\u0009in\u0009Q1\u0009fiscal",
+"x": 49.5,
+"y": 61.885,
+"w": 504.724,
+"h": 12.298,
+"size": 8.961,
+"spans": 2
+},
+{
+"text": "2024.",
+"x": 60.3,
+"y": 46.8,
+"w": 20.52,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "1",
+"x": 303.47,
+"y": 16,
+"w": 5.07,
+"h": 12.236,
+"size": 10,
+"spans": 1
+}
+]
+},
+{
+"page": 2,
+"lines": [
+{
+"text": "Guidance\u0009and\u0009Outlook:",
+"x": 50,
+"y": 740.25,
+"w": 114.708,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Star\u0009India\u0009deconsolidated\u0009in\u0009Q1(1):",
+"x": 67.5,
+"y": 719.85,
+"w": 164.266,
+"h": 16.398,
+"size": 11.793,
+"spans": 3
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 719.85,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 699.45,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Our\u0009India\u0009business\u0009will\u0009contribute\u0009$73\u0009million\u0009to\u0009Entertainment\u0009segment\u0009operating\u0009income\u0009in",
+"x": 85.5,
+"y": 699.45,
+"w": 452.208,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "fiscal\u00092025,\u0009compared\u0009to\u0009$254\u0009million\u0009in\u0009the\u0009prior\u0009year;\u0009and\u0009$9\u0009million\u0009to\u0009Sports\u0009segment",
+"x": 85.5,
+"y": 685.05,
+"w": 431.016,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "operating\u0009income,\u0009compared\u0009to\u0009a\u0009$636\u0009million\u0009loss\u0009in\u0009the\u0009prior\u0009year",
+"x": 85.5,
+"y": 670.65,
+"w": 328.116,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 650.25,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Equity\u0009loss\u0009from\u0009the\u0009India\u0009JV\u0009of\u0009$33\u0009million\u0009in\u0009Q1\u0009primarily\u0009due\u0009to\u0009the\u0009impact\u0009of\u0009purchase",
+"x": 85.5,
+"y": 650.25,
+"w": 431.628,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "accounting;\u0009for\u0009the\u0009full\u0009year\u0009we\u0009expect\u0009an\u0009equity\u0009loss\u0009of\u0009roughly\u0009$300\u0009million\u0009driven\u0009by\u0009purchase",
+"x": 85.5,
+"y": 635.85,
+"w": 467.496,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "accounting",
+"x": 85.5,
+"y": 621.45,
+"w": 53.544,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 601.05,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Q2\u0009Fiscal\u00092025:",
+"x": 67.5,
+"y": 601.05,
+"w": 73.656,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 580.65,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Entertainment\u0009Direct-to-Consumer:\u0009Modest\u0009decline\u0009in\u0009Disney+\u0009subscribers\u0009compared\u0009to\u0009Q1",
+"x": 85.5,
+"y": 580.65,
+"w": 444.912,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 560.25,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Sports:\u0009Segment\u0009operating\u0009income\u0009adversely\u0009impacted\u0009by\u0009approximately\u0009$100\u0009million\u0009due\u0009to",
+"x": 85.5,
+"y": 560.25,
+"w": 451.092,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "college\u0009sports\u0009and\u0009one\u0009additional\u0009NFL\u0009game,\u0009and\u0009about\u0009$50\u0009million\u0009from\u0009exiting\u0009the\u0009Venu\u0009Sports",
+"x": 85.5,
+"y": 545.85,
+"w": 467.148,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "JV",
+"x": 85.5,
+"y": 531.45,
+"w": 10.632,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 511.05,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Experiences:\u0009Disney\u0009Cruise\u0009Line\u0009pre-opening\u0009expense\u0009of\u0009approximately\u0009$40\u0009million",
+"x": 85.5,
+"y": 511.05,
+"w": 400.704,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 49.5,
+"y": 490.65,
+"w": 5.976,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Fiscal\u0009Year\u00092025:",
+"x": 67.5,
+"y": 490.65,
+"w": 81.252,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "High-single\u0009digit\u0009adjusted\u0009EPS(2)growth\u0009compared\u0009to\u0009fiscal\u00092024",
+"x": 85.5,
+"y": 470.25,
+"w": 309.374,
+"h": 16.398,
+"size": 11.886,
+"spans": 3
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 470.25,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 449.85,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Approximately\u0009$15\u0009billion\u0009in\u0009cash\u0009provided\u0009by\u0009operations",
+"x": 85.5,
+"y": 449.85,
+"w": 277.44,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 429.45,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Entertainment:\u0009Double-digit\u0009percentage\u0009segment\u0009operating\u0009income\u0009growth,\u0009with\u0009an\u0009increase\u0009in",
+"x": 85.5,
+"y": 429.45,
+"w": 463.68,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Entertainment\u0009Direct-to-Consumer\u0009operating\u0009income\u0009of\u0009approximately\u0009$875\u0009million(3)",
+"x": 85.5,
+"y": 415.05,
+"w": 416.341,
+"h": 16.398,
+"size": 11.915,
+"spans": 2
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 394.65,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Sports:\u000913%\u0009segment\u0009operating\u0009income\u0009growth",
+"x": 85.5,
+"y": 394.65,
+"w": 229.056,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 374.25,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Experiences:\u00096%\u0009to\u00098%\u0009segment\u0009operating\u0009income\u0009growth",
+"x": 85.5,
+"y": 374.25,
+"w": 280.656,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "◦",
+"x": 67.5,
+"y": 353.85,
+"w": 4.104,
+"h": 16.406,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Disney\u0009Cruise\u0009Line\u0009pre-opening\u0009expense\u0009of\u0009~$200\u0009million",
+"x": 85.5,
+"y": 353.85,
+"w": 275.52,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Message\u0009From\u0009Our\u0009CEO:",
+"x": 49.5,
+"y": 319.65,
+"w": 120.3,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "“Our\u0009results\u0009this\u0009quarter\u0009demonstrate\u0009Disney’s\u0009creative\u0009and\u0009financial\u0009strength\u0009as\u0009we\u0009advanced\u0009the",
+"x": 72,
+"y": 299.25,
+"w": 479.724,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "strategic\u0009initiatives\u0009set\u0009in\u0009motion\u0009over\u0009the\u0009past\u0009two\u0009years,”\u0009said\u0009Robert\u0009A.\u0009Iger,\u0009Chief\u0009Executive\u0009Officer,",
+"x": 49.5,
+"y": 284.85,
+"w": 498.852,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "The\u0009Walt\u0009Disney\u0009Company.\u0009“In\u0009fiscal\u0009Q1\u0009we\u0009saw\u0009outstanding\u0009box\u0009office\u0009performance\u0009from\u0009our\u0009studios,",
+"x": 49.5,
+"y": 270.45,
+"w": 498.732,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "which\u0009had\u0009the\u0009top\u0009three\u0009movies\u0009of\u00092024;\u0009we\u0009further\u0009improved\u0009the\u0009profitability\u0009of\u0009our\u0009Entertainment\u0009DTC",
+"x": 49.5,
+"y": 256.05,
+"w": 511.896,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "streaming\u0009businesses;\u0009we\u0009took\u0009an\u0009important\u0009step\u0009to\u0009advance\u0009ESPN’s\u0009digital\u0009strategy\u0009by\u0009adding\u0009an\u0009ESPN",
+"x": 49.5,
+"y": 241.65,
+"w": 502.512,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "tile\u0009on\u0009Disney+;\u0009and\u0009our\u0009Experiences\u0009segment\u0009demonstrated\u0009its\u0009enduring\u0009appeal\u0009as\u0009we\u0009continue\u0009investing",
+"x": 49.5,
+"y": 227.25,
+"w": 515.496,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "strategically\u0009across\u0009the\u0009globe.\u0009Overall,\u0009this\u0009quarter\u0009proved\u0009to\u0009be\u0009a\u0009strong\u0009start\u0009to\u0009the\u0009fiscal\u0009year,\u0009and\u0009we",
+"x": 49.5,
+"y": 212.85,
+"w": 504.852,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "remain\u0009confident\u0009in\u0009our\u0009strategy\u0009for\u0009continued\u0009growth.”",
+"x": 49.5,
+"y": 198.45,
+"w": 272.226,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(1)Q1\u0009fiscal\u00092025\u0009included\u0009approximately\u0009one\u0009and\u0009a\u0009half\u0009months\u0009of\u0009Star\u0009India\u0009operating\u0009results,\u0009whereas\u0009fiscal\u00092024\u0009included\u0009a\u0009full\u0009year\u0009of",
+"x": 49.5,
+"y": 117.785,
+"w": 499.223,
+"h": 12.298,
+"size": 8.961,
+"spans": 2
+},
+{
+"text": "results.\u0009After\u0009November\u000914,\u00092024,\u0009we\u0009began\u0009recognizing\u0009our\u0009share\u0009of\u0009the\u0009India\u0009JV\u0009in\u0009“Equity\u0009in\u0009the\u0009income\u0009of\u0009investees.”",
+"x": 58.5,
+"y": 102.7,
+"w": 437.454,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "(2)Diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009(also\u0009referred\u0009to\u0009as\u0009adjusted\u0009EPS)\u0009is\u0009a\u0009non-GAAP\u0009financial\u0009measure.\u0009The\u0009most\u0009comparable\u0009GAAP",
+"x": 49.5,
+"y": 96.185,
+"w": 486.902,
+"h": 12.298,
+"size": 8.96,
+"spans": 2
+},
+{
+"text": "measure\u0009is\u0009diluted\u0009EPS.\u0009See\u0009the\u0009discussion\u0009on\u0009pages\u000917\u0009through\u000920\u0009for\u0009how\u0009we\u0009define\u0009and\u0009calculate\u0009this\u0009measure\u0009and\u0009why\u0009the\u0009Company\u0009is",
+"x": 58.5,
+"y": 81.1,
+"w": 501.867,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "not\u0009providing\u0009the\u0009forward-looking\u0009quantitative\u0009reconciliation\u0009of\u0009diluted\u0009EPS\u0009excluding\u0009certain\u0009items\u0009to\u0009the\u0009most\u0009comparable\u0009GAAP",
+"x": 58.5,
+"y": 70.3,
+"w": 474.156,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "measure.",
+"x": 58.5,
+"y": 59.5,
+"w": 34.083,
+"h": 11.013,
+"size": 9,
+"spans": 1
+},
+{
+"text": "(3)Including\u0009a\u0009comparison\u0009to\u0009an\u0009adverse\u0009impact\u0009of\u0009the\u0009Disney+\u0009Hotstar\u0009service\u0009in\u0009India\u0009of\u0009approximately\u0009$200\u0009million\u0009in\u0009the\u0009prior\u0009year.",
+"x": 49.5,
+"y": 52.985,
+"w": 487.163,
+"h": 12.298,
+"size": 8.961,
+"spans": 2
+},
+{
+"text": "2",
+"x": 303.47,
+"y": 16,
+"w": 5.07,
+"h": 12.236,
+"size": 10,
+"spans": 1
+}
+]
+},
+{
+"page": 11,
+"lines": [
+{
+"text": "Noncontrolling\u0009Interests",
+"x": 49.5,
+"y": 740.25,
+"w": 121.092,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009was\u0009as\u0009follows:",
+"x": 72,
+"y": 722.85,
+"w": 325.608,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Quarter\u0009Ended",
+"x": 378.43,
+"y": 704.7,
+"w": 71.94,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "December\u000928,",
+"x": 345.59,
+"y": 689.2,
+"w": 62.645,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "December\u000930,",
+"x": 420.59,
+"y": 689.2,
+"w": 62.645,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "($\u0009in\u0009millions)",
+"x": 52.13,
+"y": 678.2,
+"w": 60.247,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "2024",
+"x": 365.73,
+"y": 678.2,
+"w": 22.308,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "2023",
+"x": 440.73,
+"y": 678.2,
+"w": 22.308,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "Change",
+"x": 510.22,
+"y": 678.2,
+"w": 33.33,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests",
+"x": 52.13,
+"y": 661.2,
+"w": 249.72,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "$",
+"x": 343.88,
+"y": 661.2,
+"w": 8.796,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(90)\u0009 $",
+"x": 386.324,
+"y": 661.2,
+"w": 41.352,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(240)",
+"x": 455.252,
+"y": 661.2,
+"w": 28.236,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "63\u0009\u0009\u0009%",
+"x": 523.6,
+"y": 661.2,
+"w": 26.172,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "The\u0009decrease\u0009in\u0009net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009was\u0009due\u0009to\u0009the\u0009comparison\u0009to",
+"x": 72,
+"y": 636.7,
+"w": 478.314,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "accretion\u0009of\u0009NBC\u0009Universal’s\u0009interest\u0009in\u0009Hulu\u0009in\u0009the\u0009prior-year\u0009quarter.",
+"x": 49.5,
+"y": 622.3,
+"w": 342.78,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Net\u0009income\u0009attributable\u0009to\u0009noncontrolling\u0009interests\u0009is\u0009determined\u0009on\u0009income\u0009after\u0009royalties\u0009and",
+"x": 72,
+"y": 604.9,
+"w": 468.684,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "management\u0009fees,\u0009financing\u0009costs\u0009and\u0009income\u0009taxes,\u0009as\u0009applicable.",
+"x": 49.5,
+"y": 590.5,
+"w": 325.356,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Cash\u0009from\u0009Operations",
+"x": 49.5,
+"y": 567.1,
+"w": 108.732,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Cash\u0009provided\u0009by\u0009operations\u0009and\u0009free\u0009cash\u0009flow\u0009were\u0009as\u0009follows:Quarter\u0009Ended",
+"x": 72,
+"y": 549.7,
+"w": 378.37,
+"h": 32.834,
+"size": 12,
+"spans": 2
+},
+{
+"text": "December\u000928,",
+"x": 345.59,
+"y": 516.05,
+"w": 62.645,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "December\u000930,",
+"x": 420.59,
+"y": 516.05,
+"w": 62.645,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "($\u0009in\u0009millions)",
+"x": 52.13,
+"y": 505.05,
+"w": 60.247,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "2024",
+"x": 365.73,
+"y": 505.05,
+"w": 22.308,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "2023",
+"x": 440.73,
+"y": 505.05,
+"w": 22.308,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "Change",
+"x": 510.22,
+"y": 505.05,
+"w": 33.33,
+"h": 13.46,
+"size": 11,
+"spans": 1
+},
+{
+"text": "Cash\u0009provided\u0009by\u0009operations",
+"x": 52.13,
+"y": 488.05,
+"w": 139.176,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "$",
+"x": 343.88,
+"y": 488.05,
+"w": 8.796,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "3,205\u0009\u0009\u0009 $",
+"x": 375.392,
+"y": 488.05,
+"w": 52.284,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "2,185\u0009\u0009\u0009 $",
+"x": 450.392,
+"y": 488.05,
+"w": 52.284,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "1,020",
+"x": 525.392,
+"y": 488.05,
+"w": 36.384,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Investments\u0009in\u0009parks,\u0009resorts\u0009and\u0009other\u0009property",
+"x": 52.13,
+"y": 470.8,
+"w": 236.676,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(2,466)",
+"x": 371.756,
+"y": 470.8,
+"w": 49.836,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(1,299)",
+"x": 446.756,
+"y": 470.8,
+"w": 49.836,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(1,167)",
+"x": 521.756,
+"y": 470.8,
+"w": 37.32,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Free\u0009cash\u0009flow(1)",
+"x": 52.13,
+"y": 453.55,
+"w": 78.831,
+"h": 16.398,
+"size": 11.566,
+"spans": 2
+},
+{
+"text": "$",
+"x": 343.88,
+"y": 453.55,
+"w": 8.796,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "739",
+"x": 384.464,
+"y": 453.55,
+"w": 20.964,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "$",
+"x": 418.88,
+"y": 453.55,
+"w": 8.796,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "886",
+"x": 459.464,
+"y": 453.55,
+"w": 20.964,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "$",
+"x": 493.88,
+"y": 453.55,
+"w": 8.796,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(147)",
+"x": 530.828,
+"y": 453.55,
+"w": 28.236,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(1)",
+"x": 72,
+"y": 435.311,
+"w": 7.235,
+"h": 7.954,
+"size": 6.5,
+"spans": 1
+},
+{
+"text": "Free\u0009cash\u0009flow\u0009is\u0009not\u0009a\u0009financial\u0009measure\u0009defined\u0009by\u0009GAAP.\u0009The\u0009most\u0009comparable\u0009GAAP\u0009measure\u0009is\u0009cash\u0009provided\u0009by",
+"x": 85.5,
+"y": 430.55,
+"w": 472.55,
+"h": 12.236,
+"size": 10,
+"spans": 1
+},
+{
+"text": "operations.\u0009See\u0009the\u0009discussion\u0009on\u0009pages\u000917\u0009through\u000920.",
+"x": 85.5,
+"y": 418.55,
+"w": 223.5,
+"h": 12.236,
+"size": 10,
+"spans": 1
+},
+{
+"text": "Cash\u0009provided\u0009by\u0009operations\u0009increased\u0009$1.0\u0009billion\u0009to\u0009$3.2\u0009billion\u0009in\u0009the\u0009current\u0009quarter\u0009from\u0009$2.2",
+"x": 72,
+"y": 399.05,
+"w": 477.018,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "billion\u0009in\u0009the\u0009prior-year\u0009quarter\u0009driven\u0009by:",
+"x": 49.5,
+"y": 384.65,
+"w": 202.896,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "• Lower\u0009tax\u0009payments\u0009in\u0009the\u0009current\u0009quarter\u0009compared\u0009to\u0009the\u0009prior-year\u0009quarter\u0009due\u0009to\u0009payment\u0009of",
+"x": 72,
+"y": 367.25,
+"w": 492.036,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "fiscal\u00092023\u0009U.S.\u0009federal\u0009and\u0009California\u0009state\u0009income\u0009taxes\u0009in\u0009the\u0009prior-year\u0009quarter\u0009that\u0009had\u0009been",
+"x": 85.5,
+"y": 352.85,
+"w": 471.12,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "deferred\u0009pursuant\u0009to\u0009relief\u0009provided\u0009by\u0009the\u0009Internal\u0009Revenue\u0009Service\u0009and\u0009California\u0009Board\u0009of",
+"x": 85.5,
+"y": 338.45,
+"w": 451.272,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Equalization\u0009as\u0009a\u0009result\u0009of\u0009the\u00092023\u0009winter\u0009storms\u0009in\u0009California",
+"x": 85.5,
+"y": 324.05,
+"w": 302.4,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "• Higher\u0009operating\u0009income\u0009at\u0009Entertainment",
+"x": 72,
+"y": 306.65,
+"w": 220.74,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "• Higher\u0009film\u0009and\u0009television\u0009production\u0009spending\u0009and\u0009the\u0009timing\u0009of\u0009payments\u0009for\u0009sports\u0009rights",
+"x": 72,
+"y": 289.25,
+"w": 458.964,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "11",
+"x": 300.94,
+"y": 16,
+"w": 10.13,
+"h": 12.236,
+"size": 10,
+"spans": 1
+}
+]
+},
+{
+"page": 22,
+"lines": [
+{
+"text": "PREPARED\u0009EARNINGS\u0009REMARKS\u0009AND\u0009CONFERENCE\u0009CALL\u0009INFORMATION",
+"x": 49.5,
+"y": 740.25,
+"w": 358.032,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "In\u0009conjunction\u0009with\u0009this\u0009release,\u0009The\u0009Walt\u0009Disney\u0009Company\u0009will\u0009post\u0009prepared\u0009management\u0009remarks",
+"x": 72,
+"y": 722.85,
+"w": 490.44,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(Executive\u0009Commentary)\u0009at\u0009www.disney.com/investors\u0009and\u0009will\u0009host\u0009a\u0009conference\u0009call\u0009today,\u0009February\u00095,",
+"x": 49.5,
+"y": 708.45,
+"w": 512.232,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "2025,\u0009at\u00098:30\u0009AM\u0009EST/5:30\u0009AM\u0009PST\u0009via\u0009a\u0009live\u0009Webcast.\u0009To\u0009access\u0009the\u0009Webcast\u0009go\u0009to\u0009www.disney.com/",
+"x": 49.5,
+"y": 694.05,
+"w": 495.04,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "investors.\u0009The\u0009Webcast\u0009replay\u0009will\u0009also\u0009be\u0009available\u0009on\u0009the\u0009site.",
+"x": 49.5,
+"y": 679.65,
+"w": 306.64,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "CONTACTS:",
+"x": 49.5,
+"y": 647.25,
+"w": 56.856,
+"h": 14.742,
+"size": 12,
+"spans": 1
+},
+{
+"text": "David\u0009Jefferson",
+"x": 49.5,
+"y": 618.45,
+"w": 74.904,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Corporate\u0009Communications",
+"x": 49.5,
+"y": 604.05,
+"w": 134.328,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "818-560-4832",
+"x": 49.5,
+"y": 589.65,
+"w": 68.184,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Carlos\u0009Gomez",
+"x": 49.5,
+"y": 546.45,
+"w": 67.008,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Investor\u0009Relations",
+"x": 49.5,
+"y": 532.05,
+"w": 87.72,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "818-560-1933",
+"x": 49.5,
+"y": 517.65,
+"w": 68.184,
+"h": 14.684,
+"size": 12,
+"spans": 1
+},
+{
+"text": "22",
+"x": 300.94,
+"y": 16,
+"w": 10.13,
+"h": 12.236,
+"size": 10,
+"spans": 1
+}
+]
+}
+]
+}

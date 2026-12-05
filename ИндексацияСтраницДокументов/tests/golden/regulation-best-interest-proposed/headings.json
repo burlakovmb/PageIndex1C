@@ -1,0 +1,28 @@
+{
+"schema": "headings-1",
+"document": "regulation-best-interest-proposed",
+"page_count": 408,
+"tolerance": {
+"score_relative": 0.000000001
+},
+"headings": [
+{
+"page": 1,
+"text": "Release No. 34-83062; File No. S7-07-18 RIN: 3235-AM35",
+"level": 1,
+"score": 100
+},
+{
+"page": 1,
+"text": "Regulation Best Interest",
+"level": 1,
+"score": 100
+},
+{
+"page": 408,
+"text": "§ 240.17a-4  Records to be preserved by certain exchange members, brokers and dealers.",
+"level": 1,
+"score": 100
+}
+]
+}

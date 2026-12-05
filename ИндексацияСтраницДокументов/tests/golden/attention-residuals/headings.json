@@ -1,0 +1,22 @@
+{
+"schema": "headings-1",
+"document": "attention-residuals",
+"page_count": 21,
+"tolerance": {
+"score_relative": 0.000000001
+},
+"headings": [
+{
+"page": 1,
+"text": "ATTENTIONRESIDUALS",
+"level": 2,
+"score": 100
+},
+{
+"page": 11,
+"text": "5.3Ablation Study",
+"level": 1,
+"score": 63.291139240506329113924050633
+}
+]
+}

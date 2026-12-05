@@ -1,0 +1,149 @@
+{
+"schema": "docstats-1",
+"document": "2023-annual-report",
+"page_count": 222,
+"tolerance": {
+"float_relative": 0.000000001
+},
+"stats": {
+"symbols": 2251,
+"categories": [
+0,
+60,
+322,
+1585,
+0,
+0,
+32,
+2,
+27,
+0,
+223,
+0
+],
+"percentiles": {
+"median": 8,
+"p25": 8,
+"p75": 10,
+"p90": 10
+},
+"baseline": 7.98236,
+"line_spacing": 10.97574,
+"lines": 116,
+"blocks": 104
+},
+"pages": [
+{
+"page": 1,
+"symbols": 143,
+"categories": [
+0,
+7,
+64,
+53,
+0,
+0,
+0,
+0,
+0,
+0,
+19,
+0
+],
+"percentiles": {
+"median": 17.9603,
+"p25": 8.98016,
+"p75": 23.9471,
+"p90": 23.9471
+},
+"baseline": 23.9471,
+"line_spacing": 70.3453,
+"lines": 6,
+"blocks": 5
+},
+{
+"page": 2,
+"symbols": 0,
+"categories": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"percentiles": {
+"median": null,
+"p25": null,
+"p75": null,
+"p90": null
+},
+"baseline": 0,
+"line_spacing": 0,
+"lines": 0,
+"blocks": 0
+},
+{
+"page": 111,
+"symbols": 1891,
+"categories": [
+0,
+49,
+253,
+1358,
+0,
+0,
+26,
+2,
+24,
+0,
+179,
+0
+],
+"percentiles": {
+"median": 7.98236,
+"p25": 7.98236,
+"p75": 9.97795,
+"p90": 9.97795
+},
+"baseline": 7.98236,
+"line_spacing": 10.97574,
+"lines": 106,
+"blocks": 97
+},
+{
+"page": 222,
+"symbols": 217,
+"categories": [
+0,
+4,
+5,
+174,
+0,
+0,
+6,
+0,
+3,
+0,
+25,
+0
+],
+"percentiles": {
+"median": 7.98236,
+"p25": 7.98236,
+"p75": 7.98236,
+"p90": 7.98236
+},
+"baseline": 7.98236,
+"line_spacing": 11.973,
+"lines": 4,
+"blocks": 2
+}
+]
+}

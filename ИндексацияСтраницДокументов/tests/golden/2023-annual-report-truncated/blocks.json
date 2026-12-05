@@ -1,0 +1,332 @@
+{
+"schema": "blocks-1",
+"document": "2023-annual-report-truncated",
+"page_count": 50,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "REPORT TO CONGRESS",
+"line_count": 1,
+"top": 689.331,
+"bottom": 675.362,
+"left": 161.643,
+"right": 329.279,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 0,
+"text": "110th",
+"line_count": 1,
+"top": 608.254,
+"bottom": 590.293,
+"left": 71.841,
+"right": 125.206,
+"marks": []
+},
+{
+"order": 2,
+"kind": 0,
+"text": "Annual Report of the Board of Governors of the Federal Reserve System",
+"line_count": 2,
+"top": 586.917,
+"bottom": 539.023,
+"left": 71.841,
+"right": 518.013,
+"marks": []
+},
+{
+"order": 3,
+"kind": 1,
+"text": "2023",
+"line_count": 1,
+"top": 144.28,
+"bottom": 126.319,
+"left": 71.841,
+"right": 119.138,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 4,
+"kind": 1,
+"text": "BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM",
+"line_count": 1,
+"top": 67.774,
+"bottom": 58.794,
+"left": 71.841,
+"right": 351.954,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 2,
+"blocks": []
+},
+{
+"page": 25,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "Financial Stability",
+"line_count": 1,
+"top": 752.511,
+"bottom": 743.531,
+"left": 452.226,
+"right": 520.877,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "19",
+"line_count": 1,
+"top": 752.511,
+"bottom": 743.531,
+"left": 534.019,
+"right": 544.795,
+"marks": [
+"Колонтитул",
+"НомерСтраницы"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "In turn, financial stress among households and businesses can lead to mounting losses at finan- cial institutions, creating an adverse feedback loop in which weaknesses among households, non- financial businesses, and financial institutions cause further declines in income and accelerate financial losses, potentially leading to financial instability and a sharp contraction in economic activity.",
+"line_count": 5,
+"top": 701.56,
+"bottom": 627.723,
+"left": 89.802,
+"right": 517.006,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 0,
+"text": "A commonly used measure of the financial position of households and businesses is the ratio of the combined total debt of nonfinan- cial businesses and households relative to gross domestic product (GDP). Total debt declined over the year, even as nominal GDP continued to grow in 2023, leaving the credit- to-GDP ratio close to its lowest level in 20 years (figure 3.4). This development sug- gests that, in the aggregate, households and businesses do not appear to have borrowed excessively.",
+"line_count": 12,
+"top": 605.771,
+"bottom": 420.181,
+"left": 89.802,
+"right": 289.161,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "Figure 3.4. Private nonfinancial-sector credit-to-GDP ratio, 1985–2023",
+"line_count": 2,
+"top": 600.347,
+"bottom": 581.389,
+"left": 323.286,
+"right": 477.247,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "Note: The shaded bars with top caps indicate periods of business recession as defined by the National Bureau of Economic Research: July 1990 to March 1991, March 2001 to November 2001, December 2007 to June 2009, and February 2020 to April 2020. GDP is gross domestic product.",
+"line_count": 6,
+"top": 420.06,
+"bottom": 367.177,
+"left": 323.286,
+"right": 510.173,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "Separate examination of business and house- hold borrowing yields some additional",
+"line_count": 2,
+"top": 398.23,
+"bottom": 372.287,
+"left": 89.802,
+"right": 290.159,
+"marks": []
+},
+{
+"order": 7,
+"kind": 1,
+"text": "insights. The gross leverage of large businesses—the ratio of debt to assets for all publicly traded nonfinancial firms—declined slightly but remained elevated by historical standards. Net leverage—the ratio of debt less cash to assets—showed a similar trend. The ability of public firms to service their debt, as measured by the interest coverage ratio, remained high by historical standards, in part reflecting solid earnings. The adverse effect of rising interest rates on the ability of businesses to service their debt continued to be muted, as corpo- rate bonds—which account for the majority of the debt of public firms—generally have fixed interest rates. Although businesses with floating-rate obligations experienced significant increases in interest expenses, earnings were sufficiently strong for most firms to handle these higher interest payments without stress.",
+"line_count": 13,
+"top": 366.3,
+"bottom": 164.746,
+"left": 89.802,
+"right": 519.548,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 8,
+"kind": 0,
+"text": "Source: Federal Reserve Board staff calculations based on Bureau of Economic Analysis, national income and product accounts, and Federal Reserve Board, Statistical Release Z.1, “Financial Accounts of the United States.”",
+"line_count": 5,
+"top": 361.19,
+"bottom": 317.287,
+"left": 323.286,
+"right": 509.783,
+"marks": []
+},
+{
+"order": 9,
+"kind": 1,
+"text": "Business credit quality declined slightly in 2023. The volume of downgrades exceeded the volume of upgrades, and default rates slightly increased. Nevertheless, both remained low by historical standards. Direct lending to nonfinancial businesses by private credit funds and other private",
+"line_count": 3,
+"top": 142.794,
+"bottom": 100.887,
+"left": 89.802,
+"right": 517.257,
+"marks": [
+"Колонтитул"
+]
+}
+]
+},
+{
+"page": 50,
+"blocks": [
+{
+"order": 0,
+"kind": 1,
+"text": "44110th Annual Report | 2023",
+"line_count": 1,
+"top": 752.511,
+"bottom": 743.531,
+"left": 65.855,
+"right": 207.669,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 1,
+"kind": 1,
+"text": "Bank Secrecy Act and Anti-Money-Laundering Compliance",
+"line_count": 1,
+"top": 701.496,
+"bottom": 690.52,
+"left": 89.802,
+"right": 368.109,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 2,
+"kind": 1,
+"text": "The Federal Reserve is responsible for examining institutions for compliance with the Bank Secrecy Act (BSA) and applicable anti-money-laundering (AML) laws and regulations and conducts such examinations in accordance with the FFIEC’sBank Secrecy Act/Anti-Money-Laundering Exami- nation Manual.",
+"line_count": 4,
+"top": 680.606,
+"bottom": 622.734,
+"left": 89.802,
+"right": 515.762,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 3,
+"kind": 0,
+"text": "During 2023, the Federal Reserve continued to participate in an ongoing interagency effort to update this manual. Many of the revisions are designed to emphasize and enhance the risk- focused approach to BSA/AML supervision and to continue to provide transparency into the BSA/AML and Office of Foreign Assets Control examination process.",
+"line_count": 4,
+"top": 600.782,
+"bottom": 542.91,
+"left": 89.802,
+"right": 496.704,
+"marks": []
+},
+{
+"order": 4,
+"kind": 0,
+"text": "The Anti-Money-Laundering Act of 2020 (AML Act) amended the Bank Secrecy Act, resulting in the most significant revision of the United States’ framework for anti-money-laundering and countering the financing of terrorism (AML/CFT) since 2001. The purpose of the act is to improve coordina- tion and information sharing; modernize AML/CFT laws; encourage technological innovations and the adoption of new technology; reinforce the risk-based approach to compliance; and establish uniform beneficial ownership information reporting requirements with a secure, nonpublic data- base for beneficial ownership information. The Federal Reserve continues to work with the U.S. Treasury, federal banking, and other agencies to implement the relevant sections of the AML Act.",
+"line_count": 8,
+"top": 520.959,
+"bottom": 399.228,
+"left": 89.802,
+"right": 517.857,
+"marks": []
+},
+{
+"order": 5,
+"kind": 0,
+"text": "The Federal Reserve continued to participate in the U.S. Treasury-led BSA Advisory Group, which includes representatives of regulatory agencies, law enforcement, and the financial services industry.",
+"line_count": 3,
+"top": 377.276,
+"bottom": 335.369,
+"left": 89.802,
+"right": 508.976,
+"marks": []
+},
+{
+"order": 6,
+"kind": 0,
+"text": "International Coordination on Sanctions, Anti-Money-Laundering, and Counter-Terrorism Financing",
+"line_count": 2,
+"top": 315.349,
+"bottom": 291.402,
+"left": 89.802,
+"right": 510.518,
+"marks": []
+},
+{
+"order": 7,
+"kind": 0,
+"text": "The Federal Reserve participated in a number of international coordination initiatives related to sanctions, money laundering, and terrorism financing. The Federal Reserve continued to monitor and share information with relevant groups regarding the changing sanctions landscape and, in particular, the ongoing global sanctions resulting from Russia’s invasion of Ukraine.",
+"line_count": 4,
+"top": 281.488,
+"bottom": 223.616,
+"left": 89.802,
+"right": 509.323,
+"marks": []
+},
+{
+"order": 8,
+"kind": 1,
+"text": "Additionally, the Federal Reserve has a long-standing role in the U.S. delegation to the intergovern- mental Financial Action Task Force and its working groups, contributing a banking supervisory per- spective to the formulation of international standards. The Federal Reserve also continued to par- ticipate in the work of the FSB that resulted in the publication of the October 2023 publication of the G–20 Roadmap for Enhancing Cross-border Payments Consolidated progress report for 2023.19",
+"line_count": 6,
+"top": 201.664,
+"bottom": 111.862,
+"left": 89.802,
+"right": 518.207,
+"marks": [
+"Колонтитул"
+]
+},
+{
+"order": 9,
+"kind": 1,
+"text": "19See https://www.fsb.org/2023/10/g20-roadmap-for-enhancing-cross-border-payments-consolidated-progress- report-for-2023/.",
+"line_count": 2,
+"top": 89.233,
+"bottom": 71.081,
+"left": 89.802,
+"right": 503.17,
+"marks": [
+"Колонтитул"
+]
+}
+]
+}
+]
+}

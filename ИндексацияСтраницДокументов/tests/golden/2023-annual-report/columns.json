@@ -1,0 +1,229 @@
+{
+"schema": "columns-1",
+"document": "2023-annual-report",
+"page_count": 222,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 161.643,
+"right": 329.279,
+"lines": 1
+},
+{
+"left": 71.841,
+"right": 518.013,
+"lines": 3
+},
+{
+"left": 71.841,
+"right": 119.138,
+"lines": 1
+},
+{
+"left": 71.841,
+"right": 351.954,
+"lines": 1
+}
+]
+},
+{
+"page": 2,
+"columns": []
+},
+{
+"page": 111,
+"columns": [
+{
+"left": 374.622,
+"right": 544.795,
+"lines": 1
+},
+{
+"left": 89.802,
+"right": 230.762,
+"lines": 1
+},
+{
+"left": 89.802,
+"right": 177.558,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 160.746,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 178.241,
+"lines": 8
+},
+{
+"left": 89.802,
+"right": 209.37,
+"lines": 3
+},
+{
+"left": 89.802,
+"right": 190.579,
+"lines": 3
+},
+{
+"left": 89.802,
+"right": 224.254,
+"lines": 1
+},
+{
+"left": 89.802,
+"right": 163.439,
+"lines": 4
+},
+{
+"left": 89.802,
+"right": 168.428,
+"lines": 4
+},
+{
+"left": 89.802,
+"right": 169.226,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 179.204,
+"lines": 4
+},
+{
+"left": 89.802,
+"right": 182.347,
+"lines": 2
+},
+{
+"left": 89.802,
+"right": 165.035,
+"lines": 2
+},
+{
+"left": 237.475,
+"right": 355.514,
+"lines": 2
+},
+{
+"left": 237.475,
+"right": 327.671,
+"lines": 8
+},
+{
+"left": 237.475,
+"right": 358.8,
+"lines": 3
+},
+{
+"left": 237.475,
+"right": 306.82,
+"lines": 2
+},
+{
+"left": 237.475,
+"right": 322.081,
+"lines": 9
+},
+{
+"left": 237.475,
+"right": 322.886,
+"lines": 2
+},
+{
+"left": 237.475,
+"right": 323.518,
+"lines": 3
+},
+{
+"left": 237.475,
+"right": 334.46,
+"lines": 2
+},
+{
+"left": 237.475,
+"right": 307.525,
+"lines": 4
+},
+{
+"left": 237.475,
+"right": 328.673,
+"lines": 3
+},
+{
+"left": 385.149,
+"right": 447.409,
+"lines": 4
+},
+{
+"left": 385.149,
+"right": 469.755,
+"lines": 3
+},
+{
+"left": 385.149,
+"right": 472.903,
+"lines": 4
+},
+{
+"left": 385.149,
+"right": 452.349,
+"lines": 2
+},
+{
+"left": 385.149,
+"right": 464.275,
+"lines": 2
+},
+{
+"left": 385.149,
+"right": 462.578,
+"lines": 2
+},
+{
+"left": 385.149,
+"right": 440.028,
+"lines": 4
+},
+{
+"left": 385.149,
+"right": 465.574,
+"lines": 2
+},
+{
+"left": 385.149,
+"right": 457.889,
+"lines": 4
+},
+{
+"left": 385.149,
+"right": 503.338,
+"lines": 2
+}
+]
+},
+{
+"page": 222,
+"columns": [
+{
+"left": 131.669,
+"right": 479.124,
+"lines": 2
+},
+{
+"left": 264.334,
+"right": 346.354,
+"lines": 2
+}
+]
+}
+]
+}

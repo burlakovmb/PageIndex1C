@@ -1,0 +1,385 @@
+{
+"schema": "columns-1",
+"document": "earthmover",
+"page_count": 12,
+"tolerance": {
+"bounds_pt": 0.1
+},
+"pages": [
+{
+"page": 1,
+"columns": [
+{
+"left": 66.459,
+"right": 543.262,
+"lines": 1
+},
+{
+"left": 122.083,
+"right": 494.569,
+"lines": 1
+},
+{
+"left": 192.977,
+"right": 323.616,
+"lines": 1
+},
+{
+"left": 336.344,
+"right": 427.499,
+"lines": 1
+},
+{
+"left": 140.095,
+"right": 480.376,
+"lines": 6
+},
+{
+"left": 53.798,
+"right": 118.235,
+"lines": 1
+},
+{
+"left": 53.798,
+"right": 292.894,
+"lines": 68
+},
+{
+"left": 316.812,
+"right": 555.917,
+"lines": 49
+},
+{
+"left": 297.66,
+"right": 314.34,
+"lines": 1
+}
+]
+},
+{
+"page": 2,
+"columns": [
+{
+"left": 53.798,
+"right": 292.902,
+"lines": 50
+},
+{
+"left": 125.526,
+"right": 220.329,
+"lines": 2
+},
+{
+"left": 282.447,
+"right": 292.901,
+"lines": 2
+},
+{
+"left": 100.079,
+"right": 246.621,
+"lines": 8
+},
+{
+"left": 316.812,
+"right": 555.918,
+"lines": 28
+},
+{
+"left": 322.72,
+"right": 390.706,
+"lines": 1
+},
+{
+"left": 401.971,
+"right": 470.755,
+"lines": 1
+},
+{
+"left": 489.549,
+"right": 542.477,
+"lines": 1
+},
+{
+"left": 319.08,
+"right": 553.64,
+"lines": 1
+},
+{
+"left": 357.798,
+"right": 514.927,
+"lines": 25
+},
+{
+"left": 330.828,
+"right": 384.687,
+"lines": 1
+},
+{
+"left": 404.447,
+"right": 468.276,
+"lines": 1
+},
+{
+"left": 484.688,
+"right": 545.244,
+"lines": 2
+},
+{
+"left": 342.626,
+"right": 530.096,
+"lines": 2
+},
+{
+"left": 297.66,
+"right": 314.34,
+"lines": 1
+}
+]
+},
+{
+"page": 6,
+"columns": [
+{
+"left": 53.798,
+"right": 292.901,
+"lines": 68
+},
+{
+"left": 66.629,
+"right": 85.758,
+"lines": 1
+},
+{
+"left": 100.341,
+"right": 143.87,
+"lines": 1
+},
+{
+"left": 158.453,
+"right": 219.237,
+"lines": 1
+},
+{
+"left": 231.524,
+"right": 250.653,
+"lines": 1
+},
+{
+"left": 265.236,
+"right": 280.071,
+"lines": 2
+},
+{
+"left": 117.228,
+"right": 124.808,
+"lines": 1
+},
+{
+"left": 129.824,
+"right": 144.34,
+"lines": 1
+},
+{
+"left": 158.924,
+"right": 171.198,
+"lines": 1
+},
+{
+"left": 183.485,
+"right": 202.614,
+"lines": 1
+},
+{
+"left": 217.198,
+"right": 250.653,
+"lines": 2
+},
+{
+"left": 62.764,
+"right": 191.767,
+"lines": 1
+},
+{
+"left": 55.123,
+"right": 62.704,
+"lines": 1
+},
+{
+"left": 67.72,
+"right": 82.236,
+"lines": 1
+},
+{
+"left": 96.82,
+"right": 140.348,
+"lines": 2
+},
+{
+"left": 154.932,
+"right": 167.044,
+"lines": 1
+},
+{
+"left": 179.331,
+"right": 198.46,
+"lines": 2
+},
+{
+"left": 213.044,
+"right": 225.318,
+"lines": 2
+},
+{
+"left": 237.605,
+"right": 245.186,
+"lines": 2
+},
+{
+"left": 250.202,
+"right": 264.718,
+"lines": 2
+},
+{
+"left": 279.301,
+"right": 291.576,
+"lines": 2
+},
+{
+"left": 53.798,
+"right": 156.66,
+"lines": 4
+},
+{
+"left": 162.417,
+"right": 190.972,
+"lines": 1
+},
+{
+"left": 62.718,
+"right": 70.298,
+"lines": 2
+},
+{
+"left": 75.314,
+"right": 89.83,
+"lines": 2
+},
+{
+"left": 104.414,
+"right": 116.527,
+"lines": 1
+},
+{
+"left": 128.814,
+"right": 254.725,
+"lines": 7
+},
+{
+"left": 269.309,
+"right": 283.982,
+"lines": 2
+},
+{
+"left": 53.798,
+"right": 205.902,
+"lines": 3
+},
+{
+"left": 104.333,
+"right": 156.007,
+"lines": 4
+},
+{
+"left": 162.607,
+"right": 254.645,
+"lines": 6
+},
+{
+"left": 53.798,
+"right": 193.506,
+"lines": 2
+},
+{
+"left": 60.479,
+"right": 82.236,
+"lines": 2
+},
+{
+"left": 86.471,
+"right": 165.066,
+"lines": 1
+},
+{
+"left": 171.721,
+"right": 215.404,
+"lines": 1
+},
+{
+"left": 234.35,
+"right": 286.218,
+"lines": 1
+},
+{
+"left": 95.175,
+"right": 186.314,
+"lines": 3
+},
+{
+"left": 198.573,
+"right": 216.256,
+"lines": 1
+},
+{
+"left": 226.218,
+"right": 286.218,
+"lines": 1
+},
+{
+"left": 316.812,
+"right": 555.913,
+"lines": 75
+},
+{
+"left": 326.927,
+"right": 545.8,
+"lines": 26
+},
+{
+"left": 297.66,
+"right": 314.34,
+"lines": 1
+}
+]
+},
+{
+"page": 12,
+"columns": [
+{
+"left": 53.798,
+"right": 292.894,
+"lines": 58
+},
+{
+"left": 53.798,
+"right": 155.75,
+"lines": 1
+},
+{
+"left": 53.798,
+"right": 199.661,
+"lines": 1
+},
+{
+"left": 316.812,
+"right": 555.912,
+"lines": 71
+},
+{
+"left": 297.66,
+"right": 314.34,
+"lines": 1
+}
+]
+}
+]
+}

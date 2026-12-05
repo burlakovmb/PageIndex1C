@@ -1,0 +1,149 @@
+{
+"schema": "docstats-1",
+"document": "q1-fy25-earnings",
+"page_count": 22,
+"tolerance": {
+"float_relative": 0.000000001
+},
+"stats": {
+"symbols": 7721,
+"categories": [
+0,
+396,
+461,
+5469,
+0,
+0,
+53,
+34,
+163,
+10,
+1067,
+68
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 17.25,
+"lines": 172,
+"blocks": 86
+},
+"pages": [
+{
+"page": 1,
+"symbols": 2624,
+"categories": [
+0,
+190,
+190,
+1746,
+0,
+0,
+26,
+16,
+53,
+6,
+366,
+31
+],
+"percentiles": {
+"median": 12,
+"p25": 11.903816793893129770992366412213740457992366412213740458015267175572519084,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 20.4,
+"lines": 52,
+"blocks": 26
+},
+{
+"page": 2,
+"symbols": 2924,
+"categories": [
+0,
+87,
+128,
+2190,
+0,
+0,
+10,
+10,
+57,
+4,
+414,
+24
+],
+"percentiles": {
+"median": 12,
+"p25": 9,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 15.085,
+"lines": 53,
+"blocks": 24
+},
+{
+"page": 11,
+"symbols": 1655,
+"categories": [
+0,
+86,
+53,
+1223,
+0,
+0,
+10,
+4,
+41,
+0,
+225,
+13
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 17.25,
+"lines": 54,
+"blocks": 30
+},
+{
+"page": 22,
+"symbols": 518,
+"categories": [
+0,
+33,
+90,
+310,
+0,
+0,
+7,
+4,
+12,
+0,
+62,
+0
+],
+"percentiles": {
+"median": 12,
+"p25": 12,
+"p75": 12,
+"p90": 12
+},
+"baseline": 12,
+"line_spacing": 14.4,
+"lines": 13,
+"blocks": 6
+}
+]
+}

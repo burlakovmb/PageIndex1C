@@ -98,6 +98,7 @@
   <commonModules>CommonModule.ИндексацияСтраницДокументовСборкаДереваСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовСтатистикаДокументаСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхПовтИсп</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовЦитатыКлиентСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовЮникодПовтИсп</commonModules>
   <httpServices>HTTPService.ИндексацияСтраницДокументов</httpServices>

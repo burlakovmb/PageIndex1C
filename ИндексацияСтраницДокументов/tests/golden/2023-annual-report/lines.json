@@ -1,0 +1,1075 @@
+{
+"schema": "lines-1",
+"document": "2023-annual-report",
+"page_count": 222,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": [
+{
+"text": "REPORT TO CONGRESS",
+"x": 161.643,
+"y": 679.748,
+"w": 167.636,
+"h": 13.969,
+"size": 13.969,
+"spans": 1
+},
+{
+"text": "110th",
+"x": 71.841,
+"y": 595.933,
+"w": 53.364,
+"h": 17.96,
+"size": 17.96,
+"spans": 1
+},
+{
+"text": "Annual Report of the Board of",
+"x": 71.841,
+"y": 570.489,
+"w": 334.378,
+"h": 23.947,
+"size": 23.947,
+"spans": 2
+},
+{
+"text": "Governors of the Federal Reserve System",
+"x": 71.841,
+"y": 546.542,
+"w": 446.171,
+"h": 23.947,
+"size": 23.947,
+"spans": 3
+},
+{
+"text": "2023",
+"x": 71.841,
+"y": 131.959,
+"w": 47.297,
+"h": 17.96,
+"size": 17.96,
+"spans": 1
+},
+{
+"text": "BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM",
+"x": 71.841,
+"y": 61.614,
+"w": 280.113,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+}
+]
+},
+{
+"page": 2,
+"lines": []
+},
+{
+"page": 111,
+"lines": [
+{
+"text": "Federal Reserve System Organization 105",
+"x": 374.622,
+"y": 746.351,
+"w": 170.173,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+},
+{
+"text": "Division of Financial Stability",
+"x": 89.802,
+"y": 686.982,
+"w": 140.961,
+"h": 10.976,
+"size": 10.976,
+"spans": 1
+},
+{
+"text": "Andreas W. Lehnert",
+"x": 89.802,
+"y": 653.999,
+"w": 87.756,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Skander J. Van den Heuvel",
+"x": 237.475,
+"y": 653.999,
+"w": 118.039,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Ceyhun Durdu",
+"x": 385.149,
+"y": 653.999,
+"w": 61.864,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Director",
+"x": 89.802,
+"y": 643.023,
+"w": 27.3,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Associate Director",
+"x": 237.475,
+"y": 643.023,
+"w": 63.697,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 385.149,
+"y": 643.023,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Michael T. Kiley",
+"x": 89.802,
+"y": 624.065,
+"w": 70.944,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Seung Jung Lee",
+"x": 237.475,
+"y": 624.065,
+"w": 69.846,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Alfonso Ventoso",
+"x": 385.149,
+"y": 624.065,
+"w": 71.842,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Deputy Director",
+"x": 89.802,
+"y": 613.089,
+"w": 53.799,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director",
+"x": 237.475,
+"y": 613.089,
+"w": 90.196,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director (as of",
+"x": 385.149,
+"y": 613.089,
+"w": 84.606,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "March 26, 2023)",
+"x": 385.149,
+"y": 602.113,
+"w": 59.466,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "William F. Bassett",
+"x": 89.802,
+"y": 594.131,
+"w": 80.971,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Chiara Scotti",
+"x": 237.475,
+"y": 594.131,
+"w": 58.67,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Adele Cecile Morris",
+"x": 385.149,
+"y": 583.155,
+"w": 87.754,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 583.155,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director (through",
+"x": 237.475,
+"y": 583.155,
+"w": 121.325,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "February 16, 2023)",
+"x": 237.475,
+"y": 572.179,
+"w": 67.846,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 572.179,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Elizabeth C. Klee",
+"x": 89.802,
+"y": 564.197,
+"w": 75.832,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "David Arseneau",
+"x": 237.475,
+"y": 553.221,
+"w": 69.345,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Todd Vermilyea",
+"x": 385.149,
+"y": 553.221,
+"w": 67.2,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 553.221,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 237.475,
+"y": 542.245,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 542.245,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "John W. Schindler",
+"x": 89.802,
+"y": 534.263,
+"w": 78.876,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Jose Berrospide",
+"x": 237.475,
+"y": 523.287,
+"w": 70.791,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Andrew M. Cohen",
+"x": 385.149,
+"y": 523.287,
+"w": 79.126,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director (through",
+"x": 89.802,
+"y": 523.287,
+"w": 119.569,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "February 1, 2023)",
+"x": 89.802,
+"y": 512.312,
+"w": 63.056,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director (as of",
+"x": 237.475,
+"y": 512.312,
+"w": 84.606,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Adviser",
+"x": 385.149,
+"y": 512.312,
+"w": 25.224,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "July 30, 2023)",
+"x": 237.475,
+"y": 501.336,
+"w": 50.686,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Namirembe E. Mukasa",
+"x": 89.802,
+"y": 493.353,
+"w": 100.777,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Fang Cai",
+"x": 237.475,
+"y": 482.378,
+"w": 38.916,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Associate Director and",
+"x": 89.802,
+"y": 482.378,
+"w": 79.021,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Chief of Staff",
+"x": 89.802,
+"y": 471.402,
+"w": 45.974,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director (as of",
+"x": 237.475,
+"y": 471.402,
+"w": 84.606,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "July 30, 2023)",
+"x": 237.475,
+"y": 460.426,
+"w": 50.686,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Division of Monetary Affairs",
+"x": 89.802,
+"y": 419.809,
+"w": 134.453,
+"h": 10.976,
+"size": 10.976,
+"spans": 1
+},
+{
+"text": "Trevor A. Reeve",
+"x": 89.802,
+"y": 386.924,
+"w": 69.898,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Christopher J. Gust",
+"x": 237.475,
+"y": 386.924,
+"w": 85.411,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Dan Li",
+"x": 385.149,
+"y": 386.924,
+"w": 27.938,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Director",
+"x": 89.802,
+"y": 375.948,
+"w": 27.3,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Associate Director",
+"x": 237.475,
+"y": 375.948,
+"w": 63.697,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 385.149,
+"y": 375.948,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "James A. Clouse",
+"x": 89.802,
+"y": 356.99,
+"w": 73.637,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Katherine Sickbert",
+"x": 237.475,
+"y": 356.99,
+"w": 84.114,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Elizabeth L. Marx",
+"x": 385.149,
+"y": 356.99,
+"w": 77.429,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Deputy Director",
+"x": 89.802,
+"y": 346.014,
+"w": 53.799,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Associate Director (as of",
+"x": 237.475,
+"y": 346.014,
+"w": 86.043,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 385.149,
+"y": 346.014,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "March 27, 2023)",
+"x": 237.475,
+"y": 335.038,
+"w": 59.466,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Rochelle M. Edge",
+"x": 89.802,
+"y": 327.056,
+"w": 78.626,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Andrew C. Meldrum",
+"x": 385.149,
+"y": 327.056,
+"w": 88.105,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Karen L. Brooks",
+"x": 237.475,
+"y": 316.08,
+"w": 71.243,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Deputy Director",
+"x": 89.802,
+"y": 316.08,
+"w": 53.799,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 385.149,
+"y": 316.08,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director",
+"x": 237.475,
+"y": 305.104,
+"w": 90.196,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Nellisha Ramdass",
+"x": 89.802,
+"y": 297.122,
+"w": 79.424,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Jane E. Ihrig",
+"x": 385.149,
+"y": 297.122,
+"w": 54.879,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Laura Lipscomb",
+"x": 237.475,
+"y": 286.146,
+"w": 69.846,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Deputy Director",
+"x": 89.802,
+"y": 286.146,
+"w": 53.799,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 286.146,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director",
+"x": 237.475,
+"y": 275.17,
+"w": 90.196,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Joshua Gallin",
+"x": 89.802,
+"y": 267.188,
+"w": 58.67,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Don H. Kim",
+"x": 385.149,
+"y": 267.188,
+"w": 50.089,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Zeynep Senyuz",
+"x": 237.475,
+"y": 256.212,
+"w": 66.604,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Secretary of the FOMC",
+"x": 89.802,
+"y": 256.212,
+"w": 78.776,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 256.212,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director",
+"x": 237.475,
+"y": 245.237,
+"w": 90.196,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "David H. Bowman",
+"x": 89.802,
+"y": 237.254,
+"w": 78.377,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Edward M. Nelson",
+"x": 385.149,
+"y": 237.254,
+"w": 80.425,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Rebecca E. Zarutskie",
+"x": 237.475,
+"y": 226.278,
+"w": 96.985,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 226.278,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 226.278,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Deputy Associate Director",
+"x": 237.475,
+"y": 215.303,
+"w": 90.196,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Margaret G. DeBoer",
+"x": 89.802,
+"y": 207.32,
+"w": 89.402,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Robert J. Tetlow",
+"x": 385.149,
+"y": 207.32,
+"w": 72.74,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Brian Bonis",
+"x": 237.475,
+"y": 196.345,
+"w": 51.287,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 196.345,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 196.345,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 237.475,
+"y": 185.369,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "J. David Lopez-Salido",
+"x": 89.802,
+"y": 177.387,
+"w": 92.545,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Annette Vissing-Jorgensen",
+"x": 385.149,
+"y": 177.387,
+"w": 118.189,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Giovanni Favara",
+"x": 237.475,
+"y": 166.411,
+"w": 70.05,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 166.411,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Adviser",
+"x": 385.149,
+"y": 166.411,
+"w": 49.967,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director",
+"x": 237.475,
+"y": 155.435,
+"w": 62.26,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Matthew M. Luecke",
+"x": 89.802,
+"y": 147.453,
+"w": 89.504,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Mark A. Carlson",
+"x": 385.149,
+"y": 147.453,
+"w": 72.637,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Benjamin Johannsen",
+"x": 237.475,
+"y": 136.477,
+"w": 91.198,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 136.477,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Adviser",
+"x": 385.149,
+"y": 136.477,
+"w": 25.224,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Assistant Director (as of",
+"x": 237.475,
+"y": 125.501,
+"w": 84.606,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Min Wei",
+"x": 89.802,
+"y": 117.519,
+"w": 36.322,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "March 12, 2023)",
+"x": 237.475,
+"y": 114.525,
+"w": 59.466,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Senior Associate Director",
+"x": 89.802,
+"y": 106.543,
+"w": 88.44,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Keith Kudrycki",
+"x": 237.475,
+"y": 95.567,
+"w": 65.608,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Eric C. Engstrom",
+"x": 89.802,
+"y": 87.585,
+"w": 75.234,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Assistant Director (as of",
+"x": 237.475,
+"y": 84.592,
+"w": 84.606,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Associate Director",
+"x": 89.802,
+"y": 76.609,
+"w": 63.697,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "May 7, 2023)",
+"x": 237.475,
+"y": 73.616,
+"w": 47.135,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+}
+]
+},
+{
+"page": 222,
+"lines": [
+{
+"text": "Find other Federal Reserve Board publications at www.federalreserve.gov/publications/default.htm,",
+"x": 131.669,
+"y": 163.389,
+"w": 347.455,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "or visit our website to learn more about the Board and how to connect with us on social media.",
+"x": 139.47,
+"y": 153.411,
+"w": 331.824,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "www.federalreserve.gov",
+"x": 264.334,
+"y": 73.587,
+"w": 82.02,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "0824",
+"x": 295.75,
+"y": 61.614,
+"w": 19.158,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+}
+]
+}
+]
+}
