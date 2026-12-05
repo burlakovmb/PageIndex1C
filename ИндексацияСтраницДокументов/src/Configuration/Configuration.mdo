@@ -97,9 +97,9 @@
   <commonModules>CommonModule.ИндексацияСтраницДокументовПереопределяемый</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовСборкаДереваСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовСтатистикаДокументаСервер</commonModules>
-  <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхСервер</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхПовтИсп</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовЦитатыКлиентСервер</commonModules>
-  <commonModules>CommonModule.ИндексацияСтраницДокументовЮникодСервер</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовЮникодПовтИсп</commonModules>
   <httpServices>HTTPService.ИндексацияСтраницДокументов</httpServices>
   <scheduledJobs>ScheduledJob.ОбработкаЗаданийИндексации</scheduledJobs>
   <scheduledJobs>ScheduledJob.ОчисткаСобытийДиалогов</scheduledJobs>

@@ -19,8 +19,8 @@
   <content>CommonModule.ИндексацияСтраницДокументовPDFШрифтыСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовPDFТекстСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовPDFСпаныСервер</content>
-  <content>CommonModule.ИндексацияСтраницДокументовЮникодСервер</content>
-  <content>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовЮникодПовтИсп</content>
+  <content>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхПовтИсп</content>
   <content>CommonModule.ИндексацияСтраницДокументовМакетСтрокиСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовМакетКолонкиСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовМакетБлокиСервер</content>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad470a7f-7b15-461d-84ca-938ab34e2c8b">
-  <name>ИндексацияСтраницДокументовЮникодСервер</name>
+  <name>ИндексацияСтраницДокументовЮникодПовтИсп</name>
   <synonym>
     <key>ru</key>
     <value>Индексация страниц документов: Юникод (сервер)</value>
@@ -8,4 +8,5 @@
   <server>true</server>
   <externalConnection>true</externalConnection>
   <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <returnValuesReuse>DuringSession</returnValuesReuse>
 </mdclass:CommonModule>
