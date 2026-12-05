@@ -1,0 +1,1013 @@
+{
+"schema": "lines-1",
+"document": "regulation-best-interest-proposed",
+"page_count": 408,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": [
+{
+"text": "Conformed to Federal Register version",
+"x": 347.4,
+"y": 708.96,
+"w": 195.6,
+"h": 16.068,
+"size": 12,
+"spans": 1
+},
+{
+"text": "SECURITIES AND EXCHANGE COMMISSION",
+"x": 72,
+"y": 681.36,
+"w": 264.36,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "17 CFR Part 240",
+"x": 72,
+"y": 653.76,
+"w": 92.28,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Release No. 34-83062; File No. S7-07-18",
+"x": 72,
+"y": 626.16,
+"w": 205.92,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "RIN: 3235-AM35",
+"x": 72,
+"y": 598.56,
+"w": 88.92,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Regulation Best Interest",
+"x": 72,
+"y": 570.96,
+"w": 126.96,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "AGENCY:Securities and Exchange Commission.",
+"x": 72,
+"y": 543.6,
+"w": 255.6,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "ACTION:Proposed rule.",
+"x": 72,
+"y": 516,
+"w": 130.32,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "SUMMARY:We are proposing a new rule under the Securities Exchange Act of 1934",
+"x": 72,
+"y": 488.4,
+"w": 422.16,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "(“Exchange Act”) establishing a standard of conduct for broker-dealers and natural persons who",
+"x": 72,
+"y": 460.8,
+"w": 464.76,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "are associated persons of a broker-dealer when making a recommendation of any securities",
+"x": 72,
+"y": 433.2,
+"w": 440.159,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "transaction or investment strategy involving securities to a retail customer.  The proposed",
+"x": 72,
+"y": 405.6,
+"w": 432.48,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "standard of conduct is to act in the best interest of the retail customer at the time a",
+"x": 72,
+"y": 378,
+"w": 395.88,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "recommendation is made without placing the financial or other interest of the broker-dealer or",
+"x": 72,
+"y": 350.4,
+"w": 454.44,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "natural person who is an associated person making the recommendation ahead of the interest of",
+"x": 72,
+"y": 322.8,
+"w": 460.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "the retail customer (“Regulation Best Interest”).",
+"x": 72,
+"y": 295.2,
+"w": 238.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "DATES:Comments should be received on or before August 7, 2018.",
+"x": 72,
+"y": 267.6,
+"w": 339.36,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "ADDRESSES:Comments may be submitted by any of the following methods:",
+"x": 72,
+"y": 240,
+"w": 386.761,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "Electronic Comments:",
+"x": 72,
+"y": 212.4,
+"w": 110.64,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Use the Commission’s Internet comment form",
+"x": 108,
+"y": 183.84,
+"w": 225.84,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 72,
+"y": 183.84,
+"w": 8.52,
+"h": 14.7,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(http://www.sec.gov/rules/proposed.shtml); or",
+"x": 108,
+"y": 155.4,
+"w": 225,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Send an e-mail to rule-comments@sec.gov.  Please include File Number S7-07-18 on the",
+"x": 108,
+"y": 126.84,
+"w": 432,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 72,
+"y": 126.84,
+"w": 8.52,
+"h": 14.7,
+"size": 12,
+"spans": 1
+},
+{
+"text": "subject line.",
+"x": 108,
+"y": 98.4,
+"w": 63.96,
+"h": 15.768,
+"size": 12,
+"spans": 1
+}
+]
+},
+{
+"page": 2,
+"lines": [
+{
+"text": "Paper Comments:",
+"x": 72,
+"y": 709.2,
+"w": 88.68,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Send paper comments to Brent J. Fields, Secretary, Securities and Exchange",
+"x": 108,
+"y": 680.64,
+"w": 369.239,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "•",
+"x": 72,
+"y": 680.64,
+"w": 8.52,
+"h": 14.7,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Commission, 100 F Street, NE, Washington, DC 20549-1090.",
+"x": 108,
+"y": 652.2,
+"w": 300.96,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "All submissions should refer to File Number S7-07-18. This file number should be",
+"x": 108,
+"y": 624.6,
+"w": 399.96,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "included on the subject line if e-mail is used.  To help the Commission process and review your",
+"x": 72,
+"y": 597,
+"w": 462.12,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "comments more efficiently, please use only one method.  The Commission will post all",
+"x": 72,
+"y": 569.4,
+"w": 422.04,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "comments on the Commission’s Internet website (http://www.sec.gov/rules/proposed.shtml).",
+"x": 72,
+"y": 541.8,
+"w": 448.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Comments also are available for website viewing and printing in the Commission’s Public",
+"x": 72,
+"y": 514.2,
+"w": 437.16,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Reference Room, 100 F Street, NE, Washington, DC 20549, on official business days between",
+"x": 72,
+"y": 486.6,
+"w": 457.44,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "the hours of 10:00 am and 3:00 pm.  All comments received will be posted without change.",
+"x": 72,
+"y": 459,
+"w": 444.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Persons submitting comments are cautioned that we do not redact or edit personal identifying",
+"x": 72,
+"y": 431.4,
+"w": 451.2,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "information from comment submissions.  You should submit only information that you wish to",
+"x": 72,
+"y": 403.8,
+"w": 459.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "make publicly available.",
+"x": 72,
+"y": 376.2,
+"w": 123.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Studies, memoranda, or other substantive items may be added by the Commission or staff",
+"x": 108,
+"y": 348.6,
+"w": 433.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "to the comment file during this rulemaking.  A notification of the inclusion in the comment file",
+"x": 72,
+"y": 321,
+"w": 459.121,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "of any such materials will be made available on the Commission’s website.  To ensure direct",
+"x": 72,
+"y": 293.4,
+"w": 448.08,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "electronic receipt of such notifications, sign up through the “Stay Connected” option at",
+"x": 72,
+"y": 265.8,
+"w": 420.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "www.sec.gov to receive notifications by e-mail.",
+"x": 72,
+"y": 238.2,
+"w": 232.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "FOR FURTHER INFORMATION CONTACT:Lourdes Gonzalez, Assistant Chief Counsel –",
+"x": 72,
+"y": 210.6,
+"w": 471,
+"h": 15.996,
+"size": 12,
+"spans": 2
+},
+{
+"text": "Office of Sales Practices; Emily Westerberg Russell, Senior Special Counsel; Alicia Goldin,",
+"x": 72,
+"y": 183,
+"w": 449.64,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Senior Special Counsel; Bradford Bartels, Special Counsel; Geeta Dhingra, Special Counsel; and",
+"x": 72,
+"y": 155.4,
+"w": 469.2,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Stacy Puente, Special Counsel, Office of Chief Counsel, Division of Trading and Markets, at",
+"x": 72,
+"y": 127.8,
+"w": 449.16,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "2",
+"x": 303,
+"y": 52.8,
+"w": 9,
+"h": 15.768,
+"size": 12,
+"spans": 1
+}
+]
+},
+{
+"page": 204,
+"lines": [
+{
+"text": "exercise investment discretion on a temporary or limited basis.356",
+"x": 72,
+"y": 709.2,
+"w": 313.62,
+"h": 17.3,
+"size": 11.901,
+"spans": 2
+},
+{
+"text": "Although we did not adopt our 2007 proposal, many commenters were generally",
+"x": 108,
+"y": 681.6,
+"w": 390.12,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "supportive of our approach.357We believe that much of the financial industry has treated broker-",
+"x": 72,
+"y": 654,
+"w": 467.196,
+"h": 17.3,
+"size": 11.932,
+"spans": 3
+},
+{
+"text": "dealers as not excluded from the Advisers Act for any accounts over which they exercise more",
+"x": 72,
+"y": 626.4,
+"w": 457.078,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "than temporary or limited investment discretion.  Most commenters to the Chairman’s recent",
+"x": 72,
+"y": 598.8,
+"w": 448.441,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "request for comment, including broker-dealers, have indicated that financial firms generally treat",
+"x": 72,
+"y": 571.2,
+"w": 467.761,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "discretionary accounts as advisory accounts.358",
+"x": 72,
+"y": 543.6,
+"w": 225.66,
+"h": 17.3,
+"size": 11.862,
+"spans": 2
+},
+{
+"text": "356",
+"x": 72,
+"y": 492.72,
+"w": 12.18,
+"h": 10.565,
+"size": 8.04,
+"spans": 1
+},
+{
+"text": "The Commission stated that it would view a broker-dealer’s discretion to be temporary or",
+"x": 108,
+"y": 487.2,
+"w": 433.079,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "limited within the meaning of proposed rule 202(a)(11)-1(d) when the broker-dealer was",
+"x": 108,
+"y": 473.4,
+"w": 428.4,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "given discretion: (i) as to the price at which or the time to execute an order given by a",
+"x": 108,
+"y": 459.6,
+"w": 414.118,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "customer for the purchase or sale of a definite amount or quantity of a specified security;",
+"x": 108,
+"y": 445.8,
+"w": 429.12,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(ii) on an isolated or infrequent basis, to purchase or sell a security or type of security",
+"x": 108,
+"y": 432,
+"w": 413.16,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "when a customer is unavailable for a limited period of time not to exceed a few months;",
+"x": 108,
+"y": 418.2,
+"w": 424.92,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(iii) as to cash management, such as to exchange a position in a money market fund for",
+"x": 108,
+"y": 404.4,
+"w": 421.08,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "another money market fund or cash equivalent; (iv) to purchase or sell securities to",
+"x": 108,
+"y": 390.6,
+"w": 401.16,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "satisfy margin requirements; (v) to sell specific bonds and purchase similar bonds in",
+"x": 108,
+"y": 376.8,
+"w": 407.64,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "order to permit a customer to take a tax loss on the original position; (vi) to purchase a",
+"x": 108,
+"y": 363,
+"w": 417.84,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "bond with a specified credit rating and maturity; and (vii) to purchase or sell a security or",
+"x": 108,
+"y": 349.2,
+"w": 431.401,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "type of security limited by specific parameters established by the customer.See2005",
+"x": 108,
+"y": 335.4,
+"w": 414.122,
+"h": 15.96,
+"size": 12,
+"spans": 3
+},
+{
+"text": "Proposing Release; 2005 Adopting Release; 2007 Proposing Release.  In the 2005",
+"x": 108,
+"y": 321.6,
+"w": 396.96,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Adopting Release, we noted that accounts in which broker-dealers exercised such",
+"x": 108,
+"y": 307.8,
+"w": 394.44,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "investment discretion would continue to be subject to the existing Exchange Act and",
+"x": 108,
+"y": 294,
+"w": 408.72,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "SRO rules concerning broker-dealer exercise of investment discretion.See2005",
+"x": 108,
+"y": 280.2,
+"w": 390.6,
+"h": 15.96,
+"size": 12,
+"spans": 3
+},
+{
+"text": "Adopting Release.",
+"x": 108,
+"y": 266.4,
+"w": 91.68,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "357",
+"x": 72,
+"y": 252.12,
+"w": 12.18,
+"h": 10.565,
+"size": 8.04,
+"spans": 1
+},
+{
+"text": "See, e.g., Letter of the Consumer Federation of America and Fund Democracy (Nov. 2,",
+"x": 108,
+"y": 246.6,
+"w": 421.08,
+"h": 15.96,
+"size": 12,
+"spans": 2
+},
+{
+"text": "2007); Letter of the Investment Adviser Association (Nov. 2, 2007); Letter of Charles",
+"x": 108,
+"y": 232.8,
+"w": 414.84,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "McKeown (Oct. 30, 2007); and Letter of the Securities Industry and Financial Markets",
+"x": 108,
+"y": 219,
+"w": 419.4,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Association (Nov. 2, 2007).",
+"x": 108,
+"y": 205.2,
+"w": 136.32,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "358",
+"x": 72,
+"y": 190.92,
+"w": 12.18,
+"h": 10.565,
+"size": 8.04,
+"spans": 1
+},
+{
+"text": "SeeT. Rowe Letter; Stifel Letter (“In simple terms, Brokerage relationships are non-",
+"x": 108,
+"y": 185.4,
+"w": 406.476,
+"h": 15.96,
+"size": 12,
+"spans": 2
+},
+{
+"text": "discretionary, commission-based accounts, through which a financial professional",
+"x": 108,
+"y": 171.6,
+"w": 396.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "provides episodic investment advice incidental to each transaction.  By contrast, in an",
+"x": 108,
+"y": 157.8,
+"w": 414.239,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Advisory relationship, a financial professional generally provides ongoing investment",
+"x": 108,
+"y": 144,
+"w": 415.32,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "advice and monitoring and charges a level fee, generally based on assets.);seeICI",
+"x": 108,
+"y": 130.2,
+"w": 397.8,
+"h": 15.96,
+"size": 12,
+"spans": 3
+},
+{
+"text": "August 2017 Letter (“broker-dealers typically do not exercise discretionary authority over",
+"x": 108,
+"y": 116.4,
+"w": 434.76,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "customer accounts”); Vanguard Letter (“The investment advisory business model is",
+"x": 108,
+"y": 102.6,
+"w": 405.36,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "significantly different from that of a broker-dealer.  Advisers generally provide ongoing",
+"x": 108,
+"y": 88.8,
+"w": 424.8,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "204",
+"x": 297,
+"y": 52.8,
+"w": 21,
+"h": 15.768,
+"size": 12,
+"spans": 1
+}
+]
+},
+{
+"page": 408,
+"lines": [
+{
+"text": "(ii) For purposes of this paragraph (a)(25), the neglect, refusal, or inability",
+"x": 180,
+"y": 709.2,
+"w": 359.4,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "of the retail customer to provide or update any information required under",
+"x": 180,
+"y": 681.6,
+"w": 358.44,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "paragraph (a)(25)(i) of this section shall excuse the broker, dealer, or",
+"x": 180,
+"y": 654,
+"w": 333.48,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "associated person from obtaining that required information.",
+"x": 180,
+"y": 626.4,
+"w": 288.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "* * * * *",
+"x": 180,
+"y": 598.8,
+"w": 45,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "4.",
+"x": 72,
+"y": 571.2,
+"w": 12,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Amend § 240.17a-4 by revising paragraph (e)(5) to read as follows:",
+"x": 108,
+"y": 571.2,
+"w": 327.84,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "§ 240.17a-4  Records to be preserved by certain exchange members, brokers and dealers.",
+"x": 72,
+"y": 543.36,
+"w": 457.08,
+"h": 15.996,
+"size": 12,
+"spans": 1
+},
+{
+"text": "* * * * *",
+"x": 108,
+"y": 516,
+"w": 45,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(e)***",
+"x": 108,
+"y": 488.4,
+"w": 34.32,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "(5)  All account record information required pursuant to § 240.17a-3(a)(17) and all",
+"x": 108,
+"y": 460.8,
+"w": 400.56,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "records required pursuant to § 240.17a-3(a)(25), in each caseuntil at least six years after",
+"x": 108,
+"y": 433.2,
+"w": 427.44,
+"h": 15.768,
+"size": 12,
+"spans": 2
+},
+{
+"text": "the earlier of the date the account was closed or the date on which the information was",
+"x": 108,
+"y": 405.6,
+"w": 418.198,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "collected, provided, replaced, or updated.",
+"x": 108,
+"y": 378,
+"w": 207.6,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "* * * * *",
+"x": 303,
+"y": 350.4,
+"w": 45,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "By the Commission.",
+"x": 72,
+"y": 315.12,
+"w": 101.4,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Dated: April 18, 2018",
+"x": 72,
+"y": 271.92,
+"w": 108.36,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Brent J. Fields",
+"x": 288,
+"y": 208.8,
+"w": 72.72,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "Secretary",
+"x": 288,
+"y": 195,
+"w": 48.36,
+"h": 15.768,
+"size": 12,
+"spans": 1
+},
+{
+"text": "408",
+"x": 297,
+"y": 52.8,
+"w": 21,
+"h": 15.768,
+"size": 12,
+"spans": 1
+}
+]
+}
+]
+}

@@ -1,0 +1,850 @@
+{
+"schema": "lines-1",
+"document": "2023-annual-report-truncated",
+"page_count": 50,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": [
+{
+"text": "REPORT TO CONGRESS",
+"x": 161.643,
+"y": 679.748,
+"w": 167.636,
+"h": 13.969,
+"size": 13.969,
+"spans": 1
+},
+{
+"text": "110th",
+"x": 71.841,
+"y": 595.933,
+"w": 53.364,
+"h": 17.96,
+"size": 17.96,
+"spans": 1
+},
+{
+"text": "Annual Report of the Board of",
+"x": 71.841,
+"y": 570.489,
+"w": 334.378,
+"h": 23.947,
+"size": 23.947,
+"spans": 2
+},
+{
+"text": "Governors of the Federal Reserve System",
+"x": 71.841,
+"y": 546.542,
+"w": 446.171,
+"h": 23.947,
+"size": 23.947,
+"spans": 3
+},
+{
+"text": "2023",
+"x": 71.841,
+"y": 131.959,
+"w": 47.297,
+"h": 17.96,
+"size": 17.96,
+"spans": 1
+},
+{
+"text": "BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM",
+"x": 71.841,
+"y": 61.614,
+"w": 280.113,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+}
+]
+},
+{
+"page": 2,
+"lines": []
+},
+{
+"page": 25,
+"lines": [
+{
+"text": "Financial Stability",
+"x": 452.226,
+"y": 746.351,
+"w": 68.651,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+},
+{
+"text": "19",
+"x": 534.019,
+"y": 746.351,
+"w": 10.776,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+},
+{
+"text": "In turn, financial stress among households and businesses can lead to mounting losses at finan-",
+"x": 89.802,
+"y": 694.715,
+"w": 423.711,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "cial institutions, creating an adverse feedback loop in which weaknesses among households, non-",
+"x": 89.802,
+"y": 678.75,
+"w": 427.204,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "financial businesses, and financial institutions cause further declines in income and accelerate",
+"x": 89.802,
+"y": 662.786,
+"w": 415.881,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "financial losses, potentially leading to financial instability and a sharp contraction in economic",
+"x": 89.802,
+"y": 646.821,
+"w": 410.541,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "activity.",
+"x": 89.802,
+"y": 630.856,
+"w": 32.08,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "A commonly used measure of the financial",
+"x": 89.802,
+"y": 598.926,
+"w": 185.789,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Figure 3.4. Private nonfinancial-sector",
+"x": 323.286,
+"y": 594.187,
+"w": 153.962,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+},
+{
+"text": "credit-to-GDP ratio, 1985–2023",
+"x": 323.286,
+"y": 584.209,
+"w": 127.068,
+"h": 8.98,
+"size": 8.98,
+"spans": 1
+},
+{
+"text": "position of households and businesses is the",
+"x": 89.802,
+"y": 582.961,
+"w": 199.359,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "ratio of the combined total debt of nonfinan-",
+"x": 89.802,
+"y": 566.997,
+"w": 192.375,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "cial businesses and households relative to",
+"x": 89.802,
+"y": 551.032,
+"w": 186.987,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "gross domestic product (GDP). Total debt",
+"x": 89.802,
+"y": 535.067,
+"w": 179.004,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "declined over the year, even as nominal GDP",
+"x": 89.802,
+"y": 519.103,
+"w": 193.625,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "continued to grow in 2023, leaving the credit-",
+"x": 89.802,
+"y": 503.138,
+"w": 197.214,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "to-GDP ratio close to its lowest level in",
+"x": 89.802,
+"y": 487.173,
+"w": 168.13,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "20 years (figure 3.4). This development sug-",
+"x": 89.802,
+"y": 471.208,
+"w": 193.221,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "gests that, in the aggregate, households and",
+"x": 89.802,
+"y": 455.244,
+"w": 195.368,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "businesses do not appear to have borrowed",
+"x": 89.802,
+"y": 439.279,
+"w": 191.675,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "excessively.",
+"x": 89.802,
+"y": 423.314,
+"w": 51.237,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Note: The shaded bars with top caps indicate periods",
+"x": 323.286,
+"y": 414.585,
+"w": 186.888,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "of business recession as defined by the National",
+"x": 323.286,
+"y": 405.604,
+"w": 170.807,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Bureau of Economic Research: July 1990 to",
+"x": 323.286,
+"y": 396.624,
+"w": 153.247,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "Separate examination of business and house-",
+"x": 89.802,
+"y": 391.385,
+"w": 200.357,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "March 1991, March 2001 to November 2001,",
+"x": 323.286,
+"y": 387.644,
+"w": 161.193,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "December 2007 to June 2009, and February 2020 to",
+"x": 323.286,
+"y": 378.664,
+"w": 186.769,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "hold borrowing yields some additional",
+"x": 89.802,
+"y": 375.42,
+"w": 164.384,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "April 2020. GDP is gross domestic product.",
+"x": 323.286,
+"y": 369.684,
+"w": 151.81,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "insights. The gross leverage of large",
+"x": 89.802,
+"y": 359.455,
+"w": 157.952,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Source: Federal Reserve Board staff calculations",
+"x": 323.286,
+"y": 355.714,
+"w": 170.41,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "based on Bureau of Economic Analysis, national",
+"x": 323.286,
+"y": 346.734,
+"w": 167.857,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "businesses—the ratio of debt to assets for all",
+"x": 89.802,
+"y": 343.491,
+"w": 202.153,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "income and product accounts, and Federal Reserve",
+"x": 323.286,
+"y": 337.754,
+"w": 179.112,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "publicly traded nonfinancial firms—declined",
+"x": 89.802,
+"y": 327.526,
+"w": 190.527,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Board, Statistical Release Z.1, “Financial Accounts of",
+"x": 323.286,
+"y": 328.774,
+"w": 186.498,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "the United States.”",
+"x": 323.286,
+"y": 319.794,
+"w": 66.57,
+"h": 7.982,
+"size": 7.982,
+"spans": 1
+},
+{
+"text": "slightly but remained elevated by historical",
+"x": 89.802,
+"y": 311.561,
+"w": 185.691,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "standards. Net leverage—the ratio of debt",
+"x": 89.802,
+"y": 295.596,
+"w": 184.493,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "less cash to assets—showed a similar trend.",
+"x": 89.802,
+"y": 279.632,
+"w": 198.164,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "The ability of public firms to service their debt, as measured by the interest coverage ratio,",
+"x": 89.802,
+"y": 263.667,
+"w": 395.527,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "remained high by historical standards, in part reflecting solid earnings. The adverse effect of rising",
+"x": 89.802,
+"y": 247.702,
+"w": 429.747,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "interest rates on the ability of businesses to service their debt continued to be muted, as corpo-",
+"x": 89.802,
+"y": 231.738,
+"w": 420.019,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "rate bonds—which account for the majority of the debt of public firms—generally have fixed",
+"x": 89.802,
+"y": 215.773,
+"w": 398.816,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "interest rates. Although businesses with floating-rate obligations experienced significant increases",
+"x": 89.802,
+"y": 199.808,
+"w": 429.251,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "in interest expenses, earnings were sufficiently strong for most firms to handle these higher",
+"x": 89.802,
+"y": 183.843,
+"w": 400.911,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "interest payments without stress.",
+"x": 89.802,
+"y": 167.879,
+"w": 146.227,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Business credit quality declined slightly in 2023. The volume of downgrades exceeded the volume",
+"x": 89.802,
+"y": 135.949,
+"w": 427.455,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "of upgrades, and default rates slightly increased. Nevertheless, both remained low by historical",
+"x": 89.802,
+"y": 119.984,
+"w": 414.885,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "standards. Direct lending to nonfinancial businesses by private credit funds and other private",
+"x": 89.802,
+"y": 104.02,
+"w": 406.303,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+}
+]
+},
+{
+"page": 50,
+"lines": [
+{
+"text": "44110th Annual Report | 2023",
+"x": 65.855,
+"y": 746.351,
+"w": 141.815,
+"h": 8.98,
+"size": 8.98,
+"spans": 3
+},
+{
+"text": "Bank Secrecy Act and Anti-Money-Laundering Compliance",
+"x": 89.802,
+"y": 693.967,
+"w": 278.307,
+"h": 10.976,
+"size": 10.976,
+"spans": 1
+},
+{
+"text": "The Federal Reserve is responsible for examining institutions for compliance with the Bank",
+"x": 89.802,
+"y": 673.761,
+"w": 396.026,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Secrecy Act (BSA) and applicable anti-money-laundering (AML) laws and regulations and conducts",
+"x": 89.802,
+"y": 657.797,
+"w": 423.415,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "such examinations in accordance with the FFIEC’sBank Secrecy Act/Anti-Money-Laundering Exami-",
+"x": 89.802,
+"y": 641.832,
+"w": 425.96,
+"h": 9.978,
+"size": 9.978,
+"spans": 2
+},
+{
+"text": "nation Manual.",
+"x": 89.802,
+"y": 625.867,
+"w": 64.445,
+"h": 9.978,
+"size": 9.978,
+"spans": 2
+},
+{
+"text": "During 2023, the Federal Reserve continued to participate in an ongoing interagency effort to",
+"x": 89.802,
+"y": 593.937,
+"w": 406.902,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "update this manual. Many of the revisions are designed to emphasize and enhance the risk-",
+"x": 89.802,
+"y": 577.972,
+"w": 401.563,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "focused approach to BSA/AML supervision and to continue to provide transparency into the",
+"x": 89.802,
+"y": 562.008,
+"w": 399.868,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "BSA/AML and Office of Foreign Assets Control examination process.",
+"x": 89.802,
+"y": 546.043,
+"w": 298.142,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "The Anti-Money-Laundering Act of 2020 (AML Act) amended the Bank Secrecy Act, resulting in the",
+"x": 89.802,
+"y": 514.114,
+"w": 424.763,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "most significant revision of the United States’ framework for anti-money-laundering and countering",
+"x": 89.802,
+"y": 498.149,
+"w": 428.055,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "the financing of terrorism (AML/CFT) since 2001. The purpose of the act is to improve coordina-",
+"x": 89.802,
+"y": 482.184,
+"w": 418.622,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "tion and information sharing; modernize AML/CFT laws; encourage technological innovations and",
+"x": 89.802,
+"y": 466.219,
+"w": 422.564,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "the adoption of new technology; reinforce the risk-based approach to compliance; and establish",
+"x": 89.802,
+"y": 450.255,
+"w": 417.377,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "uniform beneficial ownership information reporting requirements with a secure, nonpublic data-",
+"x": 89.802,
+"y": 434.29,
+"w": 413.729,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "base for beneficial ownership information. The Federal Reserve continues to work with the U.S.",
+"x": 89.802,
+"y": 418.325,
+"w": 415.277,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Treasury, federal banking, and other agencies to implement the relevant sections of the AML Act.",
+"x": 89.802,
+"y": 402.361,
+"w": 422.068,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "The Federal Reserve continued to participate in the U.S. Treasury-led BSA Advisory Group, which",
+"x": 89.802,
+"y": 370.431,
+"w": 419.175,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "includes representatives of regulatory agencies, law enforcement, and the financial services",
+"x": 89.802,
+"y": 354.466,
+"w": 401.263,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "industry.",
+"x": 89.802,
+"y": 338.502,
+"w": 36.969,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "International Coordination on Sanctions, Anti-Money-Laundering, and Counter-Terrorism",
+"x": 89.802,
+"y": 307.819,
+"w": 420.716,
+"h": 10.976,
+"size": 10.976,
+"spans": 1
+},
+{
+"text": "Financing",
+"x": 89.802,
+"y": 294.848,
+"w": 47.094,
+"h": 10.976,
+"size": 10.976,
+"spans": 1
+},
+{
+"text": "The Federal Reserve participated in a number of international coordination initiatives related to",
+"x": 89.802,
+"y": 274.643,
+"w": 414.434,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "sanctions, money laundering, and terrorism financing. The Federal Reserve continued to monitor",
+"x": 89.802,
+"y": 258.678,
+"w": 419.521,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "and share information with relevant groups regarding the changing sanctions landscape and, in",
+"x": 89.802,
+"y": 242.713,
+"w": 414.233,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "particular, the ongoing global sanctions resulting from Russia’s invasion of Ukraine.",
+"x": 89.802,
+"y": 226.749,
+"w": 363,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "Additionally, the Federal Reserve has a long-standing role in the U.S. delegation to the intergovern-",
+"x": 89.802,
+"y": 194.819,
+"w": 428.405,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "mental Financial Action Task Force and its working groups, contributing a banking supervisory per-",
+"x": 89.802,
+"y": 178.854,
+"w": 426.008,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "spective to the formulation of international standards. The Federal Reserve also continued to par-",
+"x": 89.802,
+"y": 162.89,
+"w": 425.656,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "ticipate in the work of the FSB that resulted in the publication of the October 2023 publication of",
+"x": 89.802,
+"y": 146.925,
+"w": 422.665,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "the G–20 Roadmap for Enhancing Cross-border Payments Consolidated progress report",
+"x": 89.802,
+"y": 130.96,
+"w": 380.559,
+"h": 9.978,
+"size": 9.978,
+"spans": 1
+},
+{
+"text": "for 2023.19",
+"x": 89.802,
+"y": 114.995,
+"w": 50.488,
+"h": 11.823,
+"size": 9.479,
+"spans": 2
+},
+{
+"text": "19See https://www.fsb.org/2023/10/g20-roadmap-for-enhancing-cross-border-payments-consolidated-progress-",
+"x": 89.802,
+"y": 85.81,
+"w": 413.369,
+"h": 9.172,
+"size": 7.949,
+"spans": 4
+},
+{
+"text": "report-for-2023/.",
+"x": 99.78,
+"y": 73.587,
+"w": 64.798,
+"h": 7.982,
+"size": 7.982,
+"spans": 2
+}
+]
+}
+]
+}

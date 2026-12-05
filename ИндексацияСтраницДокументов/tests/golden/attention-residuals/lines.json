@@ -1,0 +1,2678 @@
+{
+"schema": "lines-1",
+"document": "attention-residuals",
+"page_count": 21,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": [
+{
+"text": "6",
+"x": 32,
+"y": 1001.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "2",
+"x": 32,
+"y": 981.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "0",
+"x": 32,
+"y": 961.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "2",
+"x": 32,
+"y": 941.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "r",
+"x": 32,
+"y": 901.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "a",
+"x": 32,
+"y": 881.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "M",
+"x": 32,
+"y": 861.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "6",
+"x": 32,
+"y": 821.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "1",
+"x": 32,
+"y": 801.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "]",
+"x": 32,
+"y": 741.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "L",
+"x": 32,
+"y": 721.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "C",
+"x": 32,
+"y": 701.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": ".",
+"x": 32,
+"y": 681.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "ATTENTIONRESIDUALS",
+"x": 230.27,
+"y": 679.339,
+"w": 175.06,
+"h": 15.391,
+"size": 14.155,
+"spans": 4
+},
+{
+"text": "s",
+"x": 32,
+"y": 661.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "c",
+"x": 32,
+"y": 641.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "TECHNICALREPORT OFATTENTIONRESIDUALS",
+"x": 203.282,
+"y": 641.786,
+"w": 205.118,
+"h": 8.907,
+"size": 8.195,
+"spans": 8
+},
+{
+"text": "[",
+"x": 32,
+"y": 621.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "Kimi Team",
+"x": 283.49,
+"y": 609.589,
+"w": 47.512,
+"h": 8.956,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "https://github.com/MoonshotAI/Attention-Residuals",
+"x": 171.708,
+"y": 598.521,
+"w": 268.583,
+"h": 10.012,
+"size": 9.963,
+"spans": 2
+},
+{
+"text": "1",
+"x": 32,
+"y": 561.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "ABSTRACT",
+"x": 277.296,
+"y": 561.563,
+"w": 57.418,
+"h": 10.748,
+"size": 9.863,
+"spans": 2
+},
+{
+"text": "v",
+"x": 32,
+"y": 541.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "Residual connections [12] with PreNorm [60] are standard in modern LLMs, yet they accumulate",
+"x": 107.866,
+"y": 545.174,
+"w": 396.272,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "all layer outputs with fixed unit weights. This uniform aggregation causes uncontrolled hidden-state",
+"x": 107.866,
+"y": 534.265,
+"w": 396.265,
+"h": 8.871,
+"size": 9.923,
+"spans": 1
+},
+{
+"text": "1",
+"x": 32,
+"y": 521.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "growth with depth, progressively diluting each layer’s contribution [27]. We proposeAttention",
+"x": 107.866,
+"y": 523.356,
+"w": 396.272,
+"h": 9.085,
+"size": 10.162,
+"spans": 2
+},
+{
+"text": "Residuals (AttnRes), which replaces this fixed accumulation withsoftmaxattention over preceding",
+"x": 107.557,
+"y": 512.447,
+"w": 396.576,
+"h": 9.079,
+"size": 10.018,
+"spans": 4
+},
+{
+"text": "3",
+"x": 32,
+"y": 501.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "layer outputs, allowing each layer to selectively aggregate earlier representations with learned, input-",
+"x": 107.866,
+"y": 501.538,
+"w": 397.924,
+"h": 8.809,
+"size": 9.853,
+"spans": 1
+},
+{
+"text": "dependent weights. To address the memory and communication overhead of attending over all",
+"x": 107.866,
+"y": 490.629,
+"w": 396.272,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "0",
+"x": 32,
+"y": 481.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "preceding layer outputs for large-scale model training, we introduceBlock AttnRes, which partitions",
+"x": 107.866,
+"y": 479.72,
+"w": 396.271,
+"h": 8.853,
+"size": 9.903,
+"spans": 3
+},
+{
+"text": "5",
+"x": 32,
+"y": 461.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "layers into blocks and attends over block-level representations, reducing the memory footprint while",
+"x": 107.866,
+"y": 468.811,
+"w": 396.27,
+"h": 8.826,
+"size": 9.873,
+"spans": 1
+},
+{
+"text": "preserving most of the gains of full AttnRes. Combined with cache-based pipeline communication",
+"x": 107.866,
+"y": 457.902,
+"w": 396.271,
+"h": 8.996,
+"size": 10.062,
+"spans": 1
+},
+{
+"text": "1",
+"x": 32,
+"y": 441.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "and a two-phase computation strategy, Block AttnRes becomes a practical drop-in replacement for",
+"x": 107.866,
+"y": 446.993,
+"w": 396.44,
+"h": 9.013,
+"size": 10.082,
+"spans": 1
+},
+{
+"text": "standard residual connections with minimal overhead.",
+"x": 107.866,
+"y": 436.083,
+"w": 214.973,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": ".",
+"x": 32,
+"y": 421.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "Scaling law experiments confirm that the improvement is consistent across model sizes, and ablations",
+"x": 107.866,
+"y": 423.182,
+"w": 396.265,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "validate the benefit of content-dependent depth-wise selection. We further integrate AttnRes into",
+"x": 107.616,
+"y": 412.273,
+"w": 396.515,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "3",
+"x": 32,
+"y": 401.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens,",
+"x": 107.866,
+"y": 401.364,
+"w": 397.509,
+"h": 8.853,
+"size": 9.903,
+"spans": 1
+},
+{
+"text": "where AttnRes mitigates PreNorm dilution, yielding more uniform output magnitudes and gradient",
+"x": 107.507,
+"y": 390.455,
+"w": 396.625,
+"h": 8.96,
+"size": 10.022,
+"spans": 1
+},
+{
+"text": "0",
+"x": 32,
+"y": 381.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "distribution across depth, and improves downstream performance across all evaluated tasks.",
+"x": 107.866,
+"y": 379.545,
+"w": 365.089,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "6",
+"x": 32,
+"y": 361.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "2",
+"x": 32,
+"y": 341.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "Output",
+"x": 128.808,
+"y": 350.089,
+"w": 19.241,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "Output",
+"x": 249.462,
+"y": 349.868,
+"w": 19.796,
+"h": 6.37,
+"size": 7.126,
+"spans": 1
+},
+{
+"text": "Output",
+"x": 442.402,
+"y": 349.337,
+"w": 21.084,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": ":",
+"x": 32,
+"y": 321.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "α",
+"x": 256.903,
+"y": 331.401,
+"w": 4.914,
+"h": 5.424,
+"size": 6.108,
+"spans": 1
+},
+{
+"text": "w",
+"x": 235.559,
+"y": 331.189,
+"w": 5.724,
+"h": 4.52,
+"size": 5.09,
+"spans": 1
+},
+{
+"text": "α",
+"x": 450.327,
+"y": 329.669,
+"w": 5.234,
+"h": 5.777,
+"size": 6.505,
+"spans": 1
+},
+{
+"text": "w",
+"x": 427.594,
+"y": 329.443,
+"w": 6.096,
+"h": 4.814,
+"size": 5.421,
+"spans": 1
+},
+{
+"text": "v",
+"x": 32,
+"y": 301.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "αMoE",
+"x": 252.234,
+"y": 290.18,
+"w": 14.252,
+"h": 25.657,
+"size": 6.871,
+"spans": 2
+},
+{
+"text": "ααααwwww",
+"x": 488.853,
+"y": 192.758,
+"w": 6.096,
+"h": 117.373,
+"size": 5.963,
+"spans": 8
+},
+{
+"text": "MoE",
+"x": 131.503,
+"y": 303.251,
+"w": 13.852,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "KV",
+"x": 357.764,
+"y": 303.674,
+"w": 21.272,
+"h": 4.814,
+"size": 5.421,
+"spans": 2
+},
+{
+"text": "MoE",
+"x": 445.354,
+"y": 292.59,
+"w": 15.179,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": "i",
+"x": 32,
+"y": 281.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "wQ",
+"x": 344.216,
+"y": 281.412,
+"w": 6.165,
+"h": 15.661,
+"size": 5.421,
+"spans": 2
+},
+{
+"text": "wwww",
+"x": 235.559,
+"y": 174.064,
+"w": 5.724,
+"h": 120.424,
+"size": 5.09,
+"spans": 4
+},
+{
+"text": "X",
+"x": 32,
+"y": 261.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 245.899,
+"y": 270.444,
+"w": 26.921,
+"h": 6.37,
+"size": 7.126,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 125.346,
+"y": 268.539,
+"w": 26.167,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 438.607,
+"y": 258.89,
+"w": 28.673,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": "r",
+"x": 32,
+"y": 241.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "αMoEα",
+"x": 252.234,
+"y": 211.618,
+"w": 14.252,
+"h": 44.609,
+"size": 6.719,
+"spans": 3
+},
+{
+"text": "MoE",
+"x": 131.503,
+"y": 234.014,
+"w": 13.852,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "a",
+"x": 32,
+"y": 221.02,
+"w": 20,
+"h": 20,
+"size": 20,
+"spans": 1
+},
+{
+"text": "AttnRes Op(α)",
+"x": 338.615,
+"y": 228.198,
+"w": 47.372,
+"h": 6.907,
+"size": 7.59,
+"spans": 4
+},
+{
+"text": "MoE",
+"x": 445.354,
+"y": 225.395,
+"w": 15.179,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 125.346,
+"y": 199.303,
+"w": 26.167,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 438.607,
+"y": 191.624,
+"w": 28.673,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": "Attention",
+"x": 245.899,
+"y": 191.882,
+"w": 26.921,
+"h": 6.37,
+"size": 7.126,
+"spans": 1
+},
+{
+"text": "...α",
+"x": 256.903,
+"y": 165.674,
+"w": 4.914,
+"h": 22.964,
+"size": 7.94,
+"spans": 4
+},
+{
+"text": "...",
+"x": 137.316,
+"y": 169.475,
+"w": 2.226,
+"h": 15.877,
+"size": 8.905,
+"spans": 3
+},
+{
+"text": "Blockn-1",
+"x": 439.147,
+"y": 169.932,
+"w": 27.594,
+"h": 5.92,
+"size": 6.505,
+"spans": 3
+},
+{
+"text": "Blockn-2",
+"x": 439.147,
+"y": 155.185,
+"w": 27.594,
+"h": 5.92,
+"size": 6.505,
+"spans": 3
+},
+{
+"text": "···",
+"x": 451.656,
+"y": 140.77,
+"w": 2.575,
+"h": 12.369,
+"size": 7.59,
+"spans": 3
+},
+{
+"text": "Embedding",
+"x": 435.446,
+"y": 130.384,
+"w": 34.996,
+"h": 6.785,
+"size": 7.59,
+"spans": 1
+},
+{
+"text": "Embedding",
+"x": 242.932,
+"y": 130.043,
+"w": 32.857,
+"h": 6.37,
+"size": 7.126,
+"spans": 1
+},
+{
+"text": "Embedding",
+"x": 122.461,
+"y": 129.896,
+"w": 31.936,
+"h": 6.192,
+"size": 6.926,
+"spans": 1
+},
+{
+"text": "(a) Standard Residuals",
+"x": 95.977,
+"y": 111.851,
+"w": 81.182,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "(b) Full Attention Residuals",
+"x": 221.214,
+"y": 111.851,
+"w": 100.379,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "(c) Block Attention Residuals",
+"x": 401.034,
+"y": 111.85,
+"w": 104.417,
+"h": 7.856,
+"size": 8.787,
+"spans": 1
+},
+{
+"text": "Figure 1: Overview of Attention Residuals.(a)Standard Residuals: standard residual connections with uniform additive accumulation.",
+"x": 72,
+"y": 94.914,
+"w": 469.572,
+"h": 7.961,
+"size": 8.787,
+"spans": 3
+},
+{
+"text": "(b)Full AttnRes: each layer selectively aggregates all previous layer outputs via learned attention weights.(c)Block AttnRes: layers",
+"x": 71.704,
+"y": 84.951,
+"w": 468.298,
+"h": 7.961,
+"size": 8.787,
+"spans": 4
+},
+{
+"text": "are grouped into blocks, reducing memory fromO(Ld)toO(Nd).",
+"x": 72,
+"y": 74.989,
+"w": 241.044,
+"h": 8.159,
+"size": 8.966,
+"spans": 11
+}
+]
+},
+{
+"page": 2,
+"lines": [
+{
+"text": "Attention Residuals",
+"x": 272.49,
+"y": 748.493,
+"w": 78.874,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "TECHNICALREPORT",
+"x": 461.328,
+"y": 748.493,
+"w": 78.454,
+"h": 8.016,
+"size": 7.412,
+"spans": 4
+},
+{
+"text": "1Introduction",
+"x": 72,
+"y": 710.037,
+"w": 82.814,
+"h": 10.748,
+"size": 11.955,
+"spans": 2
+},
+{
+"text": "Standard residual connections [12] are thede factobuilding block of modern LLMs [35, 51, 9]. The updatehl=",
+"x": 72,
+"y": 686.924,
+"w": 468,
+"h": 9.761,
+"size": 10.124,
+"spans": 6
+},
+{
+"text": "hl−1+fl−1(hl−1)is widely understood as agradient highwaythat lets gradients bypass transformations via identity",
+"x": 72,
+"y": 676.015,
+"w": 468.35,
+"h": 9.761,
+"size": 9.785,
+"spans": 18
+},
+{
+"text": "mappings, enabling stable training at depth. Yet residuals also play a second role that has received less attention.",
+"x": 72,
+"y": 665.106,
+"w": 469.742,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "Unrolling the recurrence shows that every layer receives the same uniformly-weighted sum of all prior layer outputs;",
+"x": 72,
+"y": 654.197,
+"w": 468.828,
+"h": 8.987,
+"size": 10.052,
+"spans": 1
+},
+{
+"text": "residuals define how information aggregates across depth. Unlike sequence mixing and expert routing, which now",
+"x": 72,
+"y": 643.288,
+"w": 468.36,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "employ learnable input-dependent weighting [53, 20, 9], this depth-wise aggregation remains governed by fixed unit",
+"x": 72,
+"y": 632.379,
+"w": 468.004,
+"h": 9.005,
+"size": 10.072,
+"spans": 1
+},
+{
+"text": "weights, with no mechanism to selectively emphasize or suppress individual layer contributions.",
+"x": 71.641,
+"y": 621.47,
+"w": 383.51,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "In practice, PreNorm [60] has become the dominant paradigm, yet its unweighted accumulation causes hidden-state",
+"x": 72,
+"y": 605.081,
+"w": 467.995,
+"h": 9.058,
+"size": 10.132,
+"spans": 1
+},
+{
+"text": "magnitudes to grow asO(L)with depth, progressively diluting each layer’s relative contribution [27]. Early-layer",
+"x": 72,
+"y": 594.172,
+"w": 468.168,
+"h": 9.109,
+"size": 10.156,
+"spans": 6
+},
+{
+"text": "information is buried and cannot be selectively retrieved; empirically, a significant fraction of layers can be pruned with",
+"x": 72,
+"y": 583.263,
+"w": 467.996,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "minimal loss [11]. Recent efforts such as scaled residual paths [54] and multi-stream recurrences [72] remain bound to",
+"x": 72,
+"y": 572.354,
+"w": 467.998,
+"h": 8.809,
+"size": 9.853,
+"spans": 1
+},
+{
+"text": "the additive recurrence, while methods that do introduce cross-layer access [36, 56] are difficult to scale. The situation",
+"x": 72,
+"y": 561.445,
+"w": 467.995,
+"h": 8.835,
+"size": 9.883,
+"spans": 1
+},
+{
+"text": "parallels the challenges that recurrent neural networks (RNNs) faced over the sequence dimension before attention",
+"x": 72,
+"y": 550.536,
+"w": 467.994,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "mechanism provided an alternative.",
+"x": 72,
+"y": 539.626,
+"w": 141.668,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "We observe a formal duality between depth-wise accumulation and the sequential recurrence in RNNs. Building",
+"x": 71.532,
+"y": 523.238,
+"w": 468.472,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "on this duality, we proposeAttention Residuals (AttnRes), which replaces the fixed accumulationhl=Pivi",
+"x": 72,
+"y": 512.329,
+"w": 467.502,
+"h": 12.212,
+"size": 10.053,
+"spans": 10
+},
+{
+"text": "withhl=Piαi→l·vi, whereαi→laresoftmaxattention weights computed from a single learned pseudo-query",
+"x": 71.641,
+"y": 501.42,
+"w": 468.706,
+"h": 12.212,
+"size": 9.853,
+"spans": 21
+},
+{
+"text": "wl∈Rdper layer. This lightweight mechanism enables selective, content-aware retrieval across depth with only one",
+"x": 72,
+"y": 488.976,
+"w": 468.002,
+"h": 11.303,
+"size": 9.943,
+"spans": 6
+},
+{
+"text": "d-dimensional vector per layer. Indeed, standard residual connections and prior recurrence-based variants can all be",
+"x": 72,
+"y": 478.067,
+"w": 468.003,
+"h": 9.103,
+"size": 10.13,
+"spans": 2
+},
+{
+"text": "shown to perform depth-wiselinearattention; AttnRes generalizes them to depth-wisesoftmaxattention, completing",
+"x": 72,
+"y": 467.158,
+"w": 468.004,
+"h": 9.062,
+"size": 9.944,
+"spans": 5
+},
+{
+"text": "for depth the same linear-to-softmaxtransition that proved transformative over sequences (§6.2, §6.1).",
+"x": 72,
+"y": 456.249,
+"w": 409.463,
+"h": 9.066,
+"size": 9.963,
+"spans": 3
+},
+{
+"text": "In standard training, Full AttnRes adds negligible overhead, since the layer outputs it requires are already retained for",
+"x": 72,
+"y": 439.861,
+"w": 468.172,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "backpropagation. At scale, however, activation recomputation and pipeline parallelism are routinely employed, and these",
+"x": 72,
+"y": 428.951,
+"w": 467.996,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "activations must now be explicitly preserved and communicated across pipeline stages. We introduceBlock AttnResto",
+"x": 72,
+"y": 418.042,
+"w": 468.002,
+"h": 8.844,
+"size": 9.893,
+"spans": 3
+},
+{
+"text": "maintain efficiency in this regime: layers are partitioned intoNblocks, each reduced to a single representation via",
+"x": 72,
+"y": 407.133,
+"w": 467.998,
+"h": 9.109,
+"size": 10.16,
+"spans": 3
+},
+{
+"text": "standard residuals, with cross-block attention applied only over theNblock-level summaries. This brings both memory",
+"x": 72,
+"y": 396.224,
+"w": 468.345,
+"h": 9.023,
+"size": 9.765,
+"spans": 3
+},
+{
+"text": "and communication down toO(Nd), and together with infrastructure optimizations (§4), Block AttnRes serves as a",
+"x": 72,
+"y": 385.315,
+"w": 467.994,
+"h": 9.103,
+"size": 10.125,
+"spans": 6
+},
+{
+"text": "drop-in replacement for standard residual connections with marginal training cost and negligible inference latency",
+"x": 72,
+"y": 374.406,
+"w": 468.35,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "overhead.",
+"x": 72,
+"y": 363.497,
+"w": 38.705,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Scaling law experiments confirm that AttnRes consistently outperforms the baseline across compute budgets, with",
+"x": 72,
+"y": 347.108,
+"w": 467.994,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "Block AttnRes matching the loss of a baseline trained with1.25×more compute. We further integrate AttnRes into",
+"x": 72,
+"y": 336.199,
+"w": 468.001,
+"h": 9.665,
+"size": 10.147,
+"spans": 6
+},
+{
+"text": "the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens. Analysis of",
+"x": 72,
+"y": 325.29,
+"w": 467.994,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "the resulting training dynamics reveals that AttnRes mitigates PreNorm dilution, with output magnitudes remaining",
+"x": 72,
+"y": 314.381,
+"w": 468.002,
+"h": 9.076,
+"size": 10.152,
+"spans": 1
+},
+{
+"text": "bounded across depth and gradient norms distributing more uniformly across layers. On downstream benchmarks, our",
+"x": 72,
+"y": 303.472,
+"w": 468.171,
+"h": 8.862,
+"size": 9.913,
+"spans": 1
+},
+{
+"text": "final model improves over the baseline across all evaluated tasks.",
+"x": 72,
+"y": 292.563,
+"w": 258.998,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Contributions",
+"x": 72,
+"y": 276.174,
+"w": 59.586,
+"h": 8.956,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Attention Residuals.We propose AttnRes, which replaces fixed residual accumulation with learnedsoftmax",
+"x": 80.11,
+"y": 254.805,
+"w": 460.149,
+"h": 9.207,
+"size": 10.147,
+"spans": 3
+},
+{
+"text": "•",
+"x": 72,
+"y": 254.805,
+"w": 3.487,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "attention over depth, and its scalable variant Block AttnRes that reduces memory and communication fromO(Ld)to",
+"x": 80.468,
+"y": 243.895,
+"w": 459.532,
+"h": 9.029,
+"size": 9.8,
+"spans": 6
+},
+{
+"text": "O(Nd). Through a unified structured-matrix analysis, we show that standard residuals and prior recurrence-based",
+"x": 80.468,
+"y": 232.986,
+"w": 459.531,
+"h": 9.098,
+"size": 10.106,
+"spans": 5
+},
+{
+"text": "variants correspond to depth-wiselinearattention, while AttnRes performs depth-wisesoftmaxattention.",
+"x": 80.219,
+"y": 222.077,
+"w": 422.016,
+"h": 9.066,
+"size": 9.963,
+"spans": 5
+},
+{
+"text": "•Infrastructure for scale.We develop system optimizations that make Block AttnRes practical and efficient at scale,",
+"x": 72,
+"y": 207.183,
+"w": 469.248,
+"h": 8.971,
+"size": 9.883,
+"spans": 3
+},
+{
+"text": "including cross-stage caching that eliminates redundant transfers under pipeline parallelism and a two-phase inference",
+"x": 80.468,
+"y": 196.274,
+"w": 459.532,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "strategy that amortizes cross-block attention via onlinesoftmax[31]. The resulting training overhead is marginal,",
+"x": 80.468,
+"y": 185.365,
+"w": 460.776,
+"h": 9.105,
+"size": 10.13,
+"spans": 3
+},
+{
+"text": "and the inference latency overhead is less than 2% on typical inference workloads.",
+"x": 80.468,
+"y": 174.456,
+"w": 328.407,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Comprehensive evaluation and analysis.",
+"x": 80.468,
+"y": 159.562,
+"w": 176.562,
+"h": 9.136,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "We validate AttnRes through scaling law experiments, component",
+"x": 263.564,
+"y": 159.562,
+"w": 276.433,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "•",
+"x": 72,
+"y": 159.562,
+"w": 3.487,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "ablations, and downstream benchmarks on a 48B-parameter model pre-trained on 1.4T tokens, demonstrating",
+"x": 80.468,
+"y": 148.653,
+"w": 459.529,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "consistent improvements over standard residual connections. Training dynamics analysis further reveals that AttnRes",
+"x": 80.468,
+"y": 137.744,
+"w": 459.535,
+"h": 8.764,
+"size": 9.803,
+"spans": 1
+},
+{
+"text": "mitigates PreNorm dilution, yielding bounded hidden-state magnitudes and more uniform gradient distribution across",
+"x": 80.468,
+"y": 126.834,
+"w": 459.532,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "depth.",
+"x": 80.468,
+"y": 115.925,
+"w": 24.628,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "2",
+"x": 303.509,
+"y": 42.112,
+"w": 4.981,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+}
+]
+},
+{
+"page": 11,
+"lines": [
+{
+"text": "Attention Residuals",
+"x": 272.49,
+"y": 748.493,
+"w": 78.874,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "TECHNICALREPORT",
+"x": 461.328,
+"y": 748.493,
+"w": 78.454,
+"h": 8.016,
+"size": 7.412,
+"spans": 4
+},
+{
+"text": "Table 4: Ablation on key components of AttnRes (16-layer",
+"x": 71.722,
+"y": 713.026,
+"w": 211.028,
+"h": 8.008,
+"size": 8.957,
+"spans": 1
+},
+{
+"text": "1.770",
+"x": 324.512,
+"y": 711.233,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "Baseline",
+"x": 491.409,
+"y": 705.21,
+"w": 24.018,
+"h": 6.235,
+"size": 6.974,
+"spans": 1
+},
+{
+"text": "model).",
+"x": 72,
+"y": 703.064,
+"w": 27.643,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Baseline (1.766)",
+"x": 423.516,
+"y": 703.307,
+"w": 39.512,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "Full AttnRes",
+"x": 491.409,
+"y": 695.152,
+"w": 35.845,
+"h": 6.235,
+"size": 6.974,
+"spans": 1
+},
+{
+"text": "1.765",
+"x": 324.512,
+"y": 689.901,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "Block AttnRes",
+"x": 491.409,
+"y": 685.094,
+"w": 41.264,
+"h": 6.235,
+"size": 6.974,
+"spans": 1
+},
+{
+"text": "Variant",
+"x": 131.279,
+"y": 681.161,
+"w": 25.895,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Loss",
+"x": 264.403,
+"y": 681.161,
+"w": 16.938,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.760",
+"x": 324.512,
+"y": 668.568,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "Baseline (PreNorm)",
+"x": 81.963,
+"y": 664.2,
+"w": 71.964,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.766",
+"x": 262.779,
+"y": 664.2,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.757",
+"x": 360.882,
+"y": 664.894,
+"w": 13.45,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "lidationloss",
+"x": 316.816,
+"y": 620.259,
+"w": 4.483,
+"h": 48.123,
+"size": 8.966,
+"spans": 12
+},
+{
+"text": "1.755",
+"x": 324.512,
+"y": 647.236,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "DenseFormer [36]",
+"x": 81.963,
+"y": 647.238,
+"w": 65.849,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.767",
+"x": 262.779,
+"y": 647.238,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.753",
+"x": 398.714,
+"y": 647.829,
+"w": 13.45,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "mHC [59]",
+"x": 81.963,
+"y": 635.482,
+"w": 36.61,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.747",
+"x": 262.779,
+"y": 635.482,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.750",
+"x": 324.512,
+"y": 625.904,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "1.748",
+"x": 436.547,
+"y": 626.496,
+"w": 13.45,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "AttnRes",
+"x": 81.963,
+"y": 618.521,
+"w": 29.392,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Full",
+"x": 131.278,
+"y": 618.521,
+"w": 14.454,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.737",
+"x": 262.779,
+"y": 618.521,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Va",
+"x": 316.816,
+"y": 610.799,
+"w": 6.474,
+"h": 13.494,
+"size": 8.966,
+"spans": 2
+},
+{
+"text": "1.746",
+"x": 474.38,
+"y": 617.963,
+"w": 13.45,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "1.746",
+"x": 512.212,
+"y": 617.963,
+"w": 13.45,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "1.731",
+"x": 262.781,
+"y": 606.765,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "w/ input-dependent query",
+"x": 140.246,
+"y": 606.765,
+"w": 91.646,
+"h": 7.729,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "1.745",
+"x": 324.512,
+"y": 604.571,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "1.749",
+"x": 262.781,
+"y": 595.01,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "w/ input-independent mixing",
+"x": 140.246,
+"y": 595.01,
+"w": 102.611,
+"h": 7.729,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "w/sigmoid",
+"x": 140.246,
+"y": 583.254,
+"w": 41.485,
+"h": 7.962,
+"size": 8.966,
+"spans": 2
+},
+{
+"text": "1.740",
+"x": 324.512,
+"y": 583.239,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "1.741",
+"x": 262.778,
+"y": 583.254,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "w/oRMSNorm",
+"x": 140.246,
+"y": 571.498,
+"w": 58.35,
+"h": 7.962,
+"size": 8.966,
+"spans": 2
+},
+{
+"text": "1.743",
+"x": 262.777,
+"y": 571.498,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Full AttnRes i.e. S=1 (1.737)",
+"x": 408.279,
+"y": 564.096,
+"w": 69.986,
+"h": 5.344,
+"size": 5.978,
+"spans": 1
+},
+{
+"text": "1.735",
+"x": 324.512,
+"y": 561.907,
+"w": 20.991,
+"h": 7.962,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "SWA (W= 1 + 8)",
+"x": 131.279,
+"y": 559.742,
+"w": 69.804,
+"h": 8.159,
+"size": 8.966,
+"spans": 4
+},
+{
+"text": "1.764",
+"x": 262.781,
+"y": 559.742,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "32",
+"x": 363.123,
+"y": 551.263,
+"w": 8.966,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "16",
+"x": 400.956,
+"y": 551.263,
+"w": 8.966,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "8",
+"x": 441.03,
+"y": 551.263,
+"w": 4.483,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "4",
+"x": 478.863,
+"y": 551.263,
+"w": 4.483,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "2",
+"x": 516.696,
+"y": 551.263,
+"w": 4.483,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Block (S= 4)",
+"x": 131.279,
+"y": 547.986,
+"w": 52.67,
+"h": 8.159,
+"size": 8.966,
+"spans": 4
+},
+{
+"text": "1.746",
+"x": 262.781,
+"y": 547.986,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Block size (S)",
+"x": 417.293,
+"y": 536.271,
+"w": 51.958,
+"h": 8.159,
+"size": 8.966,
+"spans": 3
+},
+{
+"text": "w/ multihead (H= 16)",
+"x": 140.246,
+"y": 536.23,
+"w": 84.628,
+"h": 7.962,
+"size": 8.966,
+"spans": 4
+},
+{
+"text": "1.752",
+"x": 262.784,
+"y": 536.23,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "w/oRMSNorm",
+"x": 140.246,
+"y": 524.475,
+"w": 58.35,
+"h": 7.962,
+"size": 8.966,
+"spans": 2
+},
+{
+"text": "1.750",
+"x": 262.777,
+"y": 524.475,
+"w": 20.174,
+"h": 8.016,
+"size": 8.966,
+"spans": 1
+},
+{
+"text": "Figure 6: Effect of block size on validation loss (16-layer model).",
+"x": 306,
+"y": 517.73,
+"w": 233.934,
+"h": 7.96,
+"size": 8.904,
+"spans": 1
+},
+{
+"text": "Language understanding and reasoning: MMLU [13], MMLU-Pro Hard [55], GPQA-Diamond [41], BBH [48],",
+"x": 80.468,
+"y": 482.717,
+"w": 460.779,
+"h": 9.08,
+"size": 10.022,
+"spans": 2
+},
+{
+"text": "•",
+"x": 72,
+"y": 482.717,
+"w": 3.487,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "ARC-Challenge [6], HellaSwag [65], and TriviaQA [21].",
+"x": 80.109,
+"y": 471.808,
+"w": 227.566,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Reasoning (Code and Math): GSM8K [7], MGSM [44], Math [25], CMath [14], HumanEval [5], and MBPP [1].",
+"x": 80.468,
+"y": 454.779,
+"w": 456.387,
+"h": 9.026,
+"size": 9.963,
+"spans": 2
+},
+{
+"text": "•",
+"x": 72,
+"y": 454.779,
+"w": 3.487,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Chinese language understanding: CMMLU [26] and C-Eval [19].",
+"x": 80.468,
+"y": 437.749,
+"w": 270.455,
+"h": 9.026,
+"size": 9.963,
+"spans": 2
+},
+{
+"text": "•",
+"x": 72,
+"y": 437.749,
+"w": 3.487,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "As shown in Table 3, Block AttnRes matches or outperforms the baseline on all benchmarks. The improvements are",
+"x": 71.641,
+"y": 416.308,
+"w": 468.355,
+"h": 9.022,
+"size": 10.092,
+"spans": 1
+},
+{
+"text": "particularly pronounced on multi-step reasoning tasks such as GPQA-Diamond (+7.5) and Minerva Math (+3.6), as",
+"x": 72,
+"y": 405.398,
+"w": 468.002,
+"h": 9.076,
+"size": 10.152,
+"spans": 1
+},
+{
+"text": "well as code generation such as HumanEval (+3.1), while knowledge-oriented benchmarks such as MMLU (+1.1)",
+"x": 71.641,
+"y": 394.489,
+"w": 469.03,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "and TriviaQA (+1.9) also show solid gains. This pattern is consistent with the hypothesis that improved depth-wise",
+"x": 72,
+"y": 383.58,
+"w": 467.994,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "information flow benefits compositional tasks, where later layers can selectively retrieve and build upon earlier",
+"x": 72,
+"y": 372.671,
+"w": 468.167,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "representations.",
+"x": 72,
+"y": 361.762,
+"w": 62.804,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "5.3Ablation Study",
+"x": 72,
+"y": 334.901,
+"w": 86.914,
+"h": 8.956,
+"size": 9.963,
+"spans": 2
+},
+{
+"text": "We conduct ablation studies on the 16-head model from Table 2 to validate key design choices in AttnRes (Table 4). All",
+"x": 71.532,
+"y": 313.965,
+"w": 468.465,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "models share identical hyperparameters and compute budget.",
+"x": 72,
+"y": 303.056,
+"w": 243.506,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Comparison with prior methods.",
+"x": 72,
+"y": 277.541,
+"w": 143.241,
+"h": 9.136,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "We compare AttnRes against the PreNorm baseline (loss 1.766) and two rep-",
+"x": 225.2,
+"y": 277.541,
+"w": 316.45,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "resentative methods that generalize residual connections. DenseFormer [36] grants each layer access to all previous",
+"x": 72,
+"y": 266.631,
+"w": 468.002,
+"h": 9.076,
+"size": 10.152,
+"spans": 1
+},
+{
+"text": "outputs but combines them with fixed, input-independent scalar coefficients; it shows no gain over the baseline (1.767),",
+"x": 72,
+"y": 255.722,
+"w": 469.245,
+"h": 8.791,
+"size": 9.833,
+"spans": 1
+},
+{
+"text": "highlighting the importance of input-dependent weighting. mHC [59] introduces input dependence throughmparallel",
+"x": 72,
+"y": 244.813,
+"w": 468.001,
+"h": 9.051,
+"size": 9.894,
+"spans": 3
+},
+{
+"text": "streams with learned mixing matrices, improving to 1.747. AttnRes takes this further with explicit content-dependent",
+"x": 72,
+"y": 233.904,
+"w": 468.001,
+"h": 8.924,
+"size": 9.983,
+"spans": 1
+},
+{
+"text": "selection viasoftmaxattention: Full AttnRes achieves 1.737 and Block AttnRes 1.746, outperforming both methods",
+"x": 72,
+"y": 222.995,
+"w": 467.997,
+"h": 9.083,
+"size": 10.037,
+"spans": 3
+},
+{
+"text": "with only a single query vector per layer.",
+"x": 71.641,
+"y": 212.086,
+"w": 163.098,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Cross-layer access.",
+"x": 72,
+"y": 186.57,
+"w": 81.63,
+"h": 9.136,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "We compare three granularities of cross-layer access. Full AttnRes follows directly from the",
+"x": 163.599,
+"y": 186.57,
+"w": 376.395,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "time–depth duality (§ 3), applying attention over all previous layers, and achieves the lowest loss (1.737). A simple",
+"x": 72,
+"y": 175.661,
+"w": 467.994,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "way to reduce its memory cost is sliding-window aggregation (SWA), which retains only the most recentW=8layer",
+"x": 71.641,
+"y": 164.752,
+"w": 468.529,
+"h": 9.081,
+"size": 10.031,
+"spans": 4
+},
+{
+"text": "outputs plus the token embedding; it improves over baseline (1.764) but falls well short of both Full and Block AttnRes,",
+"x": 72,
+"y": 153.843,
+"w": 469.246,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "suggesting that selectively accessing distant layers matters more than attending to many nearby ones.",
+"x": 72,
+"y": 142.934,
+"w": 402.33,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Block AttnRes offers a better trade-off: with block sizeS=4it reaches 1.746 while keeping memory overhead constant",
+"x": 72,
+"y": 126.545,
+"w": 468.001,
+"h": 9.027,
+"size": 9.787,
+"spans": 4
+},
+{
+"text": "per layer. Fig. 6 sweepsSacross the full spectrum fromS=1(i.e. Full AttnRes) to increasingly coarse groupings. Loss",
+"x": 72,
+"y": 115.636,
+"w": 467.996,
+"h": 9.023,
+"size": 9.769,
+"spans": 6
+},
+{
+"text": "degrades gracefully asSgrows, withS=2,4,8all landing near 1.746 while larger blocks (S=16,32) move toward",
+"x": 72,
+"y": 104.727,
+"w": 468.002,
+"h": 9.109,
+"size": 10.142,
+"spans": 15
+},
+{
+"text": "baseline. In practice, we fix the number of blocks to≈8for infrastructure efficiency (§ 4). As future hardware alleviates",
+"x": 72,
+"y": 93.818,
+"w": 468.004,
+"h": 9.581,
+"size": 9.765,
+"spans": 4
+},
+{
+"text": "memory capacity constraints, adopting finer-grained block sizes or Full AttnRes represents a natural pathway to further",
+"x": 72,
+"y": 82.909,
+"w": 468.171,
+"h": 8.764,
+"size": 9.803,
+"spans": 1
+},
+{
+"text": "improve performance.",
+"x": 72,
+"y": 72,
+"w": 88.229,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "11",
+"x": 300.645,
+"y": 42.112,
+"w": 9.963,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+}
+]
+},
+{
+"page": 21,
+"lines": [
+{
+"text": "Attention Residuals",
+"x": 272.49,
+"y": 748.493,
+"w": 78.874,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "TECHNICALREPORT",
+"x": 461.328,
+"y": 748.493,
+"w": 78.454,
+"h": 8.016,
+"size": 7.412,
+"spans": 4
+},
+{
+"text": "B",
+"x": 72,
+"y": 710.037,
+"w": 7.974,
+"h": 10.748,
+"size": 11.955,
+"spans": 1
+},
+{
+"text": "Optimized Inference I/O for Full Attention Residuals",
+"x": 91.929,
+"y": 710.037,
+"w": 270.462,
+"h": 10.748,
+"size": 11.955,
+"spans": 1
+},
+{
+"text": "A naïve implementation of Full AttnRes scans all preceding layer outputs at every layer, so memory traffic scales",
+"x": 71.641,
+"y": 686.924,
+"w": 468.36,
+"h": 9.085,
+"size": 10.162,
+"spans": 1
+},
+{
+"text": "linearly with depth. As noted in §4.2, however, the pseudo-querywlis a learned parameter independent of both the",
+"x": 72,
+"y": 676.015,
+"w": 468.002,
+"h": 9.761,
+"size": 10.128,
+"spans": 4
+},
+{
+"text": "input and the hidden state. We can therefore batch inter-block accesses across layers in a two-phase schedule, bringing",
+"x": 72,
+"y": 665.106,
+"w": 467.998,
+"h": 8.817,
+"size": 9.863,
+"spans": 1
+},
+{
+"text": "total I/O well below the naïve bound.",
+"x": 72,
+"y": 654.197,
+"w": 148.194,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Note that the block partition introduced below is purely an inference scheduling device. Unlike Block AttnRes, it leaves",
+"x": 72,
+"y": 637.808,
+"w": 467.996,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "the model architecture unchanged and does not replace per-layer sources with block summaries; it simply makes the",
+"x": 72,
+"y": 626.899,
+"w": 468.003,
+"h": 9.013,
+"size": 10.082,
+"spans": 1
+},
+{
+"text": "amortization argument concrete.",
+"x": 72,
+"y": 615.99,
+"w": 129.026,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Let the model haveLlayers and hidden dimensiond, partitioned intoNcontiguous blocks of sizeS=L/N.",
+"x": 106.248,
+"y": 592.877,
+"w": 435.495,
+"h": 9.06,
+"size": 9.935,
+"spans": 11
+},
+{
+"text": "Setup",
+"x": 72,
+"y": 592.877,
+"w": 24.285,
+"h": 8.93,
+"size": 9.933,
+"spans": 1
+},
+{
+"text": "Inference proceeds one block at a time: Phase 1 jointly computes inter-block attention for allSlayers in the block",
+"x": 72,
+"y": 581.968,
+"w": 468.247,
+"h": 9.109,
+"size": 10.16,
+"spans": 3
+},
+{
+"text": "against all preceding blocks, and Phase 2 walks through intra-block dependencies sequentially.",
+"x": 72,
+"y": 571.059,
+"w": 377.443,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Phase 1: Batched Inter-block Attention",
+"x": 72,
+"y": 546.6,
+"w": 166.814,
+"h": 8.956,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Consider blocknwith itsSlayers. The queries{wl}l∈Bnare all known before execution begins, so the(n−1)S",
+"x": 72,
+"y": 526.625,
+"w": 467.426,
+"h": 10.928,
+"size": 9.967,
+"spans": 18
+},
+{
+"text": "preceding key–value pairs need only be read once from HBM and reused across allSqueries. The read cost for blockn",
+"x": 72,
+"y": 515.716,
+"w": 468,
+"h": 9.023,
+"size": 9.767,
+"spans": 4
+},
+{
+"text": "is therefore",
+"x": 72,
+"y": 504.807,
+"w": 45.091,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Read(n)inter= 2(n−1)Sd,",
+"x": 256.327,
+"y": 493.898,
+"w": 99.348,
+"h": 14.412,
+"size": 8.8,
+"spans": 10
+},
+{
+"text": "(11)",
+"x": 524.073,
+"y": 493.898,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "where the factor of2accounts for both keys and values. Summing over allNblocks and usingSN=L:",
+"x": 71.641,
+"y": 479.004,
+"w": 418.445,
+"h": 9.066,
+"size": 9.963,
+"spans": 9
+},
+{
+"text": "Readinter=n=12(n−1)Sd= 2Sd·N(N−1)NX2=dL(N−1).",
+"x": 176.964,
+"y": 450.662,
+"w": 258.072,
+"h": 30.28,
+"size": 9.249,
+"spans": 28
+},
+{
+"text": "(12)",
+"x": 524.071,
+"y": 450.662,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Phase 1 also writes oned-dimensional output per layer, givingWrite(n)inter=Sdper block and",
+"x": 72,
+"y": 414.176,
+"w": 370.06,
+"h": 14.411,
+"size": 9.707,
+"spans": 11
+},
+{
+"text": "Writeinter=Ld",
+"x": 274.545,
+"y": 396.293,
+"w": 62.914,
+"h": 9.914,
+"size": 8.767,
+"spans": 4
+},
+{
+"text": "(13)",
+"x": 524.068,
+"y": 396.293,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "in total.",
+"x": 72,
+"y": 378.411,
+"w": 30.446,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Phase 2: Sequential Intra-block Attention",
+"x": 72,
+"y": 353.952,
+"w": 177.713,
+"h": 8.956,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Phase 1 covers all sources before the current block. Within the block, however, each layer depends on those before it,",
+"x": 72,
+"y": 333.977,
+"w": 469.242,
+"h": 8.951,
+"size": 10.012,
+"spans": 1
+},
+{
+"text": "so these must be handled in order. Layert(1≤t≤S) readst−1intra-block key–value pairs at a cost of2(t−1)d.",
+"x": 72,
+"y": 323.068,
+"w": 469.743,
+"h": 9.667,
+"size": 10.137,
+"spans": 19
+},
+{
+"text": "Summing over one block:",
+"x": 72,
+"y": 312.159,
+"w": 102.924,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Read(n)intra=SXt=12(t−1)d=S(S−1)d.",
+"x": 224.463,
+"y": 290.791,
+"w": 163.077,
+"h": 30.28,
+"size": 8.813,
+"spans": 22
+},
+{
+"text": "(14)",
+"x": 524.068,
+"y": 290.791,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Phase 2 also writes one output per layer, soWrite(n)intra=Sd.",
+"x": 72,
+"y": 262.774,
+"w": 239.775,
+"h": 14.412,
+"size": 9.575,
+"spans": 9
+},
+{
+"text": "Total Amortized I/O per Layer",
+"x": 72,
+"y": 238.315,
+"w": 131.247,
+"h": 8.956,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Summing both phases over allNblocks:",
+"x": 72,
+"y": 218.34,
+"w": 163.212,
+"h": 9.066,
+"size": 9.963,
+"spans": 3
+},
+{
+"text": "Readtotal=dL(N−1) +N·S(S−1)d,",
+"x": 175.514,
+"y": 200.457,
+"w": 169.115,
+"h": 10.472,
+"size": 9.298,
+"spans": 16
+},
+{
+"text": "Writetotal= 2Ld.",
+"x": 366.208,
+"y": 200.457,
+"w": 70.281,
+"h": 9.914,
+"size": 8.895,
+"spans": 4
+},
+{
+"text": "(15)",
+"x": 524.07,
+"y": 200.457,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Dividing byLand usingSN=L:",
+"x": 72,
+"y": 182.574,
+"w": 138.955,
+"h": 9.066,
+"size": 9.963,
+"spans": 7
+},
+{
+"text": "Read per layer= (N−1)d+ (S−1)d= (S+N−2)d,",
+"x": 135.145,
+"y": 164.692,
+"w": 233.6,
+"h": 9.624,
+"size": 9.963,
+"spans": 18
+},
+{
+"text": "Write per layer= 2d,",
+"x": 390.334,
+"y": 164.692,
+"w": 86.516,
+"h": 9.066,
+"size": 9.963,
+"spans": 3
+},
+{
+"text": "(16)",
+"x": 524.073,
+"y": 164.692,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Total I/O per layer= (S+N)d.",
+"x": 239.89,
+"y": 143.371,
+"w": 132.218,
+"h": 9.066,
+"size": 9.963,
+"spans": 7
+},
+{
+"text": "(17)",
+"x": 524.07,
+"y": 143.371,
+"w": 16.598,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "Batching inter-block reads thus brings per-layer I/O fromO(L)down toO(S+N). The schedule follows the same",
+"x": 72,
+"y": 119.561,
+"w": 467.997,
+"h": 9.667,
+"size": 10.146,
+"spans": 13
+},
+{
+"text": "two-phase split as Block AttnRes: inter-block attention accounts for the bulk of the traffic, while sequential computation",
+"x": 72,
+"y": 108.652,
+"w": 467.996,
+"h": 8.728,
+"size": 9.763,
+"spans": 1
+},
+{
+"text": "stays local within each block.",
+"x": 72,
+"y": 97.743,
+"w": 117.599,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+},
+{
+"text": "21",
+"x": 301.019,
+"y": 42.112,
+"w": 9.963,
+"h": 8.907,
+"size": 9.963,
+"spans": 1
+}
+]
+}
+]
+}

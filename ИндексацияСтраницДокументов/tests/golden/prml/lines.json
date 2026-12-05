@@ -1,0 +1,643 @@
+{
+"schema": "lines-1",
+"document": "prml",
+"page_count": 758,
+"tolerance": {
+"x_pt": 0.05,
+"y_pt": 0.05,
+"size_ratio": 0.001
+},
+"pages": [
+{
+"page": 1,
+"lines": []
+},
+{
+"page": 2,
+"lines": [
+{
+"text": "Information Science and Statistics",
+"x": 41.929,
+"y": 613.614,
+"w": 249.06,
+"h": 16.402,
+"size": 17.906,
+"spans": 1
+},
+{
+"text": "Series Editors:",
+"x": 41.929,
+"y": 583.719,
+"w": 60.106,
+"h": 8.993,
+"size": 9.948,
+"spans": 1
+},
+{
+"text": "M. Jordan",
+"x": 41.929,
+"y": 571.761,
+"w": 41.036,
+"h": 9.112,
+"size": 9.948,
+"spans": 1
+},
+{
+"text": "J. Kleinberg",
+"x": 41.929,
+"y": 559.803,
+"w": 49.322,
+"h": 9.112,
+"size": 9.948,
+"spans": 1
+},
+{
+"text": "B. Scho¨lkopf",
+"x": 41.929,
+"y": 547.845,
+"w": 53.202,
+"h": 9.139,
+"size": 9.948,
+"spans": 1
+}
+]
+},
+{
+"page": 379,
+"lines": [
+{
+"text": "8",
+"x": 282.438,
+"y": 539.601,
+"w": 33.235,
+"h": 55.293,
+"size": 59.776,
+"spans": 1
+},
+{
+"text": "Graphical",
+"x": 216.333,
+"y": 483.279,
+"w": 165.448,
+"h": 33.176,
+"size": 35.866,
+"spans": 1
+},
+{
+"text": "Models",
+"x": 237.286,
+"y": 443.425,
+"w": 123.557,
+"h": 33.176,
+"size": 35.866,
+"spans": 1
+},
+{
+"text": "Probabilities play a central role in modern pattern recognition. We have seen in",
+"x": 121.572,
+"y": 212.847,
+"w": 351.08,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "Chapter 1 that probability theory can be expressed in terms of two simple equations",
+"x": 121.572,
+"y": 200.894,
+"w": 351.059,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "corresponding to the sum rule and the product rule. All of the probabilistic infer-",
+"x": 121.572,
+"y": 188.942,
+"w": 351.071,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "ence and learning manipulations discussed in this book, no matter how complex,",
+"x": 121.572,
+"y": 176.981,
+"w": 351.061,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "amount to repeated application of these two equations. We could therefore proceed",
+"x": 121.572,
+"y": 165.03,
+"w": 351.082,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "to formulate and solve complicated probabilistic models purely by algebraic ma-",
+"x": 121.572,
+"y": 153.078,
+"w": 351.032,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "nipulation. However, we shall ﬁnd it highly advantageous to augment the analysis",
+"x": 121.572,
+"y": 141.117,
+"w": 351.016,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "using diagrammatic representations of probability distributions, calledprobabilistic",
+"x": 121.572,
+"y": 129.166,
+"w": 351.004,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+},
+{
+"text": "graphical models. These offer several useful properties:",
+"x": 121.572,
+"y": 117.213,
+"w": 233.644,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+},
+{
+"text": "1. They provide a simple way to visualize the structure of a probabilistic model",
+"x": 133.65,
+"y": 97.288,
+"w": 339.007,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "and can be used to design and motivate new models.",
+"x": 146.475,
+"y": 85.327,
+"w": 218.848,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "2. Insights into the properties of the model, including conditional independence",
+"x": 133.65,
+"y": 65.401,
+"w": 338.961,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "properties, can be obtained by inspection of the graph.",
+"x": 146.475,
+"y": 53.448,
+"w": 227.2,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "359",
+"x": 455.121,
+"y": 17.854,
+"w": 17.449,
+"h": 9.676,
+"size": 10.461,
+"spans": 1
+}
+]
+},
+{
+"page": 758,
+"lines": [
+{
+"text": "738",
+"x": 30.807,
+"y": 616.767,
+"w": 17.449,
+"h": 9.676,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "INDEX",
+"x": 82.269,
+"y": 616.767,
+"w": 33.705,
+"h": 9.457,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "trellis diagram,seelattice diagram",
+"x": 30.807,
+"y": 585.213,
+"w": 144.387,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "triangulated graph, 416",
+"x": 30.807,
+"y": 573.262,
+"w": 97.336,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "type 2 maximum likelihood,seeevidence approxi-",
+"x": 30.807,
+"y": 561.31,
+"w": 215.532,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "mation",
+"x": 70.659,
+"y": 549.349,
+"w": 29.06,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "undetermined multiplier,seeLagrange multiplier",
+"x": 30.807,
+"y": 527.434,
+"w": 205.575,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "undirected graph,seeMarkov random ﬁeld",
+"x": 30.806,
+"y": 515.481,
+"w": 180.441,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "uniform distribution, 692",
+"x": 30.805,
+"y": 503.52,
+"w": 105.295,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "uniform sampling, 534",
+"x": 30.805,
+"y": 491.568,
+"w": 95.62,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "uniquenesses, 584",
+"x": 30.805,
+"y": 479.615,
+"w": 76.133,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "unobserved variable,seelatent variable",
+"x": 30.805,
+"y": 467.655,
+"w": 164.608,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "unsupervised learning, 3",
+"x": 30.805,
+"y": 455.703,
+"w": 102.577,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "utility function, 41",
+"x": 30.805,
+"y": 443.752,
+"w": 78.182,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "validation set, 11,32",
+"x": 30.805,
+"y": 421.828,
+"w": 87.195,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+},
+{
+"text": "Vapnik-Chervonenkis dimension, 344",
+"x": 30.805,
+"y": 409.876,
+"w": 158.174,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "variance,20, 24, 149",
+"x": 30.805,
+"y": 397.916,
+"w": 87.481,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "variational inference, 315,462, 635",
+"x": 30.804,
+"y": 385.963,
+"w": 148.778,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "for Gaussian mixture, 474",
+"x": 50.729,
+"y": 374.012,
+"w": 109.249,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "for hidden Markov model, 625",
+"x": 50.729,
+"y": 362.051,
+"w": 128.452,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "local, 493",
+"x": 50.729,
+"y": 350.098,
+"w": 41.256,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "see",
+"x": 102.228,
+"y": 338.146,
+"w": 13.358,
+"h": 9.457,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "VC dimension,",
+"x": 30.804,
+"y": 338.146,
+"w": 65.776,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "Vapnik-Chervonenkis dimen-",
+"x": 120.624,
+"y": 338.146,
+"w": 125.715,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "sion",
+"x": 70.656,
+"y": 326.185,
+"w": 17.438,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "vector quantization, 429",
+"x": 30.804,
+"y": 314.232,
+"w": 101.247,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "vertex,seenode",
+"x": 30.804,
+"y": 302.28,
+"w": 67.37,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "visualization, 3",
+"x": 30.804,
+"y": 290.319,
+"w": 63.935,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "Viterbi algorithm, 415,629",
+"x": 30.804,
+"y": 278.366,
+"w": 114.143,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+},
+{
+"text": "von Mises distribution,108, 693",
+"x": 30.804,
+"y": 266.414,
+"w": 135.583,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "wavelets, 139",
+"x": 30.804,
+"y": 244.49,
+"w": 57.059,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "weak learner, 657",
+"x": 30.804,
+"y": 232.538,
+"w": 74.227,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "weight decay, 10,144, 257",
+"x": 30.804,
+"y": 220.585,
+"w": 112.334,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "weight parameter, 227",
+"x": 30.803,
+"y": 208.624,
+"w": 93.422,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "weight sharing, 268",
+"x": 30.803,
+"y": 196.672,
+"w": 82.816,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "soft, 269",
+"x": 50.728,
+"y": 184.719,
+"w": 36.612,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "weight vector, 181",
+"x": 30.803,
+"y": 172.758,
+"w": 77.573,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "weight-space symmetry,231, 281",
+"x": 30.803,
+"y": 160.806,
+"w": 140.813,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "weighted least squares, 668",
+"x": 30.803,
+"y": 148.845,
+"w": 115.055,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "well-determined parameters, 170",
+"x": 30.803,
+"y": 136.892,
+"w": 138.007,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "whitening, 299,568",
+"x": 30.803,
+"y": 124.94,
+"w": 83.686,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+},
+{
+"text": "Wishart distribution,102, 693",
+"x": 30.803,
+"y": 112.979,
+"w": 125.197,
+"h": 9.582,
+"size": 10.461,
+"spans": 3
+},
+{
+"text": "within-class covariance, 189",
+"x": 30.803,
+"y": 101.027,
+"w": 118.987,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "Woodbury identity, 696",
+"x": 30.803,
+"y": 89.074,
+"w": 98.536,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "wrapped distribution, 110",
+"x": 30.803,
+"y": 77.113,
+"w": 107.607,
+"h": 9.582,
+"size": 10.461,
+"spans": 1
+},
+{
+"text": "Yellowstone National Park, 110,681",
+"x": 30.803,
+"y": 55.198,
+"w": 153.689,
+"h": 9.582,
+"size": 10.461,
+"spans": 2
+}
+]
+}
+]
+}
