@@ -49,26 +49,26 @@
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0.0 % | 0 | 0 | **нет** |
 | four-lectures | 53 | 0 | 0.0 % | 0 | 0 | **нет** |
-| prml | 286 | 5 | 1.7 % | 5 | 0 | **нет** |
+| prml | 286 | 23 | 8.0 % | 21 | 2 | **нет** |
 | q1-fy25-earnings | 41 | 10 | 24.4 % | 10 | 0 | **нет** |
 | regulation-best-interest-interpretive | 9 | 0 | 0.0 % | 0 | 0 | **нет** |
-| regulation-best-interest-proposed | 84 | 23 | 27.4 % | 23 | 0 | **нет** |
-| **Итого** | **582** | **78** | **13.4 %** | **78** | **0** | — |
+| regulation-best-interest-proposed | 84 | 21 | 25.0 % | 21 | 0 | **нет** |
+| **Итого** | **582** | **94** | **16.2 %** | **92** | **2** | — |
 
 ## 4. Расхождения по видам
 
 | Документ | Титул | Страница | Уровень | Титул+страница+уровень | Лишних (нет в эталоне) | Первый пропуск |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2023-annual-report | 40 | 0 | 0 | 0 | 22 | #0000 стр. 1 «Preface» |
-| 2023-annual-report-truncated | 5 | 0 | 3 | 0 | 56 | #0000 стр. 1 «Preface» |
+| 2023-annual-report | 37 | 0 | 0 | 3 | 34 | #0000 стр. 1 «Preface» |
+| 2023-annual-report-truncated | 3 | 2 | 3 | 0 | 54 | #0000 стр. 1 «Preface» |
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0 | 0 | 52 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
-| prml | 267 | 0 | 13 | 1 | 275 | #0000 стр. 1 «Preface» |
+| prml | 55 | 36 | 91 | 81 | 296 | #0000 стр. 1 «Preface» |
 | q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
-| regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 107 | #0000 стр. 1 «Preface» |
-| regulation-best-interest-proposed | 28 | 0 | 26 | 7 | 194 | #0000 стр. 1 «Preface» |
-| **Итого** | **443** | **0** | **52** | **9** | **714** | всего расхождений: 504 |
+| regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 208 | #0000 стр. 1 «Preface» |
+| regulation-best-interest-proposed | 28 | 1 | 26 | 8 | 194 | #0000 стр. 1 «Preface» |
+| **Итого** | **226** | **39** | **130** | **93** | **846** | всего расхождений: 488 |
 
 ## 5. Символы `page_texts`
 
@@ -95,10 +95,10 @@
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
 - four-lectures: символы 12.9 % < 99 %
-- prml: узлы 1.7 % < 95 %
+- prml: узлы 8.0 % < 95 %
 - q1-fy25-earnings: узлы 24.4 % < 95 %
 - regulation-best-interest-interpretive: узлы 0.0 % < 95 %
-- regulation-best-interest-proposed: узлы 27.4 % < 95 %
+- regulation-best-interest-proposed: узлы 25.0 % < 95 %
 
 Нарушен бюджет допуска (±0 страниц ≥ 98 % узлов) — послабление в одну
 страницу применено шире, чем разрешает ФТ-05.7:
@@ -107,10 +107,10 @@
 - 2023-annual-report-truncated: точно 33.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - earthmover: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - four-lectures: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- prml: точно 1.7 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- prml: точно 7.3 % < 98 % (с послаблением 1 страница засчитано 2 узлов)
 - q1-fy25-earnings: точно 24.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - regulation-best-interest-interpretive: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- regulation-best-interest-proposed: точно 27.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- regulation-best-interest-proposed: точно 25.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 
 Документов без эталона: **1** — в гейт КП-05.1 не входят (сравнивать не с чем), проверяются только регрессией корпуса.
 
@@ -119,11 +119,11 @@
 ### 2023-annual-report
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0002 стр. 7 «Overview» — титул: узла с таким заголовком в выводе 1С нет
+- #0002 стр. 7 «Overview» — оба: уровень 2 вместо 1, страница 1 вместо 7
 - #0003 стр. 9 «Monetary Policy and Economic Developments» — титул: узла с таким заголовком в выводе 1С нет
-- #0006 стр. 21 «Financial Stability» — титул: узла с таким заголовком в выводе 1С нет
+- #0006 стр. 21 «Financial Stability» — оба: уровень 2 вместо 1, страница 16 вместо 21
 - #0009 стр. 31 «Supervision and Regulation» — титул: узла с таким заголовком в выводе 1С нет
-- #0013 стр. 59 «Payment System and Reserve Bank Oversight» — титул: узла с таким заголовком в выводе 1С нет
+- #0013 стр. 59 «Payment System and Reserve Bank Oversight» — оба: уровень 2 вместо 1, страница 53 вместо 59
 - #0020 стр. 89 «Consumer and Community Affairs» — титул: узла с таким заголовком в выводе 1С нет
 - #0026 стр. 109 «Federal Reserve System Organization» — титул: узла с таким заголовком в выводе 1С нет
 - #0031 стр. 147 «Minutes of Federal Open Market Committee Meetings» — титул: узла с таким заголовком в выводе 1С нет
@@ -132,10 +132,10 @@
 ### 2023-annual-report-truncated
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0002 стр. 7 «Overview» — титул: узла с таким заголовком в выводе 1С нет
+- #0002 стр. 7 «Overview» — страница: уровень совпал, страница 1 вместо 7 (расхождение 6)
 - #0003 стр. 9 «Monetary Policy and Economic Developments» — титул: узла с таким заголовком в выводе 1С нет
 - #0004 стр. 9 «March 2024 Summary» — уровень: страница совпала, уровень 1 вместо 2
-- #0006 стр. 21 «Financial Stability» — титул: узла с таким заголовком в выводе 1С нет
+- #0006 стр. 21 «Financial Stability» — страница: уровень совпал, страница 16 вместо 21 (расхождение 5)
 - #0007 стр. 22 «Monitoring Financial Vulnerabilities» — уровень: страница совпала, уровень 1 вместо 2
 - #0009 стр. 31 «Supervision and Regulation» — титул: узла с таким заголовком в выводе 1С нет
 - #0011 стр. 35 «Supervisory Developments» — уровень: страница совпала, уровень 3 вместо 2
@@ -171,11 +171,11 @@
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
 - #0004 стр. 21 «Introduction» — титул: узла с таким заголовком в выводе 1С нет
 - #0005 стр. 24 «Example: Polynomial Curve Fitting» — титул: узла с таким заголовком в выводе 1С нет
-- #0006 стр. 32 «Probability Theory» — титул: узла с таким заголовком в выводе 1С нет
+- #0006 стр. 32 «Probability Theory» — страница: уровень совпал, страница 11 вместо 32 (расхождение 21)
 - #0007 стр. 37 «Probability densities» — титул: узла с таким заголовком в выводе 1С нет
 - #0008 стр. 39 «Expectations and covariances» — титул: узла с таким заголовком в выводе 1С нет
-- #0009 стр. 41 «Bayesian probabilities» — титул: узла с таким заголовком в выводе 1С нет
-- #0010 стр. 44 «The Gaussian distribution» — титул: узла с таким заголовком в выводе 1С нет
+- #0009 стр. 41 «Bayesian probabilities» — оба: уровень 2 вместо 3, страница 13 вместо 41
+- #0010 стр. 44 «The Gaussian distribution» — оба: уровень 2 вместо 3, страница 77 вместо 44
 - #0011 стр. 48 «Curve fitting re-visited» — титул: узла с таким заголовком в выводе 1С нет
 - #0012 стр. 50 «Bayesian curve fitting» — титул: узла с таким заголовком в выводе 1С нет
 
@@ -207,6 +207,7 @@
 ### regulation-best-interest-proposed
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
+- #0001 стр. 6 «INTRODUCTION» — оба: уровень 2 вместо 1, страница 4 вместо 6
 - #0003 стр. 22 «Evaluation of Standards of Conduct Applicable to Investment Adv…» — титул: узла с таким заголовком в выводе 1С нет
 - #0004 стр. 26 «DOL Rulemaking» — уровень: страница совпала, уровень 2 вместо 3
 - #0005 стр. 32 «Statement by Chairman Clayton» — уровень: страница совпала, уровень 2 вместо 3
@@ -215,7 +216,6 @@
 - #0011 стр. 66 «Request for Comment on the Best Interest Obligation» — уровень: страница совпала, уровень 2 вместо 3
 - #0013 стр. 71 «Natural Person who is an Associated Person» — уровень: страница совпала, уровень 2 вместо 3
 - #0014 стр. 72 «When Making a Recommendation, At Time Recommendation is Made» — титул: узла с таким заголовком в выводе 1С нет
-- #0015 стр. 82 «Any Securities Transaction or Investment Strategy» — уровень: страница совпала, уровень 2 вместо 3
 
 ## 8. Замечания инструмента к данным
 

@@ -24,7 +24,7 @@
 ]
 },
 {
-"title": "1 Overview",
+"title": "Overview",
 "start_index": 1,
 "end_index": 2,
 "node_id": "0003"
@@ -138,8 +138,8 @@
 "node_id": "0020"
 },
 {
-"title": "3 Financial Stability",
-"start_index": 15,
+"title": "Financial Stability",
+"start_index": 16,
 "end_index": 16,
 "node_id": "0021"
 },
