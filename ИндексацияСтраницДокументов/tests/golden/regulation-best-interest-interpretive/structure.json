@@ -1,0 +1,71 @@
+﻿{
+"doc_name": "Commission Interpretation Regarding the Solely Incidental Prong of the Broker-Dealer Exclusion from the Definition of Investment Adviser",
+"structure": [
+{
+"title": "I. Introduction",
+"start_index": 2,
+"end_index": 5,
+"node_id": ""
+},
+{
+"title": "II. Interpretation and Application",
+"start_index": 6,
+"end_index": 28,
+"node_id": "0001",
+"nodes": [
+{
+"title": "A. Historical Context and Legislative History",
+"start_index": 6,
+"end_index": 9,
+"node_id": "0002"
+},
+{
+"title": "B. Scope of the Solely Incidental Prong of the Broker-Dealer Exclusion",
+"start_index": 10,
+"end_index": 13,
+"node_id": "0003"
+},
+{
+"title": "C. Guidance on Applying the Interpretation of the Solely Incidental Prong",
+"start_index": 14,
+"end_index": 28,
+"node_id": "0004",
+"nodes": [
+{
+"title": "1. Investment Discretion",
+"start_index": 14,
+"end_index": 17,
+"node_id": "0005"
+},
+{
+"title": "2. Account Monitoring",
+"start_index": 18,
+"end_index": 28,
+"node_id": "0006"
+}
+]
+}
+]
+},
+{
+"title": "III. Economic Considerations",
+"start_index": 22,
+"end_index": 28,
+"node_id": "0007",
+"nodes": [
+{
+"title": "A. Background",
+"start_index": 22,
+"end_index": 22,
+"node_id": "0008"
+},
+{
+"title": "B. Potential Economic Effects",
+"start_index": 23,
+"end_index": 28,
+"node_id": "0009"
+}
+]
+}
+]
+}
