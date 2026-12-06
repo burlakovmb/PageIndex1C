@@ -6,7 +6,7 @@
 ## 1. Режим прогона
 
 - дата прогона: 2026-12-06
-- команда: `tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
+- команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
 - каталог золотых дампов (spans.json этапа 03): `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -45,30 +45,30 @@
 | Документ | Узлов эталона | Засчитано | Доля узлов | Точно (±0) | С допуском (±1) | Вердикт ≥ 95 % |
 | --- | ---: | ---: | ---: | ---: | ---: | :--- |
 | 2023-annual-report | 76 | 36 | 47.4 % | 36 | 0 | **нет** |
-| 2023-annual-report-truncated | 12 | 0 | 0.0 % | 0 | 0 | **нет** |
+| 2023-annual-report-truncated | 12 | 4 | 33.3 % | 4 | 0 | **нет** |
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0.0 % | 0 | 0 | **нет** |
 | four-lectures | 53 | 0 | 0.0 % | 0 | 0 | **нет** |
 | prml | 286 | 5 | 1.7 % | 5 | 0 | **нет** |
-| q1-fy25-earnings | 41 | 0 | 0.0 % | 0 | 0 | **нет** |
+| q1-fy25-earnings | 41 | 10 | 24.4 % | 10 | 0 | **нет** |
 | regulation-best-interest-interpretive | 9 | 0 | 0.0 % | 0 | 0 | **нет** |
-| regulation-best-interest-proposed | 84 | 0 | 0.0 % | 0 | 0 | **нет** |
-| **Итого** | **582** | **41** | **7.0 %** | **41** | **0** | — |
+| regulation-best-interest-proposed | 84 | 23 | 27.4 % | 23 | 0 | **нет** |
+| **Итого** | **582** | **78** | **13.4 %** | **78** | **0** | — |
 
 ## 4. Расхождения по видам
 
 | Документ | Титул | Страница | Уровень | Титул+страница+уровень | Лишних (нет в эталоне) | Первый пропуск |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2023-annual-report | 40 | 0 | 0 | 0 | 14 | #0000 стр. 1 «Preface» |
-| 2023-annual-report-truncated | 12 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
+| 2023-annual-report | 40 | 0 | 0 | 0 | 22 | #0000 стр. 1 «Preface» |
+| 2023-annual-report-truncated | 5 | 0 | 3 | 0 | 56 | #0000 стр. 1 «Preface» |
 | attention-residuals | — | — | — | — | — | эталона нет |
-| earthmover | 21 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
+| earthmover | 21 | 0 | 0 | 0 | 52 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
-| prml | 267 | 0 | 13 | 1 | 267 | #0000 стр. 1 «Preface» |
-| q1-fy25-earnings | 41 | 0 | 0 | 0 | 0 | #0000 стр. 1 «THE WALT DISNEY COMPANY REPORTS FIRST QUARTER EARNINGS FOR FISC…» |
-| regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 10 | #0000 стр. 1 «Preface» |
-| regulation-best-interest-proposed | 84 | 0 | 0 | 0 | 162 | #0000 стр. 1 «Preface» |
-| **Итого** | **527** | **0** | **13** | **1** | **453** | всего расхождений: 541 |
+| prml | 267 | 0 | 13 | 1 | 275 | #0000 стр. 1 «Preface» |
+| q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
+| regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 107 | #0000 стр. 1 «Preface» |
+| regulation-best-interest-proposed | 28 | 0 | 26 | 7 | 194 | #0000 стр. 1 «Preface» |
+| **Итого** | **443** | **0** | **52** | **9** | **714** | всего расхождений: 504 |
 
 ## 5. Символы `page_texts`
 
@@ -91,26 +91,26 @@
 Провалы:
 
 - 2023-annual-report: узлы 47.4 % < 95 %
-- 2023-annual-report-truncated: узлы 0.0 % < 95 %
+- 2023-annual-report-truncated: узлы 33.3 % < 95 %
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
 - four-lectures: символы 12.9 % < 99 %
 - prml: узлы 1.7 % < 95 %
-- q1-fy25-earnings: узлы 0.0 % < 95 %
+- q1-fy25-earnings: узлы 24.4 % < 95 %
 - regulation-best-interest-interpretive: узлы 0.0 % < 95 %
-- regulation-best-interest-proposed: узлы 0.0 % < 95 %
+- regulation-best-interest-proposed: узлы 27.4 % < 95 %
 
 Нарушен бюджет допуска (±0 страниц ≥ 98 % узлов) — послабление в одну
 страницу применено шире, чем разрешает ФТ-05.7:
 
 - 2023-annual-report: точно 47.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- 2023-annual-report-truncated: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- 2023-annual-report-truncated: точно 33.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - earthmover: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - four-lectures: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - prml: точно 1.7 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- q1-fy25-earnings: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- q1-fy25-earnings: точно 24.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - regulation-best-interest-interpretive: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- regulation-best-interest-proposed: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- regulation-best-interest-proposed: точно 27.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 
 Документов без эталона: **1** — в гейт КП-05.1 не входят (сравнивать не с чем), проверяются только регрессией корпуса.
 
@@ -132,15 +132,13 @@
 ### 2023-annual-report-truncated
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0001 стр. 5 «About the Federal Reserve» — титул: узла с таким заголовком в выводе 1С нет
 - #0002 стр. 7 «Overview» — титул: узла с таким заголовком в выводе 1С нет
 - #0003 стр. 9 «Monetary Policy and Economic Developments» — титул: узла с таким заголовком в выводе 1С нет
-- #0004 стр. 9 «March 2024 Summary» — титул: узла с таким заголовком в выводе 1С нет
-- #0005 стр. 15 «June 2023 Summary» — титул: узла с таким заголовком в выводе 1С нет
+- #0004 стр. 9 «March 2024 Summary» — уровень: страница совпала, уровень 1 вместо 2
 - #0006 стр. 21 «Financial Stability» — титул: узла с таким заголовком в выводе 1С нет
-- #0007 стр. 22 «Monitoring Financial Vulnerabilities» — титул: узла с таким заголовком в выводе 1С нет
-- #0008 стр. 28 «Domestic and International Cooperation and Coordination» — титул: узла с таким заголовком в выводе 1С нет
+- #0007 стр. 22 «Monitoring Financial Vulnerabilities» — уровень: страница совпала, уровень 1 вместо 2
 - #0009 стр. 31 «Supervision and Regulation» — титул: узла с таким заголовком в выводе 1С нет
+- #0011 стр. 35 «Supervisory Developments» — уровень: страница совпала, уровень 3 вместо 2
 
 ### earthmover
 
@@ -183,7 +181,6 @@
 
 ### q1-fy25-earnings
 
-- #0000 стр. 1 «THE WALT DISNEY COMPANY REPORTS FIRST QUARTER EARNINGS FOR FISC…» — титул: узла с таким заголовком в выводе 1С нет
 - #0001 стр. 1 «Financial Results for the Quarter» — титул: узла с таким заголовком в выводе 1С нет
 - #0002 стр. 1 «Key Points» — титул: узла с таким заголовком в выводе 1С нет
 - #0003 стр. 2 «Guidance and Outlook» — титул: узла с таким заголовком в выводе 1С нет
@@ -191,8 +188,9 @@
 - #0005 стр. 2 «Q2 Fiscal 2025» — титул: узла с таким заголовком в выводе 1С нет
 - #0006 стр. 2 «Fiscal Year 2025» — титул: узла с таким заголовком в выводе 1С нет
 - #0007 стр. 2 «Message From Our CEO» — титул: узла с таким заголовком в выводе 1С нет
-- #0008 стр. 3 «SUMMARIZED FINANCIAL RESULTS» — титул: узла с таким заголовком в выводе 1С нет
-- #0009 стр. 3 «SUMMARIZED SEGMENT FINANCIAL RESULTS» — титул: узла с таким заголовком в выводе 1С нет
+- #0009 стр. 3 «SUMMARIZED SEGMENT FINANCIAL RESULTS» — уровень: страница совпала, уровень 1 вместо 2
+- #0011 стр. 4 «Star India» — уровень: страница совпала, уровень 1 вместо 2
+- #0012 стр. 4 «Entertainment» — уровень: страница совпала, уровень 1 вместо 2
 
 ### regulation-best-interest-interpretive
 
@@ -209,15 +207,15 @@
 ### regulation-best-interest-proposed
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0001 стр. 6 «INTRODUCTION» — титул: узла с таким заголовком в выводе 1С нет
-- #0002 стр. 12 «Background» — титул: узла с таким заголовком в выводе 1С нет
 - #0003 стр. 22 «Evaluation of Standards of Conduct Applicable to Investment Adv…» — титул: узла с таким заголовком в выводе 1С нет
-- #0004 стр. 26 «DOL Rulemaking» — титул: узла с таким заголовком в выводе 1С нет
-- #0005 стр. 32 «Statement by Chairman Clayton» — титул: узла с таким заголовком в выводе 1С нет
-- #0006 стр. 36 «General Objectives of Proposed Approach» — титул: узла с таким заголовком в выводе 1С нет
+- #0004 стр. 26 «DOL Rulemaking» — уровень: страница совпала, уровень 2 вместо 3
+- #0005 стр. 32 «Statement by Chairman Clayton» — уровень: страница совпала, уровень 2 вместо 3
 - #0007 стр. 44 «DISCUSSION OF REGULATION BEST INTEREST» — титул: узла с таким заголовком в выводе 1С нет
-- #0008 стр. 44 «Overview of Regulation Best Interest» — титул: узла с таким заголовком в выводе 1С нет
-- #0009 стр. 50 «Best Interest, Generally» — титул: узла с таким заголовком в выводе 1С нет
+- #0010 стр. 58 «Consistency with Other Approaches» — уровень: страница совпала, уровень 2 вместо 3
+- #0011 стр. 66 «Request for Comment on the Best Interest Obligation» — уровень: страница совпала, уровень 2 вместо 3
+- #0013 стр. 71 «Natural Person who is an Associated Person» — уровень: страница совпала, уровень 2 вместо 3
+- #0014 стр. 72 «When Making a Recommendation, At Time Recommendation is Made» — титул: узла с таким заголовком в выводе 1С нет
+- #0015 стр. 82 «Any Securities Transaction or Investment Strategy» — уровень: страница совпала, уровень 2 вместо 3
 
 ## 8. Замечания инструмента к данным
 

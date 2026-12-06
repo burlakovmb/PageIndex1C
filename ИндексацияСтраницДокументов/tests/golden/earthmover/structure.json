@@ -1,4 +1,321 @@
 ﻿{
 "doc_name": "earthmover.pdf",
-"structure": []
+"structure": [
+{
+"title": "yThe University of Hong Kong",
+"start_index": 1,
+"end_index": 1,
+"node_id": ""
+},
+{
+"title": "zUniversity of Macau",
+"start_index": 1,
+"end_index": 12,
+"node_id": "0001",
+"nodes": [
+{
+"title": "yfytang, ylcai, nikos, ckchengg@cs.hku.hk",
+"start_index": 1,
+"end_index": 1,
+"node_id": "0002"
+},
+{
+"title": "zryanlhu@umac.mo",
+"start_index": 1,
+"end_index": 12,
+"node_id": "0003"
+}
+]
+},
+{
+"title": "1.INTRODUCTION",
+"start_index": 1,
+"end_index": 1,
+"node_id": "0004"
+},
+{
+"title": "2.PRELIMINARIES",
+"start_index": 2,
+"end_index": 2,
+"node_id": "0005"
+},
+{
+"title": "2.1Computing the EMD",
+"start_index": 3,
+"end_index": 3,
+"node_id": "0006"
+},
+{
+"title": "2.2Filter-and-Reﬁnement Framework",
+"start_index": 3,
+"end_index": 3,
+"node_id": "0007"
+},
+{
+"title": "3.SCALING UP SSP",
+"start_index": 4,
+"end_index": 4,
+"node_id": "0008"
+},
+{
+"title": "4.2Progressive Bounding",
+"start_index": 5,
+"end_index": 5,
+"node_id": "0009"
+},
+{
+"title": "4.BOOSTING THE REFINEMENT PHASE",
+"start_index": 5,
+"end_index": 5,
+"node_id": "0010"
+},
+{
+"title": "4.1Analysis of EMD Calculation",
+"start_index": 5,
+"end_index": 12,
+"node_id": "0011",
+"nodes": [
+{
+"title": "3)). Thereby,emd",
+"start_index": 6,
+"end_index": 12,
+"node_id": "0012"
+}
+]
+},
+{
+"title": "1, then:",
+"start_index": 6,
+"end_index": 6,
+"node_id": "0013"
+},
+{
+"title": "4.3Sensitivity to Reﬁnement Order",
+"start_index": 6,
+"end_index": 6,
+"node_id": "0014"
+},
+{
+"title": "1(qk; pj)",
+"start_index": 6,
+"end_index": 6,
+"node_id": "0015"
+},
+{
+"title": "4.4Dynamic Reﬁnement Ordering",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0016"
+},
+{
+"title": "4.5Running Upper Bound",
+"start_index": 8,
+"end_index": 8,
+"node_id": "0017"
+},
+{
+"title": "5.EXPERIMENTAL EVALUATION",
+"start_index": 8,
+"end_index": 8,
+"node_id": "0018"
+},
+{
+"title": "5.1Performance Improvement",
+"start_index": 9,
+"end_index": 9,
+"node_id": "0019"
+},
+{
+"title": "(a) RETINA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0020"
+},
+{
+"title": "(b) IRMA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0021"
+},
+{
+"title": "(c) PANORAMIO",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0022"
+},
+{
+"title": "(d) FRIENDS",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0023"
+},
+{
+"title": "(e) WORLD",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0024"
+},
+{
+"title": "(a) RETINA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0025"
+},
+{
+"title": "(b) IRMA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0026"
+},
+{
+"title": "(c) PANORAMIO",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0027"
+},
+{
+"title": "(d) FRIENDS",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0028"
+},
+{
+"title": "(e) WORLD",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0029"
+},
+{
+"title": "(a) RETINA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0030"
+},
+{
+"title": "(b) IRMA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0031"
+},
+{
+"title": "(c) PANORAMIO",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0032"
+},
+{
+"title": "(d) FRIENDS",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0033"
+},
+{
+"title": "(e) WORLD",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0034"
+},
+{
+"title": "(a) RETINA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0035"
+},
+{
+"title": "(b) IRMA",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0036"
+},
+{
+"title": "(c) PANORAMIO",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0037"
+},
+{
+"title": "(d) FRIENDS",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0038"
+},
+{
+"title": "(e) WORLD",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0039"
+},
+{
+"title": "5.2Scalability Experiments",
+"start_index": 10,
+"end_index": 10,
+"node_id": "0040"
+},
+{
+"title": "(a) PANORAMIO",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0041"
+},
+{
+"title": "(b) FRIENDS",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0042"
+},
+{
+"title": "(c) WORLD",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0043"
+},
+{
+"title": "(a) PANORAMIO",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0044"
+},
+{
+"title": "(b) WORLD",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0045"
+},
+{
+"title": "6.RELATED WORK",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0046"
+},
+{
+"title": "2-statistic. EMD supports analysis and",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0047"
+},
+{
+"title": "5.3Parameter Tuning in DRO",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0048"
+},
+{
+"title": "7.CONCLUSION",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0049"
+},
+{
+"title": "8.ACKNOWLEDGMENT",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0050"
+},
+{
+"title": "9.REFERENCES",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0051"
+}
+]
 }
