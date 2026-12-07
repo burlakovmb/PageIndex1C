@@ -534,18 +534,16 @@
 ]
 },
 {
-"title": "Student’s t-distribution",
-"start_index": 102,
-"end_index": 758,
-"node_id": "0084",
-"nodes": [
-{
 "title": "Mixtures of Gaussians",
 "start_index": 104,
-"end_index": 758,
+"end_index": 119,
+"node_id": "0084"
+},
+{
+"title": "Student’s t-distribution",
+"start_index": 120,
+"end_index": 120,
 "node_id": "0085"
-}
-]
 },
 {
 "title": "The Exponential Family",
@@ -1873,21 +1871,7 @@
 "title": "Analysis of sparsity",
 "start_index": 369,
 "end_index": 758,
-"node_id": "0290",
-"nodes": [
-{
-"title": "Linear-Gaussian models",
-"start_index": 370,
-"end_index": 377,
-"node_id": "0291"
-},
-{
-"title": "D-separation",
-"start_index": 378,
-"end_index": 758,
-"node_id": "0292"
-}
-]
+"node_id": "0290"
 }
 ]
 },
@@ -1895,37 +1879,37 @@
 "title": "8. Graphical Models",
 "start_index": 379,
 "end_index": 758,
-"node_id": "0293",
+"node_id": "0291",
 "nodes": [
 {
 "title": "8.1. Bayesian Networks",
 "start_index": 380,
 "end_index": 758,
-"node_id": "0294",
+"node_id": "0292",
 "nodes": [
 {
 "title": "8.1.1 Example: Polynomial regression",
 "start_index": 382,
 "end_index": 384,
-"node_id": "0295"
+"node_id": "0293"
 },
 {
 "title": "8.1.2 Generative models",
 "start_index": 385,
 "end_index": 385,
-"node_id": "0296"
+"node_id": "0294"
 },
 {
 "title": "8.1.3 Discrete variables",
 "start_index": 386,
 "end_index": 389,
-"node_id": "0297"
+"node_id": "0295"
 },
 {
 "title": "8.1.4 Linear-Gaussian models",
 "start_index": 390,
 "end_index": 758,
-"node_id": "0298"
+"node_id": "0296"
 }
 ]
 },
@@ -1933,19 +1917,19 @@
 "title": "8.2. Conditional Independence",
 "start_index": 392,
 "end_index": 758,
-"node_id": "0299",
+"node_id": "0297",
 "nodes": [
 {
 "title": "8.2.1 Three example graphs",
 "start_index": 393,
 "end_index": 397,
-"node_id": "0300"
+"node_id": "0298"
 },
 {
 "title": "8.2.2 D-separation",
 "start_index": 398,
 "end_index": 758,
-"node_id": "0301"
+"node_id": "0299"
 }
 ]
 },
@@ -1953,31 +1937,31 @@
 "title": "8.3. Markov Random Fields",
 "start_index": 403,
 "end_index": 758,
-"node_id": "0302",
+"node_id": "0300",
 "nodes": [
 {
 "title": "8.3.1 Conditional independence properties",
 "start_index": 403,
 "end_index": 403,
-"node_id": "0303"
+"node_id": "0301"
 },
 {
 "title": "8.3.2 Factorization properties",
 "start_index": 404,
 "end_index": 406,
-"node_id": "0304"
+"node_id": "0302"
 },
 {
 "title": "8.3.3 Illustration: Image de-noising",
 "start_index": 407,
 "end_index": 409,
-"node_id": "0305"
+"node_id": "0303"
 },
 {
 "title": "8.3.4 Relation to directed graphs",
 "start_index": 410,
 "end_index": 758,
-"node_id": "0306"
+"node_id": "0304"
 }
 ]
 },
@@ -1985,55 +1969,55 @@
 "title": "8.4. Inference in Graphical Models",
 "start_index": 413,
 "end_index": 758,
-"node_id": "0307",
+"node_id": "0305",
 "nodes": [
 {
 "title": "8.4.1 Inference on a chain",
 "start_index": 414,
 "end_index": 417,
-"node_id": "0308"
+"node_id": "0306"
 },
 {
 "title": "8.4.2 Trees",
 "start_index": 418,
 "end_index": 418,
-"node_id": "0309"
+"node_id": "0307"
 },
 {
 "title": "8.4.3 Factor graphs",
 "start_index": 419,
 "end_index": 421,
-"node_id": "0310"
+"node_id": "0308"
 },
 {
 "title": "8.4.4 The sum-product algorithm",
 "start_index": 422,
 "end_index": 430,
-"node_id": "0311"
+"node_id": "0309"
 },
 {
 "title": "8.4.5 The max-sum algorithm",
 "start_index": 431,
 "end_index": 435,
-"node_id": "0312"
+"node_id": "0310"
 },
 {
 "title": "8.4.6 Exact inference in general graphs",
 "start_index": 436,
 "end_index": 436,
-"node_id": "0313"
+"node_id": "0311"
 },
 {
 "title": "8.4.7 Loopy belief propagation",
 "start_index": 437,
 "end_index": 437,
-"node_id": "0314"
+"node_id": "0312"
 },
 {
 "title": "8.4.8 Learning the graph structure",
 "start_index": 438,
 "end_index": 758,
-"node_id": "0315"
+"node_id": "0313"
 }
 ]
 },
@@ -2041,7 +2025,7 @@
 "title": "Exercises",
 "start_index": 438,
 "end_index": 758,
-"node_id": "0316"
+"node_id": "0314"
 }
 ]
 },
@@ -2049,75 +2033,87 @@
 "title": "Conditional Independence",
 "start_index": 379,
 "end_index": 758,
-"node_id": "0317",
+"node_id": "0315",
 "nodes": [
 {
 "title": "Conditional independence properties",
 "start_index": 379,
 "end_index": 379,
-"node_id": "0318"
+"node_id": "0316"
 },
 {
 "title": "Bayesian Networks",
 "start_index": 380,
 "end_index": 380,
-"node_id": "0319"
+"node_id": "0317"
 },
 {
 "title": "Discrete variables",
 "start_index": 380,
 "end_index": 758,
-"node_id": "0320",
+"node_id": "0318",
 "nodes": [
 {
 "title": "Three example graphs",
 "start_index": 381,
 "end_index": 381,
-"node_id": "0321"
+"node_id": "0319"
 },
 {
 "title": "Example: Polynomial regression",
 "start_index": 382,
+"end_index": 387,
+"node_id": "0320"
+},
+{
+"title": "Linear-Gaussian models",
+"start_index": 388,
 "end_index": 758,
-"node_id": "0322"
+"node_id": "0321"
 }
 ]
 },
 {
 "title": "Relation to directed graphs",
 "start_index": 391,
-"end_index": 392,
-"node_id": "0323"
-},
-{
-"title": "Inference in Graphical Models",
-"start_index": 393,
-"end_index": 758,
-"node_id": "0324",
-"nodes": [
-{
-"title": "Inference on a chain",
-"start_index": 394,
-"end_index": 758,
-"node_id": "0325"
-}
-]
+"end_index": 394,
+"node_id": "0322"
 },
 {
 "title": "Factor graphs",
 "start_index": 395,
 "end_index": 758,
-"node_id": "0326",
+"node_id": "0323",
 "nodes": [
+{
+"title": "D-separation",
+"start_index": 396,
+"end_index": 405,
+"node_id": "0324"
+},
 {
 "title": "Learning the graph structure",
 "start_index": 406,
 "end_index": 406,
-"node_id": "0327"
+"node_id": "0325"
 },
 {
 "title": "Illustration: Image de-noising",
 "start_index": 407,
+"end_index": 758,
+"node_id": "0326"
+}
+]
+},
+{
+"title": "Inference in Graphical Models",
+"start_index": 411,
+"end_index": 758,
+"node_id": "0327",
+"nodes": [
+{
+"title": "Inference on a chain",
+"start_index": 412,
 "end_index": 413,
 "node_id": "0328"
 },
@@ -2144,24 +2140,22 @@
 {
 "title": "The max-sum algorithm",
 "start_index": 422,
-"end_index": 758,
+"end_index": 436,
 "node_id": "0332"
+},
+{
+"title": "Loopy belief propagation",
+"start_index": 437,
+"end_index": 758,
+"node_id": "0333"
 }
 ]
 },
 {
 "title": "K-means Clustering",
-"start_index": 424,
-"end_index": 758,
-"node_id": "0333",
-"nodes": [
-{
-"title": "Loopy belief propagation",
-"start_index": 437,
+"start_index": 442,
 "end_index": 758,
 "node_id": "0334"
-}
-]
 }
 ]
 },
@@ -2186,140 +2180,140 @@
 ]
 },
 {
-"title": "9.2. Mixtures of Gaussians",
-"start_index": 450,
+"title": "Maximum likelihood",
+"start_index": 444,
 "end_index": 758,
 "node_id": "0338",
 "nodes": [
 {
-"title": "9.2.1 Maximum likelihood",
-"start_index": 452,
-"end_index": 454,
+"title": "EM for Gaussian mixtures",
+"start_index": 444,
+"end_index": 447,
 "node_id": "0339"
 },
 {
-"title": "9.2.2 EM for Gaussian mixtures",
-"start_index": 455,
+"title": "Image segmentation and compression",
+"start_index": 448,
 "end_index": 758,
 "node_id": "0340"
 }
 ]
 },
 {
+"title": "The EM Algorithm in General",
+"start_index": 448,
+"end_index": 449,
+"node_id": "0341"
+},
+{
+"title": "9.2. Mixtures of Gaussians",
+"start_index": 450,
+"end_index": 758,
+"node_id": "0342",
+"nodes": [
+{
+"title": "9.2.1 Maximum likelihood",
+"start_index": 452,
+"end_index": 454,
+"node_id": "0343"
+},
+{
+"title": "9.2.2 EM for Gaussian mixtures",
+"start_index": 455,
+"end_index": 758,
+"node_id": "0344"
+}
+]
+},
+{
+"title": "Variational Inference",
+"start_index": 455,
+"end_index": 458,
+"node_id": "0345"
+},
+{
 "title": "9.3. An Alternative View of EM",
 "start_index": 459,
 "end_index": 758,
-"node_id": "0341",
+"node_id": "0346",
 "nodes": [
 {
 "title": "9.3.1 Gaussian mixtures revisited",
 "start_index": 461,
 "end_index": 462,
-"node_id": "0342"
+"node_id": "0347"
 },
 {
 "title": "9.3.2 Relation to K-means",
 "start_index": 463,
 "end_index": 463,
-"node_id": "0343"
+"node_id": "0348"
 },
 {
 "title": "9.3.3 Mixtures of Bernoulli distributions",
 "start_index": 464,
 "end_index": 467,
-"node_id": "0344"
+"node_id": "0349"
 },
 {
 "title": "9.3.4 EM for Bayesian linear regression",
 "start_index": 468,
 "end_index": 758,
-"node_id": "0345"
+"node_id": "0350"
+}
+]
+},
+{
+"title": "An Alternative View of EM",
+"start_index": 459,
+"end_index": 460,
+"node_id": "0351"
+},
+{
+"title": "Relation toK-means",
+"start_index": 461,
+"end_index": 463,
+"node_id": "0352"
+},
+{
+"title": "Mixtures of Bernoulli distributions",
+"start_index": 464,
+"end_index": 758,
+"node_id": "0353",
+"nodes": [
+{
+"title": "EM for Bayesian linear regression",
+"start_index": 468,
+"end_index": 468,
+"node_id": "0354"
+},
+{
+"title": "Model comparison",
+"start_index": 468,
+"end_index": 758,
+"node_id": "0355"
 }
 ]
 },
 {
 "title": "9.4. The EM Algorithm in General",
 "start_index": 470,
-"end_index": 474,
-"node_id": "0346"
+"end_index": 758,
+"node_id": "0356",
+"nodes": [
+{
+"title": "Variational distribution",
+"start_index": 470,
+"end_index": 758,
+"node_id": "0357"
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 475,
 "end_index": 758,
-"node_id": "0347"
-}
-]
-},
-{
-"title": "Relation toK-means",
-"start_index": 443,
-"end_index": 758,
-"node_id": "0348",
-"nodes": [
-{
-"title": "Maximum likelihood",
-"start_index": 444,
-"end_index": 758,
-"node_id": "0349",
-"nodes": [
-{
-"title": "EM for Gaussian mixtures",
-"start_index": 444,
-"end_index": 447,
-"node_id": "0350"
-},
-{
-"title": "Image segmentation and compression",
-"start_index": 448,
-"end_index": 758,
-"node_id": "0351"
-}
-]
-},
-{
-"title": "The EM Algorithm in General",
-"start_index": 448,
-"end_index": 454,
-"node_id": "0352"
-},
-{
-"title": "Variational Inference",
-"start_index": 455,
-"end_index": 458,
-"node_id": "0353"
-},
-{
-"title": "An Alternative View of EM",
-"start_index": 459,
-"end_index": 463,
-"node_id": "0354"
-},
-{
-"title": "Mixtures of Bernoulli distributions",
-"start_index": 464,
-"end_index": 758,
-"node_id": "0355",
-"nodes": [
-{
-"title": "EM for Bayesian linear regression",
-"start_index": 468,
-"end_index": 468,
-"node_id": "0356"
-},
-{
-"title": "Model comparison",
-"start_index": 468,
-"end_index": 469,
-"node_id": "0357"
-},
-{
-"title": "Variational distribution",
-"start_index": 470,
-"end_index": 758,
 "node_id": "0358"
-}
-]
 }
 ]
 },
@@ -2450,34 +2444,28 @@
 "node_id": "0378",
 "nodes": [
 {
-"title": "Variational posterior distribution",
-"start_index": 498,
-"end_index": 500,
-"node_id": "0379"
-},
-{
 "title": "Determining the number of components",
 "start_index": 501,
 "end_index": 501,
-"node_id": "0380"
+"node_id": "0379"
 },
 {
 "title": "Predictive density",
 "start_index": 502,
 "end_index": 504,
-"node_id": "0381"
+"node_id": "0380"
 },
 {
 "title": "Induced factorizations",
 "start_index": 505,
 "end_index": 505,
-"node_id": "0382"
+"node_id": "0381"
 },
 {
 "title": "Optimizing the variational parameters",
 "start_index": 505,
 "end_index": 758,
-"node_id": "0383"
+"node_id": "0382"
 }
 ]
 },
@@ -2485,25 +2473,25 @@
 "title": "10.3. Variational Linear Regression",
 "start_index": 506,
 "end_index": 758,
-"node_id": "0384",
+"node_id": "0383",
 "nodes": [
 {
 "title": "10.3.1 Variational distribution",
 "start_index": 506,
 "end_index": 507,
-"node_id": "0385"
+"node_id": "0384"
 },
 {
 "title": "10.3.2 Predictive distribution",
 "start_index": 508,
 "end_index": 508,
-"node_id": "0386"
+"node_id": "0385"
 },
 {
 "title": "10.3.3 Lower bound",
 "start_index": 509,
 "end_index": 758,
-"node_id": "0387"
+"node_id": "0386"
 }
 ]
 },
@@ -2511,25 +2499,25 @@
 "title": "Variational Linear Regression",
 "start_index": 506,
 "end_index": 506,
-"node_id": "0388"
+"node_id": "0387"
 },
 {
 "title": "Variational Logistic Regression",
 "start_index": 506,
 "end_index": 509,
-"node_id": "0389"
+"node_id": "0388"
 },
 {
 "title": "10.4. Exponential Family Distributions",
 "start_index": 510,
 "end_index": 758,
-"node_id": "0390",
+"node_id": "0389",
 "nodes": [
 {
 "title": "10.4.1 Variational message passing",
 "start_index": 511,
 "end_index": 758,
-"node_id": "0391"
+"node_id": "0390"
 }
 ]
 },
@@ -2537,21 +2525,29 @@
 "title": "Exponential Family Distributions",
 "start_index": 510,
 "end_index": 758,
-"node_id": "0392",
+"node_id": "0391",
 "nodes": [
 {
 "title": "Variational message passing",
 "start_index": 511,
 "end_index": 758,
-"node_id": "0393"
+"node_id": "0392"
 }
 ]
 },
 {
 "title": "10.5. Local Variational Methods",
 "start_index": 513,
-"end_index": 517,
+"end_index": 758,
+"node_id": "0393",
+"nodes": [
+{
+"title": "Variational posterior distribution",
+"start_index": 516,
+"end_index": 758,
 "node_id": "0394"
+}
+]
 },
 {
 "title": "10.6. Variational Logistic Regression",
@@ -2984,14 +2980,8 @@
 {
 "title": "Bayesian PCA",
 "start_index": 591,
-"end_index": 591,
-"node_id": "0461"
-},
-{
-"title": "Independent component analysis",
-"start_index": 591,
 "end_index": 758,
-"node_id": "0462"
+"node_id": "0461"
 }
 ]
 },
@@ -2999,8 +2989,14 @@
 "title": "Kernel PCA",
 "start_index": 606,
 "end_index": 758,
-"node_id": "0463",
+"node_id": "0462",
 "nodes": [
+{
+"title": "Independent component analysis",
+"start_index": 609,
+"end_index": 611,
+"node_id": "0463"
+},
 {
 "title": "Autoassociative neural networks",
 "start_index": 612,
