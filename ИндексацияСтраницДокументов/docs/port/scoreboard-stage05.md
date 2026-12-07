@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-06
+- дата прогона: 2026-12-07
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -45,30 +45,30 @@
 | Документ | Узлов эталона | Засчитано | Доля узлов | Точно (±0) | С допуском (±1) | Вердикт ≥ 95 % |
 | --- | ---: | ---: | ---: | ---: | ---: | :--- |
 | 2023-annual-report | 76 | 36 | 47.4 % | 36 | 0 | **нет** |
-| 2023-annual-report-truncated | 12 | 4 | 33.3 % | 4 | 0 | **нет** |
+| 2023-annual-report-truncated | 12 | 1 | 8.3 % | 1 | 0 | **нет** |
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0.0 % | 0 | 0 | **нет** |
 | four-lectures | 53 | 0 | 0.0 % | 0 | 0 | **нет** |
-| prml | 286 | 23 | 8.0 % | 21 | 2 | **нет** |
+| prml | 286 | 80 | 28.0 % | 75 | 5 | **нет** |
 | q1-fy25-earnings | 41 | 10 | 24.4 % | 10 | 0 | **нет** |
 | regulation-best-interest-interpretive | 9 | 0 | 0.0 % | 0 | 0 | **нет** |
-| regulation-best-interest-proposed | 84 | 21 | 25.0 % | 21 | 0 | **нет** |
-| **Итого** | **582** | **94** | **16.2 %** | **92** | **2** | — |
+| regulation-best-interest-proposed | 84 | 22 | 26.2 % | 22 | 0 | **нет** |
+| **Итого** | **582** | **149** | **25.6 %** | **144** | **5** | — |
 
 ## 4. Расхождения по видам
 
 | Документ | Титул | Страница | Уровень | Титул+страница+уровень | Лишних (нет в эталоне) | Первый пропуск |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 2023-annual-report | 37 | 0 | 0 | 3 | 34 | #0000 стр. 1 «Preface» |
-| 2023-annual-report-truncated | 3 | 2 | 3 | 0 | 54 | #0000 стр. 1 «Preface» |
+| 2023-annual-report-truncated | 3 | 2 | 1 | 5 | 54 | #0000 стр. 1 «Preface» |
 | attention-residuals | — | — | — | — | — | эталона нет |
-| earthmover | 21 | 0 | 0 | 0 | 52 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
+| earthmover | 21 | 0 | 0 | 0 | 36 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
-| prml | 55 | 36 | 91 | 81 | 296 | #0000 стр. 1 «Preface» |
+| prml | 55 | 83 | 35 | 33 | 296 | #0000 стр. 1 «Preface» |
 | q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
 | regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 208 | #0000 стр. 1 «Preface» |
-| regulation-best-interest-proposed | 28 | 1 | 26 | 8 | 194 | #0000 стр. 1 «Preface» |
-| **Итого** | **226** | **39** | **130** | **93** | **846** | всего расхождений: 488 |
+| regulation-best-interest-proposed | 28 | 0 | 26 | 8 | 194 | #0000 стр. 1 «Preface» |
+| **Итого** | **226** | **85** | **72** | **50** | **830** | всего расхождений: 433 |
 
 ## 5. Символы `page_texts`
 
@@ -91,26 +91,26 @@
 Провалы:
 
 - 2023-annual-report: узлы 47.4 % < 95 %
-- 2023-annual-report-truncated: узлы 33.3 % < 95 %
+- 2023-annual-report-truncated: узлы 8.3 % < 95 %
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
 - four-lectures: символы 12.9 % < 99 %
-- prml: узлы 8.0 % < 95 %
+- prml: узлы 28.0 % < 95 %
 - q1-fy25-earnings: узлы 24.4 % < 95 %
 - regulation-best-interest-interpretive: узлы 0.0 % < 95 %
-- regulation-best-interest-proposed: узлы 25.0 % < 95 %
+- regulation-best-interest-proposed: узлы 26.2 % < 95 %
 
 Нарушен бюджет допуска (±0 страниц ≥ 98 % узлов) — послабление в одну
 страницу применено шире, чем разрешает ФТ-05.7:
 
 - 2023-annual-report: точно 47.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- 2023-annual-report-truncated: точно 33.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- 2023-annual-report-truncated: точно 8.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - earthmover: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - four-lectures: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- prml: точно 7.3 % < 98 % (с послаблением 1 страница засчитано 2 узлов)
+- prml: точно 26.2 % < 98 % (с послаблением 1 страница засчитано 5 узлов)
 - q1-fy25-earnings: точно 24.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - regulation-best-interest-interpretive: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- regulation-best-interest-proposed: точно 25.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- regulation-best-interest-proposed: точно 26.2 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 
 Документов без эталона: **1** — в гейт КП-05.1 не входят (сравнивать не с чем), проверяются только регрессией корпуса.
 
@@ -134,11 +134,13 @@
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
 - #0002 стр. 7 «Overview» — страница: уровень совпал, страница 1 вместо 7 (расхождение 6)
 - #0003 стр. 9 «Monetary Policy and Economic Developments» — титул: узла с таким заголовком в выводе 1С нет
-- #0004 стр. 9 «March 2024 Summary» — уровень: страница совпала, уровень 1 вместо 2
+- #0004 стр. 9 «March 2024 Summary» — оба: уровень 1 вместо 2, страница 3 вместо 9
+- #0005 стр. 15 «June 2023 Summary» — оба: уровень 1 вместо 2, страница 9 вместо 15
 - #0006 стр. 21 «Financial Stability» — страница: уровень совпал, страница 16 вместо 21 (расхождение 5)
 - #0007 стр. 22 «Monitoring Financial Vulnerabilities» — уровень: страница совпала, уровень 1 вместо 2
+- #0008 стр. 28 «Domestic and International Cooperation and Coordination» — оба: уровень 1 вместо 2, страница 21 вместо 28
 - #0009 стр. 31 «Supervision and Regulation» — титул: узла с таким заголовком в выводе 1С нет
-- #0011 стр. 35 «Supervisory Developments» — уровень: страница совпала, уровень 3 вместо 2
+- #0010 стр. 32 «Supervised and Regulated Institutions» — оба: уровень 1 вместо 2, страница 26 вместо 32
 
 ### earthmover
 
@@ -174,7 +176,7 @@
 - #0006 стр. 32 «Probability Theory» — страница: уровень совпал, страница 11 вместо 32 (расхождение 21)
 - #0007 стр. 37 «Probability densities» — титул: узла с таким заголовком в выводе 1С нет
 - #0008 стр. 39 «Expectations and covariances» — титул: узла с таким заголовком в выводе 1С нет
-- #0009 стр. 41 «Bayesian probabilities» — оба: уровень 2 вместо 3, страница 13 вместо 41
+- #0009 стр. 41 «Bayesian probabilities» — оба: уровень 2 вместо 3, страница 7 вместо 41
 - #0010 стр. 44 «The Gaussian distribution» — оба: уровень 2 вместо 3, страница 77 вместо 44
 - #0011 стр. 48 «Curve fitting re-visited» — титул: узла с таким заголовком в выводе 1С нет
 - #0012 стр. 50 «Bayesian curve fitting» — титул: узла с таким заголовком в выводе 1С нет
@@ -207,7 +209,7 @@
 ### regulation-best-interest-proposed
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0001 стр. 6 «INTRODUCTION» — оба: уровень 2 вместо 1, страница 4 вместо 6
+- #0001 стр. 6 «INTRODUCTION» — оба: уровень 2 вместо 1, страница 173 вместо 6
 - #0003 стр. 22 «Evaluation of Standards of Conduct Applicable to Investment Adv…» — титул: узла с таким заголовком в выводе 1С нет
 - #0004 стр. 26 «DOL Rulemaking» — уровень: страница совпала, уровень 2 вместо 3
 - #0005 стр. 32 «Statement by Chairman Clayton» — уровень: страница совпала, уровень 2 вместо 3

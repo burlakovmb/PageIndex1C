@@ -52,16 +52,24 @@
 "node_id": "0007"
 },
 {
-"title": "viii",
-"start_index": 8,
-"end_index": 8,
+"title": "Bayesian probabilities",
+"start_index": 7,
+"end_index": 7,
 "node_id": "0008"
 },
+{
+"title": "viii",
+"start_index": 8,
+"end_index": 758,
+"node_id": "0009",
+"nodes": [
 {
 "title": "Acknowledgements",
 "start_index": 8,
 "end_index": 758,
-"node_id": "0009"
+"node_id": "0010"
+}
+]
 }
 ]
 },
@@ -69,13 +77,13 @@
 "title": "Mathematical notation",
 "start_index": 11,
 "end_index": 758,
-"node_id": "0010",
+"node_id": "0011",
 "nodes": [
 {
 "title": "Probability Theory",
 "start_index": 11,
 "end_index": 758,
-"node_id": "0011"
+"node_id": "0012"
 }
 ]
 },
@@ -83,139 +91,127 @@
 "title": "Contents",
 "start_index": 13,
 "end_index": 758,
-"node_id": "0012",
+"node_id": "0013",
 "nodes": [
 {
 "title": "xiii",
 "start_index": 13,
 "end_index": 13,
-"node_id": "0013"
+"node_id": "0014"
 },
 {
 "title": "1Introduction",
 "start_index": 13,
 "end_index": 13,
-"node_id": "0014"
-},
-{
-"title": "Bayesian probabilities",
-"start_index": 13,
-"end_index": 13,
 "node_id": "0015"
-},
-{
-"title": "The Curse of Dimensionality",
-"start_index": 13,
-"end_index": 13,
-"node_id": "0016"
 },
 {
 "title": "2Probability Distributions",
 "start_index": 14,
 "end_index": 14,
-"node_id": "0017"
+"node_id": "0016"
 },
 {
 "title": "3Linear Models for Regression",
 "start_index": 14,
 "end_index": 14,
-"node_id": "0018"
+"node_id": "0017"
 },
 {
 "title": "4Linear Models for Classiﬁcation",
 "start_index": 15,
 "end_index": 15,
-"node_id": "0019"
+"node_id": "0018"
 },
 {
 "title": "5Neural Networks",
 "start_index": 15,
 "end_index": 15,
-"node_id": "0020"
+"node_id": "0019"
 },
 {
 "title": "6Kernel Methods",
 "start_index": 16,
 "end_index": 16,
-"node_id": "0021"
+"node_id": "0020"
 },
 {
 "title": "7Sparse Kernel Machines",
 "start_index": 16,
 "end_index": 16,
-"node_id": "0022"
+"node_id": "0021"
 },
 {
 "title": "7.1Maximum Margin Classiﬁers",
 "start_index": 16,
 "end_index": 16,
-"node_id": "0023"
+"node_id": "0022"
 },
 {
 "title": "8Graphical Models",
 "start_index": 17,
 "end_index": 17,
-"node_id": "0024"
+"node_id": "0023"
 },
 {
 "title": "9Mixture Models and EM",
 "start_index": 17,
 "end_index": 18,
-"node_id": "0025"
+"node_id": "0024"
 },
 {
 "title": "14.5.3 Mixtures of experts . . . . . . . . . . . . . . . . . . . . . . 672",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0026"
+"node_id": "0025"
 },
 {
 "title": "Appendix A",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0027"
+"node_id": "0026"
 },
 {
 "title": "Data Sets",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0028"
+"node_id": "0027"
 },
 {
 "title": "Appendix B",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0029"
+"node_id": "0028"
 },
 {
 "title": "Probability Distributions",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0030"
+"node_id": "0029"
 },
 {
 "title": "Appendix C",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0031"
+"node_id": "0030"
 },
 {
 "title": "Properties of Matrices",
 "start_index": 19,
 "end_index": 19,
-"node_id": "0032"
+"node_id": "0031"
 },
 {
 "title": "Calculus of Variations Lagrange Multipliers",
 "start_index": 20,
 "end_index": 20,
-"node_id": "0033"
+"node_id": "0032"
 },
 {
 "title": "Appendix D Appendix E References Index",
 "start_index": 20,
 "end_index": 758,
-"node_id": "0034"
+"node_id": "0033"
 }
 ]
 },
@@ -223,67 +219,67 @@
 "title": "1.Introduction",
 "start_index": 21,
 "end_index": 758,
-"node_id": "0035",
+"node_id": "0034",
 "nodes": [
 {
 "title": "1.1. Example: Polynomial Curve Fitting",
 "start_index": 24,
 "end_index": 25,
-"node_id": "0036"
+"node_id": "0035"
 },
 {
 "title": "Model Selection",
 "start_index": 26,
 "end_index": 26,
-"node_id": "0037"
+"node_id": "0036"
 },
 {
 "title": "ERMS=√2E(w)/N",
 "start_index": 27,
 "end_index": 31,
-"node_id": "0038"
+"node_id": "0037"
 },
 {
 "title": "1.2. Probability Theory",
 "start_index": 32,
 "end_index": 758,
-"node_id": "0039",
+"node_id": "0038",
 "nodes": [
 {
 "title": "1.2.1 Probability densities",
 "start_index": 37,
 "end_index": 38,
-"node_id": "0040"
+"node_id": "0039"
 },
 {
 "title": "1.2.2 Expectations and covariances",
 "start_index": 39,
 "end_index": 40,
-"node_id": "0041"
+"node_id": "0040"
 },
 {
 "title": "1.2.3 Bayesian probabilities",
 "start_index": 41,
 "end_index": 43,
-"node_id": "0042"
+"node_id": "0041"
 },
 {
 "title": "1.2.4 The Gaussian distribution",
 "start_index": 44,
 "end_index": 47,
-"node_id": "0043"
+"node_id": "0042"
 },
 {
 "title": "1.2.5 Curve fitting re-visited",
 "start_index": 48,
 "end_index": 49,
-"node_id": "0044"
+"node_id": "0043"
 },
 {
 "title": "1.2.6 Bayesian curve fitting",
 "start_index": 50,
 "end_index": 758,
-"node_id": "0045"
+"node_id": "0044"
 }
 ]
 },
@@ -291,28 +287,34 @@
 "title": "Decision Theory",
 "start_index": 41,
 "end_index": 41,
-"node_id": "0046"
+"node_id": "0045"
 },
 {
 "title": "Inference and decision",
 "start_index": 41,
 "end_index": 41,
-"node_id": "0047"
+"node_id": "0046"
 },
 {
 "title": "Information Theory",
 "start_index": 42,
 "end_index": 51,
-"node_id": "0048"
+"node_id": "0047"
 },
 {
 "title": "1.3. Model Selection",
 "start_index": 52,
 "end_index": 52,
-"node_id": "0049"
+"node_id": "0048"
 },
 {
 "title": "1.4. The Curse of Dimensionality",
+"start_index": 53,
+"end_index": 53,
+"node_id": "0049"
+},
+{
+"title": "The Curse of Dimensionality",
 "start_index": 53,
 "end_index": 57,
 "node_id": "0050"
@@ -358,14 +360,16 @@
 {
 "title": "Binary Variables",
 "start_index": 58,
-"end_index": 58,
-"node_id": "0057"
-},
+"end_index": 758,
+"node_id": "0057",
+"nodes": [
 {
 "title": "Minimizing the misclassiﬁcation rate",
 "start_index": 59,
-"end_index": 67,
+"end_index": 758,
 "node_id": "0058"
+}
+]
 },
 {
 "title": "1.6. Information Theory",
@@ -402,14 +406,16 @@
 {
 "title": "Exercises",
 "start_index": 78,
-"end_index": 79,
-"node_id": "0064"
-},
+"end_index": 758,
+"node_id": "0064",
+"nodes": [
 {
 "title": "Maximum likelihood for the Gaussian",
 "start_index": 80,
-"end_index": 82,
+"end_index": 758,
 "node_id": "0065"
+}
+]
 },
 {
 "title": "Bayesian inference for the Gaussian",
@@ -530,26 +536,30 @@
 {
 "title": "Student’s t-distribution",
 "start_index": 102,
-"end_index": 103,
-"node_id": "0084"
-},
+"end_index": 758,
+"node_id": "0084",
+"nodes": [
 {
 "title": "Mixtures of Gaussians",
 "start_index": 104,
-"end_index": 120,
+"end_index": 758,
 "node_id": "0085"
+}
+]
 },
 {
 "title": "The Exponential Family",
 "start_index": 121,
-"end_index": 123,
-"node_id": "0086"
-},
+"end_index": 758,
+"node_id": "0086",
+"nodes": [
 {
 "title": "Maximum likelihood and least squares",
 "start_index": 124,
-"end_index": 124,
+"end_index": 758,
 "node_id": "0087"
+}
+]
 },
 {
 "title": "Periodic variables",
@@ -578,10 +588,8 @@
 {
 "title": "2.4.3 Noninformative priors",
 "start_index": 137,
-"end_index": 758,
+"end_index": 137,
 "node_id": "0092"
-}
-]
 },
 {
 "title": "Conjugate priors",
@@ -592,8 +600,10 @@
 {
 "title": "Noninformative priors",
 "start_index": 137,
-"end_index": 139,
+"end_index": 758,
 "node_id": "0094"
+}
+]
 },
 {
 "title": "2.5. Nonparametric Methods",
@@ -636,14 +646,16 @@
 {
 "title": "Equivalent kernel",
 "start_index": 147,
-"end_index": 150,
-"node_id": "0101"
-},
+"end_index": 758,
+"node_id": "0101",
+"nodes": [
 {
 "title": "Parameter distribution",
 "start_index": 151,
 "end_index": 758,
 "node_id": "0102"
+}
+]
 }
 ]
 },
@@ -778,14 +790,16 @@
 {
 "title": "Predictive distribution",
 "start_index": 158,
-"end_index": 162,
-"node_id": "0123"
-},
+"end_index": 758,
+"node_id": "0123",
+"nodes": [
 {
 "title": "Geometry of least squares",
 "start_index": 163,
-"end_index": 163,
+"end_index": 758,
 "node_id": "0124"
+}
+]
 },
 {
 "title": "Sequential learning",
@@ -796,14 +810,16 @@
 {
 "title": "Regularized least squares",
 "start_index": 164,
-"end_index": 165,
-"node_id": "0126"
-},
+"end_index": 758,
+"node_id": "0126",
+"nodes": [
 {
 "title": "Multiple outputs",
 "start_index": 166,
-"end_index": 166,
+"end_index": 758,
 "node_id": "0127"
+}
+]
 },
 {
 "title": "The Bias-Variance Decomposition",
@@ -814,14 +830,16 @@
 {
 "title": "Bayesian Linear Regression",
 "start_index": 167,
-"end_index": 171,
-"node_id": "0129"
-},
+"end_index": 758,
+"node_id": "0129",
+"nodes": [
 {
 "title": "Effective number of parameters",
 "start_index": 172,
-"end_index": 173,
+"end_index": 758,
 "node_id": "0130"
+}
+]
 },
 {
 "title": "Bayesian Model Comparison",
@@ -832,9 +850,9 @@
 {
 "title": "The Evidence Approximation",
 "start_index": 182,
-"end_index": 184,
-"node_id": "0132"
-},
+"end_index": 758,
+"node_id": "0132",
+"nodes": [
 {
 "title": "Maximizing the evidence function",
 "start_index": 185,
@@ -844,8 +862,10 @@
 {
 "title": "Evaluation of the evidence function",
 "start_index": 186,
-"end_index": 191,
+"end_index": 758,
 "node_id": "0134"
+}
+]
 },
 {
 "title": "Limitations of Fixed Basis Functions",
@@ -862,14 +882,16 @@
 {
 "title": "Relation to least squares",
 "start_index": 194,
-"end_index": 194,
-"node_id": "0137"
-},
+"end_index": 758,
+"node_id": "0137",
+"nodes": [
 {
 "title": "Maximum likelihood solution",
 "start_index": 195,
 "end_index": 758,
 "node_id": "0138"
+}
+]
 }
 ]
 },
@@ -1086,9 +1108,9 @@
 {
 "title": "Logistic regression",
 "start_index": 206,
-"end_index": 210,
-"node_id": "0172"
-},
+"end_index": 758,
+"node_id": "0172",
+"nodes": [
 {
 "title": "Fisher’s discriminant for multiple classes",
 "start_index": 211,
@@ -1098,8 +1120,10 @@
 {
 "title": "The perceptron algorithm",
 "start_index": 212,
-"end_index": 215,
+"end_index": 758,
 "node_id": "0174"
+}
+]
 },
 {
 "title": "Probabilistic Discriminative Models",
@@ -1110,9 +1134,9 @@
 {
 "title": "Discrete features",
 "start_index": 222,
-"end_index": 222,
-"node_id": "0176"
-},
+"end_index": 758,
+"node_id": "0176",
+"nodes": [
 {
 "title": "Exponential family",
 "start_index": 222,
@@ -1122,8 +1146,10 @@
 {
 "title": "Parameter optimization",
 "start_index": 227,
-"end_index": 228,
+"end_index": 758,
 "node_id": "0178"
+}
+]
 },
 {
 "title": "Multiclass logistic regression",
@@ -1134,14 +1160,16 @@
 {
 "title": "Probit regression",
 "start_index": 230,
-"end_index": 231,
-"node_id": "0180"
-},
+"end_index": 758,
+"node_id": "0180",
+"nodes": [
 {
 "title": "Canonical link functions",
 "start_index": 232,
-"end_index": 232,
+"end_index": 758,
 "node_id": "0181"
+}
+]
 },
 {
 "title": "Bayesian Logistic Regression",
@@ -1152,9 +1180,9 @@
 {
 "title": "The Laplace Approximation",
 "start_index": 233,
-"end_index": 233,
-"node_id": "0183"
-},
+"end_index": 758,
+"node_id": "0183",
+"nodes": [
 {
 "title": "Laplace approximation",
 "start_index": 233,
@@ -1176,8 +1204,10 @@
 {
 "title": "Exact evaluation of the Hessian",
 "start_index": 237,
-"end_index": 242,
+"end_index": 758,
 "node_id": "0187"
+}
+]
 },
 {
 "title": "The Hessian Matrix",
@@ -1420,9 +1450,9 @@
 {
 "title": "Error Backpropagation",
 "start_index": 246,
-"end_index": 246,
-"node_id": "0225"
-},
+"end_index": 758,
+"node_id": "0225",
+"nodes": [
 {
 "title": "Evaluation of error-function derivatives",
 "start_index": 246,
@@ -1432,15 +1462,17 @@
 {
 "title": "Use of gradient information",
 "start_index": 257,
-"end_index": 258,
+"end_index": 758,
 "node_id": "0227"
+}
+]
 },
 {
 "title": "Inverse Hessian",
 "start_index": 259,
-"end_index": 259,
-"node_id": "0228"
-},
+"end_index": 758,
+"node_id": "0228",
+"nodes": [
 {
 "title": "Gradient descent optimization",
 "start_index": 260,
@@ -1468,15 +1500,17 @@
 {
 "title": "Outer product approximation",
 "start_index": 271,
-"end_index": 271,
+"end_index": 758,
 "node_id": "0233"
+}
+]
 },
 {
 "title": "Finite differences",
 "start_index": 272,
-"end_index": 273,
-"node_id": "0234"
-},
+"end_index": 758,
+"node_id": "0234",
+"nodes": [
 {
 "title": "Fast multiplication by the Hessian",
 "start_index": 274,
@@ -1492,8 +1526,10 @@
 {
 "title": "Early stopping",
 "start_index": 279,
-"end_index": 279,
+"end_index": 758,
 "node_id": "0237"
+}
+]
 },
 {
 "title": "Bayesian Neural Networks",
@@ -1504,9 +1540,9 @@
 {
 "title": "Invariances",
 "start_index": 281,
-"end_index": 281,
-"node_id": "0239"
-},
+"end_index": 758,
+"node_id": "0239",
+"nodes": [
 {
 "title": "Tangent propagation",
 "start_index": 282,
@@ -1516,8 +1552,10 @@
 {
 "title": "Training with transformed data",
 "start_index": 282,
-"end_index": 288,
+"end_index": 758,
 "node_id": "0241"
+}
+]
 },
 {
 "title": "Soft weight sharing",
@@ -1528,9 +1566,9 @@
 {
 "title": "Mixture Density Networks",
 "start_index": 290,
-"end_index": 290,
-"node_id": "0243"
-},
+"end_index": 758,
+"node_id": "0243",
+"nodes": [
 {
 "title": "Posterior parameter distribution",
 "start_index": 290,
@@ -1548,6 +1586,8 @@
 "start_index": 306,
 "end_index": 758,
 "node_id": "0246"
+}
+]
 }
 ]
 },
@@ -1584,14 +1624,16 @@
 {
 "title": "Gaussian Processes",
 "start_index": 314,
-"end_index": 314,
-"node_id": "0252"
-},
+"end_index": 758,
+"node_id": "0252",
+"nodes": [
 {
 "title": "Gaussian processes for regression",
 "start_index": 314,
-"end_index": 318,
+"end_index": 758,
 "node_id": "0253"
+}
+]
 },
 {
 "title": "6.3. Radial Basis Function Networks",
@@ -1610,14 +1652,16 @@
 {
 "title": "Radial Basis Function Networks",
 "start_index": 319,
-"end_index": 319,
-"node_id": "0256"
-},
+"end_index": 758,
+"node_id": "0256",
+"nodes": [
 {
 "title": "Nadaraya-Watson model",
 "start_index": 320,
-"end_index": 322,
+"end_index": 758,
 "node_id": "0257"
+}
+]
 },
 {
 "title": "6.4. Gaussian Processes",
@@ -1672,9 +1716,9 @@
 {
 "title": "Linear regression revisited",
 "start_index": 324,
-"end_index": 330,
-"node_id": "0266"
-},
+"end_index": 758,
+"node_id": "0266",
+"nodes": [
 {
 "title": "Learning the hyperparameters",
 "start_index": 331,
@@ -1684,8 +1728,10 @@
 {
 "title": "Gaussian processes for classiﬁcation",
 "start_index": 333,
-"end_index": 333,
+"end_index": 758,
 "node_id": "0268"
+}
+]
 },
 {
 "title": "Relation to logistic regression",
@@ -1754,9 +1800,9 @@
 {
 "title": "Relevance Vector Machines",
 "start_index": 346,
-"end_index": 346,
-"node_id": "0279"
-},
+"end_index": 758,
+"node_id": "0279",
+"nodes": [
 {
 "title": "RVM for classiﬁcation",
 "start_index": 346,
@@ -1766,15 +1812,17 @@
 {
 "title": "Generative models",
 "start_index": 346,
-"end_index": 350,
+"end_index": 758,
 "node_id": "0281"
+}
+]
 },
 {
 "title": "Overlapping class distributions",
 "start_index": 351,
-"end_index": 357,
-"node_id": "0282"
-},
+"end_index": 758,
+"node_id": "0282",
+"nodes": [
 {
 "title": "Multiclass SVMs",
 "start_index": 358,
@@ -1784,8 +1832,10 @@
 {
 "title": "SVMs for regression",
 "start_index": 359,
-"end_index": 364,
+"end_index": 758,
 "node_id": "0284"
+}
+]
 },
 {
 "title": "7.2. Relevance Vector Machines",
@@ -1796,35 +1846,35 @@
 {
 "title": "7.2.1 RVM for regression",
 "start_index": 365,
-"end_index": 368,
+"end_index": 365,
 "node_id": "0286"
-},
-{
-"title": "7.2.2 Analysis of sparsity",
-"start_index": 369,
-"end_index": 372,
-"node_id": "0287"
-},
-{
-"title": "7.2.3 RVM for classification",
-"start_index": 373,
-"end_index": 758,
-"node_id": "0288"
-}
-]
 },
 {
 "title": "RVM for regression",
 "start_index": 365,
 "end_index": 368,
+"node_id": "0287"
+},
+{
+"title": "7.2.2 Analysis of sparsity",
+"start_index": 369,
+"end_index": 372,
+"node_id": "0288"
+},
+{
+"title": "7.2.3 RVM for classification",
+"start_index": 373,
+"end_index": 758,
 "node_id": "0289"
+}
+]
 },
 {
 "title": "Analysis of sparsity",
 "start_index": 369,
-"end_index": 369,
-"node_id": "0290"
-},
+"end_index": 758,
+"node_id": "0290",
+"nodes": [
 {
 "title": "Linear-Gaussian models",
 "start_index": 370,
@@ -1836,6 +1886,8 @@
 "start_index": 378,
 "end_index": 758,
 "node_id": "0292"
+}
+]
 }
 ]
 },
@@ -2014,9 +2066,9 @@
 {
 "title": "Discrete variables",
 "start_index": 380,
-"end_index": 380,
-"node_id": "0320"
-},
+"end_index": 758,
+"node_id": "0320",
+"nodes": [
 {
 "title": "Three example graphs",
 "start_index": 381,
@@ -2026,8 +2078,10 @@
 {
 "title": "Example: Polynomial regression",
 "start_index": 382,
-"end_index": 390,
+"end_index": 758,
 "node_id": "0322"
+}
+]
 },
 {
 "title": "Relation to directed graphs",
@@ -2038,21 +2092,23 @@
 {
 "title": "Inference in Graphical Models",
 "start_index": 393,
-"end_index": 393,
-"node_id": "0324"
-},
+"end_index": 758,
+"node_id": "0324",
+"nodes": [
 {
 "title": "Inference on a chain",
 "start_index": 394,
-"end_index": 394,
+"end_index": 758,
 "node_id": "0325"
+}
+]
 },
 {
 "title": "Factor graphs",
 "start_index": 395,
-"end_index": 405,
-"node_id": "0326"
-},
+"end_index": 758,
+"node_id": "0326",
+"nodes": [
 {
 "title": "Learning the graph structure",
 "start_index": 406,
@@ -2074,32 +2130,38 @@
 {
 "title": "Exact inference in general graphs",
 "start_index": 414,
-"end_index": 417,
+"end_index": 758,
 "node_id": "0330"
+}
+]
 },
 {
 "title": "Trees",
 "start_index": 418,
-"end_index": 421,
-"node_id": "0331"
-},
+"end_index": 758,
+"node_id": "0331",
+"nodes": [
 {
 "title": "The max-sum algorithm",
 "start_index": 422,
-"end_index": 423,
+"end_index": 758,
 "node_id": "0332"
+}
+]
 },
 {
 "title": "K-means Clustering",
 "start_index": 424,
-"end_index": 436,
-"node_id": "0333"
-},
+"end_index": 758,
+"node_id": "0333",
+"nodes": [
 {
 "title": "Loopy belief propagation",
 "start_index": 437,
 "end_index": 758,
 "node_id": "0334"
+}
+]
 }
 ]
 },
@@ -2198,9 +2260,9 @@
 {
 "title": "Maximum likelihood",
 "start_index": 444,
-"end_index": 444,
-"node_id": "0349"
-},
+"end_index": 758,
+"node_id": "0349",
+"nodes": [
 {
 "title": "EM for Gaussian mixtures",
 "start_index": 444,
@@ -2210,8 +2272,10 @@
 {
 "title": "Image segmentation and compression",
 "start_index": 448,
-"end_index": 448,
+"end_index": 758,
 "node_id": "0351"
+}
+]
 },
 {
 "title": "The EM Algorithm in General",
@@ -2234,9 +2298,9 @@
 {
 "title": "Mixtures of Bernoulli distributions",
 "start_index": 464,
-"end_index": 467,
-"node_id": "0355"
-},
+"end_index": 758,
+"node_id": "0355",
+"nodes": [
 {
 "title": "EM for Bayesian linear regression",
 "start_index": 468,
@@ -2254,6 +2318,8 @@
 "start_index": 470,
 "end_index": 758,
 "node_id": "0358"
+}
+]
 }
 ]
 },
@@ -2298,9 +2364,9 @@
 {
 "title": "Local Variational Methods",
 "start_index": 482,
-"end_index": 482,
-"node_id": "0365"
-},
+"end_index": 758,
+"node_id": "0365",
+"nodes": [
 {
 "title": "Variational lower bound",
 "start_index": 483,
@@ -2328,8 +2394,10 @@
 {
 "title": "Example: The univariate Gaussian",
 "start_index": 488,
-"end_index": 488,
+"end_index": 758,
 "node_id": "0370"
+}
+]
 },
 {
 "title": "Expectation Propagation",
@@ -2378,9 +2446,9 @@
 {
 "title": "Illustration: Variational Mixture of Gaussians",
 "start_index": 494,
-"end_index": 497,
-"node_id": "0378"
-},
+"end_index": 758,
+"node_id": "0378",
+"nodes": [
 {
 "title": "Variational posterior distribution",
 "start_index": 498,
@@ -2408,8 +2476,10 @@
 {
 "title": "Optimizing the variational parameters",
 "start_index": 505,
-"end_index": 505,
+"end_index": 758,
 "node_id": "0383"
+}
+]
 },
 {
 "title": "10.3. Variational Linear Regression",
@@ -2466,14 +2536,16 @@
 {
 "title": "Exponential Family Distributions",
 "start_index": 510,
-"end_index": 510,
-"node_id": "0392"
-},
+"end_index": 758,
+"node_id": "0392",
+"nodes": [
 {
 "title": "Variational message passing",
 "start_index": 511,
-"end_index": 512,
+"end_index": 758,
 "node_id": "0393"
+}
+]
 },
 {
 "title": "10.5. Local Variational Methods",
@@ -2530,14 +2602,16 @@
 {
 "title": "Example: The clutter problem",
 "start_index": 527,
-"end_index": 532,
-"node_id": "0402"
-},
+"end_index": 758,
+"node_id": "0402",
+"nodes": [
 {
 "title": "Expectation propagation on graphs",
 "start_index": 533,
-"end_index": 536,
+"end_index": 758,
 "node_id": "0403"
+}
+]
 },
 {
 "title": "Exercises",
@@ -2678,9 +2752,9 @@
 {
 "title": "Markov Chain Monte Carlo",
 "start_index": 546,
-"end_index": 547,
-"node_id": "0425"
-},
+"end_index": 758,
+"node_id": "0425",
+"nodes": [
 {
 "title": "Rejection sampling",
 "start_index": 548,
@@ -2714,8 +2788,10 @@
 {
 "title": "Markov chains",
 "start_index": 559,
-"end_index": 565,
+"end_index": 758,
 "node_id": "0431"
+}
+]
 },
 {
 "title": "Slice Sampling",
@@ -2726,9 +2802,9 @@
 {
 "title": "The Hybrid Monte Carlo Algorithm",
 "start_index": 566,
-"end_index": 566,
-"node_id": "0433"
-},
+"end_index": 758,
+"node_id": "0433",
+"nodes": [
 {
 "title": "Hybrid Monte Carlo",
 "start_index": 566,
@@ -2740,6 +2816,8 @@
 "start_index": 568,
 "end_index": 758,
 "node_id": "0435"
+}
+]
 }
 ]
 },
@@ -2862,21 +2940,23 @@
 {
 "title": "Factor analysis",
 "start_index": 580,
-"end_index": 580,
-"node_id": "0454"
-},
+"end_index": 758,
+"node_id": "0454",
+"nodes": [
 {
 "title": "EM algorithm for PCA",
 "start_index": 581,
-"end_index": 581,
+"end_index": 758,
 "node_id": "0455"
+}
+]
 },
 {
 "title": "Nonlinear Latent Variable Models",
 "start_index": 581,
-"end_index": 582,
-"node_id": "0456"
-},
+"end_index": 758,
+"node_id": "0456",
+"nodes": [
 {
 "title": "Minimum-error formulation",
 "start_index": 583,
@@ -2910,15 +2990,17 @@
 {
 "title": "Independent component analysis",
 "start_index": 591,
-"end_index": 605,
+"end_index": 758,
 "node_id": "0462"
+}
+]
 },
 {
 "title": "Kernel PCA",
 "start_index": 606,
-"end_index": 611,
-"node_id": "0463"
-},
+"end_index": 758,
+"node_id": "0463",
+"nodes": [
 {
 "title": "Autoassociative neural networks",
 "start_index": 612,
@@ -2930,6 +3012,8 @@
 "start_index": 615,
 "end_index": 758,
 "node_id": "0465"
+}
+]
 }
 ]
 },
@@ -3044,9 +3128,9 @@
 {
 "title": "Hidden Markov Models",
 "start_index": 629,
-"end_index": 629,
-"node_id": "0483"
-},
+"end_index": 758,
+"node_id": "0483",
+"nodes": [
 {
 "title": "Extensions of the hidden Markov model",
 "start_index": 629,
@@ -3092,20 +3176,24 @@
 {
 "title": "Extensions of LDS",
 "start_index": 664,
-"end_index": 664,
+"end_index": 758,
 "node_id": "0491"
+}
+]
 },
 {
 "title": "Conditional Mixture Models",
 "start_index": 664,
-"end_index": 664,
-"node_id": "0492"
-},
+"end_index": 758,
+"node_id": "0492",
+"nodes": [
 {
 "title": "Particle ﬁlters",
 "start_index": 665,
 "end_index": 758,
 "node_id": "0493"
+}
+]
 }
 ]
 },
@@ -3208,9 +3296,9 @@
 {
 "title": "Tree-based Models",
 "start_index": 674,
-"end_index": 674,
-"node_id": "0509"
-},
+"end_index": 758,
+"node_id": "0509",
+"nodes": [
 {
 "title": "Mixtures of experts",
 "start_index": 674,
@@ -3228,6 +3316,8 @@
 "start_index": 686,
 "end_index": 758,
 "node_id": "0512"
+}
+]
 }
 ]
 },

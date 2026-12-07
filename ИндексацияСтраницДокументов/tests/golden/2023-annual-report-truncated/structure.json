@@ -68,68 +68,66 @@
 ]
 },
 {
-"title": "E Record of Policy Actions of the Board of Governors",
-"start_index": 4,
-"end_index": 4,
+"title": "March 2024 Summary",
+"start_index": 3,
+"end_index": 3,
 "node_id": "0010"
 },
 {
-"title": "F Litigation",
+"title": "E Record of Policy Actions of the Board of Governors",
 "start_index": 4,
 "end_index": 4,
 "node_id": "0011"
 },
 {
+"title": "F Litigation",
+"start_index": 4,
+"end_index": 4,
+"node_id": "0012"
+},
+{
 "title": "About the Federal Reserve",
 "start_index": 5,
 "end_index": 6,
-"node_id": "0012"
+"node_id": "0013"
 },
 {
 "title": "1Overview",
 "start_index": 7,
 "end_index": 50,
-"node_id": "0013",
+"node_id": "0014",
 "nodes": [
 {
 "title": "2Monetary Policy and Economic Developments",
 "start_index": 9,
 "end_index": 50,
-"node_id": "0014"
+"node_id": "0015"
 }
 ]
 },
 {
-"title": "March 2024 Summary",
+"title": "June 2023 Summary",
 "start_index": 9,
 "end_index": 9,
-"node_id": "0015"
+"node_id": "0016"
 },
 {
 "title": "Recent Economic and Financial Developments",
 "start_index": 10,
 "end_index": 11,
-"node_id": "0016"
+"node_id": "0017"
 },
 {
 "title": "Monetary Policy",
 "start_index": 12,
 "end_index": 12,
-"node_id": "0017"
+"node_id": "0018"
 },
 {
 "title": "Special Topics",
 "start_index": 13,
-"end_index": 50,
-"node_id": "0018",
-"nodes": [
-{
-"title": "June 2023 Summary",
-"start_index": 15,
-"end_index": 50,
+"end_index": 14,
 "node_id": "0019"
-}
-]
 },
 {
 "title": "Recent Economic and Financial Developments",
@@ -169,119 +167,113 @@
 },
 {
 "title": "Monitoring Financial Vulnerabilities",
-"start_index": 22,
-"end_index": 22,
+"start_index": 21,
+"end_index": 21,
 "node_id": "0026"
+},
+{
+"title": "Domestic and International Cooperation and Coordination",
+"start_index": 21,
+"end_index": 22,
+"node_id": "0027"
 },
 {
 "title": "Asset Valuation Pressures",
 "start_index": 23,
 "end_index": 23,
-"node_id": "0027"
+"node_id": "0028"
 },
 {
 "title": "Borrowing by Households and Businesses",
 "start_index": 24,
 "end_index": 25,
-"node_id": "0028"
+"node_id": "0029"
 },
 {
 "title": "Leverage in the Financial System",
 "start_index": 26,
 "end_index": 26,
-"node_id": "0029"
+"node_id": "0030"
+},
+{
+"title": "Supervised and Regulated Institutions",
+"start_index": 26,
+"end_index": 26,
+"node_id": "0031"
 },
 {
 "title": "Funding Risk",
 "start_index": 27,
-"end_index": 50,
-"node_id": "0030",
-"nodes": [
-{
-"title": "Domestic and International Cooperation and Coordination",
-"start_index": 28,
-"end_index": 50,
-"node_id": "0031"
-}
-]
+"end_index": 27,
+"node_id": "0032"
 },
 {
 "title": "Financial Stability Oversight Council Activities",
 "start_index": 28,
+"end_index": 28,
+"node_id": "0033"
+},
+{
+"title": "Supervisory Developments",
+"start_index": 29,
 "end_index": 29,
-"node_id": "0032"
+"node_id": "0034"
 },
 {
 "title": "Financial Stability Board Activities",
 "start_index": 30,
 "end_index": 50,
-"node_id": "0033",
+"node_id": "0035",
 "nodes": [
 {
 "title": "4Supervision and Regulation",
 "start_index": 31,
-"end_index": 50,
-"node_id": "0034"
-}
-]
-},
-{
-"title": "Box 4.1. Banking Sector Conditions",
-"start_index": 31,
-"end_index": 50,
-"node_id": "0035",
-"nodes": [
-{
-"title": "Supervised and Regulated Institutions",
-"start_index": 32,
 "end_index": 50,
 "node_id": "0036"
 }
 ]
 },
 {
+"title": "Box 4.1. Banking Sector Conditions",
+"start_index": 31,
+"end_index": 31,
+"node_id": "0037"
+},
+{
 "title": "State Member Banks",
 "start_index": 32,
 "end_index": 32,
-"node_id": "0037"
+"node_id": "0038"
 },
 {
 "title": "Bank Holding Companies",
 "start_index": 33,
 "end_index": 33,
-"node_id": "0038"
+"node_id": "0039"
 },
 {
 "title": "Savings and Loan Holding Companies",
 "start_index": 33,
 "end_index": 33,
-"node_id": "0039"
+"node_id": "0040"
 },
 {
 "title": "Financial Market Utilities",
 "start_index": 33,
 "end_index": 33,
-"node_id": "0040"
+"node_id": "0041"
 },
 {
 "title": "International Activities",
 "start_index": 34,
 "end_index": 50,
-"node_id": "0041",
+"node_id": "0042",
 "nodes": [
 {
 "title": "Box 4.2. F ailure of Silicon Valley Bank and the F ederal Reser ve’s Response",
 "start_index": 35,
 "end_index": 50,
-"node_id": "0042",
-"nodes": [
-{
-"title": "Supervisory Developments",
-"start_index": 35,
-"end_index": 50,
 "node_id": "0043"
-}
-]
 }
 ]
 },
