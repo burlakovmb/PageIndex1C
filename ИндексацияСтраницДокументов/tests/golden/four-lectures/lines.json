@@ -12,7 +12,7 @@
 "page": 1,
 "lines": [
 {
-"text": "MadsTofte,March1,1989",
+"text": "Mads Tofte, March 1, 1989",
 "x": 403.2,
 "y": 673.2,
 "w": 138.361,
@@ -21,7 +21,7 @@
 "spans": 7
 },
 {
-"text": "LaboratoryforFoundationsofComputerScience",
+"text": "Laboratory for Foundations of Computer Science",
 "x": 290.04,
 "y": 658.2,
 "w": 251.28,
@@ -30,7 +30,7 @@
 "spans": 8
 },
 {
-"text": "DepartmentofComputerScience",
+"text": "Department of Computer Science",
 "x": 370.56,
 "y": 643.32,
 "w": 170.76,
@@ -39,7 +39,7 @@
 "spans": 5
 },
 {
-"text": "EdinburghUniversity",
+"text": "Edinburgh University",
 "x": 431.4,
 "y": 628.32,
 "w": 110.04,
@@ -48,7 +48,7 @@
 "spans": 5
 },
 {
-"text": "FourLecturesonStandardML",
+"text": "Four Lectures on Standard ML",
 "x": 173.76,
 "y": 549.24,
 "w": 281.88,
@@ -57,7 +57,7 @@
 "spans": 6
 },
 {
-"text": "ThefollowingnotesgiveanoverviewofStandardMLwithemphasisplaced",
+"text": "The following notes give an overview of Standard ML with emphasis placed",
 "x": 117.24,
 "y": 480,
 "w": 395.04,
@@ -66,7 +66,7 @@
 "spans": 16
 },
 {
-"text": "ontheModulespartofthelanguage.",
+"text": "on the Modules part of the language.",
 "x": 117.24,
 "y": 465,
 "w": 190.32,
@@ -75,7 +75,7 @@
 "spans": 8
 },
 {
-"text": "Thenotesare,tothebestofmyknowledge,faithfulto\\TheDe",
+"text": "The notes are, to the best of my knowledge, faithful to \\The De",
 "x": 117.24,
 "y": 445.08,
 "w": 344.04,
@@ -84,7 +84,7 @@
 "spans": 16
 },
 {
-"text": "nitionof",
+"text": "nition of",
 "x": 467.76,
 "y": 445.08,
 "w": 44.52,
@@ -93,7 +93,7 @@
 "spans": 2
 },
 {
-"text": "StandardML,Version2\"[1],asregardssyntax,semanticsandterminology.",
+"text": "Standard ML, Version 2\"[1], as regards syntax, semantics and terminology.",
 "x": 117.24,
 "y": 430.2,
 "w": 395.28,
@@ -102,7 +102,7 @@
 "spans": 14
 },
 {
-"text": "Theyhavebeenwrittensoastobeindependentofanyparticularimplemen-",
+"text": "They have been written so as to be independent of any particular implemen-",
 "x": 117.239,
 "y": 415.2,
 "w": 395.279,
@@ -111,7 +111,7 @@
 "spans": 20
 },
 {
-"text": "tation.Theexercisesinthe",
+"text": "tation. The exercises in the",
 "x": 117.24,
 "y": 400.32,
 "w": 147,
@@ -120,7 +120,7 @@
 "spans": 5
 },
 {
-"text": "rst3lecturescanbetackledwithouttheuse",
+"text": "rst 3 lectures can be tackled without the use",
 "x": 275.76,
 "y": 400.32,
 "w": 236.279,
@@ -129,7 +129,7 @@
 "spans": 11
 },
 {
-"text": "ofamachine,althoughhavingaccesstoanimplementationwillnodoubtbe",
+"text": "of a machine, although having access to an implementation will no doubt be",
 "x": 117.24,
 "y": 385.32,
 "w": 394.92,
@@ -138,7 +138,7 @@
 "spans": 17
 },
 {
-"text": "benecial.TheprojectinLecture4presupposesaccesstoanimplementation",
+"text": "bene cial. The project in Lecture 4 presupposes access to an implementation",
 "x": 117.24,
 "y": 370.44,
 "w": 395.399,
@@ -147,7 +147,7 @@
 "spans": 16
 },
 {
-"text": "ofthefulllanguage,includingmodules.(Atpresent,theEdinburghcompiler",
+"text": "of the full language, including modules. (At present, the Edinburgh compiler",
 "x": 117.24,
 "y": 355.44,
 "w": 395.16,
@@ -156,7 +156,7 @@
 "spans": 15
 },
 {
-"text": "doesnotfallintothiscategory;theauthorusedtheNewJerseyStandardML",
+"text": "does not fall into this category; the author used the New Jersey Standard ML",
 "x": 117.241,
 "y": 340.56,
 "w": 394.92,
@@ -174,7 +174,7 @@
 "spans": 1
 },
 {
-"text": "Lecture1givesanintroductiontoMLaimedatthereaderwhoisfamiliarwithsome",
+"text": "Lecture 1 gives an introduction to ML aimed at the reader who is familiar with some",
 "x": 105.481,
 "y": 297.72,
 "w": 435.96,
@@ -183,7 +183,7 @@
 "spans": 22
 },
 {
-"text": "programminglanguagebutdoesnotknowML.BoththeCoreLanguageandtheModules",
+"text": "programming language but does not know ML. Both the Core Language and the Modules",
 "x": 87.961,
 "y": 282.72,
 "w": 453.48,
@@ -192,7 +192,7 @@
 "spans": 17
 },
 {
-"text": "arecoveredbywayofexample.",
+"text": "are covered by way of example.",
 "x": 87.962,
 "y": 267.84,
 "w": 159.96,
@@ -201,7 +201,7 @@
 "spans": 11
 },
 {
-"text": "Lecture2discussestheuseofMLmodulesinthedevelopmentoflargeprograms.A",
+"text": "Lecture 2 discusses the use of ML modules in the development of large programs. A",
 "x": 105.481,
 "y": 252.84,
 "w": 435.961,
@@ -210,7 +210,7 @@
 "spans": 21
 },
 {
-"text": "usefulmethodologyforprogrammingwithfunctors,signaturesandstructuresispresented.",
+"text": "useful methodology for programming with functors, signatures and structures is presented.",
 "x": 87.962,
 "y": 237.96,
 "w": 453.24,
@@ -219,7 +219,7 @@
 "spans": 13
 },
 {
-"text": "Lecture3",
+"text": "Lecture 3",
 "x": 105.481,
 "y": 222.96,
 "w": 47.64,
@@ -228,7 +228,7 @@
 "spans": 5
 },
 {
-"text": "givesafairlydetailedaccountofthestaticsemanticsofMLmodules,for",
+"text": "gives a fairly detailed account of the static semantics of ML modules, for",
 "x": 159.361,
 "y": 222.96,
 "w": 382.2,
@@ -237,7 +237,7 @@
 "spans": 17
 },
 {
-"text": "thosewhoreallywanttounderstandthecrucialnotionsofsharingandsignaturematching.",
+"text": "those who really want to understand the crucial notions of sharing and signature matching.",
 "x": 87.962,
 "y": 207.96,
 "w": 453.6,
@@ -246,7 +246,7 @@
 "spans": 17
 },
 {
-"text": "Lecture4presentsaonedayprojectintendedtogivethestudentanopportunityof",
+"text": "Lecture 4 presents a one day project intended to give the student an opportunity of",
 "x": 105.481,
 "y": 193.08,
 "w": 436.08,
@@ -255,7 +255,7 @@
 "spans": 26
 },
 {
-"text": "modifyinganon-trivialpieceofsoftwareusingfunctors,signaturesandstructures.",
+"text": "modifying a non-trivial piece of software using functors, signatures and structures.",
 "x": 87.961,
 "y": 178.08,
 "w": 421.92,
@@ -264,7 +264,7 @@
 "spans": 14
 },
 {
-"text": "[1]R.Harper,R.MilnerandM.Tofte:\\TheDenitionofStandardML,Version2\",",
+"text": "[1] R. Harper, R. Milner and M. Tofte: \\The De nition of Standard ML, Version 2\",",
 "x": 87.961,
 "y": 74.76,
 "w": 453.6,
@@ -273,7 +273,7 @@
 "spans": 19
 },
 {
-"text": "(ECS{LFCS{88{62)LabroatoryforFoundationsofComputerScience,Dept.ofComputer",
+"text": "(ECS{LFCS{88{62) Labroatory for Foundations of Computer Science, Dept. of Computer",
 "x": 87.961,
 "y": 59.76,
 "w": 453.48,
@@ -282,7 +282,7 @@
 "spans": 12
 },
 {
-"text": "Science,UniversityofEdinburgh.",
+"text": "Science, University of Edinburgh.",
 "x": 87.961,
 "y": 44.88,
 "w": 170.88,
@@ -305,7 +305,7 @@
 "spans": 1
 },
 {
-"text": "MLataGlance",
+"text": "ML at a Glance",
 "x": 84.72,
 "y": 671.16,
 "w": 137.04,
@@ -314,7 +314,7 @@
 "spans": 4
 },
 {
-"text": "fromfunctions,andMLprogrammersdothis",
+"text": "from functions, and ML programmers do this",
 "x": 294.36,
 "y": 673.2,
 "w": 228.96,
@@ -323,7 +323,7 @@
 "spans": 7
 },
 {
-"text": "MLisanexampleofafunc-",
+"text": "ML is an example of a func-",
 "x": 366.48,
 "y": 658.2,
 "w": 156.841,
@@ -332,7 +332,7 @@
 "spans": 7
 },
 {
-"text": "allthetime.",
+"text": "all the time.",
 "x": 294.36,
 "y": 658.2,
 "w": 64.44,
@@ -341,7 +341,7 @@
 "spans": 3
 },
 {
-"text": "tionallanguage;PASCALisanexampleof",
+"text": "tional language; PASCAL is an example of",
 "x": 294.36,
 "y": 643.32,
 "w": 228.961,
@@ -350,7 +350,7 @@
 "spans": 8
 },
 {
-"text": "Supposeweweretodrawamapoftheland-",
+"text": "Suppose we were to draw a map of the land-",
 "x": 55.08,
 "y": 641.64,
 "w": 229.08,
@@ -359,7 +359,7 @@
 "spans": 14
 },
 {
-"text": "aprocedurallanguage.",
+"text": "a procedural language.",
 "x": 294.361,
 "y": 628.32,
 "w": 132.36,
@@ -368,7 +368,7 @@
 "spans": 4
 },
 {
-"text": "scapeofprogramminglanguages.",
+"text": "scape of programming languages.",
 "x": 55.08,
 "y": 626.64,
 "w": 180.12,
@@ -386,7 +386,7 @@
 "spans": 1
 },
 {
-"text": "LISPisalsosometimesreferredtoasa",
+"text": "LISP is also sometimes referred to as a",
 "x": 306.12,
 "y": 612.96,
 "w": 217.2,
@@ -395,7 +395,7 @@
 "spans": 8
 },
 {
-"text": "wouldML",
+"text": "would ML",
 "x": 55.079,
 "y": 611.76,
 "w": 54.24,
@@ -404,7 +404,7 @@
 "spans": 3
 },
 {
-"text": "tin?",
+"text": "t in?",
 "x": 121.919,
 "y": 611.76,
 "w": 25.92,
@@ -413,7 +413,7 @@
 "spans": 2
 },
 {
-"text": "COBOLandMLcould",
+"text": "COBOL and ML could",
 "x": 159.359,
 "y": 611.76,
 "w": 124.68,
@@ -422,7 +422,7 @@
 "spans": 4
 },
 {
-"text": "functionallanguage.InLISP,programscan",
+"text": "functional language. In LISP, programs can",
 "x": 294.36,
 "y": 597.96,
 "w": 228.96,
@@ -431,7 +431,7 @@
 "spans": 7
 },
 {
-"text": "safelybeputdownfarapart.",
+"text": "safely be put down far apart.",
 "x": 55.08,
 "y": 596.76,
 "w": 169.68,
@@ -440,7 +440,7 @@
 "spans": 8
 },
 {
-"text": "Thein-",
+"text": "The in-",
 "x": 242.16,
 "y": 596.76,
 "w": 41.88,
@@ -449,7 +449,7 @@
 "spans": 2
 },
 {
-"text": "betreatedasdata,sothatLISPprograms",
+"text": "be treated as data, so that LISP programs",
 "x": 294.36,
 "y": 583.08,
 "w": 229.08,
@@ -458,7 +458,7 @@
 "spans": 9
 },
 {
-"text": "put/outputfacilitiesinCOBOLoperateon",
+"text": "put/output facilities in COBOL operate on",
 "x": 55.08,
 "y": 581.88,
 "w": 228.84,
@@ -467,7 +467,7 @@
 "spans": 7
 },
 {
-"text": "directlycandecomposeandtransformLISP",
+"text": "directly can decompose and transform LISP",
 "x": 294.36,
 "y": 568.08,
 "w": 228.84,
@@ -476,7 +476,7 @@
 "spans": 7
 },
 {
-"text": "specickindsofinput/outputdevices,forin-",
+"text": "speci c kinds of input/output devices, for in-",
 "x": 55.079,
 "y": 566.88,
 "w": 228.96,
@@ -485,7 +485,7 @@
 "spans": 9
 },
 {
-"text": "programs.ThisisharderinML.Ontheother",
+"text": "programs. This is harder in ML. On the other",
 "x": 294.36,
 "y": 553.2,
 "w": 228.96,
@@ -494,7 +494,7 @@
 "spans": 9
 },
 {
-"text": "stanceallowingtheprogrammertodeclare",
+"text": "stance allowing the programmer to declare",
 "x": 55.08,
 "y": 552,
 "w": 228.84,
@@ -503,7 +503,7 @@
 "spans": 7
 },
 {
-"text": "hand,thetypedisciplineofMLisextremely",
+"text": "hand, the type discipline of ML is extremely",
 "x": 294.361,
 "y": 538.2,
 "w": 228.961,
@@ -512,7 +512,7 @@
 "spans": 10
 },
 {
-"text": "indexsequential",
+"text": "index sequential",
 "x": 55.079,
 "y": 537,
 "w": 83.64,
@@ -530,7 +530,7 @@
 "spans": 1
 },
 {
-"text": "MLjusthastheno-",
+"text": "ML just has the no-",
 "x": 176.159,
 "y": 537,
 "w": 107.88,
@@ -539,7 +539,7 @@
 "spans": 5
 },
 {
-"text": "helpfulindetectingmanyofthemistakesthat",
+"text": "helpful in detecting many of the mistakes that",
 "x": 294.36,
 "y": 523.2,
 "w": 228.961,
@@ -548,7 +548,7 @@
 "spans": 10
 },
 {
-"text": "tionofstreams,astreambeingasequence",
+"text": "tion of streams, a stream being a sequence",
 "x": 55.079,
 "y": 522.12,
 "w": 228.6,
@@ -557,7 +557,7 @@
 "spans": 10
 },
 {
-"text": "passunnoticedinaLISPprogram.",
+"text": "pass unnoticed in a LISP program.",
 "x": 294.36,
 "y": 508.319,
 "w": 179.16,
@@ -566,7 +566,7 @@
 "spans": 6
 },
 {
-"text": "ofcharacters,muchlikestreamsinUNIXor",
+"text": "of characters, much like streams in UNIX or",
 "x": 55.08,
 "y": 507.12,
 "w": 228.96,
@@ -575,7 +575,7 @@
 "spans": 12
 },
 {
-"text": "LikeADA,MLhaslanguageconstructsfor",
+"text": "Like ADA, ML has language constructs for",
 "x": 306.121,
 "y": 492.839,
 "w": 217.2,
@@ -593,7 +593,7 @@
 "spans": 1
 },
 {
-"text": "lesinPASCAL.Ontheotherhand,",
+"text": "les in PASCAL. On the other hand,",
 "x": 87.96,
 "y": 492.24,
 "w": 195.96,
@@ -602,7 +602,7 @@
 "spans": 8
 },
 {
-"text": "writinglargeprograms.Roughlyspeaking,a",
+"text": "writing large programs. Roughly speaking, a",
 "x": 294.361,
 "y": 477.96,
 "w": 228.96,
@@ -611,7 +611,7 @@
 "spans": 7
 },
 {
-"text": "MLisextremelyconcisecomparedtothe",
+"text": "ML is extremely concise compared to the",
 "x": 55.08,
 "y": 477.24,
 "w": 228.84,
@@ -620,7 +620,7 @@
 "spans": 7
 },
 {
-"text": "structureinMLcorrespondstoapack-",
+"text": "structure in ML corresponds to a pack-",
 "x": 294.361,
 "y": 462.96,
 "w": 228.96,
@@ -629,7 +629,7 @@
 "spans": 11
 },
 {
-"text": "verboseCOBOLandMLismuchbetter",
+"text": "verbose COBOL and ML is much better",
 "x": 55.08,
 "y": 462.36,
 "w": 228.841,
@@ -638,7 +638,7 @@
 "spans": 12
 },
 {
-"text": "ageinADA;asignaturecorrespondsto",
+"text": "age in ADA; a signature corresponds to",
 "x": 294.361,
 "y": 448.08,
 "w": 228.96,
@@ -647,7 +647,7 @@
 "spans": 11
 },
 {
-"text": "suitedforstructuringdataandalgorithms",
+"text": "suited for structuring data and algorithms",
 "x": 55.08,
 "y": 447.36,
 "w": 229.2,
@@ -656,7 +656,7 @@
 "spans": 6
 },
 {
-"text": "apackageinterfaceandafunctorin",
+"text": "a package interface and a functor in",
 "x": 294.36,
 "y": 433.08,
 "w": 229.08,
@@ -665,7 +665,7 @@
 "spans": 12
 },
 {
-"text": "thanCOBOLis.",
+"text": "than COBOL is.",
 "x": 55.08,
 "y": 432.36,
 "w": 84.6,
@@ -674,7 +674,7 @@
 "spans": 3
 },
 {
-"text": "MLcorrespondstoagenericpackagein",
+"text": "ML corresponds to a generic package in",
 "x": 294.36,
 "y": 418.199,
 "w": 229.08,
@@ -683,7 +683,7 @@
 "spans": 11
 },
 {
-"text": "MLiscloserrelatedtoPASCAL.LikePAS-",
+"text": "ML is closer related to PASCAL. Like PAS-",
 "x": 66.72,
 "y": 416.16,
 "w": 217.2,
@@ -692,7 +692,7 @@
 "spans": 11
 },
 {
-"text": "ADA.However,MLadmitsstructures(not",
+"text": "ADA. However, ML admits structures (not",
 "x": 294.36,
 "y": 403.199,
 "w": 228.96,
@@ -701,7 +701,7 @@
 "spans": 10
 },
 {
-"text": "CAL,MLhasdatatypesandthereisatype",
+"text": "CAL, ML has data types and there is a type",
 "x": 55.08,
 "y": 401.16,
 "w": 228.721,
@@ -710,7 +710,7 @@
 "spans": 14
 },
 {
-"text": "justtypes)asparameterstofunctors.",
+"text": "just types) as parameters to functors.",
 "x": 294.359,
 "y": 388.319,
 "w": 192.481,
@@ -719,7 +719,7 @@
 "spans": 8
 },
 {
-"text": "checkerwhichchecksthevalidityofprograms",
+"text": "checker which checks the validity of programs",
 "x": 55.08,
 "y": 386.16,
 "w": 228.96,
@@ -728,7 +728,7 @@
 "spans": 15
 },
 {
-"text": "beforetheyarerun.",
+"text": "before they are run.",
 "x": 55.08,
 "y": 371.28,
 "w": 110.4,
@@ -737,7 +737,7 @@
 "spans": 5
 },
 {
-"text": "BothPASCALand",
+"text": "Both PASCAL and",
 "x": 179.52,
 "y": 371.28,
 "w": 104.4,
@@ -746,7 +746,7 @@
 "spans": 4
 },
 {
-"text": "MLfollowthetraditionofALGOLinthat",
+"text": "ML follow the tradition of ALGOL in that",
 "x": 55.08,
 "y": 356.28,
 "w": 228.841,
@@ -764,7 +764,7 @@
 "spans": 1
 },
 {
-"text": "AnMLsession",
+"text": "An ML session",
 "x": 332.039,
 "y": 350.639,
 "w": 107.16,
@@ -773,7 +773,7 @@
 "spans": 3
 },
 {
-"text": "variablescanhavelocalscopewhichisde-",
+"text": "variables can have local scope which is de-",
 "x": 55.079,
 "y": 341.4,
 "w": 228.84,
@@ -782,7 +782,7 @@
 "spans": 14
 },
 {
-"text": "AnMLsessionisaninteractivedialoguebe-",
+"text": "An ML session is an interactive dialogue be-",
 "x": 294.359,
 "y": 326.999,
 "w": 228.96,
@@ -791,7 +791,7 @@
 "spans": 11
 },
 {
-"text": "terminedstaticallyfromthesourceprogram.",
+"text": "termined statically from the source program.",
 "x": 55.08,
 "y": 326.4,
 "w": 229.08,
@@ -800,7 +800,7 @@
 "spans": 6
 },
 {
-"text": "tweentheMLsystemandtheuser.Youtype",
+"text": "tween the ML system and the user. You type",
 "x": 294.359,
 "y": 312.119,
 "w": 228.841,
@@ -809,7 +809,7 @@
 "spans": 14
 },
 {
-"text": "However,PASCALandMLareradicallydif-",
+"text": "However, PASCAL and ML are radically dif-",
 "x": 55.08,
 "y": 311.52,
 "w": 229.08,
@@ -818,7 +818,7 @@
 "spans": 11
 },
 {
-"text": "aprogramintheformofoneormoredec-",
+"text": "a program in the form of one or more dec-",
 "x": 294.359,
 "y": 297.119,
 "w": 229.08,
@@ -827,7 +827,7 @@
 "spans": 11
 },
 {
-"text": "ferentinhowalgorithmsareexpressed.",
+"text": "ferent in how algorithms are expressed.",
 "x": 55.08,
 "y": 296.52,
 "w": 207.96,
@@ -854,7 +854,7 @@
 "spans": 2
 },
 {
-"text": "(terminatedbysemicolon)and",
+"text": "(terminated by semicolon) and",
 "x": 358.918,
 "y": 282.24,
 "w": 164.4,
@@ -863,7 +863,7 @@
 "spans": 5
 },
 {
-"text": "PASCAL,asinmanyotherlanguages,avari-",
+"text": "PASCAL, as in many other languages, a vari-",
 "x": 55.079,
 "y": 281.64,
 "w": 229.08,
@@ -872,7 +872,7 @@
 "spans": 11
 },
 {
-"text": "thesystemrespondseitherbyacceptingthe",
+"text": "the system responds either by accepting the",
 "x": 294.358,
 "y": 267.24,
 "w": 228.84,
@@ -881,7 +881,7 @@
 "spans": 9
 },
 {
-"text": "ablecanbeupdated(using:=).Algorithms",
+"text": "able can be updated (using :=). Algorithms",
 "x": 55.08,
 "y": 266.64,
 "w": 229.2,
@@ -890,7 +890,7 @@
 "spans": 10
 },
 {
-"text": "declarationsor,incasetheprogramisill-",
+"text": "declarations or, in case the program is ill-",
 "x": 294.358,
 "y": 252.36,
 "w": 229.32,
@@ -899,7 +899,7 @@
 "spans": 8
 },
 {
-"text": "areoftenexpressedasiteratedsequencesof",
+"text": "are often expressed as iterated sequences of",
 "x": 55.079,
 "y": 251.76,
 "w": 228.96,
@@ -908,7 +908,7 @@
 "spans": 7
 },
 {
-"text": "formed,byprintinganerrormessage.",
+"text": "formed, by printing an error message.",
 "x": 294.359,
 "y": 237.36,
 "w": 192.6,
@@ -917,7 +917,7 @@
 "spans": 8
 },
 {
-"text": "statements(usingwhileloops,forinstance),",
+"text": "statements (using while loops, for instance),",
 "x": 55.079,
 "y": 236.76,
 "w": 228.84,
@@ -926,7 +926,7 @@
 "spans": 8
 },
 {
-"text": "TogiveaconcreteideaaboutwhatML",
+"text": "To give a concrete idea about what ML",
 "x": 306.118,
 "y": 221.999,
 "w": 217.2,
@@ -935,7 +935,7 @@
 "spans": 11
 },
 {
-"text": "wheretheeectofexecutingonestatement",
+"text": "where the e ect of executing one statement",
 "x": 55.079,
 "y": 221.88,
 "w": 228.84,
@@ -944,7 +944,7 @@
 "spans": 9
 },
 {
-"text": "programslooklike,weshallworkthrough",
+"text": "programs look like, we shall work through",
 "x": 294.358,
 "y": 206.999,
 "w": 228.96,
@@ -953,7 +953,7 @@
 "spans": 11
 },
 {
-"text": "istochangetheunderlyingstore.",
+"text": "is to change the underlying store.",
 "x": 55.079,
 "y": 206.88,
 "w": 180.361,
@@ -962,7 +962,7 @@
 "spans": 7
 },
 {
-"text": "InML,",
+"text": "In ML,",
 "x": 246.24,
 "y": 206.88,
 "w": 37.68,
@@ -971,7 +971,7 @@
 "spans": 2
 },
 {
-"text": "statementsarereplacedbyexpressions;the",
+"text": "statements are replaced by expressions; the",
 "x": 55.08,
 "y": 192,
 "w": 228.839,
@@ -980,7 +980,7 @@
 "spans": 9
 },
 {
-"text": "thefollowingexample.",
+"text": "the following example.",
 "x": 294.358,
 "y": 192.119,
 "w": 118.44,
@@ -989,7 +989,7 @@
 "spans": 4
 },
 {
-"text": "Considertheprob-",
+"text": "Consider the prob-",
 "x": 423.358,
 "y": 192.119,
 "w": 99.96,
@@ -1052,7 +1052,7 @@
 "spans": 1
 },
 {
-"text": "eectofevaluatinganexpressionistopro-",
+"text": "e ect of evaluating an expression is to pro-",
 "x": 55.08,
 "y": 177,
 "w": 228.96,
@@ -1079,7 +1079,7 @@
 "spans": 1
 },
 {
-"text": "abinarytree",
+"text": "a binary tree",
 "x": 310.558,
 "y": 162.24,
 "w": 74.76,
@@ -1115,7 +1115,7 @@
 "spans": 1
 },
 {
-"text": "duceavalue.",
+"text": "duce a value.",
 "x": 55.08,
 "y": 162.12,
 "w": 72,
@@ -1124,7 +1124,7 @@
 "spans": 4
 },
 {
-"text": "Moreover,variablescannot",
+"text": "Moreover, variables cannot",
 "x": 140.28,
 "y": 162.12,
 "w": 143.64,
@@ -1133,7 +1133,7 @@
 "spans": 6
 },
 {
-"text": "beupdated;referencesarespecialvalues",
+"text": "be updated; references are special values",
 "x": 55.08,
 "y": 147.12,
 "w": 228.84,
@@ -1142,7 +1142,7 @@
 "spans": 10
 },
 {
-"text": "thatcanbeupdated,andasallothervalues",
+"text": "that can be updated, and as all other values",
 "x": 55.08,
 "y": 132.12,
 "w": 228.839,
@@ -1160,7 +1160,7 @@
 "spans": 3
 },
 {
-"text": "theycanbeboundtoidentiers,butonly",
+"text": "they can be bound to identi ers, but only",
 "x": 55.08,
 "y": 117.24,
 "w": 228.959,
@@ -1169,7 +1169,7 @@
 "spans": 12
 },
 {
-"text": "rarelyarethevaluesonebindstovariables",
+"text": "rarely are the values one binds to variables",
 "x": 55.08,
 "y": 102.24,
 "w": 229.08,
@@ -1196,7 +1196,7 @@
 "spans": 3
 },
 {
-"text": "references.Iterationisexpressedusingrecur-",
+"text": "references. Iteration is expressed using recur-",
 "x": 55.08,
 "y": 87.36,
 "w": 228.841,
@@ -1205,7 +1205,7 @@
 "spans": 6
 },
 {
-"text": "sivefunctionsinsteadofloops.InML,func-",
+"text": "sive functions instead of loops. In ML, func-",
 "x": 55.08,
 "y": 72.36,
 "w": 228.84,
@@ -1232,7 +1232,7 @@
 "spans": 1
 },
 {
-"text": "tionsarevalueswhichcanbepassedasar-",
+"text": "tions are values which can be passed as ar-",
 "x": 55.08,
 "y": 57.48,
 "w": 228.96,
@@ -1241,7 +1241,7 @@
 "spans": 12
 },
 {
-"text": "gumentstofunctionsandreturnedasresults",
+"text": "guments to functions and returned as results",
 "x": 55.08,
 "y": 42.48,
 "w": 228.84,
@@ -1273,7 +1273,7 @@
 "spans": 1
 },
 {
-"text": "FunctorswithArguments",
+"text": "Functors with Arguments",
 "x": 340.2,
 "y": 673.2,
 "w": 183,
@@ -1282,7 +1282,7 @@
 "spans": 5
 },
 {
-"text": "structureMyPervasives=",
+"text": "structure MyPervasives =",
 "x": 55.08,
 "y": 657.72,
 "w": 138.96,
@@ -1300,7 +1300,7 @@
 "spans": 3
 },
 {
-"text": "signatureSymSig(m1;s1)=",
+"text": "signature SymSig(m1;s1) =",
 "x": 294.36,
 "y": 634.08,
 "w": 137.04,
@@ -1309,7 +1309,7 @@
 "spans": 8
 },
 {
-"text": "datatypenumt1=NUMofint",
+"text": "datatype numt1 = NUM of int",
 "x": 58.92,
 "y": 627.84,
 "w": 160.2,
@@ -1327,7 +1327,7 @@
 "spans": 3
 },
 {
-"text": "...",
+"text": ". . .",
 "x": 58.92,
 "y": 612.96,
 "w": 13.8,
@@ -1336,7 +1336,7 @@
 "spans": 3
 },
 {
-"text": "eqtypesyms1",
+"text": "eqtype syms1",
 "x": 298.319,
 "y": 603.84,
 "w": 69.84,
@@ -1363,7 +1363,7 @@
 "spans": 1
 },
 {
-"text": "functorStackFct0()=(m2)",
+"text": "functor StackFct0() =(m2)",
 "x": 55.081,
 "y": 568.08,
 "w": 138.359,
@@ -1372,7 +1372,7 @@
 "spans": 8
 },
 {
-"text": "functorSymDir(Sym:SymSig)=(m2;s2)",
+"text": "functor SymDir(Sym: SymSig) =(m2;s2)",
 "x": 294.36,
 "y": 558.96,
 "w": 209.4,
@@ -1399,7 +1399,7 @@
 "spans": 3
 },
 {
-"text": "structureMyPern1=MyPervasives",
+"text": "structure MyPern1 = MyPervasives",
 "x": 58.92,
 "y": 538.2,
 "w": 188.52,
@@ -1408,7 +1408,7 @@
 "spans": 6
 },
 {
-"text": "datatypedirs2=DIRof",
+"text": "datatype dirs2 = DIR of",
 "x": 298.319,
 "y": 529.08,
 "w": 129.48,
@@ -1417,7 +1417,7 @@
 "spans": 7
 },
 {
-"text": "typestackt1listref",
+"text": "type stackt1 list ref",
 "x": 58.92,
 "y": 523.2,
 "w": 87,
@@ -1435,7 +1435,7 @@
 "spans": 1
 },
 {
-"text": "Sym:sym->int",
+"text": "Sym : sym->int",
 "x": 379.799,
 "y": 514.2,
 "w": 75.48,
@@ -1444,7 +1444,7 @@
 "spans": 5
 },
 {
-"text": "MyPer:numlistref",
+"text": "MyPer : num list ref",
 "x": 87.48,
 "y": 508.32,
 "w": 100.44,
@@ -1453,7 +1453,7 @@
 "spans": 6
 },
 {
-"text": "funupdate...",
+"text": "fun update . . .",
 "x": 298.319,
 "y": 499.2,
 "w": 72.96,
@@ -1462,7 +1462,7 @@
 "spans": 6
 },
 {
-"text": "valdatat1listref:stack=ref[]",
+"text": "val datat1 list ref :stack = ref [ ]",
 "x": 58.92,
 "y": 493.32,
 "w": 160.2,
@@ -1489,7 +1489,7 @@
 "spans": 1
 },
 {
-"text": "structureStack10n8=StackFct0()",
+"text": "structure Stack10n8 = StackFct0()",
 "x": 55.08,
 "y": 448.56,
 "w": 178.2,
@@ -1498,7 +1498,7 @@
 "spans": 9
 },
 {
-"text": "structureStack20n9=StackFct0()",
+"text": "structure Stack20n9 = StackFct0()",
 "x": 55.08,
 "y": 418.68,
 "w": 178.2,
@@ -1507,7 +1507,7 @@
 "spans": 9
 },
 {
-"text": "Whendecoratingthebodyofafunctorwhich",
+"text": "When decorating the body of a functor which",
 "x": 294.36,
 "y": 421.32,
 "w": 228.839,
@@ -1516,7 +1516,7 @@
 "spans": 11
 },
 {
-"text": "hasanargument,weassumethatwehavea",
+"text": "has an argument, we assume that we have a",
 "x": 294.359,
 "y": 406.32,
 "w": 228.96,
@@ -1525,7 +1525,7 @@
 "spans": 14
 },
 {
-"text": "structure(bythenameoftheformalparam-",
+"text": "structure (by the name of the formal param-",
 "x": 294.359,
 "y": 391.44,
 "w": 229.08,
@@ -1534,7 +1534,7 @@
 "spans": 9
 },
 {
-"text": "eter)whichpreciselymatchestheparameter",
+"text": "eter) which precisely matches the parameter",
 "x": 294.359,
 "y": 376.44,
 "w": 228.96,
@@ -1543,7 +1543,7 @@
 "spans": 10
 },
 {
-"text": "signature.Weassumeneithermorecompo-",
+"text": "signature. We assume neither more compo-",
 "x": 294.359,
 "y": 361.56,
 "w": 229.08,
@@ -1552,7 +1552,7 @@
 "spans": 8
 },
 {
-"text": "Noticethatexternalnamesarenotgenera-",
+"text": "Notice that external names are not genera-",
 "x": 55.08,
 "y": 360.84,
 "w": 228.841,
@@ -1561,7 +1561,7 @@
 "spans": 7
 },
 {
-"text": "nentsnormoresharingthanisspeciedin",
+"text": "nents nor more sharing than is speci ed in",
 "x": 294.359,
 "y": 346.56,
 "w": 229.08,
@@ -1570,7 +1570,7 @@
 "spans": 11
 },
 {
-"text": "tive;theyareleftunchangedwhenthefunc-",
+"text": "tive; they are left unchanged when the func-",
 "x": 55.08,
 "y": 345.96,
 "w": 228.84,
@@ -1579,7 +1579,7 @@
 "spans": 10
 },
 {
-"text": "thesignature,forwewantthefunctortobe",
+"text": "the signature, for we want the functor to be",
 "x": 294.359,
 "y": 331.68,
 "w": 228.96,
@@ -1588,7 +1588,7 @@
 "spans": 13
 },
 {
-"text": "torisapplied.",
+"text": "tor is applied.",
 "x": 55.08,
 "y": 330.96,
 "w": 71.04,
@@ -1597,7 +1597,7 @@
 "spans": 3
 },
 {
-"text": "applicabletoallactualargumentstructures",
+"text": "applicable to all actual argument structures",
 "x": 294.359,
 "y": 316.68,
 "w": 228.72,
@@ -1606,7 +1606,7 @@
 "spans": 7
 },
 {
-"text": "Exercise22",
+"text": "Exercise 22",
 "x": 55.08,
 "y": 310.08,
 "w": 66.6,
@@ -1615,7 +1615,7 @@
 "spans": 2
 },
 {
-"text": "Whichofthefollowingshar-",
+"text": "Which of the following shar-",
 "x": 135.12,
 "y": 310.08,
 "w": 148.8,
@@ -1624,7 +1624,7 @@
 "spans": 7
 },
 {
-"text": "thatmatchtheformalparametersignature.",
+"text": "that match the formal parameter signature.",
 "x": 294.359,
 "y": 301.8,
 "w": 223.8,
@@ -1633,7 +1633,7 @@
 "spans": 7
 },
 {
-"text": "ingequationshold?",
+"text": "ing equations hold?",
 "x": 55.08,
 "y": 295.08,
 "w": 99.6,
@@ -1642,7 +1642,7 @@
 "spans": 3
 },
 {
-"text": "Intheaboveexamplewesimplyassume",
+"text": "In the above example we simply assume",
 "x": 306.119,
 "y": 286.08,
 "w": 217.081,
@@ -1651,7 +1651,7 @@
 "spans": 11
 },
 {
-"text": "Stack10=Stack20;",
+"text": "Stack10 = Stack20;",
 "x": 55.08,
 "y": 280.2,
 "w": 92.4,
@@ -1660,7 +1660,7 @@
 "spans": 6
 },
 {
-"text": "thatthenameofSym",
+"text": "that the name of Sym",
 "x": 294.359,
 "y": 271.08,
 "w": 119.16,
@@ -1669,7 +1669,7 @@
 "spans": 5
 },
 {
-"text": "ism1andthatthe",
+"text": "is m1 and that the",
 "x": 419.999,
 "y": 271.08,
 "w": 103.2,
@@ -1678,7 +1678,7 @@
 "spans": 6
 },
 {
-"text": "Stack10:MyPer=Stack20:MyPer;",
+"text": "Stack10 : MyPer = Stack20 : MyPer;",
 "x": 55.08,
 "y": 265.2,
 "w": 176.88,
@@ -1687,7 +1687,7 @@
 "spans": 10
 },
 {
-"text": "nameofSym:symiss1(asthosenamesare",
+"text": "name of Sym:sym is s1 (as those names are",
 "x": 294.359,
 "y": 256.2,
 "w": 228.96,
@@ -1696,7 +1696,7 @@
 "spans": 12
 },
 {
-"text": "typeStack10:stack=Stack20:stack.",
+"text": "type Stack10 : stack = Stack20 : stack.",
 "x": 55.08,
 "y": 250.32,
 "w": 186.24,
@@ -1705,7 +1705,7 @@
 "spans": 11
 },
 {
-"text": "notusedoffreestructureselsewhere;ingen-",
+"text": "not used of free structures elsewhere; in gen-",
 "x": 294.359,
 "y": 241.2,
 "w": 228.96,
@@ -1714,7 +1714,7 @@
 "spans": 8
 },
 {
-"text": "eral,onemighthavetorenamesomeofthe",
+"text": "eral, one might have to rename some of the",
 "x": 294.358,
 "y": 226.32,
 "w": 228.84,
@@ -1723,7 +1723,7 @@
 "spans": 12
 },
 {
-"text": "boundnames.",
+"text": "bound names.",
 "x": 294.358,
 "y": 211.32,
 "w": 72.96,
@@ -1732,7 +1732,7 @@
 "spans": 3
 },
 {
-"text": "Havingusedm1ands1we",
+"text": "Having used m1 and s1 we",
 "x": 377.278,
 "y": 211.32,
 "w": 145.92,
@@ -1741,7 +1741,7 @@
 "spans": 10
 },
 {
-"text": "simplystartgeneratingnamesfromm2and",
+"text": "simply start generating names from m2 and",
 "x": 294.358,
 "y": 196.44,
 "w": 228.96,
@@ -1750,7 +1750,7 @@
 "spans": 8
 },
 {
-"text": "s2inthebody.",
+"text": "s2 in the body.",
 "x": 294.358,
 "y": 181.44,
 "w": 77.16,
@@ -1759,7 +1759,7 @@
 "spans": 8
 },
 {
-"text": "structureActualn1=",
+"text": "structure Actualn1 =",
 "x": 294.36,
 "y": 132.72,
 "w": 113.04,
@@ -1768,7 +1768,7 @@
 "spans": 6
 },
 {
-"text": "structtypesymstring=string",
+"text": "struct type symstring = string",
 "x": 294.36,
 "y": 117.72,
 "w": 155.88,
@@ -1786,7 +1786,7 @@
 "spans": 1
 },
 {
-"text": "structureResultn2=SymDir(Actual)",
+"text": "structure Resultn2 = SymDir(Actual)",
 "x": 294.36,
 "y": 72.84,
 "w": 199.559,
@@ -1809,7 +1809,7 @@
 "page": 53,
 "lines": [
 {
-"text": "AppendixB:Files",
+"text": "Appendix B: Files",
 "x": 87.96,
 "y": 671.16,
 "w": 125.04,
@@ -1818,7 +1818,7 @@
 "spans": 4
 },
 {
-"text": "Thefollowing",
+"text": "The following",
 "x": 105.48,
 "y": 629.28,
 "w": 69.96,
@@ -1827,7 +1827,7 @@
 "spans": 3
 },
 {
-"text": "lesareavailableinthedirectory/usr/cheops/mads/course",
+"text": "les are available in the directory /usr/cheops/mads/course",
 "x": 185.52,
 "y": 629.28,
 "w": 308.881,
@@ -1836,7 +1836,7 @@
 "spans": 9
 },
 {
-"text": "Version1(asincludedinAppendixA).",
+"text": "Version 1 (as included in Appendix A).",
 "x": 196.56,
 "y": 604.44,
 "w": 201.121,
@@ -1854,7 +1854,7 @@
 "spans": 1
 },
 {
-"text": "Theotherversions.",
+"text": "The other versions.",
 "x": 285.96,
 "y": 579.48,
 "w": 98.28,
@@ -1881,7 +1881,7 @@
 "spans": 1
 },
 {
-"text": "thestructuredeclarationsneededtobuildVersion1.",
+"text": "the structure declarations needed to build Version 1.",
 "x": 190.44,
 "y": 554.64,
 "w": 269.4,
@@ -1899,7 +1899,7 @@
 "spans": 1
 },
 {
-"text": "Similarlyfortheotherversions.",
+"text": "Similarly for the other versions.",
 "x": 273.72,
 "y": 529.68,
 "w": 161.881,
@@ -1926,7 +1926,7 @@
 "spans": 1
 },
 {
-"text": "Theparserfunctor.",
+"text": "The parser functor.",
 "x": 190.441,
 "y": 504.84,
 "w": 99.24,
@@ -1944,7 +1944,7 @@
 "spans": 1
 },
 {
-"text": "TobuildVersion3,say,youtypethefollowing(assumingyouhavecopiedthe",
+"text": "To build Version 3, say, you type the following (assuming you have copied the",
 "x": 105.481,
 "y": 479.88,
 "w": 398.401,
@@ -1953,7 +1953,7 @@
 "spans": 25
 },
 {
-"text": "lesto",
+"text": "les to",
 "x": 514.201,
 "y": 479.88,
 "w": 27.36,
@@ -1962,7 +1962,7 @@
 "spans": 2
 },
 {
-"text": "yourdirectory):",
+"text": "your directory):",
 "x": 87.961,
 "y": 465,
 "w": 80.28,
@@ -1971,7 +1971,7 @@
 "spans": 3
 },
 {
-"text": "use\"interp3.sml\";",
+"text": "use \"interp3.sml\";",
 "x": 100.201,
 "y": 437.04,
 "w": 110.28,
@@ -1980,7 +1980,7 @@
 "spans": 2
 },
 {
-"text": "use\"parser.sml\";",
+"text": "use \"parser.sml\";",
 "x": 100.201,
 "y": 422.16,
 "w": 104.16,
@@ -1989,7 +1989,7 @@
 "spans": 2
 },
 {
-"text": "use\"build3.sml\";",
+"text": "use \"build3.sml\";",
 "x": 100.201,
 "y": 407.16,
 "w": 104.16,
@@ -1998,7 +1998,7 @@
 "spans": 2
 },
 {
-"text": "Sincetheparserfunctoriscompletelyclosed,youdonthavetoincludeitmorethan",
+"text": "Since the parser functor is completely closed, you dont have to include it more than",
 "x": 105.481,
 "y": 379.32,
 "w": 435.96,
@@ -2007,7 +2007,7 @@
 "spans": 19
 },
 {
-"text": "onceineverysession,althoughyouwillprobablywanttobuildyoursystemseveraltimes",
+"text": "once in every session, although you will probably want to build your system several times",
 "x": 87.961,
 "y": 364.32,
 "w": 453.6,
@@ -2016,7 +2016,7 @@
 "spans": 21
 },
 {
-"text": "whileyouexperimentwiththeextensions.",
+"text": "while you experiment with the extensions.",
 "x": 87.962,
 "y": 349.44,
 "w": 215.88,

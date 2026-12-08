@@ -12,7 +12,7 @@
 {
 "order": 0,
 "kind": 1,
-"text": "MadsTofte,March1,1989",
+"text": "Mads Tofte, March 1, 1989",
 "line_count": 1,
 "top": 683.462,
 "bottom": 670.634,
@@ -25,7 +25,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "LaboratoryforFoundationsofComputerScience",
+"text": "Laboratory for Foundations of Computer Science",
 "line_count": 1,
 "top": 668.462,
 "bottom": 655.634,
@@ -38,7 +38,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "DepartmentofComputerScience",
+"text": "Department of Computer Science",
 "line_count": 1,
 "top": 653.582,
 "bottom": 640.754,
@@ -51,7 +51,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "EdinburghUniversity",
+"text": "Edinburgh University",
 "line_count": 1,
 "top": 638.582,
 "bottom": 625.754,
@@ -64,7 +64,7 @@
 {
 "order": 4,
 "kind": 0,
-"text": "FourLecturesonStandardML",
+"text": "Four Lectures on Standard ML",
 "line_count": 1,
 "top": 566.931,
 "bottom": 544.817,
@@ -75,7 +75,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "ThefollowingnotesgiveanoverviewofStandardMLwithemphasisplaced",
+"text": "The following notes give an overview of Standard ML with emphasis placed",
 "line_count": 1,
 "top": 490.262,
 "bottom": 477.434,
@@ -86,7 +86,7 @@
 {
 "order": 6,
 "kind": 0,
-"text": "ontheModulespartofthelanguage.",
+"text": "on the Modules part of the language.",
 "line_count": 1,
 "top": 475.262,
 "bottom": 462.434,
@@ -97,7 +97,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "Thenotesare,tothebestofmyknowledge,faithfulto\\TheDe",
+"text": "The notes are, to the best of my knowledge, faithful to \\The De",
 "line_count": 1,
 "top": 455.343,
 "bottom": 442.515,
@@ -108,7 +108,7 @@
 {
 "order": 8,
 "kind": 0,
-"text": "nitionof",
+"text": "nition of",
 "line_count": 1,
 "top": 455.343,
 "bottom": 442.515,
@@ -119,7 +119,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "StandardML,Version2\"[1],asregardssyntax,semanticsandterminology.",
+"text": "Standard ML, Version 2\"[1], as regards syntax, semantics and terminology.",
 "line_count": 1,
 "top": 440.462,
 "bottom": 427.634,
@@ -130,7 +130,7 @@
 {
 "order": 10,
 "kind": 0,
-"text": "Theyhavebeenwrittensoastobeindependentofanyparticularimplemen-",
+"text": "They have been written so as to be independent of any particular implemen-",
 "line_count": 1,
 "top": 425.462,
 "bottom": 412.634,
@@ -141,7 +141,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "tation.Theexercisesinthe",
+"text": "tation. The exercises in the",
 "line_count": 1,
 "top": 410.582,
 "bottom": 397.754,
@@ -152,7 +152,7 @@
 {
 "order": 12,
 "kind": 0,
-"text": "rst3lecturescanbetackledwithouttheuse",
+"text": "rst 3 lectures can be tackled without the use",
 "line_count": 1,
 "top": 410.582,
 "bottom": 397.754,
@@ -163,7 +163,7 @@
 {
 "order": 13,
 "kind": 0,
-"text": "ofamachine,althoughhavingaccesstoanimplementationwillnodoubtbe",
+"text": "of a machine, although having access to an implementation will no doubt be",
 "line_count": 1,
 "top": 395.582,
 "bottom": 382.754,
@@ -174,7 +174,7 @@
 {
 "order": 14,
 "kind": 0,
-"text": "benecial.TheprojectinLecture4presupposesaccesstoanimplementation",
+"text": "bene cial. The project in Lecture 4 presupposes access to an implementation",
 "line_count": 1,
 "top": 380.702,
 "bottom": 367.874,
@@ -185,7 +185,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "ofthefulllanguage,includingmodules.(Atpresent,theEdinburghcompiler",
+"text": "of the full language, including modules. (At present, the Edinburgh compiler",
 "line_count": 1,
 "top": 365.702,
 "bottom": 352.874,
@@ -196,7 +196,7 @@
 {
 "order": 16,
 "kind": 0,
-"text": "doesnotfallintothiscategory;theauthorusedtheNewJerseyStandardML",
+"text": "does not fall into this category; the author used the New Jersey Standard ML",
 "line_count": 1,
 "top": 350.823,
 "bottom": 337.995,
@@ -218,7 +218,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "Lecture1givesanintroductiontoMLaimedatthereaderwhoisfamiliarwithsome programminglanguagebutdoesnotknowML.BoththeCoreLanguageandtheModules arecoveredbywayofexample.",
+"text": "Lecture 1 gives an introduction to ML aimed at the reader who is familiar with some programming language but does not know ML. Both the Core Language and the Modules are covered by way of example.",
 "line_count": 3,
 "top": 308.251,
 "bottom": 265.275,
@@ -229,7 +229,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "Lecture2discussestheuseofMLmodulesinthedevelopmentoflargeprograms.A usefulmethodologyforprogrammingwithfunctors,signaturesandstructuresispresented.",
+"text": "Lecture 2 discusses the use of ML modules in the development of large programs. A useful methodology for programming with functors, signatures and structures is presented.",
 "line_count": 2,
 "top": 263.372,
 "bottom": 235.395,
@@ -240,7 +240,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "Lecture3",
+"text": "Lecture 3",
 "line_count": 1,
 "top": 233.492,
 "bottom": 220.327,
@@ -251,7 +251,7 @@
 {
 "order": 21,
 "kind": 0,
-"text": "givesafairlydetailedaccountofthestaticsemanticsofMLmodules,for",
+"text": "gives a fairly detailed account of the static semantics of ML modules, for",
 "line_count": 1,
 "top": 233.223,
 "bottom": 220.395,
@@ -262,7 +262,7 @@
 {
 "order": 22,
 "kind": 0,
-"text": "thosewhoreallywanttounderstandthecrucialnotionsofsharingandsignaturematching.",
+"text": "those who really want to understand the crucial notions of sharing and signature matching.",
 "line_count": 1,
 "top": 218.223,
 "bottom": 205.395,
@@ -273,7 +273,7 @@
 {
 "order": 23,
 "kind": 0,
-"text": "Lecture4presentsaonedayprojectintendedtogivethestudentanopportunityof modifyinganon-trivialpieceofsoftwareusingfunctors,signaturesandstructures.",
+"text": "Lecture 4 presents a one day project intended to give the student an opportunity of modifying a non-trivial piece of software using functors, signatures and structures.",
 "line_count": 2,
 "top": 203.612,
 "bottom": 175.514,
@@ -284,7 +284,7 @@
 {
 "order": 24,
 "kind": 1,
-"text": "[1]R.Harper,R.MilnerandM.Tofte:\\TheDenitionofStandardML,Version2\",",
+"text": "[1] R. Harper, R. Milner and M. Tofte: \\The De nition of Standard ML, Version 2\",",
 "line_count": 1,
 "top": 85.022,
 "bottom": 72.194,
@@ -297,7 +297,7 @@
 {
 "order": 25,
 "kind": 1,
-"text": "(ECS{LFCS{88{62)LabroatoryforFoundationsofComputerScience,Dept.ofComputer Science,UniversityofEdinburgh.",
+"text": "(ECS{LFCS{88{62) Labroatory for Foundations of Computer Science, Dept. of Computer Science, University of Edinburgh.",
 "line_count": 2,
 "top": 70.022,
 "bottom": 42.314,
@@ -329,7 +329,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "MLataGlance",
+"text": "ML at a Glance",
 "line_count": 1,
 "top": 688.003,
 "bottom": 666.949,
@@ -342,7 +342,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "fromfunctions,andMLprogrammersdothis",
+"text": "from functions, and ML programmers do this",
 "line_count": 1,
 "top": 683.462,
 "bottom": 670.634,
@@ -355,7 +355,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "MLisanexampleofafunc-",
+"text": "ML is an example of a func-",
 "line_count": 1,
 "top": 669.008,
 "bottom": 655.498,
@@ -368,7 +368,7 @@
 {
 "order": 4,
 "kind": 1,
-"text": "allthetime.",
+"text": "all the time.",
 "line_count": 1,
 "top": 668.462,
 "bottom": 655.634,
@@ -381,7 +381,7 @@
 {
 "order": 5,
 "kind": 1,
-"text": "tionallanguage;PASCALisanexampleof aprocedurallanguage.",
+"text": "tional language; PASCAL is an example of a procedural language.",
 "line_count": 2,
 "top": 654.128,
 "bottom": 625.617,
@@ -394,7 +394,7 @@
 {
 "order": 6,
 "kind": 1,
-"text": "Supposeweweretodrawamapoftheland-",
+"text": "Suppose we were to draw a map of the land-",
 "line_count": 1,
 "top": 651.902,
 "bottom": 639.074,
@@ -407,7 +407,7 @@
 {
 "order": 7,
 "kind": 1,
-"text": "scapeofprogramminglanguages.",
+"text": "scape of programming languages.",
 "line_count": 1,
 "top": 636.902,
 "bottom": 624.074,
@@ -433,7 +433,7 @@
 {
 "order": 9,
 "kind": 1,
-"text": "LISPisalsosometimesreferredtoasa",
+"text": "LISP is also sometimes referred to as a",
 "line_count": 1,
 "top": 623.222,
 "bottom": 610.394,
@@ -446,7 +446,7 @@
 {
 "order": 10,
 "kind": 1,
-"text": "wouldML",
+"text": "would ML",
 "line_count": 1,
 "top": 622.022,
 "bottom": 609.194,
@@ -459,7 +459,7 @@
 {
 "order": 11,
 "kind": 1,
-"text": "tin?",
+"text": "t in?",
 "line_count": 1,
 "top": 622.022,
 "bottom": 609.194,
@@ -472,7 +472,7 @@
 {
 "order": 12,
 "kind": 1,
-"text": "COBOLandMLcould",
+"text": "COBOL and ML could",
 "line_count": 1,
 "top": 622.022,
 "bottom": 609.194,
@@ -485,7 +485,7 @@
 {
 "order": 13,
 "kind": 1,
-"text": "functionallanguage.InLISP,programscan",
+"text": "functional language. In LISP, programs can",
 "line_count": 1,
 "top": 608.222,
 "bottom": 595.394,
@@ -498,7 +498,7 @@
 {
 "order": 14,
 "kind": 1,
-"text": "safelybeputdownfarapart.",
+"text": "safely be put down far apart.",
 "line_count": 1,
 "top": 607.022,
 "bottom": 594.194,
@@ -511,7 +511,7 @@
 {
 "order": 15,
 "kind": 1,
-"text": "Thein-",
+"text": "The in-",
 "line_count": 1,
 "top": 607.022,
 "bottom": 594.194,
@@ -524,7 +524,7 @@
 {
 "order": 16,
 "kind": 0,
-"text": "betreatedasdata,sothatLISPprograms",
+"text": "be treated as data, so that LISP programs",
 "line_count": 1,
 "top": 593.342,
 "bottom": 580.514,
@@ -535,7 +535,7 @@
 {
 "order": 17,
 "kind": 0,
-"text": "put/outputfacilitiesinCOBOLoperateon",
+"text": "put/output facilities in COBOL operate on",
 "line_count": 1,
 "top": 592.142,
 "bottom": 579.314,
@@ -546,7 +546,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "directlycandecomposeandtransformLISP programs.ThisisharderinML.Ontheother hand,thetypedisciplineofMLisextremely helpfulindetectingmanyofthemistakesthat passunnoticedinaLISPprogram.",
+"text": "directly can decompose and transform LISP programs. This is harder in ML. On the other hand, the type discipline of ML is extremely helpful in detecting many of the mistakes that pass unnoticed in a LISP program.",
 "line_count": 5,
 "top": 578.342,
 "bottom": 505.754,
@@ -557,7 +557,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "specickindsofinput/outputdevices,forin-",
+"text": "speci c kinds of input/output devices, for in-",
 "line_count": 1,
 "top": 577.142,
 "bottom": 564.314,
@@ -568,7 +568,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "stanceallowingtheprogrammertodeclare",
+"text": "stance allowing the programmer to declare",
 "line_count": 1,
 "top": 562.262,
 "bottom": 549.434,
@@ -579,7 +579,7 @@
 {
 "order": 21,
 "kind": 0,
-"text": "indexsequential",
+"text": "index sequential",
 "line_count": 1,
 "top": 547.262,
 "bottom": 534.434,
@@ -601,7 +601,7 @@
 {
 "order": 23,
 "kind": 0,
-"text": "MLjusthastheno-",
+"text": "ML just has the no-",
 "line_count": 1,
 "top": 547.262,
 "bottom": 534.434,
@@ -612,7 +612,7 @@
 {
 "order": 24,
 "kind": 0,
-"text": "tionofstreams,astreambeingasequence",
+"text": "tion of streams, a stream being a sequence",
 "line_count": 1,
 "top": 532.928,
 "bottom": 519.418,
@@ -623,7 +623,7 @@
 {
 "order": 25,
 "kind": 0,
-"text": "ofcharacters,muchlikestreamsinUNIXor",
+"text": "of characters, much like streams in UNIX or",
 "line_count": 1,
 "top": 517.382,
 "bottom": 504.554,
@@ -634,7 +634,7 @@
 {
 "order": 26,
 "kind": 0,
-"text": "LikeADA,MLhaslanguageconstructsfor",
+"text": "Like ADA, ML has language constructs for",
 "line_count": 1,
 "top": 503.102,
 "bottom": 490.274,
@@ -656,7 +656,7 @@
 {
 "order": 28,
 "kind": 0,
-"text": "lesinPASCAL.Ontheotherhand,",
+"text": "les in PASCAL. On the other hand,",
 "line_count": 1,
 "top": 502.502,
 "bottom": 489.674,
@@ -667,7 +667,7 @@
 {
 "order": 29,
 "kind": 0,
-"text": "writinglargeprograms.Roughlyspeaking,a structureinMLcorrespondstoapack- ageinADA;asignaturecorrespondsto",
+"text": "writing large programs. Roughly speaking, a structure in ML corresponds to a pack- age in ADA; a signature corresponds to",
 "line_count": 3,
 "top": 488.222,
 "bottom": 445.377,
@@ -678,7 +678,7 @@
 {
 "order": 30,
 "kind": 0,
-"text": "MLisextremelyconcisecomparedtothe",
+"text": "ML is extremely concise compared to the",
 "line_count": 1,
 "top": 487.502,
 "bottom": 474.674,
@@ -689,7 +689,7 @@
 {
 "order": 31,
 "kind": 0,
-"text": "verboseCOBOLandMLismuchbetter",
+"text": "verbose COBOL and ML is much better",
 "line_count": 1,
 "top": 472.622,
 "bottom": 459.794,
@@ -700,7 +700,7 @@
 {
 "order": 32,
 "kind": 0,
-"text": "suitedforstructuringdataandalgorithms",
+"text": "suited for structuring data and algorithms",
 "line_count": 1,
 "top": 457.622,
 "bottom": 444.794,
@@ -711,7 +711,7 @@
 {
 "order": 33,
 "kind": 0,
-"text": "apackageinterfaceandafunctorin",
+"text": "a package interface and a functor in",
 "line_count": 1,
 "top": 443.888,
 "bottom": 430.377,
@@ -722,7 +722,7 @@
 {
 "order": 34,
 "kind": 0,
-"text": "thanCOBOLis.",
+"text": "than COBOL is.",
 "line_count": 1,
 "top": 442.622,
 "bottom": 429.794,
@@ -733,7 +733,7 @@
 {
 "order": 35,
 "kind": 0,
-"text": "MLcorrespondstoagenericpackagein",
+"text": "ML corresponds to a generic package in",
 "line_count": 1,
 "top": 429.007,
 "bottom": 415.497,
@@ -744,7 +744,7 @@
 {
 "order": 36,
 "kind": 0,
-"text": "MLiscloserrelatedtoPASCAL.LikePAS-",
+"text": "ML is closer related to PASCAL. Like PAS-",
 "line_count": 1,
 "top": 426.422,
 "bottom": 413.594,
@@ -755,7 +755,7 @@
 {
 "order": 37,
 "kind": 0,
-"text": "ADA.However,MLadmitsstructures(not",
+"text": "ADA. However, ML admits structures (not",
 "line_count": 1,
 "top": 413.462,
 "bottom": 400.634,
@@ -766,7 +766,7 @@
 {
 "order": 38,
 "kind": 0,
-"text": "CAL,MLhasdatatypesandthereisatype",
+"text": "CAL, ML has data types and there is a type",
 "line_count": 1,
 "top": 411.422,
 "bottom": 398.594,
@@ -777,7 +777,7 @@
 {
 "order": 39,
 "kind": 0,
-"text": "justtypes)asparameterstofunctors.",
+"text": "just types) as parameters to functors.",
 "line_count": 1,
 "top": 398.582,
 "bottom": 385.754,
@@ -788,7 +788,7 @@
 {
 "order": 40,
 "kind": 0,
-"text": "checkerwhichchecksthevalidityofprograms",
+"text": "checker which checks the validity of programs",
 "line_count": 1,
 "top": 396.422,
 "bottom": 383.594,
@@ -799,7 +799,7 @@
 {
 "order": 41,
 "kind": 0,
-"text": "beforetheyarerun.",
+"text": "before they are run.",
 "line_count": 1,
 "top": 381.542,
 "bottom": 368.714,
@@ -810,7 +810,7 @@
 {
 "order": 42,
 "kind": 0,
-"text": "BothPASCALand",
+"text": "Both PASCAL and",
 "line_count": 1,
 "top": 381.542,
 "bottom": 368.714,
@@ -821,7 +821,7 @@
 {
 "order": 43,
 "kind": 0,
-"text": "MLfollowthetraditionofALGOLinthat",
+"text": "ML follow the tradition of ALGOL in that",
 "line_count": 1,
 "top": 366.542,
 "bottom": 353.714,
@@ -843,7 +843,7 @@
 {
 "order": 45,
 "kind": 0,
-"text": "AnMLsession",
+"text": "An ML session",
 "line_count": 1,
 "top": 365.015,
 "bottom": 347.045,
@@ -854,7 +854,7 @@
 {
 "order": 46,
 "kind": 0,
-"text": "variablescanhavelocalscopewhichisde-",
+"text": "variables can have local scope which is de-",
 "line_count": 1,
 "top": 351.662,
 "bottom": 338.834,
@@ -865,7 +865,7 @@
 {
 "order": 47,
 "kind": 0,
-"text": "AnMLsessionisaninteractivedialoguebe-",
+"text": "An ML session is an interactive dialogue be-",
 "line_count": 1,
 "top": 337.262,
 "bottom": 324.434,
@@ -876,7 +876,7 @@
 {
 "order": 48,
 "kind": 0,
-"text": "terminedstaticallyfromthesourceprogram.",
+"text": "termined statically from the source program.",
 "line_count": 1,
 "top": 336.662,
 "bottom": 323.834,
@@ -887,7 +887,7 @@
 {
 "order": 49,
 "kind": 0,
-"text": "tweentheMLsystemandtheuser.Youtype aprogramintheformofoneormoredec-",
+"text": "tween the ML system and the user. You type a program in the form of one or more dec-",
 "line_count": 2,
 "top": 322.382,
 "bottom": 294.417,
@@ -898,7 +898,7 @@
 {
 "order": 50,
 "kind": 0,
-"text": "However,PASCALandMLareradicallydif-",
+"text": "However, PASCAL and ML are radically dif-",
 "line_count": 1,
 "top": 321.782,
 "bottom": 308.954,
@@ -909,7 +909,7 @@
 {
 "order": 51,
 "kind": 0,
-"text": "ferentinhowalgorithmsareexpressed.",
+"text": "ferent in how algorithms are expressed.",
 "line_count": 1,
 "top": 306.782,
 "bottom": 293.954,
@@ -942,7 +942,7 @@
 {
 "order": 54,
 "kind": 0,
-"text": "(terminatedbysemicolon)and",
+"text": "(terminated by semicolon) and",
 "line_count": 1,
 "top": 292.502,
 "bottom": 279.674,
@@ -953,7 +953,7 @@
 {
 "order": 55,
 "kind": 0,
-"text": "PASCAL,asinmanyotherlanguages,avari-",
+"text": "PASCAL, as in many other languages, a vari-",
 "line_count": 1,
 "top": 291.902,
 "bottom": 279.074,
@@ -964,7 +964,7 @@
 {
 "order": 56,
 "kind": 0,
-"text": "thesystemrespondseitherbyacceptingthe declarationsor,incasetheprogramisill- formed,byprintinganerrormessage.",
+"text": "the system responds either by accepting the declarations or, in case the program is ill- formed, by printing an error message.",
 "line_count": 3,
 "top": 277.502,
 "bottom": 234.794,
@@ -975,7 +975,7 @@
 {
 "order": 57,
 "kind": 0,
-"text": "ablecanbeupdated(using:=).Algorithms",
+"text": "able can be updated (using :=). Algorithms",
 "line_count": 1,
 "top": 276.902,
 "bottom": 264.074,
@@ -986,7 +986,7 @@
 {
 "order": 58,
 "kind": 0,
-"text": "areoftenexpressedasiteratedsequencesof",
+"text": "are often expressed as iterated sequences of",
 "line_count": 1,
 "top": 262.022,
 "bottom": 249.194,
@@ -997,7 +997,7 @@
 {
 "order": 59,
 "kind": 0,
-"text": "statements(usingwhileloops,forinstance),",
+"text": "statements (using while loops, for instance),",
 "line_count": 1,
 "top": 247.022,
 "bottom": 234.194,
@@ -1008,7 +1008,7 @@
 {
 "order": 60,
 "kind": 0,
-"text": "TogiveaconcreteideaaboutwhatML",
+"text": "To give a concrete idea about what ML",
 "line_count": 1,
 "top": 232.262,
 "bottom": 219.434,
@@ -1019,7 +1019,7 @@
 {
 "order": 61,
 "kind": 0,
-"text": "wheretheeectofexecutingonestatement",
+"text": "where the e ect of executing one statement",
 "line_count": 1,
 "top": 232.142,
 "bottom": 219.314,
@@ -1030,7 +1030,7 @@
 {
 "order": 62,
 "kind": 0,
-"text": "programslooklike,weshallworkthrough",
+"text": "programs look like, we shall work through",
 "line_count": 1,
 "top": 217.262,
 "bottom": 204.434,
@@ -1041,7 +1041,7 @@
 {
 "order": 63,
 "kind": 0,
-"text": "istochangetheunderlyingstore.",
+"text": "is to change the underlying store.",
 "line_count": 1,
 "top": 217.142,
 "bottom": 204.314,
@@ -1052,7 +1052,7 @@
 {
 "order": 64,
 "kind": 0,
-"text": "InML,",
+"text": "In ML,",
 "line_count": 1,
 "top": 217.142,
 "bottom": 204.314,
@@ -1063,7 +1063,7 @@
 {
 "order": 65,
 "kind": 0,
-"text": "statementsarereplacedbyexpressions;the",
+"text": "statements are replaced by expressions; the",
 "line_count": 1,
 "top": 202.808,
 "bottom": 189.298,
@@ -1074,7 +1074,7 @@
 {
 "order": 66,
 "kind": 0,
-"text": "thefollowingexample.",
+"text": "the following example.",
 "line_count": 1,
 "top": 202.382,
 "bottom": 189.554,
@@ -1085,7 +1085,7 @@
 {
 "order": 67,
 "kind": 0,
-"text": "Considertheprob-",
+"text": "Consider the prob-",
 "line_count": 1,
 "top": 202.382,
 "bottom": 189.554,
@@ -1162,7 +1162,7 @@
 {
 "order": 74,
 "kind": 0,
-"text": "eectofevaluatinganexpressionistopro-",
+"text": "e ect of evaluating an expression is to pro-",
 "line_count": 1,
 "top": 187.262,
 "bottom": 174.434,
@@ -1195,7 +1195,7 @@
 {
 "order": 77,
 "kind": 0,
-"text": "abinarytree",
+"text": "a binary tree",
 "line_count": 1,
 "top": 172.502,
 "bottom": 159.674,
@@ -1239,7 +1239,7 @@
 {
 "order": 81,
 "kind": 0,
-"text": "duceavalue.",
+"text": "duce a value.",
 "line_count": 1,
 "top": 172.382,
 "bottom": 159.554,
@@ -1250,7 +1250,7 @@
 {
 "order": 82,
 "kind": 0,
-"text": "Moreover,variablescannot",
+"text": "Moreover, variables cannot",
 "line_count": 1,
 "top": 172.382,
 "bottom": 159.554,
@@ -1261,7 +1261,7 @@
 {
 "order": 83,
 "kind": 0,
-"text": "beupdated;referencesarespecialvalues",
+"text": "be updated; references are special values",
 "line_count": 1,
 "top": 157.928,
 "bottom": 144.417,
@@ -1272,7 +1272,7 @@
 {
 "order": 84,
 "kind": 0,
-"text": "thatcanbeupdated,andasallothervalues",
+"text": "that can be updated, and as all other values",
 "line_count": 1,
 "top": 142.382,
 "bottom": 129.554,
@@ -1294,7 +1294,7 @@
 {
 "order": 86,
 "kind": 0,
-"text": "theycanbeboundtoidentiers,butonly",
+"text": "they can be bound to identi ers, but only",
 "line_count": 1,
 "top": 127.502,
 "bottom": 114.674,
@@ -1305,7 +1305,7 @@
 {
 "order": 87,
 "kind": 0,
-"text": "rarelyarethevaluesonebindstovariables",
+"text": "rarely are the values one binds to variables",
 "line_count": 1,
 "top": 112.502,
 "bottom": 99.674,
@@ -1340,7 +1340,7 @@
 {
 "order": 90,
 "kind": 1,
-"text": "references.Iterationisexpressedusingrecur-",
+"text": "references. Iteration is expressed using recur-",
 "line_count": 1,
 "top": 97.622,
 "bottom": 84.794,
@@ -1353,7 +1353,7 @@
 {
 "order": 91,
 "kind": 1,
-"text": "sivefunctionsinsteadofloops.InML,func-",
+"text": "sive functions instead of loops. In ML, func-",
 "line_count": 1,
 "top": 82.622,
 "bottom": 69.794,
@@ -1394,7 +1394,7 @@
 {
 "order": 94,
 "kind": 1,
-"text": "tionsarevalueswhichcanbepassedasar-",
+"text": "tions are values which can be passed as ar-",
 "line_count": 1,
 "top": 67.742,
 "bottom": 54.914,
@@ -1407,7 +1407,7 @@
 {
 "order": 95,
 "kind": 1,
-"text": "gumentstofunctionsandreturnedasresults",
+"text": "guments to functions and returned as results",
 "line_count": 1,
 "top": 52.742,
 "bottom": 39.914,
@@ -1452,7 +1452,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "FunctorswithArguments",
+"text": "Functors with Arguments",
 "line_count": 1,
 "top": 687.576,
 "bottom": 669.606,
@@ -1465,7 +1465,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "structureMyPervasives=",
+"text": "structure MyPervasives =",
 "line_count": 1,
 "top": 668.252,
 "bottom": 655.087,
@@ -1491,7 +1491,7 @@
 {
 "order": 4,
 "kind": 1,
-"text": "signatureSymSig(m1;s1)=",
+"text": "signature SymSig(m1;s1) =",
 "line_count": 1,
 "top": 644.612,
 "bottom": 629.296,
@@ -1504,7 +1504,7 @@
 {
 "order": 5,
 "kind": 1,
-"text": "datatypenumt1=NUMofint ...",
+"text": "datatype numt1 = NUM of int . . .",
 "line_count": 2,
 "top": 638.371,
 "bottom": 610.395,
@@ -1530,7 +1530,7 @@
 {
 "order": 7,
 "kind": 1,
-"text": "eqtypesyms1",
+"text": "eqtype syms1",
 "line_count": 1,
 "top": 614.371,
 "bottom": 599.056,
@@ -1567,7 +1567,7 @@
 {
 "order": 10,
 "kind": 0,
-"text": "functorStackFct0()=(m2) structm2",
+"text": "functor StackFct0() =(m2) structm2",
 "line_count": 2,
 "top": 582.52,
 "bottom": 549.376,
@@ -1578,7 +1578,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "functorSymDir(Sym:SymSig)=(m2;s2)",
+"text": "functor SymDir(Sym: SymSig) =(m2;s2)",
 "line_count": 1,
 "top": 569.492,
 "bottom": 555.256,
@@ -1600,7 +1600,7 @@
 {
 "order": 13,
 "kind": 0,
-"text": "structureMyPern1=MyPervasives",
+"text": "structure MyPern1 = MyPervasives",
 "line_count": 1,
 "top": 548.732,
 "bottom": 533.416,
@@ -1611,7 +1611,7 @@
 {
 "order": 14,
 "kind": 0,
-"text": "datatypedirs2=DIRof",
+"text": "datatype dirs2 = DIR of",
 "line_count": 1,
 "top": 539.611,
 "bottom": 525.376,
@@ -1622,7 +1622,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "typestackt1listref",
+"text": "type stackt1 list ref",
 "line_count": 1,
 "top": 533.732,
 "bottom": 519.496,
@@ -1644,7 +1644,7 @@
 {
 "order": 17,
 "kind": 0,
-"text": "Sym:sym->int",
+"text": "Sym : sym->int",
 "line_count": 1,
 "top": 524.731,
 "bottom": 511.567,
@@ -1655,7 +1655,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "MyPer:numlistref",
+"text": "MyPer : num list ref",
 "line_count": 1,
 "top": 518.851,
 "bottom": 505.687,
@@ -1666,7 +1666,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "funupdate...",
+"text": "fun update . . .",
 "line_count": 1,
 "top": 509.731,
 "bottom": 496.567,
@@ -1677,7 +1677,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "valdatat1listref:stack=ref[]",
+"text": "val datat1 list ref :stack = ref [ ]",
 "line_count": 1,
 "top": 503.851,
 "bottom": 489.616,
@@ -1710,7 +1710,7 @@
 {
 "order": 23,
 "kind": 0,
-"text": "structureStack10n8=StackFct0()",
+"text": "structure Stack10n8 = StackFct0()",
 "line_count": 1,
 "top": 463,
 "bottom": 443.656,
@@ -1721,7 +1721,7 @@
 {
 "order": 24,
 "kind": 0,
-"text": "structureStack20n9=StackFct0()",
+"text": "structure Stack20n9 = StackFct0()",
 "line_count": 1,
 "top": 433,
 "bottom": 413.776,
@@ -1732,7 +1732,7 @@
 {
 "order": 25,
 "kind": 0,
-"text": "Whendecoratingthebodyofafunctorwhich",
+"text": "When decorating the body of a functor which",
 "line_count": 1,
 "top": 431.582,
 "bottom": 418.754,
@@ -1743,7 +1743,7 @@
 {
 "order": 26,
 "kind": 0,
-"text": "hasanargument,weassumethatwehavea",
+"text": "has an argument, we assume that we have a",
 "line_count": 1,
 "top": 416.582,
 "bottom": 403.754,
@@ -1754,7 +1754,7 @@
 {
 "order": 27,
 "kind": 0,
-"text": "structure(bythenameoftheformalparam- eter)whichpreciselymatchestheparameter signature.Weassumeneithermorecompo- nentsnormoresharingthanisspeciedin",
+"text": "structure (by the name of the formal param- eter) which precisely matches the parameter signature. We assume neither more compo- nents nor more sharing than is speci ed in",
 "line_count": 4,
 "top": 401.702,
 "bottom": 343.995,
@@ -1765,7 +1765,7 @@
 {
 "order": 28,
 "kind": 0,
-"text": "Noticethatexternalnamesarenotgenera-",
+"text": "Notice that external names are not genera-",
 "line_count": 1,
 "top": 371.102,
 "bottom": 358.274,
@@ -1776,7 +1776,7 @@
 {
 "order": 29,
 "kind": 0,
-"text": "tive;theyareleftunchangedwhenthefunc-",
+"text": "tive; they are left unchanged when the func-",
 "line_count": 1,
 "top": 356.223,
 "bottom": 343.395,
@@ -1787,7 +1787,7 @@
 {
 "order": 30,
 "kind": 0,
-"text": "thesignature,forwewantthefunctortobe",
+"text": "the signature, for we want the functor to be",
 "line_count": 1,
 "top": 341.943,
 "bottom": 329.115,
@@ -1798,7 +1798,7 @@
 {
 "order": 31,
 "kind": 0,
-"text": "torisapplied.",
+"text": "tor is applied.",
 "line_count": 1,
 "top": 341.223,
 "bottom": 328.395,
@@ -1809,7 +1809,7 @@
 {
 "order": 32,
 "kind": 0,
-"text": "applicabletoallactualargumentstructures thatmatchtheformalparametersignature.",
+"text": "applicable to all actual argument structures that match the formal parameter signature.",
 "line_count": 2,
 "top": 326.943,
 "bottom": 299.234,
@@ -1820,7 +1820,7 @@
 {
 "order": 33,
 "kind": 0,
-"text": "Exercise22",
+"text": "Exercise 22",
 "line_count": 1,
 "top": 320.971,
 "bottom": 307.358,
@@ -1831,7 +1831,7 @@
 {
 "order": 34,
 "kind": 0,
-"text": "Whichofthefollowingshar-",
+"text": "Which of the following shar-",
 "line_count": 1,
 "top": 320.343,
 "bottom": 307.515,
@@ -1842,7 +1842,7 @@
 {
 "order": 35,
 "kind": 0,
-"text": "ingequationshold?",
+"text": "ing equations hold?",
 "line_count": 1,
 "top": 305.343,
 "bottom": 292.515,
@@ -1853,7 +1853,7 @@
 {
 "order": 36,
 "kind": 0,
-"text": "Intheaboveexamplewesimplyassume",
+"text": "In the above example we simply assume",
 "line_count": 1,
 "top": 296.343,
 "bottom": 283.515,
@@ -1864,7 +1864,7 @@
 {
 "order": 37,
 "kind": 0,
-"text": "Stack10=Stack20;",
+"text": "Stack10 = Stack20;",
 "line_count": 1,
 "top": 294.52,
 "bottom": 277.567,
@@ -1875,7 +1875,7 @@
 {
 "order": 38,
 "kind": 0,
-"text": "thatthenameofSym",
+"text": "that the name of Sym",
 "line_count": 1,
 "top": 281.612,
 "bottom": 268.447,
@@ -1886,7 +1886,7 @@
 {
 "order": 39,
 "kind": 0,
-"text": "ism1andthatthe",
+"text": "is m1 and that the",
 "line_count": 1,
 "top": 281.343,
 "bottom": 268.515,
@@ -1897,7 +1897,7 @@
 {
 "order": 40,
 "kind": 0,
-"text": "Stack10:MyPer=Stack20:MyPer;",
+"text": "Stack10 : MyPer = Stack20 : MyPer;",
 "line_count": 1,
 "top": 279.64,
 "bottom": 262.567,
@@ -1908,7 +1908,7 @@
 {
 "order": 41,
 "kind": 0,
-"text": "nameofSym:symiss1(asthosenamesare notusedoffreestructureselsewhere;ingen-",
+"text": "name of Sym:sym is s1 (as those names are not used of free structures elsewhere; in gen-",
 "line_count": 2,
 "top": 266.732,
 "bottom": 238.634,
@@ -1919,7 +1919,7 @@
 {
 "order": 42,
 "kind": 0,
-"text": "typeStack10:stack=Stack20:stack.",
+"text": "type Stack10 : stack = Stack20 : stack.",
 "line_count": 1,
 "top": 264.64,
 "bottom": 247.687,
@@ -1930,7 +1930,7 @@
 {
 "order": 43,
 "kind": 0,
-"text": "eral,onemighthavetorenamesomeofthe boundnames. Havingusedm1ands1we",
+"text": "eral, one might have to rename some of the bound names. Having used m1 and s1 we",
 "line_count": 3,
 "top": 236.582,
 "bottom": 208.754,
@@ -1941,7 +1941,7 @@
 {
 "order": 44,
 "kind": 0,
-"text": "simplystartgeneratingnamesfromm2and s2inthebody.",
+"text": "simply start generating names from m2 and s2 in the body.",
 "line_count": 2,
 "top": 206.703,
 "bottom": 178.875,
@@ -1952,7 +1952,7 @@
 {
 "order": 45,
 "kind": 0,
-"text": "structureActualn1=",
+"text": "structure Actualn1 =",
 "line_count": 1,
 "top": 143.252,
 "bottom": 129.016,
@@ -1963,7 +1963,7 @@
 {
 "order": 46,
 "kind": 0,
-"text": "structtypesymstring=string",
+"text": "struct type symstring = string",
 "line_count": 1,
 "top": 128.252,
 "bottom": 113.505,
@@ -1985,7 +1985,7 @@
 {
 "order": 48,
 "kind": 1,
-"text": "structureResultn2=SymDir(Actual)",
+"text": "structure Resultn2 = SymDir(Actual)",
 "line_count": 1,
 "top": 83.372,
 "bottom": 69.136,
@@ -2017,7 +2017,7 @@
 {
 "order": 0,
 "kind": 1,
-"text": "AppendixB:Files",
+"text": "Appendix B: Files",
 "line_count": 1,
 "top": 683.701,
 "bottom": 668.025,
@@ -2030,7 +2030,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "Thefollowing",
+"text": "The following",
 "line_count": 1,
 "top": 639.542,
 "bottom": 626.714,
@@ -2043,7 +2043,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "lesareavailableinthedirectory/usr/cheops/mads/course",
+"text": "les are available in the directory /usr/cheops/mads/course",
 "line_count": 1,
 "top": 639.542,
 "bottom": 626.714,
@@ -2056,7 +2056,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "Version1(asincludedinAppendixA).",
+"text": "Version 1 (as included in Appendix A).",
 "line_count": 1,
 "top": 614.702,
 "bottom": 601.874,
@@ -2082,7 +2082,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "Theotherversions.",
+"text": "The other versions.",
 "line_count": 1,
 "top": 589.742,
 "bottom": 576.914,
@@ -2115,7 +2115,7 @@
 {
 "order": 8,
 "kind": 0,
-"text": "thestructuredeclarationsneededtobuildVersion1.",
+"text": "the structure declarations needed to build Version 1.",
 "line_count": 1,
 "top": 564.902,
 "bottom": 552.074,
@@ -2137,7 +2137,7 @@
 {
 "order": 10,
 "kind": 0,
-"text": "Similarlyfortheotherversions.",
+"text": "Similarly for the other versions.",
 "line_count": 1,
 "top": 539.942,
 "bottom": 527.114,
@@ -2170,7 +2170,7 @@
 {
 "order": 13,
 "kind": 0,
-"text": "Theparserfunctor.",
+"text": "The parser functor.",
 "line_count": 1,
 "top": 515.102,
 "bottom": 502.274,
@@ -2192,7 +2192,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "TobuildVersion3,say,youtypethefollowing(assumingyouhavecopiedthe",
+"text": "To build Version 3, say, you type the following (assuming you have copied the",
 "line_count": 1,
 "top": 490.142,
 "bottom": 477.314,
@@ -2203,7 +2203,7 @@
 {
 "order": 16,
 "kind": 0,
-"text": "lesto",
+"text": "les to",
 "line_count": 1,
 "top": 490.142,
 "bottom": 477.314,
@@ -2214,7 +2214,7 @@
 {
 "order": 17,
 "kind": 0,
-"text": "yourdirectory):",
+"text": "your directory):",
 "line_count": 1,
 "top": 475.262,
 "bottom": 462.434,
@@ -2225,7 +2225,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "use\"interp3.sml\"; use\"parser.sml\"; use\"build3.sml\";",
+"text": "use \"interp3.sml\"; use \"parser.sml\"; use \"build3.sml\";",
 "line_count": 3,
 "top": 446.832,
 "bottom": 404.712,
@@ -2236,7 +2236,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "Sincetheparserfunctoriscompletelyclosed,youdonthavetoincludeitmorethan onceineverysession,althoughyouwillprobablywanttobuildyoursystemseveraltimes whileyouexperimentwiththeextensions.",
+"text": "Since the parser functor is completely closed, you dont have to include it more than once in every session, although you will probably want to build your system several times while you experiment with the extensions.",
 "line_count": 3,
 "top": 389.582,
 "bottom": 346.874,

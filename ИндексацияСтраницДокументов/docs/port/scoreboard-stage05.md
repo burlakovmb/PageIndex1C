@@ -59,16 +59,16 @@
 
 | Документ | Титул | Страница | Уровень | Титул+страница+уровень | Лишних (нет в эталоне) | Первый пропуск |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2023-annual-report | 37 | 0 | 1 | 1 | 34 | #0000 стр. 1 «Preface» |
+| 2023-annual-report | 37 | 0 | 1 | 1 | 32 | #0000 стр. 1 «Preface» |
 | 2023-annual-report-truncated | 3 | 2 | 1 | 5 | 54 | #0000 стр. 1 «Preface» |
 | attention-residuals | — | — | — | — | — | эталона нет |
-| earthmover | 21 | 0 | 0 | 0 | 36 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
+| earthmover | 21 | 0 | 0 | 0 | 37 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
-| prml | 55 | 83 | 35 | 33 | 296 | #0000 стр. 1 «Preface» |
+| prml | 54 | 83 | 35 | 34 | 287 | #0000 стр. 1 «Preface» |
 | q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
 | regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 208 | #0000 стр. 1 «Preface» |
 | regulation-best-interest-proposed | 28 | 0 | 26 | 8 | 194 | #0000 стр. 1 «Preface» |
-| **Итого** | **226** | **85** | **73** | **48** | **830** | всего расхождений: 432 |
+| **Итого** | **225** | **85** | **73** | **49** | **820** | всего расхождений: 432 |
 
 ## 5. Символы `page_texts`
 
@@ -78,7 +78,7 @@
 | 2023-annual-report-truncated | по выборке spans | 5644 | 5556 | 101.6 % | 4 | да |
 | attention-residuals | пропущено | — | — | — | — | пропущено |
 | earthmover | по выборке spans | 25009 | 24435 | 102.3 % | 4 | да |
-| four-lectures | по выборке spans | 6116 | 5897 | 103.7 % | 4 | да |
+| four-lectures | по выборке spans | 7102 | 5897 | 120.4 % | 4 | да |
 | prml | по выборке spans | 2178 | 2113 | 103.1 % | 4 | да |
 | q1-fy25-earnings | по выборке spans | 7889 | 7721 | 102.2 % | 4 | да |
 | regulation-best-interest-interpretive | по выборке spans | 3750 | 3663 | 102.4 % | 4 | да |

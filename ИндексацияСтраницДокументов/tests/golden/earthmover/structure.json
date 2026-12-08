@@ -28,58 +28,64 @@
 ]
 },
 {
-"title": "1.INTRODUCTION",
+"title": "1. INTRODUCTION",
 "start_index": 1,
 "end_index": 1,
 "node_id": "0004"
 },
 {
-"title": "2.PRELIMINARIES",
+"title": "2. PRELIMINARIES",
 "start_index": 2,
 "end_index": 2,
 "node_id": "0005"
 },
 {
-"title": "2.1Computing the EMD",
+"title": "2.1 Computing the EMD",
 "start_index": 3,
 "end_index": 3,
 "node_id": "0006"
 },
 {
-"title": "2.2Filter-and-Reﬁnement Framework",
+"title": "2.2 Filter-and-Reﬁnement Framework",
 "start_index": 3,
 "end_index": 3,
 "node_id": "0007"
 },
 {
-"title": "3.SCALING UP SSP",
+"title": "3. SCALING UP SSP",
 "start_index": 4,
 "end_index": 4,
 "node_id": "0008"
 },
 {
-"title": "4.2Progressive Bounding",
+"title": "4.2 Progressive Bounding",
 "start_index": 5,
 "end_index": 5,
 "node_id": "0009"
 },
 {
-"title": "4.BOOSTING THE REFINEMENT PHASE",
+"title": "4. BOOSTING THE REFINEMENT PHASE",
 "start_index": 5,
 "end_index": 5,
 "node_id": "0010"
 },
 {
-"title": "4.1Analysis of EMD Calculation",
+"title": "4.1 Analysis of EMD Calculation",
 "start_index": 5,
 "end_index": 12,
 "node_id": "0011",
 "nodes": [
 {
-"title": "3)). Thereby,emd",
+"title": "2 q already been augmented in this order, the cost of",
+"start_index": 6,
+"end_index": 6,
+"node_id": "0012"
+},
+{
+"title": "3)). Thereby, emd",
 "start_index": 6,
 "end_index": 12,
-"node_id": "0012"
+"node_id": "0013"
 }
 ]
 },
@@ -87,139 +93,139 @@
 "title": "1, then:",
 "start_index": 6,
 "end_index": 6,
-"node_id": "0013"
-},
-{
-"title": "4.3Sensitivity to Reﬁnement Order",
-"start_index": 6,
-"end_index": 6,
 "node_id": "0014"
 },
 {
-"title": "1(qk; pj)",
+"title": "4.3 Sensitivity to Reﬁnement Order",
 "start_index": 6,
 "end_index": 6,
 "node_id": "0015"
 },
 {
-"title": "4.4Dynamic Reﬁnement Ordering",
-"start_index": 7,
-"end_index": 7,
+"title": "1(qk; pj)",
+"start_index": 6,
+"end_index": 6,
 "node_id": "0016"
 },
 {
-"title": "4.5Running Upper Bound",
-"start_index": 8,
-"end_index": 8,
+"title": "4.4 Dynamic Reﬁnement Ordering",
+"start_index": 7,
+"end_index": 7,
 "node_id": "0017"
 },
 {
-"title": "5.EXPERIMENTAL EVALUATION",
+"title": "4.5 Running Upper Bound",
 "start_index": 8,
 "end_index": 8,
 "node_id": "0018"
 },
 {
-"title": "5.1Performance Improvement",
+"title": "5. EXPERIMENTAL EVALUATION",
+"start_index": 8,
+"end_index": 8,
+"node_id": "0019"
+},
+{
+"title": "5.1 Performance Improvement",
 "start_index": 9,
 "end_index": 9,
-"node_id": "0019"
+"node_id": "0020"
 },
 {
 "title": "(a) RETINA",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0020"
+"node_id": "0021"
 },
 {
 "title": "(b) IRMA",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0021"
+"node_id": "0022"
 },
 {
 "title": "(c) PANORAMIO",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0022"
+"node_id": "0023"
 },
 {
 "title": "(d) FRIENDS",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0023"
+"node_id": "0024"
 },
 {
 "title": "(e) WORLD",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0024"
+"node_id": "0025"
 },
 {
-"title": "5.2Scalability Experiments",
+"title": "5.2 Scalability Experiments",
 "start_index": 10,
 "end_index": 10,
-"node_id": "0025"
+"node_id": "0026"
 },
 {
 "title": "(a) PANORAMIO",
 "start_index": 11,
 "end_index": 11,
-"node_id": "0026"
+"node_id": "0027"
 },
 {
 "title": "(b) FRIENDS",
 "start_index": 11,
 "end_index": 11,
-"node_id": "0027"
+"node_id": "0028"
 },
 {
 "title": "(c) WORLD",
 "start_index": 11,
 "end_index": 11,
-"node_id": "0028"
+"node_id": "0029"
 },
 {
 "title": "(b) WORLD",
 "start_index": 11,
 "end_index": 11,
-"node_id": "0029"
-},
-{
-"title": "6.RELATED WORK",
-"start_index": 11,
-"end_index": 11,
 "node_id": "0030"
 },
 {
-"title": "2-statistic. EMD supports analysis and",
+"title": "6. RELATED WORK",
 "start_index": 11,
 "end_index": 11,
 "node_id": "0031"
 },
 {
-"title": "5.3Parameter Tuning in DRO",
+"title": "2-statistic. EMD supports analysis and",
 "start_index": 11,
 "end_index": 11,
 "node_id": "0032"
 },
 {
-"title": "7.CONCLUSION",
-"start_index": 12,
-"end_index": 12,
+"title": "5.3 Parameter Tuning in DRO",
+"start_index": 11,
+"end_index": 11,
 "node_id": "0033"
 },
 {
-"title": "8.ACKNOWLEDGMENT",
+"title": "7. CONCLUSION",
 "start_index": 12,
 "end_index": 12,
 "node_id": "0034"
 },
 {
-"title": "9.REFERENCES",
+"title": "8. ACKNOWLEDGMENT",
 "start_index": 12,
 "end_index": 12,
 "node_id": "0035"
+},
+{
+"title": "9. REFERENCES",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0036"
 }
 ]
 }
