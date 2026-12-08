@@ -6,18 +6,18 @@
 "float_relative": 0.000000001
 },
 "stats": {
-"symbols": 386,
+"symbols": 5897,
 "categories": [
 0,
-44,
-31,
-256,
+95,
+329,
+5208,
 0,
 0,
-9,
-0,
-29,
-17,
+76,
+27,
+143,
+19,
 0,
 0
 ],
@@ -28,24 +28,24 @@
 "p90": 0.1
 },
 "baseline": 0.12,
-"line_spacing": 13.5001,
-"lines": 380,
-"blocks": 380
+"line_spacing": 8.75999,
+"lines": 1606,
+"blocks": 1593
 },
 "pages": [
 {
 "page": 1,
-"symbols": 70,
+"symbols": 1500,
 "categories": [
 0,
-6,
-12,
-51,
+19,
+85,
+1342,
 0,
 0,
-1,
-0,
-0,
+17,
+2,
+35,
 0,
 0,
 0
@@ -58,23 +58,23 @@
 },
 "baseline": 0.12,
 "line_spacing": 15,
-"lines": 70,
-"blocks": 70
+"lines": 386,
+"blocks": 386
 },
 {
 "page": 2,
-"symbols": 140,
+"symbols": 2528,
 "categories": [
 0,
-4,
-10,
-118,
+12,
+174,
+2248,
 0,
 0,
-0,
-0,
-8,
-0,
+29,
+18,
+46,
+1,
 0,
 0
 ],
@@ -85,24 +85,24 @@
 "p90": 0.12
 },
 "baseline": 0.12,
-"line_spacing": 13.5001,
-"lines": 137,
-"blocks": 137
+"line_spacing": 8.75999,
+"lines": 693,
+"blocks": 693
 },
 {
 "page": 27,
-"symbols": 147,
+"symbols": 1260,
 "categories": [
 0,
-33,
-5,
-64,
+51,
+56,
+1075,
 0,
 0,
-8,
-0,
-20,
-17,
+14,
+7,
+39,
+18,
 0,
 0
 ],
@@ -113,23 +113,23 @@
 "p90": 0.12
 },
 "baseline": 0.12,
-"line_spacing": 6.419955,
-"lines": 145,
-"blocks": 145
+"line_spacing": 5.87991,
+"lines": 387,
+"blocks": 379
 },
 {
 "page": 53,
-"symbols": 29,
+"symbols": 609,
 "categories": [
 0,
-1,
-4,
+13,
+14,
+543,
+0,
+0,
+16,
+0,
 23,
-0,
-0,
-0,
-0,
-1,
 0,
 0,
 0
@@ -142,8 +142,8 @@
 },
 "baseline": 0.12,
 "line_spacing": 24.8402,
-"lines": 28,
-"blocks": 28
+"lines": 140,
+"blocks": 135
 }
 ]
 }

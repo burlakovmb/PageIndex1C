@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-07
+- дата прогона: 2026-12-08
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -78,7 +78,7 @@
 | 2023-annual-report-truncated | по выборке spans | 5644 | 5556 | 101.6 % | 4 | да |
 | attention-residuals | пропущено | — | — | — | — | пропущено |
 | earthmover | по выборке spans | 25009 | 24435 | 102.3 % | 4 | да |
-| four-lectures | по выборке spans | 762 | 5897 | 12.9 % | 4 | **нет** |
+| four-lectures | по выборке spans | 7499 | 5897 | 127.2 % | 4 | да |
 | prml | по выборке spans | 2178 | 2113 | 103.1 % | 4 | да |
 | q1-fy25-earnings | по выборке spans | 7889 | 7721 | 102.2 % | 4 | да |
 | regulation-best-interest-interpretive | по выборке spans | 3750 | 3663 | 102.4 % | 4 | да |
@@ -94,7 +94,6 @@
 - 2023-annual-report-truncated: узлы 8.3 % < 95 %
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
-- four-lectures: символы 12.9 % < 99 %
 - prml: узлы 28.0 % < 95 %
 - q1-fy25-earnings: узлы 24.4 % < 95 %
 - regulation-best-interest-interpretive: узлы 0.0 % < 95 %
