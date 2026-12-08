@@ -78,7 +78,7 @@
 | 2023-annual-report-truncated | по выборке spans | 5644 | 5556 | 101.6 % | 4 | да |
 | attention-residuals | пропущено | — | — | — | — | пропущено |
 | earthmover | по выборке spans | 25009 | 24435 | 102.3 % | 4 | да |
-| four-lectures | по выборке spans | 7499 | 5897 | 127.2 % | 4 | да |
+| four-lectures | по выборке spans | 6116 | 5897 | 103.7 % | 4 | да |
 | prml | по выборке spans | 2178 | 2113 | 103.1 % | 4 | да |
 | q1-fy25-earnings | по выборке spans | 7889 | 7721 | 102.2 % | 4 | да |
 | regulation-best-interest-interpretive | по выборке spans | 3750 | 3663 | 102.4 % | 4 | да |

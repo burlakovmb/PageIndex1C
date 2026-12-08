@@ -28,9 +28,9 @@
 "p90": 0.1
 },
 "baseline": 0.12,
-"line_spacing": 8.75999,
-"lines": 1606,
-"blocks": 1593
+"line_spacing": 11.16005,
+"lines": 223,
+"blocks": 194
 },
 "pages": [
 {
@@ -58,8 +58,8 @@
 },
 "baseline": 0.12,
 "line_spacing": 15,
-"lines": 386,
-"blocks": 386
+"lines": 31,
+"blocks": 26
 },
 {
 "page": 2,
@@ -85,9 +85,9 @@
 "p90": 0.12
 },
 "baseline": 0.12,
-"line_spacing": 8.75999,
-"lines": 693,
-"blocks": 693
+"line_spacing": 11.16005,
+"lines": 107,
+"blocks": 97
 },
 {
 "page": 27,
@@ -113,9 +113,9 @@
 "p90": 0.12
 },
 "baseline": 0.12,
-"line_spacing": 5.87991,
-"lines": 387,
-"blocks": 379
+"line_spacing": 9.120045,
+"lines": 60,
+"blocks": 50
 },
 {
 "page": 53,
@@ -142,8 +142,8 @@
 },
 "baseline": 0.12,
 "line_spacing": 24.8402,
-"lines": 140,
-"blocks": 135
+"lines": 25,
+"blocks": 21
 }
 ]
 }
