@@ -362,12 +362,6 @@
 "node_id": "0057"
 }
 ]
-},
-{
-"title": "Exercises",
-"start_index": 78,
-"end_index": 758,
-"node_id": "0058"
 }
 ]
 },
@@ -375,83 +369,89 @@
 "title": "1 Introduction",
 "start_index": 21,
 "end_index": 758,
-"node_id": "0059",
+"node_id": "0058",
 "nodes": [
 {
 "title": "1. INTRODUCTION",
 "start_index": 22,
 "end_index": 22,
-"node_id": "0060"
+"node_id": "0059"
 },
 {
 "title": "1. INTRODUCTION",
 "start_index": 23,
 "end_index": 23,
-"node_id": "0061"
+"node_id": "0060"
 },
 {
 "title": "1. INTRODUCTION",
+"start_index": 24,
+"end_index": 24,
+"node_id": "0061"
+},
+{
+"title": "1.1. Example: Polynomial Curve Fitting",
 "start_index": 24,
 "end_index": 24,
 "node_id": "0062"
 },
 {
 "title": "1.1. Example: Polynomial Curve Fitting",
-"start_index": 24,
-"end_index": 24,
-"node_id": "0063"
-},
-{
-"title": "1.1. Example: Polynomial Curve Fitting",
 "start_index": 25,
 "end_index": 25,
-"node_id": "0064"
+"node_id": "0063"
 },
 {
 "title": "1. INTRODUCTION",
 "start_index": 26,
 "end_index": 26,
-"node_id": "0065"
+"node_id": "0064"
 },
 {
 "title": "1.1. Example: Polynomial Curve Fitting",
 "start_index": 27,
 "end_index": 27,
-"node_id": "0066"
+"node_id": "0065"
 },
 {
 "title": "ERMS = √2E(w )/N",
 "start_index": 27,
 "end_index": 27,
-"node_id": "0067"
+"node_id": "0066"
 },
 {
 "title": "1. INTRODUCTION",
 "start_index": 28,
 "end_index": 28,
-"node_id": "0068"
+"node_id": "0067"
 },
 {
 "title": "1.1. Example: Polynomial Curve Fitting",
 "start_index": 29,
 "end_index": 29,
-"node_id": "0069"
+"node_id": "0068"
 },
 {
 "title": "1. INTRODUCTION",
 "start_index": 30,
 "end_index": 758,
-"node_id": "0070",
+"node_id": "0069",
 "nodes": [
 {
 "title": "Minimizing the misclassiﬁcation rate",
 "start_index": 59,
 "end_index": 758,
+"node_id": "0070"
+}
+]
+}
+]
+},
+{
+"title": "Exercises",
+"start_index": 78,
+"end_index": 86,
 "node_id": "0071"
-}
-]
-}
-]
 },
 {
 "title": "Probability Distributions",
@@ -594,14 +594,14 @@
 "node_id": "0093"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 147,
-"end_index": 758,
+"end_index": 156,
 "node_id": "0094"
-}
-]
 },
 {
 "title": "Linear Models for Regression",
@@ -714,16 +714,16 @@
 {
 "title": "Limitations of Fixed Basis Functions",
 "start_index": 192,
-"end_index": 192,
+"end_index": 758,
 "node_id": "0112"
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 193,
-"end_index": 758,
+"end_index": 198,
 "node_id": "0113"
-}
-]
 },
 {
 "title": "Linear Models for Classification",
@@ -896,14 +896,14 @@
 "node_id": "0140"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 240,
-"end_index": 758,
+"end_index": 244,
 "node_id": "0141"
-}
-]
 },
 {
 "title": "Neural Networks",
@@ -1126,14 +1126,14 @@
 "node_id": "0176"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 304,
-"end_index": 758,
+"end_index": 310,
 "node_id": "0177"
-}
-]
 },
 {
 "title": "Kernel Methods",
@@ -1222,14 +1222,14 @@
 "node_id": "0191"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 340,
-"end_index": 758,
+"end_index": 344,
 "node_id": "0192"
-}
-]
 },
 {
 "title": "Sparse Kernel Machines",
@@ -1454,14 +1454,14 @@
 "node_id": "0227"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 438,
-"end_index": 758,
+"end_index": 442,
 "node_id": "0228"
-}
-]
 },
 {
 "title": "Mixture Models and EM",
@@ -1538,16 +1538,16 @@
 {
 "title": "The EM Algorithm in General",
 "start_index": 470,
-"end_index": 474,
+"end_index": 758,
 "node_id": "0240"
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 475,
-"end_index": 758,
+"end_index": 480,
 "node_id": "0241"
-}
-]
 },
 {
 "title": "Approximate Inference",
@@ -1716,14 +1716,14 @@
 "node_id": "0267"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 537,
-"end_index": 758,
+"end_index": 542,
 "node_id": "0268"
-}
-]
 },
 {
 "title": "Sampling Methods",
@@ -1830,16 +1830,16 @@
 {
 "title": "Estimating the Partition Function",
 "start_index": 574,
-"end_index": 575,
+"end_index": 758,
 "node_id": "0285"
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 576,
-"end_index": 758,
+"end_index": 578,
 "node_id": "0286"
-}
-]
 },
 {
 "title": "Continuous Latent Variables",
@@ -1942,14 +1942,14 @@
 "node_id": "0302"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 619,
-"end_index": 758,
+"end_index": 624,
 "node_id": "0303"
-}
-]
 },
 {
 "title": "Sequential Data",
@@ -2044,14 +2044,14 @@
 "node_id": "0318"
 }
 ]
+}
+]
 },
 {
 "title": "Exercises",
 "start_index": 666,
-"end_index": 758,
+"end_index": 672,
 "node_id": "0319"
-}
-]
 },
 {
 "title": "Combining Models",
@@ -2122,41 +2122,41 @@
 "node_id": "0330"
 }
 ]
-},
-{
-"title": "Exercises",
-"start_index": 694,
-"end_index": 758,
-"node_id": "0331"
 }
 ]
 },
 {
-"title": "Appendix A. Data Sets",
+"title": "Exercises",
+"start_index": 694,
+"end_index": 696,
+"node_id": "0331"
+},
+{
+"title": "Appendix A Data Sets",
 "start_index": 697,
 "end_index": 704,
 "node_id": "0332"
 },
 {
-"title": "Appendix B. Probability Distributions",
+"title": "Appendix B Probability Distributions",
 "start_index": 705,
 "end_index": 714,
 "node_id": "0333"
 },
 {
-"title": "Appendix C. Properties of Matrices",
+"title": "Appendix C Properties of Matrices",
 "start_index": 715,
 "end_index": 722,
 "node_id": "0334"
 },
 {
-"title": "Appendix D. Calculus of Variations",
+"title": "Appendix D Calculus of Variations",
 "start_index": 723,
 "end_index": 726,
 "node_id": "0335"
 },
 {
-"title": "Appendix E. Lagrange Multipliers",
+"title": "Appendix E Lagrange Multipliers",
 "start_index": 727,
 "end_index": 730,
 "node_id": "0336"
