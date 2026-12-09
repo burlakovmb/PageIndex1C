@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-08
+- дата прогона: 2026-12-09
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -75,14 +75,14 @@
 | Документ | Режим эталона | Наши символы | Эталон, символов | Доля символов | Страниц | Вердикт ≥ 99 % |
 | --- | --- | ---: | ---: | ---: | ---: | :--- |
 | 2023-annual-report | по выборке spans | 2364 | 2251 | 105.0 % | 4 | да |
-| 2023-annual-report-truncated | по выборке spans | 5644 | 5556 | 101.6 % | 4 | да |
+| 2023-annual-report-truncated | по выборке spans | 5646 | 5556 | 101.6 % | 4 | да |
 | attention-residuals | пропущено | — | — | — | — | пропущено |
-| earthmover | по выборке spans | 25009 | 24435 | 102.3 % | 4 | да |
+| earthmover | по выборке spans | 25383 | 24435 | 103.9 % | 4 | да |
 | four-lectures | по выборке spans | 7102 | 5897 | 120.4 % | 4 | да |
-| prml | по выборке spans | 2178 | 2113 | 103.1 % | 4 | да |
-| q1-fy25-earnings | по выборке spans | 7889 | 7721 | 102.2 % | 4 | да |
+| prml | по выборке spans | 2201 | 2113 | 104.2 % | 4 | да |
+| q1-fy25-earnings | по выборке spans | 7892 | 7721 | 102.2 % | 4 | да |
 | regulation-best-interest-interpretive | по выборке spans | 3750 | 3663 | 102.4 % | 4 | да |
-| regulation-best-interest-proposed | по выборке spans | 6820 | 6715 | 101.6 % | 4 | да |
+| regulation-best-interest-proposed | по выборке spans | 6821 | 6715 | 101.6 % | 4 | да |
 
 ## 6. Вердикт по гейту КП-05.1
 
