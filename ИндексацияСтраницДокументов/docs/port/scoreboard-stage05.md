@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-09
+- дата прогона: 2026-12-10
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -44,7 +44,7 @@
 
 | Документ | Узлов эталона | Засчитано | Доля узлов | Точно (±0) | С допуском (±1) | Вердикт ≥ 95 % |
 | --- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2023-annual-report | 76 | 37 | 48.7 % | 31 | 6 | **нет** |
+| 2023-annual-report | 76 | 42 | 55.3 % | 42 | 0 | **нет** |
 | 2023-annual-report-truncated | 12 | 1 | 8.3 % | 1 | 0 | **нет** |
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0.0 % | 0 | 0 | **нет** |
@@ -53,22 +53,22 @@
 | q1-fy25-earnings | 41 | 10 | 24.4 % | 10 | 0 | **нет** |
 | regulation-best-interest-interpretive | 9 | 0 | 0.0 % | 0 | 0 | **нет** |
 | regulation-best-interest-proposed | 84 | 57 | 67.9 % | 28 | 29 | **нет** |
-| **Итого** | **582** | **389** | **66.8 %** | **354** | **35** | — |
+| **Итого** | **582** | **394** | **67.7 %** | **365** | **29** | — |
 
 ## 4. Расхождения по видам
 
 | Документ | Титул | Страница | Уровень | Титул+страница+уровень | Лишних (нет в эталоне) | Первый пропуск |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| 2023-annual-report | 37 | 0 | 1 | 1 | 32 | #0000 стр. 1 «Preface» |
+| 2023-annual-report | 34 | 0 | 0 | 0 | 26 | #0000 стр. 1 «Preface» |
 | 2023-annual-report-truncated | 3 | 2 | 1 | 5 | 54 | #0000 стр. 1 «Preface» |
 | attention-residuals | — | — | — | — | — | эталона нет |
 | earthmover | 21 | 0 | 0 | 0 | 37 | #0000 стр. 1 «Earth Mover’s Distance based Similarity Search at Scale» |
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
-| prml | 2 | 0 | 0 | 0 | 48 | #0000 стр. 1 «Preface» |
+| prml | 2 | 0 | 0 | 0 | 19 | #0000 стр. 1 «Preface» |
 | q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
 | regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 208 | #0000 стр. 1 «Preface» |
 | regulation-best-interest-proposed | 25 | 0 | 1 | 1 | 159 | #0000 стр. 1 «Preface» |
-| **Итого** | **170** | **2** | **13** | **8** | **546** | всего расхождений: 193 |
+| **Итого** | **167** | **2** | **12** | **7** | **511** | всего расхождений: 188 |
 
 ## 5. Символы `page_texts`
 
@@ -90,7 +90,7 @@
 
 Провалы:
 
-- 2023-annual-report: узлы 48.7 % < 95 %
+- 2023-annual-report: узлы 55.3 % < 95 %
 - 2023-annual-report-truncated: узлы 8.3 % < 95 %
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
@@ -101,7 +101,7 @@
 Нарушен бюджет допуска (±0 страниц ≥ 98 % узлов) — послабление в одну
 страницу применено шире, чем разрешает ФТ-05.7:
 
-- 2023-annual-report: точно 40.8 % < 98 % (с послаблением 1 страница засчитано 6 узлов)
+- 2023-annual-report: точно 55.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - 2023-annual-report-truncated: точно 8.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - earthmover: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - four-lectures: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
@@ -116,15 +116,15 @@
 ### 2023-annual-report
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0002 стр. 7 «Overview» — уровень: страница совпала, уровень 2 вместо 1
-- #0003 стр. 9 «Monetary Policy and Economic Developments» — титул: узла с таким заголовком в выводе 1С нет
-- #0006 стр. 21 «Financial Stability» — оба: уровень 2 вместо 1, страница 16 вместо 21
-- #0009 стр. 31 «Supervision and Regulation» — титул: узла с таким заголовком в выводе 1С нет
-- #0020 стр. 89 «Consumer and Community Affairs» — титул: узла с таким заголовком в выводе 1С нет
 - #0026 стр. 109 «Federal Reserve System Organization» — титул: узла с таким заголовком в выводе 1С нет
 - #0031 стр. 147 «Minutes of Federal Open Market Committee Meetings» — титул: узла с таким заголовком в выводе 1С нет
 - #0033 стр. 149 «Federal Reserve System Audits» — титул: узла с таким заголовком в выводе 1С нет
 - #0036 стр. 153 «Federal Reserve System Budgets» — титул: узла с таким заголовком в выводе 1С нет
+- #0041 стр. 175 «Record of Policy Actions of the Board of Governors» — титул: узла с таким заголовком в выводе 1С нет
+- #0046 стр. 185 «Litigation» — титул: узла с таким заголовком в выводе 1С нет
+- #0049 стр. 187 «Statistical Tables» — титул: узла с таким заголовком в выводе 1С нет
+- #0050 стр. 187 «Federal Reserve open market transactions, 2023» — титул: узла с таким заголовком в выводе 1С нет
+- #0051 стр. 187 «Type of security and transaction» — титул: узла с таким заголовком в выводе 1С нет
 
 ### 2023-annual-report-truncated
 

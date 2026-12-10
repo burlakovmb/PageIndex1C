@@ -86,115 +86,115 @@
 "node_id": "0012"
 },
 {
-"title": "1 Introduction",
+"title": "Introduction",
 "start_index": 13,
 "end_index": 13,
 "node_id": "0013"
 },
 {
-"title": "2 Probability Distributions",
+"title": "Probability Distributions",
 "start_index": 14,
 "end_index": 14,
 "node_id": "0014"
 },
 {
-"title": "3 Linear Models for Regression",
+"title": "Linear Models for Regression",
 "start_index": 14,
 "end_index": 14,
 "node_id": "0015"
 },
 {
-"title": "4 Linear Models for Classiﬁcation",
+"title": "Linear Models for Classiﬁcation",
 "start_index": 15,
 "end_index": 15,
 "node_id": "0016"
 },
 {
-"title": "5 Neural Networks",
+"title": "Neural Networks",
 "start_index": 15,
 "end_index": 15,
 "node_id": "0017"
 },
 {
-"title": "6 Kernel Methods",
+"title": "Kernel Methods",
 "start_index": 16,
 "end_index": 16,
 "node_id": "0018"
 },
 {
-"title": "7 Sparse Kernel Machines",
+"title": "Sparse Kernel Machines",
 "start_index": 16,
 "end_index": 16,
 "node_id": "0019"
 },
 {
-"title": "7.1 Maximum Margin Classiﬁers",
+"title": "Maximum Margin Classiﬁers",
 "start_index": 16,
 "end_index": 16,
 "node_id": "0020"
 },
 {
-"title": "8 Graphical Models",
+"title": "Graphical Models",
 "start_index": 17,
 "end_index": 17,
 "node_id": "0021"
 },
 {
-"title": "9 Mixture Models and EM",
+"title": "Mixture Models and EM",
 "start_index": 17,
 "end_index": 17,
 "node_id": "0022"
 },
 {
-"title": "10 Approximate Inference",
+"title": "Approximate Inference",
 "start_index": 17,
 "end_index": 17,
 "node_id": "0023"
 },
 {
-"title": "11 Sampling Methods",
+"title": "Sampling Methods",
 "start_index": 18,
 "end_index": 18,
 "node_id": "0024"
 },
 {
-"title": "11.3 Gibbs Sampling",
+"title": "Gibbs Sampling",
 "start_index": 18,
 "end_index": 18,
 "node_id": "0025"
 },
 {
-"title": "12 Continuous Latent Variables",
+"title": "Continuous Latent Variables",
 "start_index": 18,
 "end_index": 18,
 "node_id": "0026"
 },
 {
-"title": "12.2 Probabilistic PCA",
+"title": "Probabilistic PCA",
 "start_index": 19,
 "end_index": 19,
 "node_id": "0027"
 },
 {
-"title": "13 Sequential Data",
+"title": "Sequential Data",
 "start_index": 19,
 "end_index": 19,
 "node_id": "0028"
 },
 {
-"title": "14 Combining Models",
+"title": "Combining Models",
 "start_index": 19,
 "end_index": 19,
 "node_id": "0029"
 },
 {
-"title": "14.3.1 Minimizing exponential error",
+"title": "Minimizing exponential error",
 "start_index": 19,
 "end_index": 19,
 "node_id": "0030"
 },
 {
-"title": "14.5.3 Mixtures of experts . . . . . . . . . . . . . . . . . . . . . . 672",
+"title": "Mixtures of experts . . . . . . . . . . . . . . . . . . . . . . 672",
 "start_index": 19,
 "end_index": 19,
 "node_id": "0031"
@@ -366,49 +366,49 @@
 ]
 },
 {
-"title": "1 Introduction",
+"title": "Introduction",
 "start_index": 21,
 "end_index": 758,
 "node_id": "0058",
 "nodes": [
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 22,
 "end_index": 22,
 "node_id": "0059"
 },
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 23,
 "end_index": 23,
 "node_id": "0060"
 },
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 24,
 "end_index": 24,
 "node_id": "0061"
 },
 {
-"title": "1.1. Example: Polynomial Curve Fitting",
+"title": "Example: Polynomial Curve Fitting",
 "start_index": 24,
 "end_index": 24,
 "node_id": "0062"
 },
 {
-"title": "1.1. Example: Polynomial Curve Fitting",
+"title": "Example: Polynomial Curve Fitting",
 "start_index": 25,
 "end_index": 25,
 "node_id": "0063"
 },
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 26,
 "end_index": 26,
 "node_id": "0064"
 },
 {
-"title": "1.1. Example: Polynomial Curve Fitting",
+"title": "Example: Polynomial Curve Fitting",
 "start_index": 27,
 "end_index": 27,
 "node_id": "0065"
@@ -420,19 +420,19 @@
 "node_id": "0066"
 },
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 28,
 "end_index": 28,
 "node_id": "0067"
 },
 {
-"title": "1.1. Example: Polynomial Curve Fitting",
+"title": "Example: Polynomial Curve Fitting",
 "start_index": 29,
 "end_index": 29,
 "node_id": "0068"
 },
 {
-"title": "1. INTRODUCTION",
+"title": "INTRODUCTION",
 "start_index": 30,
 "end_index": 758,
 "node_id": "0069",
