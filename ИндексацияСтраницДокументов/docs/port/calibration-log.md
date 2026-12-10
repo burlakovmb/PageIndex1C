@@ -860,3 +860,29 @@ Developments`), и такие узлы не совпадают с эталоно
 страница 16 против эталонной 21 (взята страница оглавления), а `Consumer and
 Community Affairs`, `Supervision and Regulation`, `Litigation` и другие
 отсутствуют вовсе - строки этих разделов не разобраны из содержания.
+
+## 20. Буква раздела в закладках: 2023-annual-report 42 -> 49
+
+Годовой отчет нумерует разделы приложений буквами, и закладка выглядит как
+`C  Federal Reserve System Audits` - буква отделена двумя пробелами. Эталон
+хранит заголовок без буквы (`Federal Reserve System Audits`), поэтому семь
+разделов не совпадали: `Federal Reserve System Organization`, `Minutes of Federal
+Open Market Committee Meetings`, `Federal Reserve System Audits`, `Federal
+Reserve System Budgets`, `Record of Policy Actions of the Board of Governors`,
+`Litigation`, `Statistical Tables`.
+
+Правило `УбратьБуквуРаздела` срабатывает только при двух пробелах после
+одиночной заглавной латинской буквы, поэтому обычный заголовок вида `A Guide to
+Markets` не затрагивается. Важно, что правило стоит до схлопывания пробелов:
+после него признак двух пробелов уже потерян.
+
+| Документ | Было | Стало |
+| --- | ---: | ---: |
+| 2023-annual-report | 42 из 76 (55.3 %) | 49 из 76 (64.5 %) |
+| prml | 284 из 286 | 284 из 286 |
+| итого по корпусу | 394 из 582 (67.7 %) | 401 из 582 (68.9 %) |
+
+Остаток `2023-annual-report` - 27 узлов: подписи статистических таблиц
+(`Federal Reserve open market transactions, 2023`, `Type of security and
+transaction`, `By remaining maturity` и другие, страницы 187-189) и `Preface` на
+первой странице. Подписи таблиц в закладках есть, но не попадают в дерево.
