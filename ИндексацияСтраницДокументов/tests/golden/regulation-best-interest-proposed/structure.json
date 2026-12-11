@@ -124,13 +124,13 @@
 ]
 },
 {
-"title": "I. Introduction",
+"title": "Introduction",
 "start_index": 6,
 "end_index": 408,
 "node_id": "0020",
 "nodes": [
 {
-"title": "A. Background",
+"title": "Background",
 "start_index": 12,
 "end_index": 408,
 "node_id": "0021",
@@ -156,72 +156,54 @@
 ]
 },
 {
-"title": "Background",
-"start_index": 12,
-"end_index": 35,
-"node_id": "0025"
-},
-{
-"title": "B. General Objectives of Proposed Approach",
-"start_index": 36,
-"end_index": 36,
-"node_id": "0026"
-},
-{
 "title": "General Objectives of Proposed Approach",
 "start_index": 36,
 "end_index": 408,
-"node_id": "0027"
+"node_id": "0025"
 }
 ]
 },
 {
-"title": "II. Discussion of Regulation Best Interest",
+"title": "Discussion of Regulation Best Interest",
 "start_index": 44,
 "end_index": 408,
-"node_id": "0028",
+"node_id": "0026",
 "nodes": [
 {
-"title": "A. Overview of Regulation Best Interest",
+"title": "Overview of Regulation Best Interest",
 "start_index": 44,
 "end_index": 44,
-"node_id": "0029"
+"node_id": "0027"
 },
 {
 "title": "DISCUSSION OFREGULATIONBESTINTEREST",
 "start_index": 44,
-"end_index": 44,
-"node_id": "0030"
-},
-{
-"title": "Overview of Regulation Best Interest",
-"start_index": 44,
 "end_index": 49,
-"node_id": "0031"
+"node_id": "0028"
 },
 {
-"title": "B. Best Interest, Generally",
+"title": "Best Interest, Generally",
 "start_index": 50,
 "end_index": 408,
-"node_id": "0032",
+"node_id": "0029",
 "nodes": [
 {
 "title": "Consistency with Other Approaches",
 "start_index": 58,
 "end_index": 408,
-"node_id": "0033",
+"node_id": "0030",
 "nodes": [
 {
-"title": "a. DOL Fiduciary Rule and Related PTEs",
+"title": "DOL Fiduciary Rule and Related PTEs",
 "start_index": 58,
 "end_index": 61,
-"node_id": "0034"
+"node_id": "0031"
 },
 {
-"title": "b. Recommendations of 913 Study",
+"title": "Recommendations of 913 Study",
 "start_index": 62,
 "end_index": 408,
-"node_id": "0035"
+"node_id": "0032"
 }
 ]
 },
@@ -229,45 +211,39 @@
 "title": "Request for Comment on the Best Interest Obligation",
 "start_index": 66,
 "end_index": 408,
-"node_id": "0036"
+"node_id": "0033"
 }
 ]
 },
 {
-"title": "Best Interest, Generally",
-"start_index": 50,
-"end_index": 70,
-"node_id": "0037"
-},
-{
-"title": "C. Key Terms and Scope of Best Interest Obligation",
+"title": "Key Terms and Scope of Best Interest Obligation",
 "start_index": 71,
 "end_index": 408,
-"node_id": "0038",
+"node_id": "0034",
 "nodes": [
 {
 "title": "Natural Person who is an Associated Person",
 "start_index": 71,
 "end_index": 71,
-"node_id": "0039"
+"node_id": "0035"
 },
 {
 "title": "When Making a Recommendation, At Time Recommendation is Made",
 "start_index": 72,
 "end_index": 408,
-"node_id": "0040",
+"node_id": "0036",
 "nodes": [
 {
-"title": "a. Scope of Recommendation",
+"title": "Scope of Recommendation",
 "start_index": 73,
 "end_index": 77,
-"node_id": "0041"
+"node_id": "0037"
 },
 {
-"title": "b. Duration of Obligation and Effect of Contractual Arrangements/Course of Dealing",
+"title": "Duration of Obligation and Effect of Contractual Arrangements/Course of Dealing",
 "start_index": 78,
 "end_index": 408,
-"node_id": "0042"
+"node_id": "0038"
 }
 ]
 },
@@ -275,109 +251,103 @@
 "title": "Any Securities Transaction or Investment Strategy",
 "start_index": 82,
 "end_index": 82,
-"node_id": "0043"
+"node_id": "0039"
 },
 {
 "title": "Retail Customer",
 "start_index": 83,
 "end_index": 89,
-"node_id": "0044"
+"node_id": "0040"
 },
 {
 "title": "Request for Comment on Key Terms and Scope of Best Interest Obligation",
 "start_index": 90,
 "end_index": 408,
-"node_id": "0045"
+"node_id": "0041"
 }
 ]
-},
-{
-"title": "Key Terms and Scope of Best Interest Obligation",
-"start_index": 71,
-"end_index": 89,
-"node_id": "0046"
 },
 {
 "title": "Obligation",
 "start_index": 90,
 "end_index": 95,
-"node_id": "0047"
+"node_id": "0042"
 },
 {
-"title": "D. Components of Regulation Best Interest",
+"title": "Components of Regulation Best Interest",
 "start_index": 96,
 "end_index": 408,
-"node_id": "0048",
+"node_id": "0043",
 "nodes": [
 {
 "title": "Disclosure Obligation",
 "start_index": 97,
 "end_index": 408,
-"node_id": "0049",
+"node_id": "0044",
 "nodes": [
 {
-"title": "a. Disclosure of Material Facts Relating to the Scope and Terms of the Relationship",
+"title": "Disclosure of Material Facts Relating to the Scope and Terms of the Relationship",
 "start_index": 103,
+"end_index": 408,
+"node_id": "0045",
+"nodes": [
+{
+"title": "Capacity",
+"start_index": 104,
+"end_index": 106,
+"node_id": "0046"
+},
+{
+"title": "Fees and Charges",
+"start_index": 107,
+"end_index": 108,
+"node_id": "0047"
+},
+{
+"title": "Type and Scope of Services",
+"start_index": 109,
+"end_index": 408,
+"node_id": "0048"
+}
+]
+},
+{
+"title": "Material Conflicts of Interest",
+"start_index": 110,
+"end_index": 113,
+"node_id": "0049"
+},
+{
+"title": "Guidance on Reasonable Disclosure",
+"start_index": 114,
 "end_index": 408,
 "node_id": "0050",
 "nodes": [
 {
-"title": "(1) Capacity",
-"start_index": 104,
-"end_index": 106,
+"title": "Form and Manner of Disclosure",
+"start_index": 117,
+"end_index": 118,
 "node_id": "0051"
 },
 {
-"title": "(2) Fees and Charges",
-"start_index": 107,
-"end_index": 108,
-"node_id": "0052"
-},
-{
-"title": "(3) Type and Scope of Services",
-"start_index": 109,
-"end_index": 408,
-"node_id": "0053"
-}
-]
-},
-{
-"title": "b. Material Conflicts of Interest",
-"start_index": 110,
-"end_index": 113,
-"node_id": "0054"
-},
-{
-"title": "c. Guidance on Reasonable Disclosure",
-"start_index": 114,
-"end_index": 408,
-"node_id": "0055",
-"nodes": [
-{
-"title": "(1) Form and Manner of Disclosure",
-"start_index": 117,
-"end_index": 118,
-"node_id": "0056"
-},
-{
-"title": "(2) Timing and Frequency of Disclosure",
+"title": "Timing and Frequency of Disclosure",
 "start_index": 119,
 "end_index": 408,
-"node_id": "0057"
+"node_id": "0052"
 }
 ]
 },
 {
-"title": "d. Consistency with Other Approaches",
+"title": "Consistency with Other Approaches",
 "start_index": 123,
 "end_index": 124,
-"node_id": "0058"
+"node_id": "0053"
 },
 {
-"title": "e. Request for Comment on Proposed Disclosure Obligation",
+"title": "Request for Comment on Proposed Disclosure Obligation",
 "start_index": 125,
 "end_index": 408,
-"node_id": "0059"
+"node_id": "0054"
 }
 ]
 },
@@ -385,51 +355,51 @@
 "title": "Care Obligation",
 "start_index": 133,
 "end_index": 408,
-"node_id": "0060",
+"node_id": "0055",
 "nodes": [
 {
-"title": "a. Understand the Potential Risks and Rewards of the Recommended Transaction or Strategy, and Have a Reasonable Basis to Believe that the Recommendation Could be in the Best Interest of at Least Some Retail Customers",
+"title": "Understand the Potential Risks and Rewards of the Recommended Transaction or Strategy, and Have a Reasonable Basis to Believe that the Recommendation Could be in the Best Interest of at Least Some Retail Customers",
 "start_index": 135,
 "end_index": 139,
-"node_id": "0061"
+"node_id": "0056"
 },
 {
-"title": "b. Reasonable Basis to Believe the Recommendation is in the Best Interest of a Particular Retail Customer",
+"title": "Reasonable Basis to Believe the Recommendation is in the Best Interest of a Particular Retail Customer",
 "start_index": 140,
 "end_index": 148,
-"node_id": "0062"
+"node_id": "0057"
 },
 {
-"title": "c. Reasonable Basis to Believe a Series of Recommended Transactions is Not Excessive and is in the Retail Customer’s Best Interest",
+"title": "Reasonable Basis to Believe a Series of Recommended Transactions is Not Excessive and is in the Retail Customer’s Best Interest",
 "start_index": 149,
 "end_index": 154,
-"node_id": "0063"
+"node_id": "0058"
 },
 {
-"title": "d. Consistency with Other Approaches",
+"title": "Consistency with Other Approaches",
 "start_index": 155,
 "end_index": 408,
-"node_id": "0064",
+"node_id": "0059",
 "nodes": [
 {
-"title": "(1) DOL Fiduciary Rulemaking",
+"title": "DOL Fiduciary Rulemaking",
 "start_index": 155,
 "end_index": 157,
-"node_id": "0065"
+"node_id": "0060"
 },
 {
-"title": "(2) 913 Study",
+"title": "Study",
 "start_index": 158,
 "end_index": 408,
-"node_id": "0066"
+"node_id": "0061"
 }
 ]
 },
 {
-"title": "e. Request for Comment on Proposed Care Obligation",
+"title": "Request for Comment on Proposed Care Obligation",
 "start_index": 161,
 "end_index": 408,
-"node_id": "0067"
+"node_id": "0062"
 }
 ]
 },
@@ -437,167 +407,135 @@
 "title": "Conflict of Interest Obligations",
 "start_index": 166,
 "end_index": 408,
-"node_id": "0068",
+"node_id": "0063",
 "nodes": [
 {
-"title": "a. Material Conflicts of Interest and Material Conflicts of Interest Arising From Financial Incentives Associated with Such Recommendations",
+"title": "Material Conflicts of Interest and Material Conflicts of Interest Arising From Financial Incentives Associated with Such Recommendations",
 "start_index": 169,
 "end_index": 169,
+"node_id": "0064"
+},
+{
+"title": "Reasonably Designed Policies and Procedures",
+"start_index": 170,
+"end_index": 171,
+"node_id": "0065"
+},
+{
+"title": "Identifying Material Conflicts of Interest",
+"start_index": 172,
+"end_index": 173,
+"node_id": "0066"
+},
+{
+"title": "Disclosure, or Elimination, of Material Conflicts of Interest and Disclosure and Mitigation, or Elimination, of Material Conflicts of Interest Arising From Financial Incentives Associated with a Recommendation",
+"start_index": 174,
+"end_index": 175,
+"node_id": "0067"
+},
+{
+"title": "Mitigation of Material Conflicts of Interest Arising From Financial Incentives",
+"start_index": 176,
+"end_index": 183,
+"node_id": "0068"
+},
+{
+"title": "Consistency with Other Approaches",
+"start_index": 184,
+"end_index": 188,
 "node_id": "0069"
 },
 {
-"title": "b. Reasonably Designed Policies and Procedures",
-"start_index": 170,
-"end_index": 171,
-"node_id": "0070"
-},
-{
-"title": "c. Identifying Material Conflicts of Interest",
-"start_index": 172,
-"end_index": 173,
-"node_id": "0071"
-},
-{
-"title": "d. Disclosure, or Elimination, of Material Conflicts of Interest and Disclosure and Mitigation, or Elimination, of Material Conflicts of Interest Arising From Financial Incentives Associated with a Recommendation",
-"start_index": 174,
-"end_index": 175,
-"node_id": "0072"
-},
-{
-"title": "e. Mitigation of Material Conflicts of Interest Arising From Financial Incentives",
-"start_index": 176,
-"end_index": 183,
-"node_id": "0073"
-},
-{
-"title": "f. Consistency with Other Approaches",
-"start_index": 184,
-"end_index": 188,
-"node_id": "0074"
-},
-{
-"title": "g. Request for Comment on the Conflict of Interest Obligations",
+"title": "Request for Comment on the Conflict of Interest Obligations",
 "start_index": 189,
 "end_index": 408,
-"node_id": "0075"
+"node_id": "0070"
 }
 ]
 }
 ]
-},
-{
-"title": "Components of Regulation Best Interest",
-"start_index": 96,
-"end_index": 172,
-"node_id": "0076"
-},
-{
-"title": "INTRODUCTION",
-"start_index": 173,
-"end_index": 195,
-"node_id": "0077"
-},
-{
-"title": "E. Recordkeeping and Retention",
-"start_index": 196,
-"end_index": 196,
-"node_id": "0078"
 },
 {
 "title": "Recordkeeping and Retention",
 "start_index": 196,
 "end_index": 198,
-"node_id": "0079"
+"node_id": "0071"
 },
 {
-"title": "F. Whether the Exercise of Investment Discretion Should be Viewed as Solely Incidental to the Business of a Broker or Dealer",
+"title": "Whether the Exercise of Investment Discretion Should be Viewed as Solely Incidental to the Business of a Broker or Dealer",
 "start_index": 199,
 "end_index": 199,
-"node_id": "0080"
+"node_id": "0072"
 },
 {
 "title": "Incidental to the Business of a Broker or Dealer",
 "start_index": 199,
 "end_index": 408,
-"node_id": "0081"
+"node_id": "0073"
 }
 ]
 },
 {
-"title": "III. Request for Comment",
+"title": "Request for Comment",
 "start_index": 209,
 "end_index": 408,
-"node_id": "0082",
+"node_id": "0074",
 "nodes": [
 {
-"title": "A. Generally",
+"title": "Generally",
 "start_index": 210,
 "end_index": 211,
-"node_id": "0083"
+"node_id": "0075"
 },
 {
-"title": "B. Interactions with Other Standards of Conduct",
+"title": "Interactions with Other Standards of Conduct",
 "start_index": 212,
 "end_index": 408,
-"node_id": "0084"
+"node_id": "0076"
 }
 ]
 },
 {
 "title": "REQUEST FORCOMMENT",
 "start_index": 209,
-"end_index": 408,
-"node_id": "0085",
-"nodes": [
-{
-"title": "Generally",
-"start_index": 210,
-"end_index": 211,
-"node_id": "0086"
+"end_index": 213,
+"node_id": "0077"
 },
 {
-"title": "Interactions with Other Standards of Conduct",
-"start_index": 212,
-"end_index": 408,
-"node_id": "0087"
-}
-]
-},
-{
-"title": "IV. Economic Analysis",
+"title": "Economic Analysis",
 "start_index": 214,
 "end_index": 408,
-"node_id": "0088",
+"node_id": "0078",
 "nodes": [
 {
-"title": "A. Introduction, Primary Goals of Proposed Regulations and Broad Economic Considerations",
+"title": "Introduction, Primary Goals of Proposed Regulations and Broad Economic Considerations",
 "start_index": 214,
 "end_index": 408,
-"node_id": "0089",
+"node_id": "0079",
 "nodes": [
 {
 "title": "Introduction and Primary Goals of Proposed Regulation",
 "start_index": 214,
 "end_index": 214,
-"node_id": "0090"
+"node_id": "0080"
 },
 {
 "title": "Broad Economic Considerations",
 "start_index": 215,
 "end_index": 408,
-"node_id": "0091",
+"node_id": "0081",
 "nodes": [
 {
-"title": "a. The principal-agent relationship",
+"title": "The principal-agent relationship",
 "start_index": 215,
 "end_index": 221,
-"node_id": "0092"
+"node_id": "0082"
 },
 {
-"title": "b. Effects of the best interest standard on the agency relationship",
+"title": "Effects of the best interest standard on the agency relationship",
 "start_index": 222,
 "end_index": 408,
-"node_id": "0093"
+"node_id": "0083"
 }
 ]
 }
@@ -607,55 +545,55 @@
 "title": "ECONOMICANALYSIS",
 "start_index": 214,
 "end_index": 214,
-"node_id": "0094"
+"node_id": "0084"
 },
 {
 "title": "Considerations",
 "start_index": 214,
 "end_index": 224,
-"node_id": "0095"
+"node_id": "0085"
 },
 {
-"title": "B. Economic Baseline",
+"title": "Economic Baseline",
 "start_index": 225,
 "end_index": 408,
-"node_id": "0096",
+"node_id": "0086",
 "nodes": [
 {
 "title": "Market for Advice Services385F",
 "start_index": 225,
 "end_index": 408,
-"node_id": "0097",
+"node_id": "0087",
 "nodes": [
 {
-"title": "a. Broker-Dealers",
+"title": "Broker-Dealers",
 "start_index": 225,
 "end_index": 230,
-"node_id": "0098"
+"node_id": "0088"
 },
 {
-"title": "b. Investment Advisers",
+"title": "Investment Advisers",
 "start_index": 231,
 "end_index": 234,
-"node_id": "0099"
+"node_id": "0089"
 },
 {
-"title": "c. Trends in the Relative Numbers of Providers of Financial Services",
+"title": "Trends in the Relative Numbers of Providers of Financial Services",
 "start_index": 235,
 "end_index": 238,
-"node_id": "0100"
+"node_id": "0090"
 },
 {
-"title": "d. Registered Representatives of Broker-Dealers, Investment Advisers, and Dually-Registered Firms",
+"title": "Registered Representatives of Broker-Dealers, Investment Advisers, and Dually-Registered Firms",
 "start_index": 239,
 "end_index": 242,
-"node_id": "0101"
+"node_id": "0091"
 },
 {
-"title": "e. Financial Incentives of Firms and Financial Professionals",
+"title": "Financial Incentives of Firms and Financial Professionals",
 "start_index": 243,
 "end_index": 408,
-"node_id": "0102"
+"node_id": "0092"
 }
 ]
 },
@@ -663,77 +601,71 @@
 "title": "Regulatory Baseline",
 "start_index": 246,
 "end_index": 408,
-"node_id": "0103",
+"node_id": "0093",
 "nodes": [
 {
-"title": "a. Suitability Obligations",
+"title": "Suitability Obligations",
 "start_index": 246,
 "end_index": 247,
-"node_id": "0104"
+"node_id": "0094"
 },
 {
-"title": "b. Existing Broker-Dealer Disclosure Obligations",
+"title": "Existing Broker-Dealer Disclosure Obligations",
 "start_index": 248,
 "end_index": 249,
-"node_id": "0105"
+"node_id": "0095"
 },
 {
-"title": "c. Department of Labor’s Fiduciary Rule and Related Federal Securities Laws",
+"title": "Department of Labor’s Fiduciary Rule and Related Federal Securities Laws",
 "start_index": 250,
 "end_index": 408,
-"node_id": "0106"
+"node_id": "0096"
 }
 ]
 }
 ]
-},
-{
-"title": "Economic Baseline",
-"start_index": 225,
-"end_index": 225,
-"node_id": "0107"
 },
 {
 "title": "Market for Advice Services",
 "start_index": 225,
 "end_index": 254,
-"node_id": "0108"
+"node_id": "0097"
 },
 {
-"title": "C. Benefits, Costs, and Effects on Efficiency, Competition, and Capital Formation",
+"title": "Benefits, Costs, and Effects on Efficiency, Competition, and Capital Formation",
 "start_index": 255,
 "end_index": 408,
-"node_id": "0109",
+"node_id": "0098",
 "nodes": [
 {
 "title": "Benefits",
 "start_index": 258,
 "end_index": 408,
-"node_id": "0110",
+"node_id": "0099",
 "nodes": [
 {
-"title": "a. Disclosure Obligation",
+"title": "Disclosure Obligation",
 "start_index": 261,
 "end_index": 263,
-"node_id": "0111"
+"node_id": "0100"
 },
 {
-"title": "b. Exercise Reasonable Diligence, Care, Skill, and Prudence",
+"title": "Exercise Reasonable Diligence, Care, Skill, and Prudence",
 "start_index": 264,
 "end_index": 266,
-"node_id": "0112"
+"node_id": "0101"
 },
 {
-"title": "c. Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and at a Minimum Disclose, or Eliminate, All Material Conflicts of Interest Associated with a Recommendation",
+"title": "Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and at a Minimum Disclose, or Eliminate, All Material Conflicts of Interest Associated with a Recommendation",
 "start_index": 267,
 "end_index": 268,
-"node_id": "0113"
+"node_id": "0102"
 },
 {
-"title": "d. Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and Disclose and Mitigate, or Eliminate, Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
+"title": "Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and Disclose and Mitigate, or Eliminate, Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
 "start_index": 269,
 "end_index": 408,
-"node_id": "0114"
+"node_id": "0103"
 }
 ]
 },
@@ -741,77 +673,77 @@
 "title": "Costs",
 "start_index": 272,
 "end_index": 408,
-"node_id": "0115",
+"node_id": "0104",
 "nodes": [
 {
-"title": "a. Standard of Conduct Defined as Best Interest",
+"title": "Standard of Conduct Defined as Best Interest",
 "start_index": 275,
 "end_index": 408,
-"node_id": "0116",
+"node_id": "0105",
 "nodes": [
 {
-"title": "(1) Operational Costs",
+"title": "Operational Costs",
 "start_index": 275,
 "end_index": 277,
-"node_id": "0117"
+"node_id": "0106"
 },
 {
-"title": "(2) Programmatic Costs",
+"title": "Programmatic Costs",
 "start_index": 278,
 "end_index": 408,
-"node_id": "0118"
+"node_id": "0107"
 }
 ]
 },
 {
-"title": "b. Disclosure Obligation",
+"title": "Disclosure Obligation",
 "start_index": 280,
 "end_index": 285,
-"node_id": "0119"
+"node_id": "0108"
 },
 {
-"title": "c. Obligation to Exercise Reasonable Diligence, Care, Skill, and Prudence in Making a Recommendation",
+"title": "Obligation to Exercise Reasonable Diligence, Care, Skill, and Prudence in Making a Recommendation",
 "start_index": 286,
 "end_index": 289,
-"node_id": "0120"
+"node_id": "0109"
 },
 {
-"title": "d. Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and at a Minimum Disclose, or Eliminate, All Material Conflicts of Interest Associated with a Recommendation",
+"title": "Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and at a Minimum Disclose, or Eliminate, All Material Conflicts of Interest Associated with a Recommendation",
 "start_index": 290,
 "end_index": 408,
-"node_id": "0121",
+"node_id": "0110",
 "nodes": [
 {
-"title": "(1) Eliminate Material Conflicts of Interest Associated with a Recommendation",
+"title": "Eliminate Material Conflicts of Interest Associated with a Recommendation",
 "start_index": 295,
 "end_index": 296,
-"node_id": "0122"
+"node_id": "0111"
 },
 {
-"title": "(2) At a Minimum Disclose Material Conflicts of Interest Associated with a Recommendation",
+"title": "At a Minimum Disclose Material Conflicts of Interest Associated with a Recommendation",
 "start_index": 297,
 "end_index": 408,
-"node_id": "0123"
+"node_id": "0112"
 }
 ]
 },
 {
-"title": "e. Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and Disclose and Mitigate, or Eliminate, Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
+"title": "Obligation to Establish, Maintain, and Enforce Written Policies and Procedures Reasonably Designed to Identify and Disclose and Mitigate, or Eliminate, Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
 "start_index": 299,
 "end_index": 408,
-"node_id": "0124",
+"node_id": "0113",
 "nodes": [
 {
-"title": "(1) Eliminate Material Conflicts Arising from Financial Incentives Associated with a Recommendation",
+"title": "Eliminate Material Conflicts Arising from Financial Incentives Associated with a Recommendation",
 "start_index": 300,
 "end_index": 303,
-"node_id": "0125"
+"node_id": "0114"
 },
 {
-"title": "(2) Disclose and Mitigate Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
+"title": "Disclose and Mitigate Material Conflicts of Interest Arising from Financial Incentives Associated with a Recommendation",
 "start_index": 304,
 "end_index": 408,
-"node_id": "0126"
+"node_id": "0115"
 }
 ]
 }
@@ -823,167 +755,149 @@
 "title": "Formation",
 "start_index": 255,
 "end_index": 315,
-"node_id": "0127"
-},
-{
-"title": "D. Effects on Efficiency, Competition, and Capital Formation",
-"start_index": 316,
-"end_index": 316,
-"node_id": "0128"
+"node_id": "0116"
 },
 {
 "title": "Effects on Efficiency, Competition, and Capital Formation",
 "start_index": 316,
 "end_index": 323,
-"node_id": "0129"
+"node_id": "0117"
 },
 {
-"title": "E. Reasonable Alternatives",
+"title": "Reasonable Alternatives",
 "start_index": 324,
 "end_index": 408,
-"node_id": "0130",
+"node_id": "0118",
 "nodes": [
 {
 "title": "Disclosure-Only Alternative",
 "start_index": 325,
 "end_index": 326,
-"node_id": "0131"
+"node_id": "0119"
 },
 {
 "title": "Principles-Based Standard of Conduct Obligation",
 "start_index": 327,
 "end_index": 327,
-"node_id": "0132"
+"node_id": "0120"
 },
 {
 "title": "A Fiduciary Standard for Broker-Dealers",
 "start_index": 328,
 "end_index": 331,
-"node_id": "0133"
+"node_id": "0121"
 },
 {
 "title": "Enhanced Standards Akin to Conditions of the BIC Exemption",
 "start_index": 332,
 "end_index": 408,
-"node_id": "0134"
+"node_id": "0122"
 }
 ]
-},
-{
-"title": "Reasonable Alternatives",
-"start_index": 324,
-"end_index": 334,
-"node_id": "0135"
-},
-{
-"title": "F. Request for Comment",
-"start_index": 335,
-"end_index": 335,
-"node_id": "0136"
 },
 {
 "title": "Request for Comment",
 "start_index": 335,
 "end_index": 408,
-"node_id": "0137"
+"node_id": "0123"
 }
 ]
 },
 {
-"title": "V. Paperwork Reduction Act Analysis",
+"title": "Paperwork Reduction Act Analysis",
 "start_index": 338,
 "end_index": 408,
-"node_id": "0138",
+"node_id": "0124",
 "nodes": [
 {
-"title": "A. Respondents Subject to Proposed Regulation Best Interest and Proposed Amendments to Rule 17a-3(a)(25), Rule 17a-4(e)(5)",
+"title": "Respondents Subject to Proposed Regulation Best Interest and Proposed Amendments to Rule 17a-3(a)(25), Rule 17a-4(e)(5)",
 "start_index": 340,
 "end_index": 408,
-"node_id": "0139",
+"node_id": "0125",
 "nodes": [
 {
 "title": "Broker-Dealers",
 "start_index": 340,
 "end_index": 340,
-"node_id": "0140"
+"node_id": "0126"
 },
 {
 "title": "Natural Persons Who Are Associated Persons of Broker-Dealers",
 "start_index": 340,
 "end_index": 408,
-"node_id": "0141"
+"node_id": "0127"
 }
 ]
 },
 {
-"title": "B. Summary of Collections of Information",
+"title": "Summary of Collections of Information",
 "start_index": 341,
 "end_index": 408,
-"node_id": "0142",
+"node_id": "0128",
 "nodes": [
 {
 "title": "Conflict of Interest Obligations",
 "start_index": 342,
 "end_index": 408,
-"node_id": "0143",
+"node_id": "0129",
 "nodes": [
 {
-"title": "a. Written Policies and Procedures",
+"title": "Written Policies and Procedures",
 "start_index": 344,
 "end_index": 408,
-"node_id": "0144",
+"node_id": "0130",
 "nodes": [
 {
-"title": "(1) Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 344,
 "end_index": 345,
-"node_id": "0145"
+"node_id": "0131"
 },
 {
-"title": "(2) Ongoing Costs and Burdens",
+"title": "Ongoing Costs and Burdens",
 "start_index": 346,
 "end_index": 408,
-"node_id": "0146"
+"node_id": "0132"
 }
 ]
 },
 {
-"title": "b. Identification of Material Conflicts of Interest",
+"title": "Identification of Material Conflicts of Interest",
 "start_index": 348,
 "end_index": 408,
-"node_id": "0147",
+"node_id": "0133",
 "nodes": [
 {
-"title": "(1) Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 349,
 "end_index": 349,
-"node_id": "0148"
+"node_id": "0134"
 },
 {
-"title": "(2) Ongoing Costs and Burdens",
+"title": "Ongoing Costs and Burdens",
 "start_index": 350,
 "end_index": 408,
-"node_id": "0149"
+"node_id": "0135"
 }
 ]
 },
 {
-"title": "c. Training",
+"title": "Training",
 "start_index": 351,
 "end_index": 408,
-"node_id": "0150",
+"node_id": "0136",
 "nodes": [
 {
-"title": "(1) Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 351,
 "end_index": 351,
-"node_id": "0151"
+"node_id": "0137"
 },
 {
-"title": "(2) Ongoing Costs and Burdens",
+"title": "Ongoing Costs and Burdens",
 "start_index": 352,
 "end_index": 408,
-"node_id": "0152"
+"node_id": "0138"
 }
 ]
 }
@@ -993,93 +907,93 @@
 "title": "Disclosure Obligation",
 "start_index": 353,
 "end_index": 408,
-"node_id": "0153",
+"node_id": "0139",
 "nodes": [
 {
-"title": "a. Obligation to Reasonably Disclose to the Retail Customer, in Writing, the Material Facts Relating to the Scope and Terms of the Relationship with the Retail Customer",
+"title": "Obligation to Reasonably Disclose to the Retail Customer, in Writing, the Material Facts Relating to the Scope and Terms of the Relationship with the Retail Customer",
 "start_index": 353,
 "end_index": 408,
-"node_id": "0154",
+"node_id": "0140",
 "nodes": [
 {
-"title": "(1) Disclosure of Capacity",
+"title": "Disclosure of Capacity",
 "start_index": 354,
 "end_index": 354,
-"node_id": "0155"
+"node_id": "0141"
 },
 {
-"title": "(2) Disclosure of Fees, Charges, and Types/Scope of Services",
+"title": "Disclosure of Fees, Charges, and Types/Scope of Services",
 "start_index": 354,
 "end_index": 408,
-"node_id": "0156"
+"node_id": "0142"
 }
 ]
 },
 {
-"title": "b. Obligation to Reasonably Disclose in Writing All Material Conflicts of Interest that are Associated with the Recommendation",
+"title": "Obligation to Reasonably Disclose in Writing All Material Conflicts of Interest that are Associated with the Recommendation",
 "start_index": 355,
 "end_index": 355,
-"node_id": "0157"
+"node_id": "0143"
 },
 {
-"title": "c. Estimated Costs and Burdens",
+"title": "Estimated Costs and Burdens",
 "start_index": 356,
 "end_index": 408,
-"node_id": "0158",
+"node_id": "0144",
 "nodes": [
 {
-"title": "(1) Disclosure of Capacity, Type and Scope of Services",
+"title": "Disclosure of Capacity, Type and Scope of Services",
 "start_index": 356,
 "end_index": 356,
-"node_id": "0159"
+"node_id": "0145"
 },
 {
-"title": "i. Initial Burdens and Costs",
+"title": "Initial Burdens and Costs",
 "start_index": 357,
 "end_index": 359,
-"node_id": "0160"
+"node_id": "0146"
 },
 {
 "title": "ii. Ongoing Burdens",
 "start_index": 360,
 "end_index": 361,
-"node_id": "0161"
+"node_id": "0147"
 },
 {
-"title": "(2) Disclosure of Fees",
+"title": "Disclosure of Fees",
 "start_index": 362,
 "end_index": 362,
-"node_id": "0162"
+"node_id": "0148"
 },
 {
-"title": "i. Initial Costs/Burdens",
+"title": "Initial Costs/Burdens",
 "start_index": 363,
 "end_index": 364,
-"node_id": "0163"
+"node_id": "0149"
 },
 {
 "title": "ii. Ongoing Costs/Burdens",
 "start_index": 365,
 "end_index": 365,
-"node_id": "0164"
+"node_id": "0150"
 },
 {
-"title": "(3) Disclosure of Material Conflicts of Interest",
+"title": "Disclosure of Material Conflicts of Interest",
 "start_index": 366,
 "end_index": 366,
-"node_id": "0165"
+"node_id": "0151"
 },
 {
-"title": "i. Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 366,
 "end_index": 367,
-"node_id": "0166"
+"node_id": "0152"
 },
 {
 "title": "ii. Ongoing Costs and Burdens",
 "start_index": 368,
 "end_index": 408,
-"node_id": "0167"
+"node_id": "0153"
 }
 ]
 }
@@ -1089,51 +1003,51 @@
 "title": "Care Obligation",
 "start_index": 370,
 "end_index": 370,
-"node_id": "0168"
+"node_id": "0154"
 },
 {
 "title": "Record-making and Recordkeeping Obligations",
 "start_index": 370,
 "end_index": 408,
-"node_id": "0169",
+"node_id": "0155",
 "nodes": [
 {
-"title": "a. Record-making",
+"title": "Record-making",
 "start_index": 370,
 "end_index": 408,
-"node_id": "0170",
+"node_id": "0156",
 "nodes": [
 {
-"title": "(1) Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 371,
 "end_index": 371,
-"node_id": "0171"
+"node_id": "0157"
 },
 {
-"title": "(2) Ongoing Costs and Burdens",
+"title": "Ongoing Costs and Burdens",
 "start_index": 372,
 "end_index": 408,
-"node_id": "0172"
+"node_id": "0158"
 }
 ]
 },
 {
-"title": "b. Recordkeeping Obligations",
+"title": "Recordkeeping Obligations",
 "start_index": 373,
 "end_index": 408,
-"node_id": "0173",
+"node_id": "0159",
 "nodes": [
 {
-"title": "(1) Initial Costs and Burdens",
+"title": "Initial Costs and Burdens",
 "start_index": 373,
 "end_index": 374,
-"node_id": "0174"
+"node_id": "0160"
 },
 {
-"title": "(2) Ongoing Costs and Burdens",
+"title": "Ongoing Costs and Burdens",
 "start_index": 375,
 "end_index": 408,
-"node_id": "0175"
+"node_id": "0161"
 }
 ]
 }
@@ -1142,22 +1056,22 @@
 ]
 },
 {
-"title": "C. Collection of Information is Mandatory",
+"title": "Collection of Information is Mandatory",
 "start_index": 375,
 "end_index": 375,
-"node_id": "0176"
+"node_id": "0162"
 },
 {
-"title": "D. Confidentiality",
+"title": "Confidentiality",
 "start_index": 375,
 "end_index": 375,
-"node_id": "0177"
+"node_id": "0163"
 },
 {
-"title": "E. Request for Comment",
+"title": "Request for Comment",
 "start_index": 376,
 "end_index": 408,
-"node_id": "0178"
+"node_id": "0164"
 }
 ]
 },
@@ -1165,101 +1079,83 @@
 "title": "PAPERWORKREDUCTIONACTANALYSIS",
 "start_index": 338,
 "end_index": 408,
-"node_id": "0179",
+"node_id": "0165",
 "nodes": [
 {
 "title": "Amendments to Rule 17a-3(a)(25), Rule 17a-4(e)(5)",
 "start_index": 340,
-"end_index": 340,
-"node_id": "0180"
-},
-{
-"title": "Summary of Collections of Information",
-"start_index": 341,
-"end_index": 374,
-"node_id": "0181"
-},
-{
-"title": "Collection of Information is Mandatory",
-"start_index": 375,
-"end_index": 375,
-"node_id": "0182"
-},
-{
-"title": "Confidentiality",
-"start_index": 375,
 "end_index": 408,
-"node_id": "0183"
+"node_id": "0166"
 }
 ]
 },
 {
-"title": "VI. Small Business Regulatory Enforcement Fairness Act",
+"title": "Small Business Regulatory Enforcement Fairness Act",
 "start_index": 377,
 "end_index": 408,
-"node_id": "0184",
+"node_id": "0167",
 "nodes": [
 {
 "title": "SMALLBUSINESSREGULATORYENFORCEMENTFAIRNESSACT",
 "start_index": 377,
 "end_index": 408,
-"node_id": "0185"
+"node_id": "0168"
 }
 ]
 },
 {
-"title": "VII. Initial Regulatory Flexibility Act Analysis",
+"title": "Initial Regulatory Flexibility Act Analysis",
 "start_index": 378,
 "end_index": 408,
-"node_id": "0186",
+"node_id": "0169",
 "nodes": [
 {
-"title": "A. Reasons for and Objectives of the Proposed Action",
+"title": "Reasons for and Objectives of the Proposed Action",
 "start_index": 379,
 "end_index": 380,
-"node_id": "0187"
+"node_id": "0170"
 },
 {
-"title": "B. Legal Basis",
+"title": "Legal Basis",
 "start_index": 381,
 "end_index": 381,
-"node_id": "0188"
+"node_id": "0171"
 },
 {
-"title": "C. Small Entities Subject to the Proposed Rule",
+"title": "Small Entities Subject to the Proposed Rule",
 "start_index": 381,
 "end_index": 381,
-"node_id": "0189"
+"node_id": "0172"
 },
 {
-"title": "D. Projected Compliance Requirements of the Proposed Rule for Small Entities",
+"title": "Projected Compliance Requirements of the Proposed Rule for Small Entities",
 "start_index": 382,
 "end_index": 408,
-"node_id": "0190",
+"node_id": "0173",
 "nodes": [
 {
 "title": "Conflict of Interest Obligations",
 "start_index": 383,
 "end_index": 408,
-"node_id": "0191",
+"node_id": "0174",
 "nodes": [
 {
-"title": "a. Written Policies and Procedures",
+"title": "Written Policies and Procedures",
 "start_index": 383,
 "end_index": 383,
-"node_id": "0192"
+"node_id": "0175"
 },
 {
-"title": "b. Identification of Material Conflicts of Interest",
+"title": "Identification of Material Conflicts of Interest",
 "start_index": 384,
 "end_index": 384,
-"node_id": "0193"
+"node_id": "0176"
 },
 {
-"title": "c. Training",
+"title": "Training",
 "start_index": 385,
 "end_index": 408,
-"node_id": "0194"
+"node_id": "0177"
 }
 ]
 },
@@ -1267,25 +1163,25 @@
 "title": "Disclosure Obligations",
 "start_index": 387,
 "end_index": 408,
-"node_id": "0195",
+"node_id": "0178",
 "nodes": [
 {
-"title": "a. Disclosure of Capacity, Type and Scope of Services",
+"title": "Disclosure of Capacity, Type and Scope of Services",
 "start_index": 387,
 "end_index": 389,
-"node_id": "0196"
+"node_id": "0179"
 },
 {
-"title": "b. Disclosure of Fees",
+"title": "Disclosure of Fees",
 "start_index": 390,
 "end_index": 390,
-"node_id": "0197"
+"node_id": "0180"
 },
 {
-"title": "c. Disclosure of Material Conflicts of Interest",
+"title": "Disclosure of Material Conflicts of Interest",
 "start_index": 391,
 "end_index": 408,
-"node_id": "0198"
+"node_id": "0181"
 }
 ]
 },
@@ -1293,125 +1189,87 @@
 "title": "Obligation to Exercise Reasonable Diligence, Care, Skill and Prudence",
 "start_index": 394,
 "end_index": 394,
-"node_id": "0199"
+"node_id": "0182"
 },
 {
 "title": "Record-making and Recordkeeping Obligations",
 "start_index": 394,
 "end_index": 408,
-"node_id": "0200",
+"node_id": "0183",
 "nodes": [
 {
-"title": "a. Record-making Obligations",
+"title": "Record-making Obligations",
 "start_index": 394,
 "end_index": 395,
-"node_id": "0201"
+"node_id": "0184"
 },
 {
-"title": "b. Recordkeeping Obligations",
+"title": "Recordkeeping Obligations",
 "start_index": 396,
 "end_index": 408,
-"node_id": "0202"
+"node_id": "0185"
 }
 ]
 }
 ]
 },
 {
-"title": "E. Duplicative, Overlapping, or Conflicting Federal Rules",
+"title": "Duplicative, Overlapping, or Conflicting Federal Rules",
 "start_index": 397,
 "end_index": 397,
-"node_id": "0203"
+"node_id": "0186"
 },
 {
-"title": "F. Significant Alternatives",
+"title": "Significant Alternatives",
 "start_index": 398,
 "end_index": 408,
-"node_id": "0204",
+"node_id": "0187",
 "nodes": [
 {
 "title": "Disclosure-only alternative",
 "start_index": 401,
 "end_index": 401,
-"node_id": "0205"
+"node_id": "0188"
 },
 {
 "title": "Principles-based alternative",
 "start_index": 401,
 "end_index": 401,
-"node_id": "0206"
+"node_id": "0189"
 },
 {
 "title": "Enhanced Standards Akin to BIC Exemption",
 "start_index": 402,
 "end_index": 408,
-"node_id": "0207"
+"node_id": "0190"
 }
 ]
 },
 {
-"title": "G. General Request for Comment",
+"title": "General Request for Comment",
 "start_index": 403,
 "end_index": 408,
-"node_id": "0208"
+"node_id": "0191"
 }
 ]
 },
 {
 "title": "INITIALREGULATORYFLEXIBILITYACTANALYSIS",
 "start_index": 378,
-"end_index": 408,
-"node_id": "0209",
-"nodes": [
-{
-"title": "Reasons for and Objectives of the Proposed Action",
-"start_index": 379,
-"end_index": 380,
-"node_id": "0210"
+"end_index": 402,
+"node_id": "0192"
 },
 {
-"title": "Legal Basis",
-"start_index": 381,
-"end_index": 381,
-"node_id": "0211"
-},
-{
-"title": "Small Entities Subject to the Proposed Rule",
-"start_index": 381,
-"end_index": 396,
-"node_id": "0212"
-},
-{
-"title": "Duplicative, Overlapping, or Conflicting Federal Rules",
-"start_index": 397,
-"end_index": 397,
-"node_id": "0213"
-},
-{
-"title": "Significant Alternatives",
-"start_index": 398,
-"end_index": 408,
-"node_id": "0214"
-}
-]
-},
-{
-"title": "VIII. Statutory Authority and Text of Proposed Rule",
+"title": "Statutory Authority and Text of Proposed Rule",
 "start_index": 403,
 "end_index": 408,
-"node_id": "0215",
+"node_id": "0193",
 "nodes": [
-{
-"title": "General Request for Comment",
-"start_index": 403,
-"end_index": 403,
-"node_id": "0216"
-},
 {
 "title": "VIII. STATUTORYAUTHORITY ANDTEXT OFPROPOSEDRULE",
 "start_index": 403,
 "end_index": 408,
-"node_id": "0217"
+"node_id": "0194"
 }
 ]
 }

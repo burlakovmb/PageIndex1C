@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-10
+- дата прогона: 2026-12-11
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
@@ -51,9 +51,9 @@
 | four-lectures | 53 | 0 | 0.0 % | 0 | 0 | **нет** |
 | prml | 286 | 284 | 99.3 % | 284 | 0 | да |
 | q1-fy25-earnings | 41 | 10 | 24.4 % | 10 | 0 | **нет** |
-| regulation-best-interest-interpretive | 9 | 0 | 0.0 % | 0 | 0 | **нет** |
-| regulation-best-interest-proposed | 84 | 57 | 67.9 % | 28 | 29 | **нет** |
-| **Итого** | **582** | **401** | **68.9 %** | **372** | **29** | — |
+| regulation-best-interest-interpretive | 9 | 3 | 33.3 % | 3 | 0 | **нет** |
+| regulation-best-interest-proposed | 84 | 82 | 97.6 % | 81 | 1 | да |
+| **Итого** | **582** | **429** | **73.7 %** | **428** | **1** | — |
 
 ## 4. Расхождения по видам
 
@@ -66,9 +66,9 @@
 | four-lectures | 53 | 0 | 0 | 0 | 0 | #0000 стр. 1 «Preface» |
 | prml | 2 | 0 | 0 | 0 | 19 | #0000 стр. 1 «Preface» |
 | q1-fy25-earnings | 20 | 0 | 10 | 1 | 8 | #0001 стр. 1 «Financial Results for the Quarter» |
-| regulation-best-interest-interpretive | 9 | 0 | 0 | 0 | 208 | #0000 стр. 1 «Preface» |
-| regulation-best-interest-proposed | 25 | 0 | 1 | 1 | 159 | #0000 стр. 1 «Preface» |
-| **Итого** | **160** | **2** | **12** | **7** | **511** | всего расхождений: 181 |
+| regulation-best-interest-interpretive | 6 | 0 | 0 | 0 | 205 | #0000 стр. 1 «Preface» |
+| regulation-best-interest-proposed | 1 | 0 | 1 | 0 | 105 | #0000 стр. 1 «Preface» |
+| **Итого** | **133** | **2** | **12** | **6** | **454** | всего расхождений: 153 |
 
 ## 5. Символы `page_texts`
 
@@ -95,8 +95,7 @@
 - earthmover: узлы 0.0 % < 95 %
 - four-lectures: узлы 0.0 % < 95 %
 - q1-fy25-earnings: узлы 24.4 % < 95 %
-- regulation-best-interest-interpretive: узлы 0.0 % < 95 %
-- regulation-best-interest-proposed: узлы 67.9 % < 95 %
+- regulation-best-interest-interpretive: узлы 33.3 % < 95 %
 
 Нарушен бюджет допуска (±0 страниц ≥ 98 % узлов) — послабление в одну
 страницу применено шире, чем разрешает ФТ-05.7:
@@ -106,8 +105,8 @@
 - earthmover: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - four-lectures: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
 - q1-fy25-earnings: точно 24.4 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- regulation-best-interest-interpretive: точно 0.0 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
-- regulation-best-interest-proposed: точно 33.3 % < 98 % (с послаблением 1 страница засчитано 29 узлов)
+- regulation-best-interest-interpretive: точно 33.3 % < 98 % (с послаблением 1 страница засчитано 0 узлов)
+- regulation-best-interest-proposed: точно 96.4 % < 98 % (с послаблением 1 страница засчитано 1 узлов)
 
 Документов без эталона: **1** — в гейт КП-05.1 не входят (сравнивать не с чем), проверяются только регрессией корпуса.
 
@@ -186,27 +185,16 @@
 ### regulation-best-interest-interpretive
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0001 стр. 2 «Introduction» — титул: узла с таким заголовком в выводе 1С нет
-- #0002 стр. 6 «Interpretation and Application» — титул: узла с таким заголовком в выводе 1С нет
 - #0003 стр. 8 «Historical Context and Legislative History» — титул: узла с таким заголовком в выводе 1С нет
 - #0004 стр. 10 «Scope of the Solely Incidental Prong of the Broker-Dealer Exclu…» — титул: узла с таким заголовком в выводе 1С нет
 - #0005 стр. 14 «Guidance on Applying the Interpretation of the Solely Incidenta…» — титул: узла с таким заголовком в выводе 1С нет
-- #0006 стр. 22 «Economic Considerations» — титул: узла с таким заголовком в выводе 1С нет
 - #0007 стр. 22 «Background» — титул: узла с таким заголовком в выводе 1С нет
 - #0008 стр. 23 «Potential Economic Effects» — титул: узла с таким заголовком в выводе 1С нет
 
 ### regulation-best-interest-proposed
 
 - #0000 стр. 1 «Preface» — титул: узла с таким заголовком в выводе 1С нет
-- #0001 стр. 6 «INTRODUCTION» — оба: уровень 2 вместо 1, страница 173 вместо 6
-- #0007 стр. 44 «DISCUSSION OF REGULATION BEST INTEREST» — титул: узла с таким заголовком в выводе 1С нет
-- #0023 стр. 199 «Whether the Exercise of Investment Discretion Should be Viewed …» — титул: узла с таким заголовком в выводе 1С нет
-- #0024 стр. 209 «REQUEST FOR COMMENT» — титул: узла с таким заголовком в выводе 1С нет
-- #0027 стр. 214 «ECONOMIC ANALYSIS» — титул: узла с таким заголовком в выводе 1С нет
-- #0028 стр. 214 «Introduction, Primary Goals of Proposed Regulations and Broad E…» — титул: узла с таким заголовком в выводе 1С нет
 - #0032 стр. 225 «Market for Advice Services» — уровень: страница совпала, уровень 2 вместо 3
-- #0034 стр. 255 «Benefits, Costs, and Effects on Efficiency, Competition, and Ca…» — титул: узла с таким заголовком в выводе 1С нет
-- #0037 стр. 275 «Standard of Conduct Defined as Best Interest» — титул: узла с таким заголовком в выводе 1С нет
 
 ## 8. Замечания инструмента к данным
 
