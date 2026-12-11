@@ -30,25 +30,25 @@
 "node_id": "0003"
 },
 {
-"title": "2 Monetary Policy and Economic Developments",
+"title": "Monetary Policy and Economic Developments",
 "start_index": 3,
 "end_index": 3,
 "node_id": "0004"
 },
 {
-"title": "4 Supervision and Regulation",
+"title": "Supervision and Regulation",
 "start_index": 3,
 "end_index": 3,
 "node_id": "0005"
 },
 {
-"title": "5 Payment System and Reserve Bank Oversight ................................................... 53",
+"title": "Payment System and Reserve Bank Oversight ................................................... 53",
 "start_index": 3,
 "end_index": 3,
 "node_id": "0006"
 },
 {
-"title": "6 Consumer and Community Affairs",
+"title": "Consumer and Community Affairs",
 "start_index": 3,
 "end_index": 50,
 "node_id": "0007",
@@ -92,13 +92,13 @@
 "node_id": "0013"
 },
 {
-"title": "1 Overview",
+"title": "Overview",
 "start_index": 7,
 "end_index": 50,
 "node_id": "0014",
 "nodes": [
 {
-"title": "2 Monetary Policy and Economic Developments",
+"title": "Monetary Policy and Economic Developments",
 "start_index": 9,
 "end_index": 50,
 "node_id": "0015"
@@ -154,13 +154,13 @@
 "node_id": "0023"
 },
 {
-"title": "1. monitoring vulnerabilitiesthat affect financial stability (seefigure 3.1for a summary of key vul-",
+"title": "monitoring vulnerabilitiesthat affect financial stability (seefigure 3.1for a summary of key vul-",
 "start_index": 21,
 "end_index": 21,
 "node_id": "0024"
 },
 {
-"title": "3. engaging indomestic and international cooperation and coordination.",
+"title": "engaging indomestic and international cooperation and coordination.",
 "start_index": 21,
 "end_index": 21,
 "node_id": "0025"
@@ -226,7 +226,7 @@
 "node_id": "0035",
 "nodes": [
 {
-"title": "4 Supervision and Regulation",
+"title": "Supervision and Regulation",
 "start_index": 31,
 "end_index": 50,
 "node_id": "0036"
