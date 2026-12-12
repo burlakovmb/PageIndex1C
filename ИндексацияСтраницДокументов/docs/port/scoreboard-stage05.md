@@ -5,7 +5,7 @@
 
 ## 1. Режим прогона
 
-- дата прогона: 2026-12-11
+- дата прогона: 2026-12-12
 - команда: `E:\git\PageIndex1C\tools\scoreboard\скоринг.py --эталоны E:\git\PageIndex\examples\documents\results --вывод E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden --отчёт E:\git\PageIndex1C\ИндексацияСтраницДокументов\docs\port\scoreboard-stage05.md --самопроверка`
 - каталог эталонов: `E:\git\PageIndex\examples\documents\results`
 - каталог вывода 1С: `E:\git\PageIndex1C\ИндексацияСтраницДокументов\tests\golden`
