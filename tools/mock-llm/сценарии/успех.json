@@ -1,0 +1,28 @@
+{
+  "описание": "Успешный ответ модели: один вызов, полный OpenAI-совместимый ответ",
+  "ответы": [
+    {
+      "код": 200,
+      "тело": {
+        "id": "мок-1",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Мок-ответ: дерево готово"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 12,
+          "completion_tokens": 7,
+          "total_tokens": 19
+        }
+      }
+    }
+  ]
+}
