@@ -12,7 +12,7 @@
             "index": 0,
             "message": {
               "role": "assistant",
-              "content": "Мок-ответ: дерево готово"
+              "content": "{\"summary\": \"Краткое описание по моку\"}"
             },
             "finish_reason": "stop"
           }
