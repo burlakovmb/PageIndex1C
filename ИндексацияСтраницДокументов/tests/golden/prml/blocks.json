@@ -71,7 +71,7 @@
 {
 "order": 1,
 "kind": 0,
-"text": "Probabilities play a central role in modern pattern recognition. We have seen in Chapter 1 that probability theory can be expressed in terms of two simple equations corresponding to the sum rule and the product rule. All of the probabilistic infer- ence and learning manipulations discussed in this book, no matter how complex, amount to repeated application of these two equations. We could therefore proceed to formulate and solve complicated probabilistic models purely by algebraic ma- nipulation. However, we shall ﬁnd it highly advantageous to augment the analysis using diagrammatic representations of probability distributions, calledprobabilistic graphical models. These offer several useful properties:",
+"text": "Probabilities play a central role in modern pattern recognition. We have seen in Chapter 1 that probability theory can be expressed in terms of two simple equations corresponding to the sum rule and the product rule. All of the probabilistic infer- ence and learning manipulations discussed in this book, no matter how complex, amount to repeated application of these two equations. We could therefore proceed to formulate and solve complicated probabilistic models purely by algebraic ma- nipulation. However, we shall ﬁnd it highly advantageous to augment the analysis using diagrammatic representations of probability distributions, called probabilistic graphical models. These offer several useful properties:",
 "line_count": 9,
 "top": 220.159,
 "bottom": 114.943,
@@ -154,7 +154,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "trellis diagram,seelattice diagram triangulated graph, 416 type 2 maximum likelihood,seeevidence approxi- mation",
+"text": "trellis diagram, see lattice diagram triangulated graph, 416 type 2 maximum likelihood, see evidence approxi- mation",
 "line_count": 4,
 "top": 592.525,
 "bottom": 547.079,
@@ -167,7 +167,7 @@
 {
 "order": 3,
 "kind": 0,
-"text": "undetermined multiplier,seeLagrange multiplier undirected graph,seeMarkov random ﬁeld uniform distribution, 692 uniform sampling, 534 uniquenesses, 584 unobserved variable,seelatent variable unsupervised learning, 3 utility function, 41",
+"text": "undetermined multiplier, see Lagrange multiplier undirected graph, see Markov random ﬁeld uniform distribution, 692 uniform sampling, 534 uniquenesses, 584 unobserved variable, see latent variable unsupervised learning, 3 utility function, 41",
 "line_count": 8,
 "top": 534.746,
 "bottom": 441.482,
@@ -178,7 +178,7 @@
 {
 "order": 4,
 "kind": 0,
-"text": "validation set, 11,32 Vapnik-Chervonenkis dimension, 344 variance,20, 24, 149 variational inference, 315,462, 635 for Gaussian mixture, 474 for hidden Markov model, 625 local, 493",
+"text": "validation set, 11, 32 Vapnik-Chervonenkis dimension, 344 variance, 20, 24, 149 variational inference, 315, 462, 635 for Gaussian mixture, 474 for hidden Markov model, 625 local, 493",
 "line_count": 7,
 "top": 429.14,
 "bottom": 347.828,
@@ -222,7 +222,7 @@
 {
 "order": 8,
 "kind": 0,
-"text": "sion vector quantization, 429 vertex,seenode visualization, 3 Viterbi algorithm, 415,629 von Mises distribution,108, 693",
+"text": "sion vector quantization, 429 vertex, see node visualization, 3 Viterbi algorithm, 415, 629 von Mises distribution, 108, 693",
 "line_count": 6,
 "top": 333.497,
 "bottom": 264.144,
@@ -233,7 +233,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "wavelets, 139 weak learner, 657 weight decay, 10,144, 257 weight parameter, 227 weight sharing, 268 soft, 269 weight vector, 181 weight-space symmetry,231, 281 weighted least squares, 668 well-determined parameters, 170 whitening, 299,568",
+"text": "wavelets, 139 weak learner, 657 weight decay, 10, 144, 257 weight parameter, 227 weight sharing, 268 soft, 269 weight vector, 181 weight-space symmetry, 231, 281 weighted least squares, 668 well-determined parameters, 170 whitening, 299, 568",
 "line_count": 11,
 "top": 251.802,
 "bottom": 122.67,
@@ -244,7 +244,7 @@
 {
 "order": 10,
 "kind": 1,
-"text": "Wishart distribution,102, 693 within-class covariance, 189 Woodbury identity, 696 wrapped distribution, 110",
+"text": "Wishart distribution, 102, 693 within-class covariance, 189 Woodbury identity, 696 wrapped distribution, 110",
 "line_count": 4,
 "top": 120.291,
 "bottom": 74.843,
@@ -257,7 +257,7 @@
 {
 "order": 11,
 "kind": 1,
-"text": "Yellowstone National Park, 110,681",
+"text": "Yellowstone National Park, 110, 681",
 "line_count": 1,
 "top": 62.51,
 "bottom": 52.928,

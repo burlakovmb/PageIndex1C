@@ -25,7 +25,7 @@
 {
 "order": 1,
 "kind": 0,
-"text": "ATTENTIONRESIDUALS",
+"text": "ATTENTION RESIDUALS",
 "line_count": 1,
 "top": 691.011,
 "bottom": 675.62,
@@ -36,7 +36,7 @@
 {
 "order": 2,
 "kind": 0,
-"text": "TECHNICALREPORT OFATTENTIONRESIDUALS",
+"text": "TECHNICAL REPORT OF ATTENTION RESIDUALS",
 "line_count": 1,
 "top": 648.541,
 "bottom": 639.634,
@@ -58,7 +58,7 @@
 {
 "order": 4,
 "kind": 0,
-"text": "https://github.com/MoonshotAI/Attention-Residuals",
+"text": " https://github.com/MoonshotAI/Attention-Residuals",
 "line_count": 1,
 "top": 606.322,
 "bottom": 596.309,
@@ -91,7 +91,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "Residual connections [12] with PreNorm [60] are standard in modern LLMs, yet they accumulate all layer outputs with fixed unit weights. This uniform aggregation causes uncontrolled hidden-state growth with depth, progressively diluting each layer’s contribution [27]. We proposeAttention Residuals (AttnRes), which replaces this fixed accumulation withsoftmaxattention over preceding layer outputs, allowing each layer to selectively aggregate earlier representations with learned, input- dependent weights. To address the memory and communication overhead of attending over all preceding layer outputs for large-scale model training, we introduceBlock AttnRes, which partitions layers into blocks and attends over block-level representations, reducing the memory footprint while preserving most of the gains of full AttnRes. Combined with cache-based pipeline communication and a two-phase computation strategy, Block AttnRes becomes a practical drop-in replacement for standard residual connections with minimal overhead. Scaling law experiments confirm that the improvement is consistent across model sizes, and ablations validate the benefit of content-dependent depth-wise selection. We further integrate AttnRes into the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens, where AttnRes mitigates PreNorm dilution, yielding more uniform output magnitudes and gradient distribution across depth, and improves downstream performance across all evaluated tasks.",
+"text": "Residual connections [12] with PreNorm [60] are standard in modern LLMs, yet they accumulate all layer outputs with fixed unit weights. This uniform aggregation causes uncontrolled hidden-state growth with depth, progressively diluting each layer’s contribution [27]. We propose Attention Residuals (AttnRes), which replaces this fixed accumulation with softmax attention over preceding layer outputs, allowing each layer to selectively aggregate earlier representations with learned, input- dependent weights. To address the memory and communication overhead of attending over all preceding layer outputs for large-scale model training, we introduce Block AttnRes, which partitions layers into blocks and attends over block-level representations, reducing the memory footprint while preserving most of the gains of full AttnRes. Combined with cache-based pipeline communication and a two-phase computation strategy, Block AttnRes becomes a practical drop-in replacement for standard residual connections with minimal overhead. Scaling law experiments confirm that the improvement is consistent across model sizes, and ablations validate the benefit of content-dependent depth-wise selection. We further integrate AttnRes into the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens, where AttnRes mitigates PreNorm dilution, yielding more uniform output magnitudes and gradient distribution across depth, and improves downstream performance across all evaluated tasks.",
 "line_count": 16,
 "top": 552.064,
 "bottom": 377.393,
@@ -212,7 +212,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "KV",
+"text": "K V",
 "line_count": 1,
 "top": 307.436,
 "bottom": 302.622,
@@ -302,7 +302,7 @@
 {
 "order": 26,
 "kind": 0,
-"text": "AttnRes Op(α)",
+"text": "AttnRes Op (α)",
 "line_count": 1,
 "top": 233.465,
 "bottom": 226.559,
@@ -372,7 +372,7 @@
 {
 "order": 32,
 "kind": 1,
-"text": "Blockn-1",
+"text": "Block n-1",
 "line_count": 1,
 "top": 174.446,
 "bottom": 168.526,
@@ -385,7 +385,7 @@
 {
 "order": 33,
 "kind": 1,
-"text": "Blockn-2",
+"text": "Block n-2",
 "line_count": 1,
 "top": 159.7,
 "bottom": 153.78,
@@ -476,7 +476,7 @@
 {
 "order": 40,
 "kind": 1,
-"text": "Figure 1: Overview of Attention Residuals.(a)Standard Residuals: standard residual connections with uniform additive accumulation.",
+"text": "Figure 1: Overview of Attention Residuals. (a) Standard Residuals: standard residual connections with uniform additive accumulation.",
 "line_count": 1,
 "top": 100.977,
 "bottom": 93.016,
@@ -489,7 +489,7 @@
 {
 "order": 41,
 "kind": 1,
-"text": "(b)Full AttnRes: each layer selectively aggregates all previous layer outputs via learned attention weights.(c)Block AttnRes: layers are grouped into blocks, reducing memory fromO(Ld)toO(Nd).",
+"text": "(b) Full AttnRes: each layer selectively aggregates all previous layer outputs via learned attention weights. (c) Block AttnRes: layers are grouped into blocks, reducing memory from O(Ld) to O(Nd).",
 "line_count": 2,
 "top": 91.014,
 "bottom": 73.052,
@@ -520,7 +520,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "TECHNICALREPORT",
+"text": "TECHNICAL REPORT",
 "line_count": 1,
 "top": 754.572,
 "bottom": 746.556,
@@ -533,7 +533,7 @@
 {
 "order": 2,
 "kind": 1,
-"text": "1Introduction",
+"text": "1 Introduction",
 "line_count": 1,
 "top": 718.286,
 "bottom": 707.538,
@@ -546,7 +546,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "Standard residual connections [12] are thede factobuilding block of modern LLMs [35, 51, 9]. The updatehl= hl−1+fl−1(hl−1)is widely understood as agradient highwaythat lets gradients bypass transformations via identity mappings, enabling stable training at depth. Yet residuals also play a second role that has received less attention. Unrolling the recurrence shows that every layer receives the same uniformly-weighted sum of all prior layer outputs; residuals define how information aggregates across depth. Unlike sequence mixing and expert routing, which now employ learnable input-dependent weighting [53, 20, 9], this depth-wise aggregation remains governed by fixed unit weights, with no mechanism to selectively emphasize or suppress individual layer contributions.",
+"text": "Standard residual connections [12] are the de facto building block of modern LLMs [35, 51, 9]. The update hl = hl−1 + fl−1(hl−1) is widely understood as a gradient highway that lets gradients bypass transformations via identity mappings, enabling stable training at depth. Yet residuals also play a second role that has received less attention. Unrolling the recurrence shows that every layer receives the same uniformly-weighted sum of all prior layer outputs; residuals define how information aggregates across depth. Unlike sequence mixing and expert routing, which now employ learnable input-dependent weighting [53, 20, 9], this depth-wise aggregation remains governed by fixed unit weights, with no mechanism to selectively emphasize or suppress individual layer contributions.",
 "line_count": 7,
 "top": 693.838,
 "bottom": 619.318,
@@ -559,7 +559,7 @@
 {
 "order": 4,
 "kind": 0,
-"text": "In practice, PreNorm [60] has become the dominant paradigm, yet its unweighted accumulation causes hidden-state magnitudes to grow asO(L)with depth, progressively diluting each layer’s relative contribution [27]. Early-layer information is buried and cannot be selectively retrieved; empirically, a significant fraction of layers can be pruned with minimal loss [11]. Recent efforts such as scaled residual paths [54] and multi-stream recurrences [72] remain bound to the additive recurrence, while methods that do introduce cross-layer access [36, 56] are difficult to scale. The situation parallels the challenges that recurrent neural networks (RNNs) faced over the sequence dimension before attention mechanism provided an alternative.",
+"text": "In practice, PreNorm [60] has become the dominant paradigm, yet its unweighted accumulation causes hidden-state magnitudes to grow as O(L) with depth, progressively diluting each layer’s relative contribution [27]. Early-layer information is buried and cannot be selectively retrieved; empirically, a significant fraction of layers can be pruned with minimal loss [11]. Recent efforts such as scaled residual paths [54] and multi-stream recurrences [72] remain bound to the additive recurrence, while methods that do introduce cross-layer access [36, 56] are difficult to scale. The situation parallels the challenges that recurrent neural networks (RNNs) faced over the sequence dimension before attention mechanism provided an alternative.",
 "line_count": 7,
 "top": 611.95,
 "bottom": 537.474,
@@ -570,7 +570,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "We observe a formal duality between depth-wise accumulation and the sequential recurrence in RNNs. Building on this duality, we proposeAttention Residuals (AttnRes), which replaces the fixed accumulationhl=Pivi withhl=Piαi→l·vi, whereαi→laresoftmaxattention weights computed from a single learned pseudo-query wl∈Rdper layer. This lightweight mechanism enables selective, content-aware retrieval across depth with only one d-dimensional vector per layer. Indeed, standard residual connections and prior recurrence-based variants can all be shown to perform depth-wiselinearattention; AttnRes generalizes them to depth-wisesoftmaxattention, completing for depth the same linear-to-softmaxtransition that proved transformative over sequences (§6.2, §6.1).",
+"text": "We observe a formal duality between depth-wise accumulation and the sequential recurrence in RNNs. Building on this duality, we propose Attention Residuals (AttnRes), which replaces the fixed accumulation hl = Pi vi with hl = Pi αi→l · vi, where αi→l are softmax attention weights computed from a single learned pseudo-query wl ∈ Rd per layer. This lightweight mechanism enables selective, content-aware retrieval across depth with only one d-dimensional vector per layer. Indeed, standard residual connections and prior recurrence-based variants can all be shown to perform depth-wise linear attention; AttnRes generalizes them to depth-wise softmax attention, completing for depth the same linear-to-softmax transition that proved transformative over sequences (§6.2, §6.1).",
 "line_count": 7,
 "top": 530.128,
 "bottom": 454.097,
@@ -581,7 +581,7 @@
 {
 "order": 6,
 "kind": 0,
-"text": "In standard training, Full AttnRes adds negligible overhead, since the layer outputs it requires are already retained for backpropagation. At scale, however, activation recomputation and pipeline parallelism are routinely employed, and these activations must now be explicitly preserved and communicated across pipeline stages. We introduceBlock AttnResto maintain efficiency in this regime: layers are partitioned intoNblocks, each reduced to a single representation via standard residuals, with cross-block attention applied only over theNblock-level summaries. This brings both memory and communication down toO(Nd), and together with infrastructure optimizations (§4), Block AttnRes serves as a drop-in replacement for standard residual connections with marginal training cost and negligible inference latency overhead.",
+"text": "In standard training, Full AttnRes adds negligible overhead, since the layer outputs it requires are already retained for backpropagation. At scale, however, activation recomputation and pipeline parallelism are routinely employed, and these activations must now be explicitly preserved and communicated across pipeline stages. We introduce Block AttnRes to maintain efficiency in this regime: layers are partitioned into N blocks, each reduced to a single representation via standard residuals, with cross-block attention applied only over the N block-level summaries. This brings both memory and communication down to O(Nd), and together with infrastructure optimizations (§4), Block AttnRes serves as a drop-in replacement for standard residual connections with marginal training cost and negligible inference latency overhead.",
 "line_count": 8,
 "top": 446.616,
 "bottom": 361.345,
@@ -592,7 +592,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "Scaling law experiments confirm that AttnRes consistently outperforms the baseline across compute budgets, with Block AttnRes matching the loss of a baseline trained with1.25×more compute. We further integrate AttnRes into the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens. Analysis of the resulting training dynamics reveals that AttnRes mitigates PreNorm dilution, with output magnitudes remaining bounded across depth and gradient norms distributing more uniformly across layers. On downstream benchmarks, our final model improves over the baseline across all evaluated tasks.",
+"text": "Scaling law experiments confirm that AttnRes consistently outperforms the baseline across compute budgets, with Block AttnRes matching the loss of a baseline trained with 1.25× more compute. We further integrate AttnRes into the Kimi Linear architecture [69] (48B total / 3B activated parameters) and pre-train on 1.4T tokens. Analysis of the resulting training dynamics reveals that AttnRes mitigates PreNorm dilution, with output magnitudes remaining bounded across depth and gradient norms distributing more uniformly across layers. On downstream benchmarks, our final model improves over the baseline across all evaluated tasks.",
 "line_count": 6,
 "top": 353.998,
 "bottom": 290.411,
@@ -614,7 +614,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "Attention Residuals.We propose AttnRes, which replaces fixed residual accumulation with learnedsoftmax attention over depth, and its scalable variant Block AttnRes that reduces memory and communication fromO(Ld)to O(Nd). Through a unified structured-matrix analysis, we show that standard residuals and prior recurrence-based variants correspond to depth-wiselinearattention, while AttnRes performs depth-wisesoftmaxattention. •Infrastructure for scale.We develop system optimizations that make Block AttnRes practical and efficient at scale, including cross-stage caching that eliminates redundant transfers under pipeline parallelism and a two-phase inference strategy that amortizes cross-block attention via onlinesoftmax[31]. The resulting training overhead is marginal, and the inference latency overhead is less than 2% on typical inference workloads.",
+"text": "Attention Residuals. We propose AttnRes, which replaces fixed residual accumulation with learned softmax attention over depth, and its scalable variant Block AttnRes that reduces memory and communication from O(Ld) to O(Nd). Through a unified structured-matrix analysis, we show that standard residuals and prior recurrence-based variants correspond to depth-wise linear attention, while AttnRes performs depth-wise softmax attention. • Infrastructure for scale. We develop system optimizations that make Block AttnRes practical and efficient at scale, including cross-stage caching that eliminates redundant transfers under pipeline parallelism and a two-phase inference strategy that amortizes cross-block attention via online softmax [31]. The resulting training overhead is marginal, and the inference latency overhead is less than 2% on typical inference workloads.",
 "line_count": 8,
 "top": 261.817,
 "bottom": 172.304,
@@ -703,7 +703,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "TECHNICALREPORT",
+"text": "TECHNICAL REPORT",
 "line_count": 1,
 "top": 754.572,
 "bottom": 746.556,
@@ -1011,7 +1011,7 @@
 {
 "order": 27,
 "kind": 0,
-"text": "w/ input-dependent query w/ input-independent mixing w/sigmoid w/oRMSNorm",
+"text": "w/ input-dependent query w/ input-independent mixing w/ sigmoid w/o RMSNorm",
 "line_count": 4,
 "top": 612.764,
 "bottom": 569.759,
@@ -1099,7 +1099,7 @@
 {
 "order": 35,
 "kind": 0,
-"text": "SWA (W= 1 + 8) Block (S= 4) w/ multihead (H= 16) w/oRMSNorm",
+"text": "SWA (W = 1 + 8) Block (S = 4) w/ multihead (H = 16) w/o RMSNorm",
 "line_count": 4,
 "top": 565.965,
 "bottom": 522.736,
@@ -1308,7 +1308,7 @@
 {
 "order": 54,
 "kind": 0,
-"text": "5.3Ablation Study",
+"text": "5.3 Ablation Study",
 "line_count": 1,
 "top": 341.775,
 "bottom": 332.819,
@@ -1341,7 +1341,7 @@
 {
 "order": 57,
 "kind": 0,
-"text": "We compare AttnRes against the PreNorm baseline (loss 1.766) and two rep- resentative methods that generalize residual connections. DenseFormer [36] grants each layer access to all previous outputs but combines them with fixed, input-independent scalar coefficients; it shows no gain over the baseline (1.767), highlighting the importance of input-dependent weighting. mHC [59] introduces input dependence throughmparallel streams with learned mixing matrices, improving to 1.747. AttnRes takes this further with explicit content-dependent selection viasoftmaxattention: Full AttnRes achieves 1.737 and Block AttnRes 1.746, outperforming both methods with only a single query vector per layer.",
+"text": "We compare AttnRes against the PreNorm baseline (loss 1.766) and two rep- resentative methods that generalize residual connections. DenseFormer [36] grants each layer access to all previous outputs but combines them with fixed, input-independent scalar coefficients; it shows no gain over the baseline (1.767), highlighting the importance of input-dependent weighting. mHC [59] introduces input dependence through m parallel streams with learned mixing matrices, improving to 1.747. AttnRes takes this further with explicit content-dependent selection via softmax attention: Full AttnRes achieves 1.737 and Block AttnRes 1.746, outperforming both methods with only a single query vector per layer.",
 "line_count": 7,
 "top": 284.431,
 "bottom": 209.934,
@@ -1363,7 +1363,7 @@
 {
 "order": 59,
 "kind": 0,
-"text": "We compare three granularities of cross-layer access. Full AttnRes follows directly from the time–depth duality (§ 3), applying attention over all previous layers, and achieves the lowest loss (1.737). A simple way to reduce its memory cost is sliding-window aggregation (SWA), which retains only the most recentW=8layer outputs plus the token embedding; it improves over baseline (1.764) but falls well short of both Full and Block AttnRes, suggesting that selectively accessing distant layers matters more than attending to many nearby ones.",
+"text": "We compare three granularities of cross-layer access. Full AttnRes follows directly from the time–depth duality (§ 3), applying attention over all previous layers, and achieves the lowest loss (1.737). A simple way to reduce its memory cost is sliding-window aggregation (SWA), which retains only the most recent W =8 layer outputs plus the token embedding; it improves over baseline (1.764) but falls well short of both Full and Block AttnRes, suggesting that selectively accessing distant layers matters more than attending to many nearby ones.",
 "line_count": 5,
 "top": 193.46,
 "bottom": 140.782,
@@ -1374,7 +1374,7 @@
 {
 "order": 60,
 "kind": 1,
-"text": "Block AttnRes offers a better trade-off: with block sizeS=4it reaches 1.746 while keeping memory overhead constant per layer. Fig. 6 sweepsSacross the full spectrum fromS=1(i.e. Full AttnRes) to increasingly coarse groupings. Loss degrades gracefully asSgrows, withS=2,4,8all landing near 1.746 while larger blocks (S=16,32) move toward baseline. In practice, we fix the number of blocks to≈8for infrastructure efficiency (§ 4). As future hardware alleviates memory capacity constraints, adopting finer-grained block sizes or Full AttnRes represents a natural pathway to further improve performance.",
+"text": "Block AttnRes offers a better trade-off: with block size S=4 it reaches 1.746 while keeping memory overhead constant per layer. Fig. 6 sweeps S across the full spectrum from S=1 (i.e. Full AttnRes) to increasingly coarse groupings. Loss degrades gracefully as S grows, with S=2, 4, 8 all landing near 1.746 while larger blocks (S=16, 32) move toward baseline. In practice, we fix the number of blocks to ≈ 8 for infrastructure efficiency (§ 4). As future hardware alleviates memory capacity constraints, adopting finer-grained block sizes or Full AttnRes represents a natural pathway to further improve performance.",
 "line_count": 6,
 "top": 133.459,
 "bottom": 69.848,
@@ -1419,7 +1419,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "TECHNICALREPORT",
+"text": "TECHNICAL REPORT",
 "line_count": 1,
 "top": 754.572,
 "bottom": 746.556,
@@ -1458,7 +1458,7 @@
 {
 "order": 4,
 "kind": 1,
-"text": "A naïve implementation of Full AttnRes scans all preceding layer outputs at every layer, so memory traffic scales linearly with depth. As noted in §4.2, however, the pseudo-querywlis a learned parameter independent of both the input and the hidden state. We can therefore batch inter-block accesses across layers in a two-phase schedule, bringing total I/O well below the naïve bound. Note that the block partition introduced below is purely an inference scheduling device. Unlike Block AttnRes, it leaves the model architecture unchanged and does not replace per-layer sources with block summaries; it simply makes the amortization argument concrete.",
+"text": "A naïve implementation of Full AttnRes scans all preceding layer outputs at every layer, so memory traffic scales linearly with depth. As noted in §4.2, however, the pseudo-query wl is a learned parameter independent of both the input and the hidden state. We can therefore batch inter-block accesses across layers in a two-phase schedule, bringing total I/O well below the naïve bound. Note that the block partition introduced below is purely an inference scheduling device. Unlike Block AttnRes, it leaves the model architecture unchanged and does not replace per-layer sources with block summaries; it simply makes the amortization argument concrete.",
 "line_count": 7,
 "top": 693.814,
 "bottom": 613.838,
@@ -1471,7 +1471,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "Let the model haveLlayers and hidden dimensiond, partitioned intoNcontiguous blocks of sizeS=L/N. Inference proceeds one block at a time: Phase 1 jointly computes inter-block attention for allSlayers in the block against all preceding blocks, and Phase 2 walks through intra-block dependencies sequentially.",
+"text": "Let the model have L layers and hidden dimension d, partitioned into N contiguous blocks of size S = L/N. Inference proceeds one block at a time: Phase 1 jointly computes inter-block attention for all S layers in the block against all preceding blocks, and Phase 2 walks through intra-block dependencies sequentially.",
 "line_count": 3,
 "top": 599.791,
 "bottom": 568.907,
@@ -1504,7 +1504,7 @@
 {
 "order": 8,
 "kind": 0,
-"text": "Consider blocknwith itsSlayers. The queries{wl}l∈Bnare all known before execution begins, so the(n−1)S preceding key–value pairs need only be read once from HBM and reused across allSqueries. The read cost for blockn is therefore",
+"text": "Consider block n with its S layers. The queries {wl}l∈Bn are all known before execution begins, so the (n−1)S preceding key–value pairs need only be read once from HBM and reused across all S queries. The read cost for block n is therefore",
 "line_count": 3,
 "top": 534.097,
 "bottom": 502.655,
@@ -1515,7 +1515,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "Read(n)inter= 2(n−1)Sd,",
+"text": "Read(n)inter = 2(n − 1)Sd,",
 "line_count": 1,
 "top": 503.913,
 "bottom": 489.501,
@@ -1537,7 +1537,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "where the factor of2accounts for both keys and values. Summing over allNblocks and usingSN=L:",
+"text": "where the factor of 2 accounts for both keys and values. Summing over all N blocks and using SN = L:",
 "line_count": 1,
 "top": 485.918,
 "bottom": 476.852,
@@ -1548,7 +1548,7 @@
 {
 "order": 12,
 "kind": 0,
-"text": "Readinter=n=12(n−1)Sd= 2Sd·N(N−1)NX2=dL(N−1).",
+"text": "Readinter = n=1 2(n − 1)Sd = 2Sd · N(N − 1)NX 2 = dL(N − 1).",
 "line_count": 1,
 "top": 467.955,
 "bottom": 437.675,
@@ -1570,7 +1570,7 @@
 {
 "order": 14,
 "kind": 0,
-"text": "Phase 1 also writes oned-dimensional output per layer, givingWrite(n)inter=Sdper block and",
+"text": "Phase 1 also writes one d-dimensional output per layer, giving Write(n)inter = Sd per block and",
 "line_count": 1,
 "top": 424.191,
 "bottom": 409.78,
@@ -1581,7 +1581,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "Writeinter=Ld",
+"text": "Writeinter = Ld",
 "line_count": 1,
 "top": 403.207,
 "bottom": 393.293,
@@ -1625,7 +1625,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "Phase 1 covers all sources before the current block. Within the block, however, each layer depends on those before it, so these must be handled in order. Layert(1≤t≤S) readst−1intra-block key–value pairs at a cost of2(t−1)d. Summing over one block:",
+"text": "Phase 1 covers all sources before the current block. Within the block, however, each layer depends on those before it, so these must be handled in order. Layer t (1 ≤ t ≤ S) reads t−1 intra-block key–value pairs at a cost of 2(t−1)d. Summing over one block:",
 "line_count": 3,
 "top": 340.765,
 "bottom": 310.007,
@@ -1636,7 +1636,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "Read(n)intra=SXt=12(t−1)d=S(S−1)d.",
+"text": "Read(n)intra = SXt=1 2(t − 1)d = S(S − 1)d.",
 "line_count": 1,
 "top": 308.084,
 "bottom": 277.804,
@@ -1658,7 +1658,7 @@
 {
 "order": 22,
 "kind": 0,
-"text": "Phase 2 also writes one output per layer, soWrite(n)intra=Sd.",
+"text": "Phase 2 also writes one output per layer, so Write(n)intra = Sd.",
 "line_count": 1,
 "top": 272.789,
 "bottom": 258.377,
@@ -1680,7 +1680,7 @@
 {
 "order": 24,
 "kind": 0,
-"text": "Summing both phases over allNblocks:",
+"text": "Summing both phases over all N blocks:",
 "line_count": 1,
 "top": 225.254,
 "bottom": 216.188,
@@ -1691,7 +1691,7 @@
 {
 "order": 25,
 "kind": 0,
-"text": "Readtotal=dL(N−1) +N·S(S−1)d,",
+"text": "Readtotal = dL(N − 1) + N · S(S − 1)d,",
 "line_count": 1,
 "top": 207.929,
 "bottom": 197.457,
@@ -1702,7 +1702,7 @@
 {
 "order": 26,
 "kind": 0,
-"text": "Writetotal= 2Ld.",
+"text": "Writetotal = 2Ld.",
 "line_count": 1,
 "top": 207.371,
 "bottom": 197.457,
@@ -1724,7 +1724,7 @@
 {
 "order": 28,
 "kind": 0,
-"text": "Dividing byLand usingSN=L:",
+"text": "Dividing by L and using SN = L:",
 "line_count": 1,
 "top": 189.488,
 "bottom": 180.422,
@@ -1735,7 +1735,7 @@
 {
 "order": 29,
 "kind": 0,
-"text": "Read per layer= (N−1)d+ (S−1)d= (S+N−2)d,",
+"text": "Read per layer = (N − 1)d + (S − 1)d = (S + N − 2)d,",
 "line_count": 1,
 "top": 172.164,
 "bottom": 162.54,
@@ -1746,7 +1746,7 @@
 {
 "order": 30,
 "kind": 0,
-"text": "Write per layer= 2d,",
+"text": "Write per layer = 2d,",
 "line_count": 1,
 "top": 171.606,
 "bottom": 162.54,
@@ -1768,7 +1768,7 @@
 {
 "order": 32,
 "kind": 0,
-"text": "Total I/O per layer= (S+N)d.",
+"text": "Total I/O per layer = (S + N) d.",
 "line_count": 1,
 "top": 150.285,
 "bottom": 141.219,
@@ -1790,7 +1790,7 @@
 {
 "order": 34,
 "kind": 1,
-"text": "Batching inter-block reads thus brings per-layer I/O fromO(L)down toO(S+N). The schedule follows the same two-phase split as Block AttnRes: inter-block attention accounts for the bulk of the traffic, while sequential computation stays local within each block.",
+"text": "Batching inter-block reads thus brings per-layer I/O from O(L) down to O(S+N). The schedule follows the same two-phase split as Block AttnRes: inter-block attention accounts for the bulk of the traffic, while sequential computation stays local within each block.",
 "line_count": 3,
 "top": 127.033,
 "bottom": 95.591,

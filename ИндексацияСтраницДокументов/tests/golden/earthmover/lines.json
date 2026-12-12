@@ -84,7 +84,7 @@
 "spans": 1
 },
 {
-"text": "25,30,32]. Given a query histogramqand a database of histogram",
+"text": "25,30,32]. Given a query histogram q and a database of histogram",
 "x": 316.812,
 "y": 565.35,
 "w": 239.102,
@@ -102,7 +102,7 @@
 "spans": 1
 },
 {
-"text": "objectsD, the objective is to ﬁnd theknearest neighbors ofqin",
+"text": "objects D, the objective is to ﬁnd the k nearest neighbors of q in",
 "x": 316.812,
 "y": 554.889,
 "w": 239.104,
@@ -120,7 +120,7 @@
 "spans": 1
 },
 {
-"text": "D. All these works adopt theﬁlter-and-reﬁnementframework; to",
+"text": "D. All these works adopt the ﬁlter-and-reﬁnement framework; to",
 "x": 316.812,
 "y": 544.428,
 "w": 239.097,
@@ -210,7 +210,7 @@
 "spans": 1
 },
 {
-"text": "Actual EMD calculations1are applied only betweenqand all ob-",
+"text": "Actual EMD calculations1 are applied only between q and all ob-",
 "x": 316.812,
 "y": 492.124,
 "w": 239.1,
@@ -354,7 +354,7 @@
 "spans": 1
 },
 {
-"text": "the similarity query (e.g.,k). In particular, for large-scale datasets",
+"text": "the similarity query (e.g., k). In particular, for large-scale datasets",
 "x": 316.812,
 "y": 408.438,
 "w": 239.101,
@@ -426,7 +426,7 @@
 "spans": 1
 },
 {
-"text": "in [25], it may take 10 minutes2to complete onek-NN query on a",
+"text": "in [25], it may take 10 minutes2 to complete one k-NN query on a",
 "x": 316.812,
 "y": 366.595,
 "w": 239.101,
@@ -462,7 +462,7 @@
 "spans": 1
 },
 {
-"text": "In view of this, we focus on optimizing thereﬁnement phase",
+"text": "In view of this, we focus on optimizing the reﬁnement phase",
 "x": 325.778,
 "y": 345.674,
 "w": 230.139,
@@ -480,7 +480,7 @@
 "spans": 1
 },
 {
-"text": "1.INTRODUCTION",
+"text": "1. INTRODUCTION",
 "x": 53.798,
 "y": 325.681,
 "w": 116.203,
@@ -489,7 +489,7 @@
 "spans": 2
 },
 {
-"text": "two object histograms is equivalent to ﬁnding theminimum-cost",
+"text": "two object histograms is equivalent to ﬁnding the minimum-cost",
 "x": 316.812,
 "y": 324.752,
 "w": 239.101,
@@ -498,7 +498,7 @@
 "spans": 2
 },
 {
-"text": "ﬂow(MCF) in a bipartite network, where each vertex indicates a",
+"text": "ﬂow (MCF) in a bipartite network, where each vertex indicates a",
 "x": 316.812,
 "y": 314.291,
 "w": 239.093,
@@ -525,7 +525,7 @@
 "spans": 1
 },
 {
-"text": "Earth Mover’s Distance(EMD) is deﬁned as the minimum amount",
+"text": "Earth Mover’s Distance (EMD) is deﬁned as the minimum amount",
 "x": 53.798,
 "y": 302.269,
 "w": 239.096,
@@ -660,7 +660,7 @@
 "spans": 1
 },
 {
-"text": "modeled and solved as a linear optimization problem, themin-cost",
+"text": "modeled and solved as a linear optimization problem, the min-cost",
 "x": 53.798,
 "y": 229.043,
 "w": 239.103,
@@ -687,7 +687,7 @@
 "spans": 2
 },
 {
-"text": "resources. To alleviate this problem, we adapt asimpliﬁed graph",
+"text": "resources. To alleviate this problem, we adapt a simpliﬁed graph",
 "x": 316.812,
 "y": 209.683,
 "w": 239.098,
@@ -705,7 +705,7 @@
 "spans": 1
 },
 {
-"text": "incremental algorithm(SIA), originally proposed for assignment-",
+"text": "incremental algorithm (SIA), originally proposed for assignment-",
 "x": 316.812,
 "y": 199.223,
 "w": 239.096,
@@ -867,7 +867,7 @@
 "spans": 1
 },
 {
-"text": "1ByEMD calculationwe refer to the entire run of an algorithmic",
+"text": "1By EMD calculation we refer to the entire run of an algorithmic",
 "x": 317.808,
 "y": 98.041,
 "w": 238.097,
@@ -894,7 +894,7 @@
 "spans": 1
 },
 {
-"text": "Proceedings of the VLDB Endowment,Vol. 7, No. 4",
+"text": "Proceedings of the VLDB Endowment, Vol. 7, No. 4",
 "x": 53.798,
 "y": 81.465,
 "w": 167.301,
@@ -935,7 +935,7 @@
 "page": 2,
 "lines": [
 {
-"text": "emd(q;p)is the minimum cost needed to transformqtop; to",
+"text": "emd(q; p) is the minimum cost needed to transform q to p; to",
 "x": 325.778,
 "y": 728.239,
 "w": 230.138,
@@ -944,7 +944,7 @@
 "spans": 11
 },
 {
-"text": "and every calculation is still conducted at itsentirety. In our study,",
+"text": "and every calculation is still conducted at its entirety. In our study,",
 "x": 53.798,
 "y": 728.239,
 "w": 239.097,
@@ -953,7 +953,7 @@
 "spans": 3
 },
 {
-"text": "do so, we distribute the ﬂow (i.e., earth) from each binqito a set",
+"text": "do so, we distribute the ﬂow (i.e., earth) from each bin qi to a set",
 "x": 316.812,
 "y": 717.778,
 "w": 239.099,
@@ -971,7 +971,7 @@
 "spans": 1
 },
 {
-"text": "of initially empty bins forp, such that the resulting histogram will",
+"text": "of initially empty bins for p, such that the resulting histogram will",
 "x": 316.812,
 "y": 707.318,
 "w": 239.099,
@@ -980,7 +980,7 @@
 "spans": 3
 },
 {
-"text": "arunning lower boundfor the EMD during the SIA calculation.",
+"text": "a running lower bound for the EMD during the SIA calculation.",
 "x": 53.798,
 "y": 707.318,
 "w": 239.094,
@@ -989,7 +989,7 @@
 "spans": 3
 },
 {
-"text": "be equal top. As moving earthfi;jfromqito thej-th bin of",
+"text": "be equal to p. As moving earth fi;j from qi to the j-th bin of",
 "x": 316.812,
 "y": 696.857,
 "w": 239.106,
@@ -998,7 +998,7 @@
 "spans": 11
 },
 {
-"text": "Based on this, we introduce aprogressive bounding(PB) technique,",
+"text": "Based on this, we introduce a progressive bounding (PB) technique,",
 "x": 53.798,
 "y": 696.857,
 "w": 239.098,
@@ -1007,7 +1007,7 @@
 "spans": 3
 },
 {
-"text": "pbears a costfi;jci;j, the objective is to ﬁnd the ﬂow distribution",
+"text": "p bears a cost fi;jci;j, the objective is to ﬁnd the ﬂow distribution",
 "x": 316.812,
 "y": 686.396,
 "w": 239.1,
@@ -1025,7 +1025,7 @@
 "spans": 1
 },
 {
-"text": "that results in the minimum total cost. Note thatemd(q;p)is equal",
+"text": "that results in the minimum total cost. Note that emd(q; p) is equal",
 "x": 316.812,
 "y": 675.935,
 "w": 239.1,
@@ -1043,7 +1043,7 @@
 "spans": 1
 },
 {
-"text": "toemd(p;q)when the cost matrixCis symmetric.",
+"text": "to emd(p; q) when the cost matrix C is symmetric.",
 "x": 316.812,
 "y": 665.474,
 "w": 186.816,
@@ -1052,7 +1052,7 @@
 "spans": 10
 },
 {
-"text": "propose adynamic reﬁnement ordering(DRO) technique, which",
+"text": "propose a dynamic reﬁnement ordering (DRO) technique, which",
 "x": 53.798,
 "y": 665.474,
 "w": 239.104,
@@ -1097,7 +1097,7 @@
 "spans": 1
 },
 {
-"text": "the download rates of four music genres by two customers,qand",
+"text": "the download rates of four music genres by two customers, q and",
 "x": 316.812,
 "y": 634.092,
 "w": 239.103,
@@ -1133,7 +1133,7 @@
 "spans": 1
 },
 {
-"text": "of each histogram sum to 10. To calculate the distanceemd(q;p)",
+"text": "of each histogram sum to 10. To calculate the distance emd(q; p)",
 "x": 316.812,
 "y": 613.171,
 "w": 239.103,
@@ -1169,7 +1169,7 @@
 "spans": 1
 },
 {
-"text": "to transform genre distributionqto distributionp. Assume that the",
+"text": "to transform genre distribution q to distribution p. Assume that the",
 "x": 316.812,
 "y": 592.249,
 "w": 239.097,
@@ -1187,7 +1187,7 @@
 "spans": 1
 },
 {
-"text": "cost matrixCof the music genres is as shown in Table 1, where",
+"text": "cost matrix C of the music genres is as shown in Table 1, where",
 "x": 316.812,
 "y": 581.788,
 "w": 239.092,
@@ -1205,7 +1205,7 @@
 "spans": 1
 },
 {
-"text": "indices1,2,3,4denote the four music genres (i.e.,R&B,Samba,",
+"text": "indices 1, 2, 3, 4 denote the four music genres (i.e., R&B, Samba,",
 "x": 316.812,
 "y": 571.327,
 "w": 239.102,
@@ -1232,7 +1232,7 @@
 "spans": 1
 },
 {
-"text": "Jazz, andHouse, respectively). Figure 1(c) illustrates the best trans-",
+"text": "Jazz, and House, respectively). Figure 1(c) illustrates the best trans-",
 "x": 316.812,
 "y": 560.867,
 "w": 239.096,
@@ -1241,7 +1241,7 @@
 "spans": 4
 },
 {
-"text": "formation ofqtopin terms of the total cost among all feasible",
+"text": "formation of q to p in terms of the total cost among all feasible",
 "x": 316.812,
 "y": 550.406,
 "w": 239.094,
@@ -1259,7 +1259,7 @@
 "spans": 1
 },
 {
-"text": "transformations. For instance, there are 3 units inq’sR&Bgenre.",
+"text": "transformations. For instance, there are 3 units in q’s R&B genre.",
 "x": 316.812,
 "y": 539.945,
 "w": 239.103,
@@ -1277,7 +1277,7 @@
 "spans": 1
 },
 {
-"text": "In the transformation,f1;1= 2units are moved top’sR&B(with",
+"text": "In the transformation, f1;1 = 2 units are moved to p’s R&B (with",
 "x": 316.812,
 "y": 529.484,
 "w": 239.103,
@@ -1295,7 +1295,7 @@
 "spans": 1
 },
 {
-"text": "cost2",
+"text": "cost 2",
 "x": 316.812,
 "y": 519.024,
 "w": 21.24,
@@ -1304,7 +1304,7 @@
 "spans": 2
 },
 {
-"text": "c1;1= 0) andf1;3= 1unit is moved top’sJazz(with cost",
+"text": "c1;1 = 0) and f1;3 = 1 unit is moved to p’s Jazz (with cost",
 "x": 344.293,
 "y": 519.024,
 "w": 211.622,
@@ -1322,7 +1322,7 @@
 "spans": 1
 },
 {
-"text": "1c1;3= 0:1). Thus, based on the best transformation,emd(q;p)",
+"text": "1 c1;3 = 0:1). Thus, based on the best transformation, emd(q; p)",
 "x": 316.812,
 "y": 508.563,
 "w": 239.103,
@@ -1340,7 +1340,7 @@
 "spans": 1
 },
 {
-"text": "is0:1+2:4+0+0 = 2:5, providing a quantitative measure for the",
+"text": "is 0:1+2:4+0+0 = 2:5, providing a quantitative measure for the",
 "x": 316.812,
 "y": 498.102,
 "w": 239.096,
@@ -1439,7 +1439,7 @@
 "spans": 1
 },
 {
-"text": "2.PRELIMINARIES",
+"text": "2. PRELIMINARIES",
 "x": 53.798,
 "y": 422.789,
 "w": 118.319,
@@ -1448,7 +1448,7 @@
 "spans": 2
 },
 {
-"text": "TheEarth Mover’s Distance(EMD), ﬁrst introduced by the com-",
+"text": "The Earth Mover’s Distance (EMD), ﬁrst introduced by the com-",
 "x": 62.765,
 "y": 409.838,
 "w": 230.135,
@@ -1475,7 +1475,7 @@
 "spans": 1
 },
 {
-"text": "ture distributions). Given two histogramsq= (q1; : : : ; qn)and",
+"text": "ture distributions). Given two histograms q = (q1; : : : ; qn) and",
 "x": 53.798,
 "y": 378.455,
 "w": 239.103,
@@ -1484,7 +1484,7 @@
 "spans": 9
 },
 {
-"text": "p= (p1; : : : ; pn), each havingnbins, aﬂow matrixF, wherefi;j",
+"text": "p = (p1; : : : ; pn), each having n bins, a ﬂow matrix F, where fi;j",
 "x": 53.798,
 "y": 367.994,
 "w": 238.259,
@@ -1493,7 +1493,7 @@
 "spans": 15
 },
 {
-"text": "indicates ﬂow (i.e., earth) to move fromqitopj, and acost matrix",
+"text": "indicates ﬂow (i.e., earth) to move from qi to pj, and a cost matrix",
 "x": 53.798,
 "y": 357.534,
 "w": 239.106,
@@ -1502,7 +1502,7 @@
 "spans": 8
 },
 {
-"text": "C, whereci;jmodels cost of moving ﬂow from thei-th bin to the",
+"text": "C, where ci;j models cost of moving ﬂow from the i-th bin to the",
 "x": 53.798,
 "y": 347.073,
 "w": 239.104,
@@ -1511,7 +1511,7 @@
 "spans": 7
 },
 {
-"text": "(a)q’s distribution",
+"text": "(a) q’s distribution",
 "x": 322.72,
 "y": 344.528,
 "w": 67.986,
@@ -1520,7 +1520,7 @@
 "spans": 3
 },
 {
-"text": "(b)p’s distribution",
+"text": "(b) p’s distribution",
 "x": 401.971,
 "y": 344.528,
 "w": 68.784,
@@ -1529,7 +1529,7 @@
 "spans": 3
 },
 {
-"text": "(c)emd(q;p)",
+"text": "(c) emd(q; p)",
 "x": 489.549,
 "y": 344.528,
 "w": 52.928,
@@ -1547,7 +1547,7 @@
 "spans": 2
 },
 {
-"text": "toFandCbetweenqandpas",
+"text": "to F and C between q and p as",
 "x": 53.798,
 "y": 326.151,
 "w": 113.973,
@@ -1565,7 +1565,7 @@
 "spans": 1
 },
 {
-"text": "d(q;p) =nXnX",
+"text": "d(q; p) = nX nX",
 "x": 125.526,
 "y": 303.107,
 "w": 67.978,
@@ -1574,7 +1574,7 @@
 "spans": 10
 },
 {
-"text": "i=1j=1fi;jci;j",
+"text": "i=1 j=1 fi;jci;j",
 "x": 166.048,
 "y": 292.72,
 "w": 54.281,
@@ -1592,7 +1592,7 @@
 "spans": 1
 },
 {
-"text": "Table 1: Cost matrixCof 4 music genres",
+"text": "Table 1: Cost matrix C of 4 music genres",
 "x": 357.798,
 "y": 280.76,
 "w": 157.129,
@@ -1601,7 +1601,7 @@
 "spans": 3
 },
 {
-"text": "The cost matrix (a.k.a., ground distance)Ccan be designed by",
+"text": "The cost matrix (a.k.a., ground distance) C can be designed by",
 "x": 53.798,
 "y": 277.887,
 "w": 239.098,
@@ -1700,7 +1700,7 @@
 "spans": 1
 },
 {
-"text": "32]. Intuitively,ci;i= 0and the larger the distance betweeniand",
+"text": "32]. Intuitively, ci;i = 0 and the larger the distance between i and",
 "x": 53.798,
 "y": 256.965,
 "w": 239.103,
@@ -1763,7 +1763,7 @@
 "spans": 2
 },
 {
-"text": "Assuming thatqandpare",
+"text": "Assuming that q and p are",
 "x": 193.438,
 "y": 246.504,
 "w": 99.463,
@@ -1772,7 +1772,7 @@
 "spans": 5
 },
 {
-"text": "jin the bin space, the largerci;j",
+"text": "j in the bin space, the larger ci;j",
 "x": 53.798,
 "y": 246.504,
 "w": 119.626,
@@ -1826,7 +1826,7 @@
 "spans": 1
 },
 {
-"text": "normalizedsuch thatPni=1qi=Pni=1pi, the EMD betweenq",
+"text": "normalized such that Pni=1 qi = Pni=1 pi, the EMD between q",
 "x": 53.798,
 "y": 236.043,
 "w": 239.103,
@@ -1880,7 +1880,7 @@
 "spans": 1
 },
 {
-"text": "andpis formally deﬁned as follows:",
+"text": "and p is formally deﬁned as follows:",
 "x": 53.798,
 "y": 225.583,
 "w": 132.181,
@@ -1889,7 +1889,7 @@
 "spans": 3
 },
 {
-"text": "emd(q;p) = mind(q;p);",
+"text": "emd(q; p) = min d(q; p);",
 "x": 100.079,
 "y": 199.134,
 "w": 98.185,
@@ -1907,7 +1907,7 @@
 "spans": 1
 },
 {
-"text": "8i; j2[1; n] :fi;j",
+"text": "8i; j 2 [1; n] : fi;j",
 "x": 149.741,
 "y": 181.235,
 "w": 67.439,
@@ -1934,7 +1934,7 @@
 "spans": 1
 },
 {
-"text": "8i2[1; n] :nXj=1fi;j=qi;",
+"text": "8i 2 [1; n] : nXj=1 fi;j = qi;",
 "x": 149.741,
 "y": 159.333,
 "w": 96.88,
@@ -1943,7 +1943,7 @@
 "spans": 16
 },
 {
-"text": "8j2[1; n] :nXi=1fi;j=pj",
+"text": "8j 2 [1; n] : nXi=1 fi;j = pj",
 "x": 149.741,
 "y": 128.025,
 "w": 95.853,
@@ -2024,7 +2024,7 @@
 "spans": 1
 },
 {
-"text": "of domain values. The costci;jbetween binsiandjis represented",
+"text": "of domain values. The cost ci;j between bins i and j is represented",
 "x": 53.798,
 "y": 83.656,
 "w": 239.105,
@@ -2056,7 +2056,7 @@
 "page": 6,
 "lines": [
 {
-"text": "(CORRECTNESS OFemd",
+"text": "(CORRECTNESS OF emd",
 "x": 373.658,
 "y": 728.239,
 "w": 91.603,
@@ -2065,7 +2065,7 @@
 "spans": 3
 },
 {
-"text": "current costand leads to an early termination of SIA for EMD cal-",
+"text": "current cost and leads to an early termination of SIA for EMD cal-",
 "x": 53.798,
 "y": 728.239,
 "w": 239.096,
@@ -2074,7 +2074,7 @@
 "spans": 2
 },
 {
-"text": "LEMMA2",
+"text": "LEMMA 2",
 "x": 326.999,
 "y": 728.239,
 "w": 36.743,
@@ -2101,7 +2101,7 @@
 "spans": 1
 },
 {
-"text": "boundemd",
+"text": "bound emd",
 "x": 316.812,
 "y": 717.778,
 "w": 43.979,
@@ -2110,7 +2110,7 @@
 "spans": 2
 },
 {
-"text": "culations. In this example, the running lower boundemd",
+"text": "culations. In this example, the running lower bound emd",
 "x": 53.798,
 "y": 717.778,
 "w": 203.838,
@@ -2137,7 +2137,7 @@
 "spans": 1
 },
 {
-"text": "greater thanemd(q;p)throughout the EMD calculation.",
+"text": "greater than emd(q; p) throughout the EMD calculation.",
 "x": 316.812,
 "y": 707.317,
 "w": 207.807,
@@ -2182,7 +2182,7 @@
 "spans": 3
 },
 {
-"text": "effectiveness ofemd",
+"text": "effectiveness of emd",
 "x": 53.798,
 "y": 686.396,
 "w": 75.35,
@@ -2200,7 +2200,7 @@
 "spans": 1
 },
 {
-"text": "costs from any vertexqi(Lemma 1) and due to the fact that all",
+"text": "costs from any vertex qi (Lemma 1) and due to the fact that all",
 "x": 316.812,
 "y": 682.392,
 "w": 239.093,
@@ -2209,7 +2209,7 @@
 "spans": 4
 },
 {
-"text": "We now formally deﬁneemd",
+"text": "We now formally deﬁne emd",
 "x": 62.765,
 "y": 675.935,
 "w": 107.387,
@@ -2227,7 +2227,7 @@
 "spans": 1
 },
 {
-"text": "atqishould be augmented in paths",
+"text": "at qi should be augmented in paths",
 "x": 424.182,
 "y": 671.931,
 "w": 131.725,
@@ -2236,7 +2236,7 @@
 "spans": 4
 },
 {
-"text": "remaining ﬂowcapqi",
+"text": "remaining ﬂow capqi",
 "x": 316.812,
 "y": 671.931,
 "w": 78.428,
@@ -2263,7 +2263,7 @@
 "spans": 1
 },
 {
-"text": "originating atqi.",
+"text": "originating at qi.",
 "x": 316.812,
 "y": 661.47,
 "w": 59.831,
@@ -2290,7 +2290,7 @@
 "spans": 1
 },
 {
-"text": "LEMMA1",
+"text": "LEMMA 1",
 "x": 63.985,
 "y": 628.916,
 "w": 36.744,
@@ -2299,7 +2299,7 @@
 "spans": 3
 },
 {
-"text": "(COSTMONOTONICITY OFFEASIBLEPATHS).",
+"text": "(COST MONOTONICITY OF FEASIBLE PATHS).",
 "x": 110.645,
 "y": 628.916,
 "w": 174.121,
@@ -2344,7 +2344,7 @@
 "spans": 5
 },
 {
-"text": "cf(spi)",
+"text": "cf (spi)",
 "x": 437.635,
 "y": 616.524,
 "w": 26.369,
@@ -2407,7 +2407,7 @@
 "spans": 1
 },
 {
-"text": "sp1=he(q1; p1)i",
+"text": "sp1 = he(q1; p1)i",
 "x": 366.044,
 "y": 605.366,
 "w": 60.831,
@@ -2452,7 +2452,7 @@
 "spans": 1
 },
 {
-"text": "2qalready been augmented in this order, the cost of",
+"text": "2 q already been augmented in this order, the cost of",
 "x": 69.222,
 "y": 597.534,
 "w": 223.668,
@@ -2470,7 +2470,7 @@
 "spans": 2
 },
 {
-"text": "sp2=he(q3; p3)i",
+"text": "sp2 = he(q3; p3)i",
 "x": 366.044,
 "y": 596.001,
 "w": 60.831,
@@ -2542,7 +2542,7 @@
 "spans": 1
 },
 {
-"text": "sp3=he(q2; p2)i",
+"text": "sp3 = he(q2; p2)i",
 "x": 366.044,
 "y": 586.636,
 "w": 60.831,
@@ -2587,7 +2587,7 @@
 "spans": 1
 },
 {
-"text": "cf(spqi;k);81",
+"text": "cf(spqi;k); 81",
 "x": 103.675,
 "y": 576.613,
 "w": 52.082,
@@ -2596,7 +2596,7 @@
 "spans": 11
 },
 {
-"text": "sp4=he(q2; p3)i",
+"text": "sp4 = he(q2; p3)i",
 "x": 366.044,
 "y": 577.271,
 "w": 60.831,
@@ -2677,7 +2677,7 @@
 "spans": 3
 },
 {
-"text": "Using Deﬁnition 3, we can computeemd",
+"text": "Using Deﬁnition 3, we can compute emd",
 "x": 325.778,
 "y": 555.492,
 "w": 148.673,
@@ -2686,7 +2686,7 @@
 "spans": 2
 },
 {
-"text": "by adding tocurrent",
+"text": "by adding to current",
 "x": 482.905,
 "y": 555.492,
 "w": 73.009,
@@ -2695,7 +2695,7 @@
 "spans": 2
 },
 {
-"text": "of the shortest path from anyqi2qto anypj2pis monotonically",
+"text": "of the shortest path from any qi 2 q to any pj 2 p is monotonically",
 "x": 53.798,
 "y": 553.304,
 "w": 239.105,
@@ -2704,7 +2704,7 @@
 "spans": 11
 },
 {
-"text": "costan estimated lower bound for all remaining feasible paths orig-",
+"text": "cost an estimated lower bound for all remaining feasible paths orig-",
 "x": 316.812,
 "y": 545.031,
 "w": 239.09,
@@ -2722,7 +2722,7 @@
 "spans": 1
 },
 {
-"text": "inating at each vertexqi, based on the node’s remaining capacity",
+"text": "inating at each vertex qi, based on the node’s remaining capacity",
 "x": 316.812,
 "y": 534.57,
 "w": 239.098,
@@ -2740,7 +2740,7 @@
 "spans": 4
 },
 {
-"text": "i.e.,ctf",
+"text": "i.e., ctf",
 "x": 53.798,
 "y": 532.382,
 "w": 23.857,
@@ -2758,7 +2758,7 @@
 "spans": 6
 },
 {
-"text": "pj), wherectf",
+"text": "pj), where ctf",
 "x": 177.528,
 "y": 532.382,
 "w": 49.828,
@@ -2785,7 +2785,7 @@
 "spans": 1
 },
 {
-"text": "(i.e.,capqi",
+"text": "(i.e., capqi",
 "x": 316.812,
 "y": 524.109,
 "w": 38.232,
@@ -2803,7 +2803,7 @@
 "spans": 4
 },
 {
-"text": "shortest path fromqitopjaftertaugmentations. If this holds,",
+"text": "shortest path from qi to pj after t augmentations. If this holds,",
 "x": 53.798,
 "y": 521.922,
 "w": 239.097,
@@ -2812,7 +2812,7 @@
 "spans": 9
 },
 {
-"text": "fromqi. Lemma 2 proves the correctness of the bound. The exam-",
+"text": "from qi. Lemma 2 proves the correctness of the bound. The exam-",
 "x": 316.812,
 "y": 513.649,
 "w": 239.091,
@@ -2821,7 +2821,7 @@
 "spans": 4
 },
 {
-"text": "then the cost of the minimum-cost feasible paths fromqimust be",
+"text": "then the cost of the minimum-cost feasible paths from qi must be",
 "x": 53.798,
 "y": 511.461,
 "w": 239.101,
@@ -2830,7 +2830,7 @@
 "spans": 4
 },
 {
-"text": "ple of Figure 8 illustrates the computation ofemd",
+"text": "ple of Figure 8 illustrates the computation of emd",
 "x": 316.812,
 "y": 503.188,
 "w": 184.139,
@@ -2866,7 +2866,7 @@
 "spans": 1
 },
 {
-"text": "forqithe path with the minimum cost, and there is always a feasible",
+"text": "for qi the path with the minimum cost, and there is always a feasible",
 "x": 53.798,
 "y": 490.539,
 "w": 239.098,
@@ -2875,7 +2875,7 @@
 "spans": 4
 },
 {
-"text": "in Table 2. The current cost is 1.2 (=cf(sp4)f(sp4) = 0:6 2)",
+"text": "in Table 2. The current cost is 1.2 (= cf(sp4)f(sp4) = 0:6 2)",
 "x": 316.812,
 "y": 482.266,
 "w": 239.103,
@@ -2911,7 +2911,7 @@
 "spans": 1
 },
 {
-"text": "nodes ofqin the dashed-line region) is 0.6 (=cf(sp4)(capq2",
+"text": "nodes of q in the dashed-line region) is 0.6 (= cf(sp4)(capq2",
 "x": 316.812,
 "y": 461.345,
 "w": 228.44,
@@ -2920,7 +2920,7 @@
 "spans": 13
 },
 {
-"text": "of the shortest path cost fromqito a vertexpjdoes not hold, i.e.,",
+"text": "of the shortest path cost from qi to a vertex pj does not hold, i.e.,",
 "x": 53.798,
 "y": 459.157,
 "w": 239.099,
@@ -2929,7 +2929,7 @@
 "spans": 7
 },
 {
-"text": "3)). Thereby,emd",
+"text": "3)). Thereby, emd",
 "x": 381.343,
 "y": 450.884,
 "w": 67.041,
@@ -2974,7 +2974,7 @@
 "spans": 3
 },
 {
-"text": "pj)> ctf(qi",
+"text": "pj) > ctf(qi",
 "x": 99.77,
 "y": 448.696,
 "w": 47.804,
@@ -2992,7 +2992,7 @@
 "spans": 4
 },
 {
-"text": "compared to just using thecurrent costas the lower bound.",
+"text": "compared to just using the current cost as the lower bound.",
 "x": 316.812,
 "y": 440.423,
 "w": 212.033,
@@ -3001,7 +3001,7 @@
 "spans": 3
 },
 {
-"text": "lates the monotonicity property until thet-th iteration. In addition,",
+"text": "lates the monotonicity property until the t-th iteration. In addition,",
 "x": 53.798,
 "y": 438.235,
 "w": 239.096,
@@ -3010,7 +3010,7 @@
 "spans": 3
 },
 {
-"text": "Note that the time of updatingemd",
+"text": "Note that the time of updating emd",
 "x": 325.778,
 "y": 429.962,
 "w": 130.767,
@@ -3028,7 +3028,7 @@
 "spans": 1
 },
 {
-"text": "among all paths that violate the monotonicity property at thet-th",
+"text": "among all paths that violate the monotonicity property at the t-th",
 "x": 53.798,
 "y": 427.775,
 "w": 239.103,
@@ -3037,7 +3037,7 @@
 "spans": 3
 },
 {
-"text": "Whenever a new feasible pathspfrom a vertexqiis augmented",
+"text": "Whenever a new feasible path sp from a vertex qi is augmented",
 "x": 316.812,
 "y": 419.502,
 "w": 239.1,
@@ -3046,7 +3046,7 @@
 "spans": 6
 },
 {
-"text": "iteration,ctf(qi",
+"text": "iteration, ctf(qi",
 "x": 53.798,
 "y": 417.314,
 "w": 54.116,
@@ -3055,7 +3055,7 @@
 "spans": 7
 },
 {
-"text": "pj)has the minimum cost. Suppose thatqkis",
+"text": "pj) has the minimum cost. Suppose that qk is",
 "x": 124.383,
 "y": 417.314,
 "w": 168.518,
@@ -3064,7 +3064,7 @@
 "spans": 7
 },
 {
-"text": "(i.e., at each iteration of SIA), we reﬁneemd",
+"text": "(i.e., at each iteration of SIA), we reﬁne emd",
 "x": 316.812,
 "y": 409.041,
 "w": 165.806,
@@ -3082,7 +3082,7 @@
 "spans": 1
 },
 {
-"text": "the preceding vertex ofpjin the shortest path, we have",
+"text": "the preceding vertex of pj in the shortest path, we have",
 "x": 53.798,
 "y": 406.853,
 "w": 197.437,
@@ -3091,7 +3091,7 @@
 "spans": 4
 },
 {
-"text": "augmentation cost ofsp(cf(sp)f(sp)) to the current cost compo-",
+"text": "augmentation cost of sp (cf(sp) f(sp)) to the current cost compo-",
 "x": 316.812,
 "y": 398.58,
 "w": 239.101,
@@ -3109,7 +3109,7 @@
 "spans": 6
 },
 {
-"text": "pj) =ctf(qi",
+"text": "pj) = ctf(qi",
 "x": 100.341,
 "y": 391.213,
 "w": 43.529,
@@ -3118,7 +3118,7 @@
 "spans": 9
 },
 {
-"text": "qk) +ctf(qk; pj)",
+"text": "qk) + ctf(qk; pj)",
 "x": 158.453,
 "y": 391.213,
 "w": 60.784,
@@ -3145,7 +3145,7 @@
 "spans": 4
 },
 {
-"text": "nent ofemd",
+"text": "nent of emd",
 "x": 316.812,
 "y": 388.119,
 "w": 44.508,
@@ -3154,7 +3154,7 @@
 "spans": 2
 },
 {
-"text": "; (ii) subtracting the previous estimated cost forqiin",
+"text": "; (ii) subtracting the previous estimated cost for qi in",
 "x": 367.575,
 "y": 388.119,
 "w": 188.341,
@@ -3181,7 +3181,7 @@
 "spans": 1
 },
 {
-"text": "ofqi. Each of these three increments takes constant time (in fact,",
+"text": "of qi. Each of these three increments takes constant time (in fact,",
 "x": 316.812,
 "y": 367.198,
 "w": 239.091,
@@ -3190,7 +3190,7 @@
 "spans": 4
 },
 {
-"text": "monotonicity property before thet-th augmentation. Thereby,",
+"text": "monotonicity property before the t-th augmentation. Thereby,",
 "x": 53.798,
 "y": 365.112,
 "w": 221.922,
@@ -3199,7 +3199,7 @@
 "spans": 3
 },
 {
-"text": "(ii) is already cached), so the update ofemd",
+"text": "(ii) is already cached), so the update of emd",
 "x": 316.812,
 "y": 356.737,
 "w": 158.853,
@@ -3208,7 +3208,7 @@
 "spans": 2
 },
 {
-"text": "takesO(1)time.",
+"text": "takes O(1) time.",
 "x": 484.162,
 "y": 356.737,
 "w": 60.045,
@@ -3262,7 +3262,7 @@
 "spans": 3
 },
 {
-"text": "Summing up, ourprogressive bounding(PB) approach, during",
+"text": "Summing up, our progressive bounding (PB) approach, during",
 "x": 325.778,
 "y": 346.276,
 "w": 230.135,
@@ -3289,7 +3289,7 @@
 "spans": 1
 },
 {
-"text": "tightens the running lower boundemd",
+"text": "tightens the running lower bound emd",
 "x": 316.812,
 "y": 325.355,
 "w": 141.345,
@@ -3325,7 +3325,7 @@
 "spans": 4
 },
 {
-"text": "pj)> ctf(qi",
+"text": "pj) > ctf(qi",
 "x": 96.82,
 "y": 318.19,
 "w": 43.528,
@@ -3388,7 +3388,7 @@
 "spans": 3
 },
 {
-"text": "soon as the intermediateemd",
+"text": "soon as the intermediate emd",
 "x": 316.812,
 "y": 314.894,
 "w": 110.505,
@@ -3424,7 +3424,7 @@
 "spans": 2
 },
 {
-"text": "Ife(qk; pj)is feasible inGt",
+"text": "If e(qk; pj) is feasible in Gt",
 "x": 53.798,
 "y": 301.002,
 "w": 102.862,
@@ -3433,7 +3433,7 @@
 "spans": 11
 },
 {
-"text": "of SIA for candidate objects that do not make it to thek-NN result",
+"text": "of SIA for candidate objects that do not make it to the k-NN result",
 "x": 316.812,
 "y": 293.972,
 "w": 239.104,
@@ -3487,7 +3487,7 @@
 "spans": 3
 },
 {
-"text": "qk) +ctf",
+"text": "qk) + ctf",
 "x": 170.51,
 "y": 285.362,
 "w": 31.118,
@@ -3532,7 +3532,7 @@
 "spans": 6
 },
 {
-"text": "qk) +ctf(qk; pj) =ctf(qi",
+"text": "qk) + ctf(qk; pj) = ctf(qi",
 "x": 162.526,
 "y": 270.042,
 "w": 92.199,
@@ -3550,7 +3550,7 @@
 "spans": 3
 },
 {
-"text": "4.3Sensitivity to Reﬁnement Order",
+"text": "4.3 Sensitivity to Reﬁnement Order",
 "x": 316.812,
 "y": 255.014,
 "w": 189.152,
@@ -3568,7 +3568,7 @@
 "spans": 2
 },
 {
-"text": "otherwise (e(pj; qk)is feasible inGt",
+"text": "otherwise (e(pj; qk) is feasible in Gt",
 "x": 53.798,
 "y": 253.067,
 "w": 136.225,
@@ -3631,7 +3631,7 @@
 "spans": 3
 },
 {
-"text": "pj) +ctf",
+"text": "pj) + ctf",
 "x": 170.591,
 "y": 237.427,
 "w": 30.956,
@@ -3649,7 +3649,7 @@
 "spans": 3
 },
 {
-"text": "culation early by theprogressive boundingtechnique. Still, the",
+"text": "culation early by the progressive bounding technique. Still, the",
 "x": 316.812,
 "y": 231.601,
 "w": 239.101,
@@ -3667,7 +3667,7 @@
 "spans": 6
 },
 {
-"text": "pj) +ctf(qk; pj)",
+"text": "pj) + ctf(qk; pj)",
 "x": 162.607,
 "y": 222.107,
 "w": 60.622,
@@ -3694,7 +3694,7 @@
 "spans": 4
 },
 {
-"text": "performance of ak-NN query does not depend only on individual",
+"text": "performance of a k-NN query does not depend only on individual",
 "x": 316.812,
 "y": 221.141,
 "w": 239.094,
@@ -3721,7 +3721,7 @@
 "spans": 1
 },
 {
-"text": "calculations. According to Algorithm 1, the EMD for an objectp",
+"text": "calculations. According to Algorithm 1, the EMD for an object p",
 "x": 316.812,
 "y": 200.219,
 "w": 239.103,
@@ -3730,7 +3730,7 @@
 "spans": 2
 },
 {
-"text": "(RUNNINGLOWERBOUND,emd",
+"text": "(RUNNING LOWER BOUND, emd",
 "x": 126.542,
 "y": 190.83,
 "w": 124.338,
@@ -3739,7 +3739,7 @@
 "spans": 8
 },
 {
-"text": "DEFINITION3",
+"text": "DEFINITION 3",
 "x": 63.985,
 "y": 190.83,
 "w": 52.641,
@@ -3757,7 +3757,7 @@
 "spans": 1
 },
 {
-"text": "is essentially reﬁned if all estimated lower boundslbp(at the ﬁlter",
+"text": "is essentially reﬁned if all estimated lower bounds lbp (at the ﬁlter",
 "x": 316.812,
 "y": 189.758,
 "w": 239.105,
@@ -3766,7 +3766,7 @@
 "spans": 4
 },
 {
-"text": "Consider a ﬂow graph, such that for each nodeqi2q, there is a",
+"text": "Consider a ﬂow graph, such that for each node qi 2 q, there is a",
 "x": 53.798,
 "y": 180.369,
 "w": 239.1,
@@ -3793,7 +3793,7 @@
 "spans": 1
 },
 {
-"text": "set ofmiaugmented pathsspqi;1; : : : ; spqi;mi. The running lower",
+"text": "set of mi augmented paths spqi;1; : : : ; spqi;mi. The running lower",
 "x": 53.798,
 "y": 169.909,
 "w": 239.099,
@@ -3802,7 +3802,7 @@
 "spans": 15
 },
 {
-"text": "is thek-th best-so-far EMD value.",
+"text": "is the k-th best-so-far EMD value.",
 "x": 381.393,
 "y": 168.837,
 "w": 122.776,
@@ -3820,7 +3820,7 @@
 "spans": 1
 },
 {
-"text": "boundemd",
+"text": "bound emd",
 "x": 53.798,
 "y": 159.448,
 "w": 41.835,
@@ -3847,7 +3847,7 @@
 "spans": 1
 },
 {
-"text": "a4-NN query execution using Algorithm 1. For each candidatep,",
+"text": "a 4-NN query execution using Algorithm 1. For each candidate p,",
 "x": 316.812,
 "y": 147.915,
 "w": 239.103,
@@ -3856,7 +3856,7 @@
 "spans": 5
 },
 {
-"text": "=Xqi2qmiXj=1cf(spqi;j)",
+"text": "= Xqi2q miXj=1 cf(spqi;j)",
 "x": 86.471,
 "y": 136.179,
 "w": 78.595,
@@ -3865,7 +3865,7 @@
 "spans": 19
 },
 {
-"text": "a bar shows the real EMD valueemd(q;p), the best lower bound",
+"text": "a bar shows the real EMD value emd(q; p), the best lower bound",
 "x": 316.812,
 "y": 137.454,
 "w": 239.096,
@@ -3901,7 +3901,7 @@
 "spans": 1
 },
 {
-"text": "lbpfrom the ﬁlter phase, and the pruning threshold",
+"text": "lbp from the ﬁlter phase, and the pruning threshold",
 "x": 316.812,
 "y": 126.994,
 "w": 182.691,
@@ -3928,7 +3928,7 @@
 "spans": 2
 },
 {
-"text": "qi2qcf(spqi;mi) (capqiX",
+"text": "qi2q cf(spqi;mi) (capqiX",
 "x": 95.175,
 "y": 99.81,
 "w": 91.139,
@@ -3973,7 +3973,7 @@
 "spans": 1
 },
 {
-"text": "k-NN setH. For instance,",
+"text": "k-NN set H. For instance,",
 "x": 316.812,
 "y": 95.611,
 "w": 94.776,
@@ -3991,7 +3991,7 @@
 "spans": 1
 },
 {
-"text": "wherecapvindicates the total ﬂow capacity of nodev, andfvin-",
+"text": "where capv indicates the total ﬂow capacity of node v, and fv in-",
 "x": 53.798,
 "y": 85.151,
 "w": 239.103,
@@ -4009,7 +4009,7 @@
 "spans": 1
 },
 {
-"text": "dicates the ﬂow units already augmented fromvso far.",
+"text": "dicates the ﬂow units already augmented from v so far.",
 "x": 53.798,
 "y": 74.69,
 "w": 196.335,
@@ -4059,7 +4059,7 @@
 "spans": 1
 },
 {
-"text": "in space. InICML, pages 231–238, 2010.",
+"text": "in space. In ICML, pages 231–238, 2010.",
 "x": 334.573,
 "y": 719.273,
 "w": 131.489,
@@ -4149,7 +4149,7 @@
 "spans": 1
 },
 {
-"text": "cleaning.PVLDB, 5(11):1674–1683, 2012.",
+"text": "cleaning. PVLDB, 5(11):1674–1683, 2012.",
 "x": 334.573,
 "y": 672.448,
 "w": 137.029,
@@ -4185,7 +4185,7 @@
 "spans": 1
 },
 {
-"text": "computing state similarity in markov decision processes. InUAI,",
+"text": "computing state similarity in markov decision processes. In UAI,",
 "x": 334.573,
 "y": 653.519,
 "w": 206.241,
@@ -4194,7 +4194,7 @@
 "spans": 3
 },
 {
-"text": "work when usingL1as the ground distance is studied in [18].",
+"text": "work when using L1 as the ground distance is studied in [18].",
 "x": 53.798,
 "y": 644.553,
 "w": 221.511,
@@ -4230,7 +4230,7 @@
 "spans": 1
 },
 {
-"text": "7.CONCLUSION",
+"text": "7. CONCLUSION",
 "x": 53.798,
 "y": 618.384,
 "w": 101.952,
@@ -4239,7 +4239,7 @@
 "spans": 2
 },
 {
-"text": "(EMD).IEEE Trans. Dependable Sec. Comput., 3(4):301–311, 2006.",
+"text": "(EMD). IEEE Trans. Dependable Sec. Comput., 3(4):301–311, 2006.",
 "x": 334.573,
 "y": 616.657,
 "w": 220.363,
@@ -4266,7 +4266,7 @@
 "spans": 1
 },
 {
-"text": "earth mover’s distance. InCVPR (1), pages 220–227, 2004.",
+"text": "earth mover’s distance. In CVPR (1), pages 220–227, 2004.",
 "x": 334.573,
 "y": 597.728,
 "w": 189.24,
@@ -4284,7 +4284,7 @@
 "spans": 1
 },
 {
-"text": "[12] F. S. Hillier and G. J. Lieberman.Introduction to Mathematical",
+"text": "[12] F. S. Hillier and G. J. Lieberman. Introduction to Mathematical",
 "x": 316.812,
 "y": 587.766,
 "w": 219.546,
@@ -4338,7 +4338,7 @@
 "spans": 1
 },
 {
-"text": "approximation of the earth mover’s distance. InCIKM, pages",
+"text": "approximation of the earth mover’s distance. In CIKM, pages",
 "x": 334.573,
 "y": 559.87,
 "w": 194.996,
@@ -4392,7 +4392,7 @@
 "spans": 1
 },
 {
-"text": "distance, metric labeling, and 0-extension. InSTOC, pages 547–556,",
+"text": "distance, metric labeling, and 0-extension. In STOC, pages 547–556,",
 "x": 334.573,
 "y": 531.975,
 "w": 218.666,
@@ -4437,7 +4437,7 @@
 "spans": 1
 },
 {
-"text": "distance: Some insights from statistics. InICCV, pages 251–256,",
+"text": "distance: Some insights from statistics. In ICCV, pages 251–256,",
 "x": 334.573,
 "y": 504.08,
 "w": 207.475,
@@ -4491,7 +4491,7 @@
 "spans": 1
 },
 {
-"text": "k-anonymity and l-diversity. InICDE, pages 106–115, 2007.",
+"text": "k-anonymity and l-diversity. In ICDE, pages 106–115, 2007.",
 "x": 334.573,
 "y": 476.184,
 "w": 193.186,
@@ -4572,7 +4572,7 @@
 "spans": 1
 },
 {
-"text": "for robust histogram comparison.IEEE Trans. Pattern Anal. Mach.",
+"text": "for robust histogram comparison. IEEE Trans. Pattern Anal. Mach.",
 "x": 334.573,
 "y": 429.36,
 "w": 213.7,
@@ -4599,7 +4599,7 @@
 "spans": 2
 },
 {
-"text": "the maximum ﬂow that could be sent fromqtop). In addition, it",
+"text": "the maximum ﬂow that could be sent from q to p). In addition, it",
 "x": 53.798,
 "y": 417.139,
 "w": 239.105,
@@ -4662,7 +4662,7 @@
 "spans": 1
 },
 {
-"text": "evaluation of dissimilarity measures for color and texture. InICCV,",
+"text": "evaluation of dissimilarity measures for color and texture. In ICCV,",
 "x": 334.573,
 "y": 382.535,
 "w": 214.864,
@@ -4671,7 +4671,7 @@
 "spans": 3
 },
 {
-"text": "used for evaluatingrangesimilarity queries, where the objective is",
+"text": "used for evaluating range similarity queries, where the objective is",
 "x": 53.798,
 "y": 375.296,
 "w": 239.097,
@@ -4689,7 +4689,7 @@
 "spans": 1
 },
 {
-"text": "to retrieve objects whose EMD toqdoes not exceed a given thresh-",
+"text": "to retrieve objects whose EMD to q does not exceed a given thresh-",
 "x": 53.798,
 "y": 364.835,
 "w": 239.099,
@@ -4725,7 +4725,7 @@
 "spans": 1
 },
 {
-"text": "camera. InACM Multimedia, pages 1093–1096, 2011.",
+"text": "camera. In ACM Multimedia, pages 1093–1096, 2011.",
 "x": 334.573,
 "y": 345.674,
 "w": 172.861,
@@ -4743,7 +4743,7 @@
 "spans": 1
 },
 {
-"text": "[22] Y. Rubner and C. Tomasi.Perceptual Metrics for Image Database",
+"text": "[22] Y. Rubner and C. Tomasi. Perceptual Metrics for Image Database",
 "x": 316.812,
 "y": 335.711,
 "w": 227.955,
@@ -4797,7 +4797,7 @@
 "spans": 1
 },
 {
-"text": "with applications to image databases. InICCV, pages 59–66, 1998.",
+"text": "with applications to image databases. In ICCV, pages 59–66, 1998.",
 "x": 334.573,
 "y": 307.816,
 "w": 213.62,
@@ -4824,7 +4824,7 @@
 "spans": 1
 },
 {
-"text": "as a metric for image retrieval.International Journal of Computer",
+"text": "as a metric for image retrieval. International Journal of Computer",
 "x": 334.573,
 "y": 288.887,
 "w": 210.137,
@@ -4842,7 +4842,7 @@
 "spans": 2
 },
 {
-"text": "8.ACKNOWLEDGMENT",
+"text": "8. ACKNOWLEDGMENT",
 "x": 53.798,
 "y": 275.902,
 "w": 145.863,
@@ -4869,7 +4869,7 @@
 "spans": 1
 },
 {
-"text": "distance using normal distributions.PVLDB, 5(3):205–216, 2011.",
+"text": "distance using normal distributions. PVLDB, 5(3):205–216, 2011.",
 "x": 334.573,
 "y": 260.991,
 "w": 209.715,
@@ -4905,7 +4905,7 @@
 "spans": 1
 },
 {
-"text": "with earth mover’s distance metric. InCVPR, pages 1873–1880,",
+"text": "with earth mover’s distance metric. In CVPR, pages 1873–1880,",
 "x": 334.573,
 "y": 242.062,
 "w": 204.519,
@@ -4950,7 +4950,7 @@
 "spans": 1
 },
 {
-"text": "distance in linear time. InCVPR, pages 1–8, 2008.",
+"text": "distance in linear time. In CVPR, pages 1–8, 2008.",
 "x": 334.573,
 "y": 214.167,
 "w": 161.154,
@@ -4968,7 +4968,7 @@
 "spans": 1
 },
 {
-"text": "9.REFERENCES",
+"text": "9. REFERENCES",
 "x": 53.798,
 "y": 194.939,
 "w": 101.295,
@@ -4986,7 +4986,7 @@
 "spans": 1
 },
 {
-"text": "[1] R. K. Ahuja, T. L. Magnanti, and J. B. Orlin.Network ﬂows: theory,",
+"text": "[1] R. K. Ahuja, T. L. Magnanti, and J. B. Orlin. Network ﬂows: theory,",
 "x": 57.783,
 "y": 186.271,
 "w": 231.063,
@@ -4995,7 +4995,7 @@
 "spans": 2
 },
 {
-"text": "similarity. InISMIR, pages 107–114, 2003.",
+"text": "similarity. In ISMIR, pages 107–114, 2003.",
 "x": 334.573,
 "y": 186.271,
 "w": 137.395,
@@ -5031,7 +5031,7 @@
 "spans": 1
 },
 {
-"text": "matching between spatial datasets under capacity constraints.ACM",
+"text": "matching between spatial datasets under capacity constraints. ACM",
 "x": 334.573,
 "y": 167.342,
 "w": 214.028,
@@ -5040,7 +5040,7 @@
 "spans": 2
 },
 {
-"text": "for earth-mover distance, with applications. InFOCS, pages",
+"text": "for earth-mover distance, with applications. In FOCS, pages",
 "x": 71.56,
 "y": 158.376,
 "w": 191.448,
@@ -5094,7 +5094,7 @@
 "spans": 1
 },
 {
-"text": "high-dimensional spaces. InSODA, pages 343–352, 2008.",
+"text": "high-dimensional spaces. In SODA, pages 343–352, 2008.",
 "x": 71.56,
 "y": 130.481,
 "w": 185.223,
@@ -5103,7 +5103,7 @@
 "spans": 3
 },
 {
-"text": "dimensionality reduction. InSIGMOD, pages 199–212, 2008.",
+"text": "dimensionality reduction. In SIGMOD, pages 199–212, 2008.",
 "x": 334.573,
 "y": 130.481,
 "w": 196.573,
@@ -5148,7 +5148,7 @@
 "spans": 1
 },
 {
-"text": "distance. InKDD, pages 636–644, 2011.",
+"text": "distance. In KDD, pages 636–644, 2011.",
 "x": 71.56,
 "y": 102.585,
 "w": 129.496,
@@ -5157,7 +5157,7 @@
 "spans": 3
 },
 {
-"text": "earth mover’s distance. InICDE, pages 1233–1236, 2012.",
+"text": "earth mover’s distance. In ICDE, pages 1233–1236, 2012.",
 "x": 334.573,
 "y": 102.585,
 "w": 184.594,
@@ -5211,7 +5211,7 @@
 "spans": 2
 },
 {
-"text": "distance.PVLDB, 3(1):758–769, 2010.",
+"text": "distance. PVLDB, 3(1):758–769, 2010.",
 "x": 334.573,
 "y": 74.69,
 "w": 124.189,

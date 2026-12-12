@@ -1,0 +1,265 @@
+﻿{
+"doc_name": "Attention Residuals",
+"structure": [
+{
+"title": "ATTENTION RESIDUALS",
+"start_index": 1,
+"end_index": 1,
+"node_id": ""
+},
+{
+"title": "Introduction",
+"start_index": 2,
+"end_index": 21,
+"node_id": "0001",
+"nodes": [
+{
+"title": "Motivation",
+"start_index": 3,
+"end_index": 21,
+"node_id": "0002"
+}
+]
+},
+{
+"title": "Training Deep Networks via Residuals",
+"start_index": 3,
+"end_index": 21,
+"node_id": "0003",
+"nodes": [
+{
+"title": "Attention Residuals: A Unified View of Time and Depth",
+"start_index": 3,
+"end_index": 21,
+"node_id": "0004"
+}
+]
+},
+{
+"title": "Full Attention Residuals",
+"start_index": 4,
+"end_index": 4,
+"node_id": "0005"
+},
+{
+"title": "[66] with normalization, yielding softmax attention over depth:",
+"start_index": 4,
+"end_index": 4,
+"node_id": "0006"
+},
+{
+"title": "Block Attention Residuals",
+"start_index": 4,
+"end_index": 4,
+"node_id": "0007"
+},
+{
+"title": "Infrastructure Design",
+"start_index": 5,
+"end_index": 5,
+"node_id": "0008"
+},
+{
+"title": "Training",
+"start_index": 6,
+"end_index": 21,
+"node_id": "0009",
+"nodes": [
+{
+"title": "Q ← [wl]l∈Bn",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0010"
+},
+{
+"title": "K, V ← [b0; . . . ; bn−1]",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0011"
+},
+{
+"title": "{o(1)l , m(1)l , ℓ(1)l }l∈Bn ← ATTNWITHSTATS(Q, K, V)",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0012"
+},
+{
+"title": "/* Phase 2: 5 i ← 0",
+"start_index": 7,
+"end_index": 21,
+"node_id": "0013"
+}
+]
+},
+{
+"title": "for l ∈ Bn do",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0014"
+},
+{
+"title": "i ← i + 1",
+"start_index": 7,
+"end_index": 7,
+"node_id": "0015"
+},
+{
+"title": "Inference",
+"start_index": 7,
+"end_index": 21,
+"node_id": "0016",
+"nodes": [
+{
+"title": "Experiments",
+"start_index": 8,
+"end_index": 21,
+"node_id": "0017"
+}
+]
+},
+{
+"title": "Scaling Laws",
+"start_index": 8,
+"end_index": 8,
+"node_id": "0018"
+},
+{
+"title": "Main Results",
+"start_index": 9,
+"end_index": 10,
+"node_id": "0019"
+},
+{
+"title": "Ablation Study",
+"start_index": 11,
+"end_index": 11,
+"node_id": "0020"
+},
+{
+"title": "Analysis",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0021"
+},
+{
+"title": "Optimal Architecture",
+"start_index": 12,
+"end_index": 12,
+"node_id": "0022"
+},
+{
+"title": "Analyzing Learned AttnRes Patterns",
+"start_index": 13,
+"end_index": 21,
+"node_id": "0023",
+"nodes": [
+{
+"title": "Discussions",
+"start_index": 14,
+"end_index": 21,
+"node_id": "0024"
+}
+]
+},
+{
+"title": "Sequence-Depth Duality",
+"start_index": 14,
+"end_index": 14,
+"node_id": "0025"
+},
+{
+"title": "Residual Connections as Structured Matrices",
+"start_index": 14,
+"end_index": 15,
+"node_id": "0026"
+},
+{
+"title": "Related Work",
+"start_index": 16,
+"end_index": 16,
+"node_id": "0027"
+},
+{
+"title": "Conclusion",
+"start_index": 16,
+"end_index": 16,
+"node_id": "0028"
+},
+{
+"title": "References",
+"start_index": 17,
+"end_index": 21,
+"node_id": "0029",
+"nodes": [
+{
+"title": ". 18653 / v1 / 2024 . findings - acl . 671. URL: https : / / aclanthology . org / 2024 . findings - acl.671/.",
+"start_index": 18,
+"end_index": 18,
+"node_id": "0030"
+},
+{
+"title": "[35] OpenAI et al. GPT-4 Technical Report. 2024. arXiv: 2303.08774 [cs.CL]. URL: https://arxiv.org/abs/ 2303.08774.",
+"start_index": 18,
+"end_index": 21,
+"node_id": "0031"
+}
+]
+},
+{
+"title": "[39] Reiner Pope et al. Efficiently Scaling Transformer Inference. 2022. arXiv: 2211.05102 [cs.LG].",
+"start_index": 18,
+"end_index": 18,
+"node_id": "0032"
+},
+{
+"title": "[40] Zhen Qin et al. HGRN2: Gated Linear RNNs with State Expansion. 2024. arXiv: 2404.07904 [cs.CL].",
+"start_index": 18,
+"end_index": 21,
+"node_id": "0033",
+"nodes": [
+{
+"title": "[51] Hugo Touvron et al. LLaMA: Open and Efficient Foundation Language Models. 2023. arXiv: 2302.13971 [cs.CL].",
+"start_index": 18,
+"end_index": 18,
+"node_id": "0034"
+},
+{
+"title": "[57] Guangxuan Xiao et al. “Efficient streaming language models with attention sinks”. In: arXiv:2309.17453 (2023).",
+"start_index": 19,
+"end_index": 19,
+"node_id": "0035"
+},
+{
+"title": "[66] Biao Zhang and Rico Sennrich. “Root mean square layer normalization”. In: Advances in NeurIPS 32 (2019).",
+"start_index": 19,
+"end_index": 21,
+"node_id": "0036"
+}
+]
+},
+{
+"title": "[67] Yifan Zhang et al. Deep Delta Learning. 2026. arXiv: 2601.00417 [cs.LG]. URL: https://arxiv.org/ abs/2601.00417.",
+"start_index": 19,
+"end_index": 19,
+"node_id": "0037"
+},
+{
+"title": "[72] Defa Zhu et al. Hyper-Connections. 2025. arXiv: 2409.19606 [cs.LG]. URL: https://arxiv.org/abs/ 2409.19606.",
+"start_index": 19,
+"end_index": 19,
+"node_id": "0038"
+},
+{
+"title": "Contributions",
+"start_index": 20,
+"end_index": 20,
+"node_id": "0039"
+},
+{
+"title": "Optimized Inference I/O for Full Attention Residuals",
+"start_index": 21,
+"end_index": 21,
+"node_id": "0040"
+}
+]
+}

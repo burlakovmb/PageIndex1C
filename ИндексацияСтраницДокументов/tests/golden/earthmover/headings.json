@@ -14,19 +14,19 @@
 },
 {
 "page": 1,
-"text": "1.INTRODUCTION",
+"text": "1. INTRODUCTION",
 "level": 1,
 "score": 100
 },
 {
 "page": 2,
-"text": "2.PRELIMINARIES",
+"text": "2. PRELIMINARIES",
 "level": 1,
 "score": 100
 },
 {
 "page": 6,
-"text": "3)). Thereby,emd",
+"text": "3)). Thereby, emd",
 "level": 3,
 "score": 64.285714285714285714285714286
 },
@@ -44,7 +44,7 @@
 },
 {
 "page": 6,
-"text": "4.3Sensitivity to Reﬁnement Order",
+"text": "4.3 Sensitivity to Reﬁnement Order",
 "level": 1,
 "score": 85.714285714285714285714285714
 },
@@ -56,19 +56,19 @@
 },
 {
 "page": 12,
-"text": "7.CONCLUSION",
+"text": "7. CONCLUSION",
 "level": 1,
 "score": 100
 },
 {
 "page": 12,
-"text": "8.ACKNOWLEDGMENT",
+"text": "8. ACKNOWLEDGMENT",
 "level": 1,
 "score": 100
 },
 {
 "page": 12,
-"text": "9.REFERENCES",
+"text": "9. REFERENCES",
 "level": 1,
 "score": 100
 }

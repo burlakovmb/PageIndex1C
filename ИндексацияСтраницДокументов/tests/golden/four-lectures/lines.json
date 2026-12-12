@@ -12,634 +12,283 @@
 "page": 1,
 "lines": [
 {
-"text": "T",
-"x": 434.88,
+"text": "Mads Tofte, March 1, 1989",
+"x": 403.2,
 "y": 673.2,
-"w": 0.008,
-"h": 0.12,
+"w": 138.361,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "h",
-"x": 468.267,
-"y": 673.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "F",
-"x": 369.24,
+"text": "Laboratory for Foundations of Computer Science",
+"x": 290.04,
 "y": 658.2,
-"w": 0.008,
-"h": 0.12,
+"w": 251.28,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "t",
-"x": 370.257,
+"text": "Department of Computer Science",
+"x": 370.56,
 "y": 643.32,
-"w": 0.005,
-"h": 0.12,
+"w": 170.76,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "y",
-"x": 488.447,
+"text": "Edinburgh University",
+"x": 431.4,
 "y": 628.32,
-"w": 0.006,
-"h": 0.12,
+"w": 110.04,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "F",
+"text": "Four Lectures on Standard ML",
 "x": 173.76,
 "y": 549.24,
-"w": 0.013,
-"h": 0.12,
+"w": 281.88,
+"h": 22.114,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "e",
-"x": 222.855,
+"text": "The following notes give an overview of Standard ML with emphasis placed",
+"x": 117.24,
 "y": 480,
-"w": 0.005,
-"h": 0.12,
+"w": 395.04,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 16
 },
 {
-"text": "v",
-"x": 264.485,
-"y": 480,
-"w": 0.006,
-"h": 0.12,
+"text": "on the Modules part of the language.",
+"x": 117.24,
+"y": 465,
+"w": 190.32,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "o",
-"x": 264.839,
-"y": 480,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 235.44,
+"text": "The notes are, to the best of my knowledge, faithful to \\The De",
+"x": 117.24,
 "y": 445.08,
-"w": 0.006,
-"h": 0.12,
+"w": 344.04,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 16
 },
 {
-"text": "y",
-"x": 275.889,
+"text": "nition of",
+"x": 467.76,
 "y": 445.08,
-"w": 0.006,
-"h": 0.12,
+"w": 44.52,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 2
 },
 {
-"text": "m",
-"x": 276.24,
-"y": 445.08,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "V",
-"x": 195.48,
+"text": "Standard ML, Version 2\"[1], as regards syntax, semantics and terminology.",
+"x": 117.24,
 "y": 430.2,
-"w": 0.009,
-"h": 0.12,
+"w": 395.28,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": ".",
-"x": 448.26,
-"y": 430.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 146.778,
+"text": "They have been written so as to be independent of any particular implemen-",
+"x": 117.239,
 "y": 415.2,
-"w": 0.005,
-"h": 0.12,
+"w": 395.279,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 20
 },
 {
-"text": "v",
-"x": 147.132,
-"y": 415.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 174.6,
-"y": 415.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 286.799,
-"y": 415.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 287.165,
-"y": 415.2,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 302.816,
-"y": 415.2,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 382.211,
-"y": 415.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "3",
-"x": 294.48,
+"text": "tation. The exercises in the",
+"x": 117.24,
 "y": 400.32,
-"w": 0.006,
-"h": 0.12,
+"w": 147,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "b",
-"x": 371.759,
+"text": "rst 3 lectures can be tackled without the use",
+"x": 275.76,
 "y": 400.32,
-"w": 0.006,
-"h": 0.12,
+"w": 236.279,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "e",
-"x": 372.125,
-"y": 400.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 130.8,
+"text": "of a machine, although having access to an implementation will no doubt be",
+"x": 117.24,
 "y": 385.32,
-"w": 0.006,
-"h": 0.12,
+"w": 394.92,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 17
 },
 {
-"text": "b",
-"x": 500.16,
-"y": 385.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 500.526,
-"y": 385.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
+"text": "bene cial. The project in Lecture 4 presupposes access to an implementation",
 "x": 117.24,
 "y": 370.44,
-"w": 0.006,
-"h": 0.12,
+"w": 395.399,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 16
 },
 {
-"text": "4",
-"x": 293.16,
-"y": 370.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 324.734,
+"text": "of the full language, including modules. (At present, the Edinburgh compiler",
+"x": 117.24,
 "y": 355.44,
-"w": 0.005,
-"h": 0.12,
+"w": 395.16,
+"h": 12.828,
+"size": 0.12,
+"spans": 15
+},
+{
+"text": "does not fall into this category; the author used the New Jersey Standard ML",
+"x": 117.241,
+"y": 340.56,
+"w": 394.92,
+"h": 12.828,
+"size": 0.12,
+"spans": 16
+},
+{
+"text": "compiler.)",
+"x": 117.241,
+"y": 325.56,
+"w": 51.6,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "e",
-"x": 103.714,
-"y": 297.72,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 104.888,
-"y": 297.72,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "L",
+"text": "Lecture 1 gives an introduction to ML aimed at the reader who is familiar with some",
 "x": 105.481,
 "y": 297.72,
-"w": 0.007,
-"h": 0.12,
+"w": 435.96,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 22
 },
 {
-"text": "1",
-"x": 146.4,
-"y": 297.72,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 274.22,
+"text": "programming language but does not know ML. Both the Core Language and the Modules",
+"x": 87.961,
 "y": 282.72,
-"w": 0.008,
-"h": 0.12,
+"w": 453.48,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 17
 },
 {
-"text": "v",
-"x": 107.053,
+"text": "are covered by way of example.",
+"x": 87.962,
 "y": 267.84,
-"w": 0.006,
-"h": 0.12,
+"w": 159.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "y",
-"x": 149.048,
-"y": 267.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 149.401,
-"y": 267.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 164.895,
-"y": 267.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 165.25,
-"y": 267.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 165.601,
-"y": 267.84,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 103.714,
-"y": 252.84,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 104.888,
-"y": 252.84,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "L",
+"text": "Lecture 2 discusses the use of ML modules in the development of large programs. A",
 "x": 105.481,
 "y": 252.84,
-"w": 0.007,
-"h": 0.12,
+"w": 435.961,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 21
 },
 {
-"text": "2",
-"x": 146.761,
-"y": 252.84,
-"w": 0.006,
-"h": 0.12,
+"text": "useful methodology for programming with functors, signatures and structures is presented.",
+"x": 87.962,
+"y": 237.96,
+"w": 453.24,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 13
 },
 {
-"text": "t",
-"x": 364.501,
-"y": 252.84,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "A",
-"x": 532.682,
-"y": 252.84,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 103.714,
-"y": 222.96,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 104.889,
-"y": 222.96,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "L",
+"text": "Lecture 3",
 "x": 105.481,
 "y": 222.96,
-"w": 0.007,
-"h": 0.12,
+"w": 47.64,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "3",
-"x": 147.121,
+"text": "gives a fairly detailed account of the static semantics of ML modules, for",
+"x": 159.361,
 "y": 222.96,
-"w": 0.006,
-"h": 0.12,
+"w": 382.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 17
 },
 {
-"text": "a",
-"x": 188.761,
-"y": 222.96,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 275.076,
-"y": 222.96,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 171.262,
+"text": "those who really want to understand the crucial notions of sharing and signature matching.",
+"x": 87.962,
 "y": 207.96,
-"w": 0.005,
-"h": 0.12,
+"w": 453.6,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 17
 },
 {
-"text": "w",
-"x": 171.962,
-"y": 207.96,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 103.714,
-"y": 193.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 104.888,
-"y": 193.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "L",
+"text": "Lecture 4 presents a one day project intended to give the student an opportunity of",
 "x": 105.481,
 "y": 193.08,
-"w": 0.007,
-"h": 0.12,
+"w": 436.08,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 26
 },
 {
-"text": "4",
-"x": 146.881,
-"y": 193.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 204.601,
-"y": 193.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 236.293,
-"y": 193.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 362.297,
-"y": 193.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 407.435,
-"y": 193.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 466.976,
-"y": 193.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 142.921,
+"text": "modifying a non-trivial piece of software using functors, signatures and structures.",
+"x": 87.961,
 "y": 178.08,
-"w": 0.006,
-"h": 0.12,
+"w": 421.92,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": "w",
-"x": 252.5,
-"y": 178.08,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "T",
-"x": 269.521,
+"text": "[1] R. Harper, R. Milner and M. Tofte: \\The De nition of Standard ML, Version 2\",",
+"x": 87.961,
 "y": 74.76,
-"w": 0.008,
-"h": 0.12,
+"w": 453.6,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 19
 },
 {
-"text": "V",
-"x": 484.081,
-"y": 74.76,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "F",
-"x": 269.761,
+"text": "(ECS{LFCS{88{62) Labroatory for Foundations of Computer Science, Dept. of Computer",
+"x": 87.961,
 "y": 59.76,
-"w": 0.008,
-"h": 0.12,
+"w": 453.48,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "y",
-"x": 131.448,
+"text": "Science, University of Edinburgh.",
+"x": 87.961,
 "y": 44.88,
-"w": 0.006,
-"h": 0.12,
+"w": 170.88,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 7
 }
 ]
 },
@@ -650,962 +299,746 @@
 "text": "1",
 "x": 55.08,
 "y": 671.16,
-"w": 0.01,
-"h": 0.12,
+"w": 9.84,
+"h": 21.054,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "a",
-"x": 146.04,
+"text": "ML at a Glance",
+"x": 84.72,
 "y": 671.16,
-"w": 0.01,
-"h": 0.12,
+"w": 137.04,
+"h": 21.054,
 "size": 0.12,
-"spans": 1
+"spans": 4
 },
 {
-"text": "a",
-"x": 480,
+"text": "from functions, and ML programmers do this",
+"x": 294.36,
+"y": 673.2,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "ML is an example of a func-",
+"x": 366.48,
 "y": 658.2,
-"w": 0.006,
-"h": 0.12,
+"w": 156.841,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "P",
-"x": 389.4,
+"text": "all the time.",
+"x": 294.36,
+"y": 658.2,
+"w": 64.44,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "tional language; PASCAL is an example of",
+"x": 294.36,
 "y": 643.32,
-"w": 0.008,
-"h": 0.12,
+"w": 228.961,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "e",
-"x": 100.688,
+"text": "Suppose we were to draw a map of the land-",
+"x": 55.08,
 "y": 641.64,
-"w": 0.005,
-"h": 0.12,
+"w": 229.08,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": "w",
-"x": 101.04,
-"y": 641.64,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 118.32,
-"y": 641.64,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 159.257,
-"y": 641.64,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 188.52,
-"y": 641.64,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
+"text": "a procedural language.",
 "x": 294.361,
 "y": 628.32,
-"w": 0.006,
-"h": 0.12,
+"w": 132.36,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 4
 },
 {
-"text": "e",
-"x": 55.462,
+"text": "scape of programming languages.",
+"x": 55.08,
 "y": 626.64,
-"w": 0.005,
-"h": 0.12,
+"w": 180.12,
+"h": 12.828,
+"size": 0.12,
+"spans": 5
+},
+{
+"text": "Where",
+"x": 250.439,
+"y": 626.64,
+"w": 33.36,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "a",
-"x": 517.44,
+"text": "LISP is also sometimes referred to as a",
+"x": 306.12,
 "y": 612.96,
-"w": 0.006,
-"h": 0.12,
+"w": 217.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "w",
+"text": "would ML",
 "x": 55.079,
 "y": 611.76,
-"w": 0.008,
-"h": 0.12,
+"w": 54.24,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "t",
-"x": 115.446,
+"text": "t in?",
+"x": 121.919,
 "y": 611.76,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ",",
-"x": 419.786,
-"y": 597.96,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 91.68,
-"y": 596.76,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 92.046,
-"y": 596.76,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 294.36,
-"y": 583.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 294.726,
-"y": 583.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "te",
-"x": 347.521,
-"y": 538.2,
-"w": 0.022,
-"h": 0.12,
+"w": 25.92,
+"h": 12.828,
 "size": 0.12,
 "spans": 2
 },
 {
-"text": "y",
-"x": 393.503,
+"text": "COBOL and ML could",
+"x": 159.359,
+"y": 611.76,
+"w": 124.68,
+"h": 12.828,
+"size": 0.12,
+"spans": 4
+},
+{
+"text": "functional language. In LISP, programs can",
+"x": 294.36,
+"y": 597.96,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "safely be put down far apart.",
+"x": 55.08,
+"y": 596.76,
+"w": 169.68,
+"h": 12.828,
+"size": 0.12,
+"spans": 8
+},
+{
+"text": "The in-",
+"x": 242.16,
+"y": 596.76,
+"w": 41.88,
+"h": 12.828,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "be treated as data, so that LISP programs",
+"x": 294.36,
+"y": 583.08,
+"w": 229.08,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "put/output facilities in COBOL operate on",
+"x": 55.08,
+"y": 581.88,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "directly can decompose and transform LISP",
+"x": 294.36,
+"y": 568.08,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "speci c kinds of input/output devices, for in-",
+"x": 55.079,
+"y": 566.88,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "programs. This is harder in ML. On the other",
+"x": 294.36,
+"y": 553.2,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "stance allowing the programmer to declare",
+"x": 55.08,
+"y": 552,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "hand, the type discipline of ML is extremely",
+"x": 294.361,
+"y": 538.2,
+"w": 228.961,
+"h": 12.828,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "index sequential",
+"x": 55.079,
+"y": 537,
+"w": 83.64,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "les.",
+"x": 150.479,
+"y": 537,
+"w": 16.32,
+"h": 12.828,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "ML just has the no-",
+"x": 176.159,
+"y": 537,
+"w": 107.88,
+"h": 12.828,
+"size": 0.12,
+"spans": 5
+},
+{
+"text": "helpful in detecting many of the mistakes that",
+"x": 294.36,
 "y": 523.2,
-"w": 0.006,
-"h": 0.12,
+"w": 228.961,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": ",",
-"x": 141.24,
+"text": "tion of streams, a stream being a sequence",
+"x": 55.079,
 "y": 522.12,
-"w": 0.003,
-"h": 0.12,
+"w": 228.6,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "a",
-"x": 148.679,
-"y": 522.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 197.52,
-"y": 522.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 229.32,
-"y": 522.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 387.601,
+"text": "pass unnoticed in a LISP program.",
+"x": 294.36,
 "y": 508.319,
-"w": 0.006,
-"h": 0.12,
+"w": 179.16,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "c",
-"x": 68.76,
+"text": "of characters, much like streams in UNIX or",
+"x": 55.08,
 "y": 507.12,
-"w": 0.005,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "h",
-"x": 127.342,
-"y": 507.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 128.04,
-"y": 507.12,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 159.253,
-"y": 507.12,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 305.777,
+"text": "Like ADA, ML has language constructs for",
+"x": 306.121,
 "y": 492.839,
-"w": 0.005,
-"h": 0.12,
+"w": 217.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "P",
-"x": 122.88,
+"text": "text",
+"x": 55.08,
 "y": 492.24,
-"w": 0.008,
-"h": 0.12,
+"w": 20.4,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "a",
-"x": 517.441,
+"text": "les in PASCAL. On the other hand,",
+"x": 87.96,
+"y": 492.24,
+"w": 195.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 8
+},
+{
+"text": "writing large programs. Roughly speaking, a",
+"x": 294.361,
 "y": 477.96,
-"w": 0.006,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "a",
-"x": 480.241,
+"text": "ML is extremely concise compared to the",
+"x": 55.08,
+"y": 477.24,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "structure in ML corresponds to a pack-",
+"x": 294.361,
 "y": 462.96,
-"w": 0.006,
-"h": 0.12,
+"w": 228.96,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "a",
-"x": 490.327,
-"y": 462.96,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "p",
-"x": 491.161,
-"y": 462.96,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
+"text": "verbose COBOL and ML is much better",
 "x": 55.08,
 "y": 462.36,
-"w": 0.006,
-"h": 0.12,
+"w": 228.841,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "h",
-"x": 217.463,
-"y": 462.36,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 218.161,
-"y": 462.36,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 253.081,
-"y": 462.36,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
+"text": "age in ADA; a signature corresponds to",
 "x": 294.361,
 "y": 448.08,
-"w": 0.007,
-"h": 0.12,
+"w": 228.96,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "a",
-"x": 371.4,
-"y": 448.08,
-"w": 0.006,
-"h": 0.12,
+"text": "suited for structuring data and algorithms",
+"x": 55.08,
+"y": 447.36,
+"w": 229.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "a",
+"text": "a package interface and a functor in",
 "x": 294.36,
 "y": 433.08,
-"w": 0.006,
-"h": 0.12,
+"w": 229.08,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "a",
-"x": 304.567,
-"y": 433.08,
-"w": 0.007,
-"h": 0.12,
+"text": "than COBOL is.",
+"x": 55.08,
+"y": 432.36,
+"w": 84.6,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "p",
-"x": 305.4,
-"y": 433.08,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 359.198,
-"y": 433.08,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 447.36,
-"y": 433.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 397.439,
+"text": "ML corresponds to a generic package in",
+"x": 294.36,
 "y": 418.199,
-"w": 0.006,
-"h": 0.12,
+"w": 229.08,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "a",
-"x": 458.886,
-"y": 418.199,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "p",
-"x": 459.72,
-"y": 418.199,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "P",
-"x": 180.6,
+"text": "ML is closer related to PASCAL. Like PAS-",
+"x": 66.72,
 "y": 416.16,
-"w": 0.008,
-"h": 0.12,
+"w": 217.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "e",
-"x": 233.057,
-"y": 416.16,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "P",
-"x": 257.76,
-"y": 416.16,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 329.054,
+"text": "ADA. However, ML admits structures (not",
+"x": 294.36,
 "y": 403.199,
-"w": 0.008,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "t",
-"x": 156.24,
+"text": "CAL, ML has data types and there is a type",
+"x": 55.08,
 "y": 401.16,
-"w": 0.005,
-"h": 0.12,
+"w": 228.721,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": "a",
-"x": 251.76,
-"y": 401.16,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "te",
-"x": 261.48,
-"y": 401.16,
-"w": 0.022,
-"h": 0.12,
-"size": 0.12,
-"spans": 2
-},
-{
-"text": "t",
-"x": 317.519,
+"text": "just types) as parameters to functors.",
+"x": 294.359,
 "y": 388.319,
-"w": 0.005,
-"h": 0.12,
+"w": 192.481,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "k",
-"x": 54.382,
-"y": 386.16,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "c",
+"text": "checker which checks the validity of programs",
 "x": 55.08,
 "y": 386.16,
-"w": 0.005,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 15
 },
 {
-"text": "h",
-"x": 94.944,
-"y": 386.16,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "c",
-"x": 127.92,
-"y": 386.16,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 181.833,
-"y": 386.16,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 182.76,
-"y": 386.16,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
+"text": "before they are run.",
 "x": 55.08,
 "y": 371.28,
-"w": 0.006,
-"h": 0.12,
+"w": 110.4,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "P",
-"x": 211.44,
+"text": "Both PASCAL and",
+"x": 179.52,
 "y": 371.28,
-"w": 0.008,
-"h": 0.12,
+"w": 104.4,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 4
 },
 {
-"text": "w",
-"x": 78.142,
+"text": "ML follow the tradition of ALGOL in that",
+"x": 55.08,
 "y": 356.28,
-"w": 0.008,
-"h": 0.12,
+"w": 228.841,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "1.1",
+"x": 294.359,
+"y": 350.639,
+"w": 21.12,
+"h": 17.969,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "v",
+"text": "An ML session",
+"x": 332.039,
+"y": 350.639,
+"w": 107.16,
+"h": 17.969,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "variables can have local scope which is de-",
 "x": 55.079,
 "y": 341.4,
-"w": 0.006,
-"h": 0.12,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": "e",
-"x": 127.698,
-"y": 341.4,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 128.052,
-"y": 341.4,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 186.741,
-"y": 341.4,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "h",
-"x": 219.383,
-"y": 341.4,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 402.528,
+"text": "An ML session is an interactive dialogue be-",
+"x": 294.359,
 "y": 326.999,
-"w": 0.005,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "b",
-"x": 507.359,
-"y": 326.999,
-"w": 0.006,
-"h": 0.12,
+"text": "termined statically from the source program.",
+"x": 55.08,
+"y": 326.4,
+"w": 229.08,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "w",
-"x": 294.003,
-"y": 312.119,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
+"text": "tween the ML system and the user. You type",
 "x": 294.359,
 "y": 312.119,
-"w": 0.005,
-"h": 0.12,
+"w": 228.841,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 14
 },
 {
-"text": "Y",
-"x": 477.359,
-"y": 312.119,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "te",
-"x": 500.879,
-"y": 312.119,
-"w": 0.022,
-"h": 0.12,
-"size": 0.12,
-"spans": 2
-},
-{
-"text": "w",
-"x": 54.735,
+"text": "However, PASCAL and ML are radically dif-",
+"x": 55.08,
 "y": 311.52,
-"w": 0.008,
-"h": 0.12,
+"w": 229.08,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "P",
-"x": 105.24,
-"y": 311.52,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
+"text": "a program in the form of one or more dec-",
 "x": 294.359,
 "y": 297.119,
-"w": 0.006,
-"h": 0.12,
+"w": 229.08,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "t",
-"x": 54.745,
+"text": "ferent in how algorithms are expressed.",
+"x": 55.08,
 "y": 296.52,
-"w": 0.005,
-"h": 0.12,
+"w": 207.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "w",
-"x": 104.652,
+"text": "In",
+"x": 273.239,
 "y": 296.52,
-"w": 0.008,
-"h": 0.12,
+"w": 10.68,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "y",
-"x": 425.285,
+"text": "larations",
+"x": 294.359,
 "y": 282.24,
-"w": 0.006,
-"h": 0.12,
+"w": 58.2,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 2
 },
 {
-"text": "b",
-"x": 425.638,
+"text": "(terminated by semicolon) and",
+"x": 358.918,
 "y": 282.24,
-"w": 0.006,
-"h": 0.12,
+"w": 164.4,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "P",
+"text": "PASCAL, as in many other languages, a vari-",
 "x": 55.079,
 "y": 281.64,
-"w": 0.008,
-"h": 0.12,
+"w": 229.08,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "y",
-"x": 134.542,
-"y": 281.64,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 251.88,
-"y": 281.64,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 260.88,
-"y": 281.64,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 437.165,
+"text": "the system responds either by accepting the",
+"x": 294.358,
 "y": 267.24,
-"w": 0.006,
-"h": 0.12,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "b",
-"x": 437.518,
-"y": 267.24,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 102.12,
+"text": "able can be updated (using :=). Algorithms",
+"x": 55.08,
 "y": 266.64,
-"w": 0.006,
-"h": 0.12,
+"w": 229.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "e",
-"x": 102.486,
-"y": 266.64,
-"w": 0.005,
-"h": 0.12,
+"text": "declarations or, in case the program is ill-",
+"x": 294.358,
+"y": 252.36,
+"w": 229.32,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "y",
-"x": 336.605,
+"text": "are often expressed as iterated sequences of",
+"x": 55.079,
+"y": 251.76,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "formed, by printing an error message.",
+"x": 294.359,
 "y": 237.36,
-"w": 0.006,
-"h": 0.12,
+"w": 192.6,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "b",
-"x": 336.959,
-"y": 237.36,
-"w": 0.006,
-"h": 0.12,
+"text": "statements (using while loops, for instance),",
+"x": 55.079,
+"y": 236.76,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "o",
-"x": 305.167,
-"y": 221.999,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "T",
+"text": "To give a concrete idea about what ML",
 "x": 306.118,
 "y": 221.999,
-"w": 0.008,
-"h": 0.12,
+"w": 217.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "e",
-"x": 325.094,
-"y": 221.999,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 351.599,
-"y": 221.999,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 233.205,
+"text": "where the e ect of executing one statement",
+"x": 55.079,
 "y": 221.88,
-"w": 0.005,
-"h": 0.12,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "e",
-"x": 402.727,
+"text": "programs look like, we shall work through",
+"x": 294.358,
 "y": 206.999,
-"w": 0.005,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "w",
-"x": 403.079,
-"y": 206.999,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 452.158,
-"y": 206.999,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "c",
-"x": 84.839,
+"text": "is to change the underlying store.",
+"x": 55.079,
 "y": 206.88,
-"w": 0.005,
-"h": 0.12,
+"w": 180.361,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "In ML,",
+"x": 246.24,
+"y": 206.88,
+"w": 37.68,
+"h": 12.828,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "statements are replaced by expressions; the",
+"x": 55.08,
+"y": 192,
+"w": 228.839,
+"h": 13.51,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "the following example.",
+"x": 294.358,
+"y": 192.119,
+"w": 118.44,
+"h": 12.828,
+"size": 0.12,
+"spans": 4
+},
+{
+"text": "Consider the prob-",
+"x": 423.358,
+"y": 192.119,
+"w": 99.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "heap",
+"x": 495.358,
+"y": 177.119,
+"w": 28.08,
+"h": 13.51,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "y",
-"x": 176.166,
-"y": 192,
-"w": 0.006,
-"h": 0.12,
+"text": "lem",
+"x": 294.358,
+"y": 177.119,
+"w": 18.36,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "b",
-"x": 176.519,
-"y": 192,
-"w": 0.006,
-"h": 0.12,
+"text": "of",
+"x": 322.558,
+"y": 177.119,
+"w": 9.48,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": ";",
-"x": 261.479,
-"y": 192,
-"w": 0.003,
-"h": 0.12,
+"text": "implementing",
+"x": 341.998,
+"y": 177.119,
+"w": 69.6,
+"h": 12.828,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "heaps.",
+"x": 421.198,
+"y": 177.119,
+"w": 31.8,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
@@ -1613,269 +1046,215 @@
 "text": "A",
 "x": 476.518,
 "y": 177.119,
-"w": 0.009,
-"h": 0.12,
+"w": 8.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "a",
+"text": "e ect of evaluating an expression is to pro-",
+"x": 55.08,
+"y": 177,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "items,",
+"x": 411.478,
+"y": 162.24,
+"w": 35.04,
+"h": 13.51,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "is",
+"x": 294.358,
+"y": 162.24,
+"w": 7.92,
+"h": 12.828,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "a binary tree",
 "x": 310.558,
 "y": 162.24,
-"w": 0.006,
-"h": 0.12,
+"w": 74.76,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": ",",
-"x": 443.278,
+"text": "of",
+"x": 393.718,
 "y": 162.24,
-"w": 0.003,
-"h": 0.12,
+"w": 9.48,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "a",
-"x": 85.08,
+"text": "for",
+"x": 455.878,
+"y": 162.24,
+"w": 14.04,
+"h": 12.828,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "example:",
+"x": 478.078,
+"y": 162.24,
+"w": 45.24,
+"h": 12.828,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "duce a value.",
+"x": 55.08,
 "y": 162.12,
-"w": 0.006,
-"h": 0.12,
+"w": 72,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 4
 },
 {
-"text": "v",
-"x": 97.44,
+"text": "Moreover, variables cannot",
+"x": 140.28,
 "y": 162.12,
-"w": 0.006,
-"h": 0.12,
+"w": 143.64,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "v",
-"x": 139.952,
-"y": 162.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 198.24,
-"y": 162.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
+"text": "be updated; references are special values",
 "x": 55.08,
 "y": 147.12,
-"w": 0.006,
-"h": 0.12,
+"w": 228.84,
+"h": 13.51,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "e",
-"x": 55.446,
-"y": 147.12,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 252.96,
-"y": 147.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 102.36,
+"text": "that can be updated, and as all other values",
+"x": 55.08,
 "y": 132.12,
-"w": 0.006,
-"h": 0.12,
+"w": 228.839,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "e",
-"x": 102.726,
-"y": 132.12,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 252.959,
-"y": 132.12,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "7",
+"text": "7@@",
 "x": 391.8,
 "y": 122.64,
-"w": 0.006,
-"h": 0.12,
+"w": 25.56,
+"h": 30.207,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "b",
-"x": 106.92,
+"text": "they can be bound to identi ers, but only",
+"x": 55.08,
 "y": 117.24,
-"w": 0.006,
-"h": 0.12,
+"w": 228.959,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "e",
-"x": 107.286,
-"y": 117.24,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 124.799,
-"y": 117.24,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "@",
-"x": 397.56,
-"y": 116.52,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "@",
-"x": 407.4,
-"y": 106.68,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 132.12,
+"text": "rarely are the values one binds to variables",
+"x": 55.08,
 "y": 102.24,
-"w": 0.006,
-"h": 0.12,
+"w": 229.08,
+"h": 12.828,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "11",
+"x": 360.48,
+"y": 94.32,
+"w": 11.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "v",
-"x": 239.4,
-"y": 102.24,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "9",
+"text": "9@@",
 "x": 420.12,
 "y": 94.32,
-"w": 0.006,
-"h": 0.12,
+"w": 25.56,
+"h": 30.206,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "@",
-"x": 425.88,
-"y": 88.2,
-"w": 0.01,
-"h": 0.12,
+"text": "references. Iteration is expressed using recur-",
+"x": 55.08,
+"y": 87.36,
+"w": 228.841,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "@",
-"x": 435.72,
-"y": 78.36,
-"w": 0.01,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 54.734,
+"text": "sive functions instead of loops. In ML, func-",
+"x": 55.08,
 "y": 72.36,
-"w": 0.005,
-"h": 0.12,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "17",
+"x": 388.8,
+"y": 66,
+"w": 11.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "v",
-"x": 105.48,
-"y": 57.48,
-"w": 0.006,
-"h": 0.12,
+"text": "15",
+"x": 445.56,
+"y": 66,
+"w": 11.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "h",
-"x": 141.143,
+"text": "tions are values which can be passed as ar-",
+"x": 55.08,
 "y": 57.48,
-"w": 0.006,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "b",
-"x": 198.72,
-"y": 57.48,
-"w": 0.006,
-"h": 0.12,
+"text": "guments to functions and returned as results",
+"x": 55.08,
+"y": 42.48,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 199.086,
-"y": 57.48,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
 "text": "1",
 "x": 286.2,
 "y": 12.6,
-"w": 0.006,
-"h": 0.12,
+"w": 5.88,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 }
@@ -1885,1307 +1264,542 @@
 "page": 27,
 "lines": [
 {
-"text": "F",
+"text": "3.10",
+"x": 294.36,
+"y": 673.2,
+"w": 29.4,
+"h": 17.969,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "Functors with Arguments",
 "x": 340.2,
 "y": 673.2,
-"w": 0.01,
-"h": 0.12,
+"w": 183,
+"h": 17.969,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "=",
-"x": 187.92,
+"text": "structure MyPervasives =",
+"x": 55.08,
 "y": 657.72,
-"w": 0.006,
-"h": 0.12,
+"w": 138.96,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "n",
-"x": 91.92,
-"y": 641.04,
-"w": 0.005,
-"h": 0.12,
+"text": "structn1",
+"x": 55.08,
+"y": 642.84,
+"w": 46.2,
+"h": 13.496,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "1",
-"x": 97.08,
-"y": 641.04,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 425.28,
+"text": "signature SymSig(m1;s1) =",
+"x": 294.36,
 "y": 634.08,
-"w": 0.006,
-"h": 0.12,
+"w": 137.04,
+"h": 15.316,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "(",
-"x": 392.04,
-"y": 631.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 395.28,
-"y": 631.2,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 402.719,
-"y": 631.2,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 147.12,
+"text": "datatype numt1 = NUM of int",
+"x": 58.92,
 "y": 627.84,
-"w": 0.006,
-"h": 0.12,
+"w": 160.2,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "t",
-"x": 135.36,
-"y": 626.04,
-"w": 0.003,
-"h": 0.12,
+"text": "sigm1",
+"x": 294.36,
+"y": 618.72,
+"w": 30.12,
+"h": 14.816,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "1",
-"x": 138.36,
-"y": 626.04,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 312.839,
-"y": 615.6,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 320.279,
-"y": 615.6,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ".",
+"text": ". . .",
 "x": 58.92,
 "y": 612.96,
-"w": 0.003,
-"h": 0.12,
+"w": 13.8,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "eqtype syms1",
+"x": 298.319,
+"y": 603.84,
+"w": 69.84,
+"h": 15.315,
+"size": 0.12,
+"spans": 4
+},
+{
+"text": "end",
+"x": 55.081,
+"y": 597.96,
+"w": 18.36,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": ".",
-"x": 64.2,
-"y": 612.96,
-"w": 0.003,
-"h": 0.12,
+"text": "end",
+"x": 294.36,
+"y": 588.84,
+"w": 18.36,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": ".",
-"x": 69.481,
-"y": 612.96,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "s",
-"x": 359.999,
-"y": 600.96,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 363.96,
-"y": 600.96,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 147.24,
-"y": 573.24,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 166.32,
+"text": "functor StackFct0() =(m2)",
+"x": 55.081,
 "y": 568.08,
-"w": 0.009,
-"h": 0.12,
+"w": 138.359,
+"h": 18.264,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "(",
-"x": 175.32,
-"y": 566.16,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 178.56,
-"y": 566.16,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "(",
-"x": 380.639,
+"text": "functor SymDir(Sym: SymSig) =(m2;s2)",
+"x": 294.36,
 "y": 558.96,
-"w": 0.006,
-"h": 0.12,
+"w": 209.4,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
+"spans": 13
 },
 {
-"text": ":",
-"x": 408.599,
-"y": 558.96,
-"w": 0.006,
-"h": 0.12,
+"text": "structm2",
+"x": 55.08,
+"y": 553.08,
+"w": 48.48,
+"h": 13.496,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": ")",
-"x": 455.999,
-"y": 558.96,
-"w": 0.006,
-"h": 0.12,
+"text": "structm2",
+"x": 294.359,
+"y": 544.08,
+"w": 48.6,
+"h": 13.496,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "=",
-"x": 465.959,
-"y": 558.96,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "(",
-"x": 475.079,
-"y": 557.16,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 478.319,
-"y": 557.16,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "2",
-"x": 485.759,
-"y": 557.16,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 91.92,
-"y": 551.28,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "2",
-"x": 99.36,
-"y": 551.28,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 331.319,
-"y": 542.28,
-"w": 0.007,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "2",
-"x": 338.759,
-"y": 542.28,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 167.64,
+"text": "structure MyPern1 = MyPervasives",
+"x": 58.92,
 "y": 538.2,
-"w": 0.006,
-"h": 0.12,
+"w": 188.52,
+"h": 15.316,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "n",
-"x": 153.96,
-"y": 535.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 159.12,
-"y": 535.32,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 379.799,
+"text": "datatype dirs2 = DIR of",
+"x": 298.319,
 "y": 529.08,
-"w": 0.006,
-"h": 0.12,
+"w": 129.48,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "s",
-"x": 367.199,
-"y": 527.28,
-"w": 0.004,
-"h": 0.12,
+"text": "type stackt1 list ref",
+"x": 58.92,
+"y": 523.2,
+"w": 87,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
-},
-{
-"text": "2",
-"x": 371.159,
-"y": 527.28,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
 "text": "=",
 "x": 152.04,
 "y": 523.2,
-"w": 0.006,
-"h": 0.12,
+"w": 6.12,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "t",
-"x": 114.12,
-"y": 521.4,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 117.12,
-"y": 521.4,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "r",
-"x": 136.2,
-"y": 521.4,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 403.679,
+"text": "Sym : sym->int",
+"x": 379.799,
 "y": 514.2,
-"w": 0.003,
-"h": 0.12,
+"w": 75.48,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": ":",
-"x": 123.84,
+"text": "MyPer : num list ref",
+"x": 87.48,
 "y": 508.32,
-"w": 0.003,
-"h": 0.12,
+"w": 100.44,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "r",
-"x": 174.6,
-"y": 508.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ".",
-"x": 357.479,
+"text": "fun update . . .",
+"x": 298.319,
 "y": 499.2,
-"w": 0.003,
-"h": 0.12,
+"w": 72.96,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": ".",
-"x": 362.759,
-"y": 499.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ".",
-"x": 368.039,
-"y": 499.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 138,
+"text": "val datat1 list ref :stack = ref [ ]",
+"x": 58.92,
 "y": 493.32,
-"w": 0.006,
-"h": 0.12,
+"w": 160.2,
+"h": 14.236,
+"size": 0.12,
+"spans": 14
+},
+{
+"text": "end",
+"x": 294.359,
+"y": 484.32,
+"w": 18.36,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "=",
-"x": 173.4,
-"y": 493.32,
-"w": 0.006,
-"h": 0.12,
+"text": "end",
+"x": 55.08,
+"y": 478.44,
+"w": 18.36,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "r",
-"x": 183.48,
-"y": 493.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "[",
-"x": 200.76,
-"y": 493.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "]",
-"x": 213,
-"y": 493.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 104.04,
-"y": 491.52,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 107.04,
-"y": 491.52,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "r",
-"x": 126,
-"y": 491.52,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 218.16,
-"y": 453.72,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0n",
-"x": 149.16,
-"y": 453.72,
-"w": 0.005,
-"h": 8.28,
-"size": 0.12,
-"spans": 2
-},
-{
-"text": "=",
-"x": 162.96,
+"text": "structure Stack10n8 = StackFct0()",
+"x": 55.08,
 "y": 448.56,
-"w": 0.006,
-"h": 0.12,
+"w": 178.2,
+"h": 19.344,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "8",
-"x": 154.32,
-"y": 445.56,
-"w": 0.004,
-"h": 0.12,
+"text": "structure Stack20n9 = StackFct0()",
+"x": 55.08,
+"y": 418.68,
+"w": 178.2,
+"h": 19.224,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "0",
-"x": 218.16,
-"y": 423.72,
-"w": 0.002,
-"h": 0.12,
+"text": "When decorating the body of a functor which",
+"x": 294.36,
+"y": 421.32,
+"w": 228.839,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "0n",
-"x": 149.16,
-"y": 423.72,
-"w": 0.005,
-"h": 8.16,
+"text": "has an argument, we assume that we have a",
+"x": 294.359,
+"y": 406.32,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 14
+},
+{
+"text": "structure (by the name of the formal param-",
+"x": 294.359,
+"y": 391.44,
+"w": 229.08,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "eter) which precisely matches the parameter",
+"x": 294.359,
+"y": 376.44,
+"w": 228.96,
+"h": 13.164,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "signature. We assume neither more compo-",
+"x": 294.359,
+"y": 361.56,
+"w": 229.08,
+"h": 12.828,
+"size": 0.12,
+"spans": 8
+},
+{
+"text": "Notice that external names are not genera-",
+"x": 55.08,
+"y": 360.84,
+"w": 228.841,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "nents nor more sharing than is speci ed in",
+"x": 294.359,
+"y": 346.56,
+"w": 229.08,
+"h": 12.828,
+"size": 0.12,
+"spans": 11
+},
+{
+"text": "tive; they are left unchanged when the func-",
+"x": 55.08,
+"y": 345.96,
+"w": 228.84,
+"h": 12.828,
+"size": 0.12,
+"spans": 10
+},
+{
+"text": "the signature, for we want the functor to be",
+"x": 294.359,
+"y": 331.68,
+"w": 228.96,
+"h": 12.828,
+"size": 0.12,
+"spans": 13
+},
+{
+"text": "tor is applied.",
+"x": 55.08,
+"y": 330.96,
+"w": 71.04,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "applicable to all actual argument structures",
+"x": 294.359,
+"y": 316.68,
+"w": 228.72,
+"h": 12.828,
+"size": 0.12,
+"spans": 7
+},
+{
+"text": "Exercise 22",
+"x": 55.08,
+"y": 310.08,
+"w": 66.6,
+"h": 13.613,
 "size": 0.12,
 "spans": 2
 },
 {
-"text": "b",
-"x": 403.56,
-"y": 421.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "o",
-"x": 403.926,
-"y": 421.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 444.96,
-"y": 421.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "h",
-"x": 493.343,
-"y": 421.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 162.96,
-"y": 418.68,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "9",
-"x": 154.32,
-"y": 415.68,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 387.967,
-"y": 406.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 388.319,
-"y": 406.32,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 472.087,
-"y": 406.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 472.439,
-"y": 406.32,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 489.377,
-"y": 406.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 489.731,
-"y": 406.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "a",
-"x": 517.439,
-"y": 406.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 344.17,
-"y": 391.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "h",
-"x": 322.703,
-"y": 376.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 356.53,
-"y": 376.44,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 351.611,
-"y": 361.56,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "W",
-"x": 352.559,
-"y": 361.56,
-"w": 0.012,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 387.607,
-"y": 331.68,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 387.959,
-"y": 331.68,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 405.019,
-"y": 331.68,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 405.719,
-"y": 331.68,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 511.319,
-"y": 331.68,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 511.685,
-"y": 331.68,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 418.843,
-"y": 316.68,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "h",
-"x": 134.787,
+"text": "Which of the following shar-",
+"x": 135.12,
 "y": 310.08,
-"w": 0.006,
-"h": 0.12,
+"w": 148.8,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "h",
-"x": 319.464,
+"text": "that match the formal parameter signature.",
+"x": 294.359,
 "y": 301.8,
-"w": 0.006,
-"h": 0.12,
+"w": 223.8,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 7
 },
 {
-"text": "e",
-"x": 344.663,
+"text": "ing equations hold?",
+"x": 55.08,
+"y": 295.08,
+"w": 99.6,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "In the above example we simply assume",
+"x": 306.119,
 "y": 286.08,
-"w": 0.005,
-"h": 0.12,
+"w": 217.081,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "v",
-"x": 345.017,
-"y": 286.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "o",
-"x": 345.371,
-"y": 286.08,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 427.687,
-"y": 286.08,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 428.039,
-"y": 286.08,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 89.88,
-"y": 285.24,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 141.48,
-"y": 285.24,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 96.6,
+"text": "Stack10 = Stack20;",
+"x": 55.08,
 "y": 280.2,
-"w": 0.006,
-"h": 0.12,
+"w": 92.4,
+"h": 16.953,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": ";",
-"x": 144.24,
-"y": 280.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 433.559,
+"text": "that the name of Sym",
+"x": 294.359,
 "y": 271.08,
-"w": 0.01,
-"h": 0.12,
+"w": 119.16,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 5
 },
 {
-"text": "1",
-"x": 443.759,
+"text": "is m1 and that the",
+"x": 419.999,
 "y": 271.08,
-"w": 0.006,
-"h": 0.12,
+"w": 103.2,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "0",
-"x": 89.88,
-"y": 270.36,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 183.12,
-"y": 270.36,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 94.68,
+"text": "Stack10 : MyPer = Stack20 : MyPer;",
+"x": 55.08,
 "y": 265.2,
-"w": 0.003,
-"h": 0.12,
+"w": 176.88,
+"h": 17.073,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "=",
-"x": 138.24,
-"y": 265.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 187.8,
-"y": 265.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ";",
-"x": 228.72,
-"y": 265.2,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 362.999,
+"text": "name of Sym:sym is s1 (as those names are",
+"x": 294.359,
 "y": 256.2,
-"w": 0.003,
-"h": 0.12,
+"w": 228.96,
+"h": 13.164,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "s",
-"x": 404.279,
-"y": 256.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 409.799,
-"y": 256.2,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 118.32,
-"y": 255.36,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "0",
-"x": 202.56,
-"y": 255.36,
-"w": 0.002,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ":",
-"x": 123.12,
+"text": "type Stack10 : stack = Stack20 : stack.",
+"x": 55.08,
 "y": 250.32,
-"w": 0.003,
-"h": 0.12,
+"w": 186.24,
+"h": 16.953,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "=",
-"x": 157.68,
-"y": 250.32,
-"w": 0.006,
-"h": 0.12,
+"text": "not used of free structures elsewhere; in gen-",
+"x": 294.359,
+"y": 241.2,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": ":",
-"x": 207.36,
-"y": 250.32,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ".",
-"x": 238.08,
-"y": 250.32,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "t",
-"x": 343.344,
+"text": "eral, one might have to rename some of the",
+"x": 294.358,
 "y": 226.32,
-"w": 0.005,
-"h": 0.12,
+"w": 228.84,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 12
 },
 {
-"text": "e",
-"x": 377.297,
-"y": 226.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 377.65,
-"y": 226.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
+"text": "bound names.",
 "x": 294.358,
 "y": 211.32,
-"w": 0.006,
-"h": 0.12,
+"w": 72.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "m",
-"x": 447.118,
+"text": "Having used m1 and s1 we",
+"x": 377.278,
 "y": 211.32,
-"w": 0.01,
-"h": 0.12,
+"w": 145.92,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 10
 },
 {
-"text": "1",
-"x": 457.318,
-"y": 211.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "s",
-"x": 493.078,
-"y": 211.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 498.598,
-"y": 211.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 509.646,
-"y": 211.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 509.998,
-"y": 211.32,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "m",
-"x": 483.838,
+"text": "simply start generating names from m2 and",
+"x": 294.358,
 "y": 196.44,
-"w": 0.01,
-"h": 0.12,
+"w": 228.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "2",
-"x": 494.038,
-"y": 196.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "s",
+"text": "s2 in the body.",
 "x": 294.358,
 "y": 181.44,
-"w": 0.006,
-"h": 0.12,
+"w": 77.16,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 8
 },
 {
-"text": "2",
-"x": 299.878,
-"y": 181.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ".",
-"x": 343.342,
-"y": 181.44,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "b",
-"x": 343.558,
-"y": 181.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "o",
-"x": 343.924,
-"y": 181.44,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "A",
-"x": 353.64,
+"text": "structure Actualn1 =",
+"x": 294.36,
 "y": 132.72,
-"w": 0.009,
-"h": 0.12,
+"w": 113.04,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
+"spans": 6
 },
 {
-"text": "=",
-"x": 401.28,
-"y": 132.72,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "n",
-"x": 387.48,
-"y": 130.92,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "1",
-"x": 392.64,
-"y": 130.92,
-"w": 0.004,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "=",
-"x": 411.12,
+"text": "struct type symstring = string",
+"x": 294.36,
 "y": 117.72,
-"w": 0.006,
-"h": 0.12,
+"w": 155.88,
+"h": 14.746,
+"size": 0.12,
+"spans": 6
+},
+{
+"text": "end",
+"x": 294.36,
+"y": 102.84,
+"w": 18.36,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "R",
-"x": 353.64,
+"text": "structure Resultn2 = SymDir(Actual)",
+"x": 294.36,
 "y": 72.84,
-"w": 0.009,
-"h": 0.12,
+"w": 199.559,
+"h": 14.236,
 "size": 0.12,
-"spans": 1
+"spans": 11
 },
 {
-"text": "=",
-"x": 399.839,
-"y": 72.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "(",
-"x": 449.159,
-"y": 72.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "A",
-"x": 455.279,
-"y": 72.84,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ")",
-"x": 487.799,
-"y": 72.84,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "n",
-"x": 386.039,
-"y": 71.04,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "2",
-"x": 391.2,
-"y": 71.04,
-"w": 0.004,
-"h": 0.12,
+"text": "26",
+"x": 283.32,
+"y": 12.6,
+"w": 11.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 }
@@ -3195,254 +1809,227 @@
 "page": 53,
 "lines": [
 {
-"text": "v",
-"x": 221.646,
-"y": 629.28,
-"w": 0.006,
-"h": 0.12,
+"text": "Appendix B: Files",
+"x": 87.96,
+"y": 671.16,
+"w": 125.04,
+"h": 15.676,
 "size": 0.12,
-"spans": 1
+"spans": 4
 },
 {
-"text": "a",
-"x": 222,
+"text": "The following",
+"x": 105.48,
 "y": 629.28,
-"w": 0.006,
-"h": 0.12,
+"w": 69.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "V",
+"text": "les are available in the directory /usr/cheops/mads/course",
+"x": 185.52,
+"y": 629.28,
+"w": 308.881,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "Version 1 (as included in Appendix A).",
 "x": 196.56,
 "y": 604.44,
-"w": 0.009,
-"h": 0.12,
+"w": 201.121,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "1",
-"x": 238.321,
+"text": "interp1.sml",
+"x": 117.241,
 "y": 604.44,
-"w": 0.006,
-"h": 0.12,
+"w": 67.32,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "v",
-"x": 340.68,
+"text": "The other versions.",
+"x": 285.96,
 "y": 579.48,
-"w": 0.006,
-"h": 0.12,
+"w": 98.28,
+"h": 12.828,
+"size": 0.12,
+"spans": 4
+},
+{
+"text": "interp2.sml",
+"x": 117.24,
+"y": 579.48,
+"w": 67.32,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "V",
-"x": 409.08,
+"text": "interp4.sml",
+"x": 206.64,
+"y": 579.48,
+"w": 67.32,
+"h": 12.24,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "the structure declarations needed to build Version 1.",
+"x": 190.44,
 "y": 554.64,
-"w": 0.009,
-"h": 0.12,
+"w": 269.4,
+"h": 12.828,
+"size": 0.12,
+"spans": 9
+},
+{
+"text": "build1.sml",
+"x": 117.24,
+"y": 554.64,
+"w": 61.2,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "v",
-"x": 392.041,
+"text": "Similarly for the other versions.",
+"x": 273.72,
 "y": 529.68,
-"w": 0.006,
-"h": 0.12,
+"w": 161.881,
+"h": 12.828,
+"size": 0.12,
+"spans": 6
+},
+{
+"text": "build2.sml",
+"x": 117.24,
+"y": 529.68,
+"w": 61.2,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "o",
-"x": 104.529,
-"y": 479.88,
-"w": 0.006,
-"h": 0.12,
+"text": "build4.sml",
+"x": 200.52,
+"y": 529.68,
+"w": 61.2,
+"h": 12.24,
 "size": 0.12,
 "spans": 1
 },
 {
-"text": "T",
+"text": "The parser functor.",
+"x": 190.441,
+"y": 504.84,
+"w": 99.24,
+"h": 12.828,
+"size": 0.12,
+"spans": 3
+},
+{
+"text": "parser.sml",
+"x": 117.241,
+"y": 504.84,
+"w": 61.2,
+"h": 12.24,
+"size": 0.12,
+"spans": 1
+},
+{
+"text": "To build Version 3, say, you type the following (assuming you have copied the",
 "x": 105.481,
 "y": 479.88,
-"w": 0.008,
-"h": 0.12,
+"w": 398.401,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 25
 },
 {
-"text": "V",
-"x": 152.521,
+"text": "les to",
+"x": 514.201,
 "y": 479.88,
-"w": 0.009,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": ",",
-"x": 205.698,
-"y": 479.88,
-"w": 0.003,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 206.651,
-"y": 479.88,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 229.441,
-"y": 479.88,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "te",
-"x": 251.401,
-"y": 479.88,
-"w": 0.022,
-"h": 0.12,
+"w": 27.36,
+"h": 12.828,
 "size": 0.12,
 "spans": 2
 },
 {
-"text": "y",
-"x": 402.361,
-"y": 479.88,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 423.74,
-"y": 479.88,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 424.093,
-"y": 479.88,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
+"text": "your directory):",
 "x": 87.961,
 "y": 465,
-"w": 0.006,
-"h": 0.12,
+"w": 80.28,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 3
 },
 {
-"text": "y",
-"x": 343.441,
+"text": "use \"interp3.sml\";",
+"x": 100.201,
+"y": 437.04,
+"w": 110.28,
+"h": 12.24,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "use \"parser.sml\";",
+"x": 100.201,
+"y": 422.16,
+"w": 104.16,
+"h": 12.24,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "use \"build3.sml\";",
+"x": 100.201,
+"y": 407.16,
+"w": 104.16,
+"h": 12.24,
+"size": 0.12,
+"spans": 2
+},
+{
+"text": "Since the parser functor is completely closed, you dont have to include it more than",
+"x": 105.481,
 "y": 379.32,
-"w": 0.006,
-"h": 0.12,
+"w": 435.96,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 19
 },
 {
-"text": "t",
-"x": 365.66,
-"y": 379.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "e",
-"x": 392.66,
-"y": 379.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "v",
-"x": 393.014,
-"y": 379.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 247.802,
+"text": "once in every session, although you will probably want to build your system several times",
+"x": 87.961,
 "y": 364.32,
-"w": 0.006,
-"h": 0.12,
+"w": 453.6,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 21
 },
 {
-"text": "t",
-"x": 339.142,
-"y": 364.32,
-"w": 0.005,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "w",
-"x": 339.841,
-"y": 364.32,
-"w": 0.008,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 411.481,
-"y": 364.32,
-"w": 0.006,
-"h": 0.12,
-"size": 0.12,
-"spans": 1
-},
-{
-"text": "y",
-"x": 118.562,
+"text": "while you experiment with the extensions.",
+"x": 87.962,
 "y": 349.44,
-"w": 0.006,
-"h": 0.12,
+"w": 215.88,
+"h": 12.828,
 "size": 0.12,
-"spans": 1
+"spans": 9
 },
 {
-"text": "t",
-"x": 140.694,
-"y": 349.44,
-"w": 0.005,
-"h": 0.12,
+"text": "52",
+"x": 308.881,
+"y": 12.6,
+"w": 11.76,
+"h": 12.828,
 "size": 0.12,
 "spans": 1
 }

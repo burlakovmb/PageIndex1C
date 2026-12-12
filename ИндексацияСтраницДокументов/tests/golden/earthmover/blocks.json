@@ -101,7 +101,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "EMD-based similarity search has been extensively studied in [5, 25,30,32]. Given a query histogramqand a database of histogram objectsD, the objective is to ﬁnd theknearest neighbors ofqin D. All these works adopt theﬁlter-and-reﬁnementframework; to evaluate a query, unpromising objects (or object groups) are ﬁl- tered out, by utilizing various effective EMD lower bound estima- tions, based on centroids and projections [7], dimensionality re- duction [30], primal-dual space [32], normal distributions [25], etc. Actual EMD calculations1are applied only betweenqand all ob- jects that survive the ﬁlter step. Thus, the primary focus of previous research has been in tightening the lower bounds such that more ob- jects can be pruned at the ﬁlter step. For instance, [25] demonstrate that the projection-based lower bound can be up to 90% of the ac- tual EMD. However, the effectiveness of a lower bound largely depends on various factors, such as the dimensionality and gran- ularity of histograms, the data distribution, and the parameters of the similarity query (e.g.,k). In particular, for large-scale datasets (e.g., 1M cardinality and/or 1K histogram dimensionality), the cur- rent state-of-the-art solution [25] is not feasible, due to the extreme cost of the reﬁnement step. For instance, based on the experiments in [25], it may take 10 minutes2to complete onek-NN query on a dataset with 1M objects even when 99% of objects are ﬁltered out. In view of this, we focus on optimizing thereﬁnement phase of EMD-based similarity search. Calculating the EMD between two object histograms is equivalent to ﬁnding theminimum-cost ﬂow(MCF) in a bipartite network, where each vertex indicates a histogram bin and edges connect bins from different object his- tograms. Techniques from operations research [1], such as network simplex, primal-dual, successive shortest path, and cost-scaling can be used to solve MCF. However, these solutions do not scale well with the number of histogram bins since their computations rely on a complete bipartite network. For example, consider two his- tograms having 1K bins each, and the corresponding ﬂow graph (bipartite network) with 1M (1K 1K) edges in total. Constructing and using this graph for solving MCF requires high computational resources. To alleviate this problem, we adapt asimpliﬁed graph incremental algorithm(SIA), originally proposed for assignment- joins in spatial databases [29], which incrementally constructs the ﬂow graph during the ﬂow calculations based on the edge weights. Our adaptation signiﬁcantly reduces the EMD computation time. Min-cost ﬂow algorithms, such as SIA, only aim at efﬁciently evaluating a single EMD computation but they do not exploit the execution plan of EMD-based similarity queries. In other words, by integrating SIA into the ﬁlter-and-reﬁnement framework as a black-box module, the number of EMD calculations is not affected,",
+"text": "EMD-based similarity search has been extensively studied in [5, 25,30,32]. Given a query histogram q and a database of histogram objects D, the objective is to ﬁnd the k nearest neighbors of q in D. All these works adopt the ﬁlter-and-reﬁnement framework; to evaluate a query, unpromising objects (or object groups) are ﬁl- tered out, by utilizing various effective EMD lower bound estima- tions, based on centroids and projections [7], dimensionality re- duction [30], primal-dual space [32], normal distributions [25], etc. Actual EMD calculations1 are applied only between q and all ob- jects that survive the ﬁlter step. Thus, the primary focus of previous research has been in tightening the lower bounds such that more ob- jects can be pruned at the ﬁlter step. For instance, [25] demonstrate that the projection-based lower bound can be up to 90% of the ac- tual EMD. However, the effectiveness of a lower bound largely depends on various factors, such as the dimensionality and gran- ularity of histograms, the data distribution, and the parameters of the similarity query (e.g., k). In particular, for large-scale datasets (e.g., 1M cardinality and/or 1K histogram dimensionality), the cur- rent state-of-the-art solution [25] is not feasible, due to the extreme cost of the reﬁnement step. For instance, based on the experiments in [25], it may take 10 minutes2 to complete one k-NN query on a dataset with 1M objects even when 99% of objects are ﬁltered out. In view of this, we focus on optimizing the reﬁnement phase of EMD-based similarity search. Calculating the EMD between two object histograms is equivalent to ﬁnding the minimum-cost ﬂow (MCF) in a bipartite network, where each vertex indicates a histogram bin and edges connect bins from different object his- tograms. Techniques from operations research [1], such as network simplex, primal-dual, successive shortest path, and cost-scaling can be used to solve MCF. However, these solutions do not scale well with the number of histogram bins since their computations rely on a complete bipartite network. For example, consider two his- tograms having 1K bins each, and the corresponding ﬂow graph (bipartite network) with 1M (1K 1K) edges in total. Constructing and using this graph for solving MCF requires high computational resources. To alleviate this problem, we adapt a simpliﬁed graph incremental algorithm (SIA), originally proposed for assignment- joins in spatial databases [29], which incrementally constructs the ﬂow graph during the ﬂow calculations based on the edge weights. Our adaptation signiﬁcantly reduces the EMD computation time. Min-cost ﬂow algorithms, such as SIA, only aim at efﬁciently evaluating a single EMD computation but they do not exploit the execution plan of EMD-based similarity queries. In other words, by integrating SIA into the ﬁlter-and-reﬁnement framework as a black-box module, the number of EMD calculations is not affected,",
 "line_count": 46,
 "top": 581.89,
 "bottom": 113.599,
@@ -123,7 +123,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "1.INTRODUCTION",
+"text": "1. INTRODUCTION",
 "line_count": 1,
 "top": 333.93,
 "bottom": 323.182,
@@ -145,7 +145,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "Earth Mover’s Distance(EMD) is deﬁned as the minimum amount of work to transform one histogram into the other. EMD is robust to outliers and small shifts of values among histogram bins [20], improving the quality of similarity search in different domain ar- eas, such as computer vision [19, 21], machine learning [6, 9], in- formation retrieval [23, 24], probabilistic [25, 32] and multimedia databases [5, 30]. Typically, the EMD between two histograms is modeled and solved as a linear optimization problem, themin-cost ﬂow problem, which requires super-cubic time. The high compu- tational cost of EMD restricts its applicability to datasets of low- scale. For example, in computer vision applications, the quality of results is typically compromised by the use of low-granularity his- tograms, to render EMD-based similarity retrieval feasible [22,30].",
+"text": "Earth Mover’s Distance (EMD) is deﬁned as the minimum amount of work to transform one histogram into the other. EMD is robust to outliers and small shifts of values among histogram bins [20], improving the quality of similarity search in different domain ar- eas, such as computer vision [19, 21], machine learning [6, 9], in- formation retrieval [23, 24], probabilistic [25, 32] and multimedia databases [5, 30]. Typically, the EMD between two histograms is modeled and solved as a linear optimization problem, the min-cost ﬂow problem, which requires super-cubic time. The high compu- tational cost of EMD restricts its applicability to datasets of low- scale. For example, in computer vision applications, the quality of results is typically compromised by the use of low-granularity his- tograms, to render EMD-based similarity retrieval feasible [22,30].",
 "line_count": 13,
 "top": 308.348,
 "bottom": 174.802,
@@ -169,7 +169,7 @@
 {
 "order": 13,
 "kind": 1,
-"text": "1ByEMD calculationwe refer to the entire run of an algorithmic process that computes the EMD between two histograms. 2A linear estimation derived from the IRMA experiment in [25].",
+"text": "1By EMD calculation we refer to the entire run of an algorithmic process that computes the EMD between two histograms. 2A linear estimation derived from the IRMA experiment in [25].",
 "line_count": 3,
 "top": 102.094,
 "bottom": 72.753,
@@ -182,7 +182,7 @@
 {
 "order": 14,
 "kind": 1,
-"text": "Proceedings of the VLDB Endowment,Vol. 7, No. 4 Copyright 2013 VLDB Endowment 2150-8097/13/12.",
+"text": "Proceedings of the VLDB Endowment, Vol. 7, No. 4 Copyright 2013 VLDB Endowment 2150-8097/13/12.",
 "line_count": 2,
 "top": 86.869,
 "bottom": 70.776,
@@ -214,7 +214,7 @@
 {
 "order": 0,
 "kind": 1,
-"text": "emd(q;p)is the minimum cost needed to transformqtop; to do so, we distribute the ﬂow (i.e., earth) from each binqito a set of initially empty bins forp, such that the resulting histogram will be equal top. As moving earthfi;jfromqito thej-th bin of pbears a costfi;jci;j, the objective is to ﬁnd the ﬂow distribution that results in the minimum total cost. Note thatemd(q;p)is equal toemd(p;q)when the cost matrixCis symmetric. We demonstrate the calculation and applicability of EMD via a real example from web data analysis. Figure 1(a) and 1(b) illustrate the download rates of four music genres by two customers,qand p, in an online store. The rates are normalized such that all values of each histogram sum to 10. To calculate the distanceemd(q;p) between the two customers, we should identify the minimum work to transform genre distributionqto distributionp. Assume that the cost matrixCof the music genres is as shown in Table 1, where indices1,2,3,4denote the four music genres (i.e.,R&B,Samba, Jazz, andHouse, respectively). Figure 1(c) illustrates the best trans- formation ofqtopin terms of the total cost among all feasible transformations. For instance, there are 3 units inq’sR&Bgenre. In the transformation,f1;1= 2units are moved top’sR&B(with cost2",
+"text": "emd(q; p) is the minimum cost needed to transform q to p; to do so, we distribute the ﬂow (i.e., earth) from each bin qi to a set of initially empty bins for p, such that the resulting histogram will be equal to p. As moving earth fi;j from qi to the j-th bin of p bears a cost fi;jci;j, the objective is to ﬁnd the ﬂow distribution that results in the minimum total cost. Note that emd(q; p) is equal to emd(p; q) when the cost matrix C is symmetric. We demonstrate the calculation and applicability of EMD via a real example from web data analysis. Figure 1(a) and 1(b) illustrate the download rates of four music genres by two customers, q and p, in an online store. The rates are normalized such that all values of each histogram sum to 10. To calculate the distance emd(q; p) between the two customers, we should identify the minimum work to transform genre distribution q to distribution p. Assume that the cost matrix C of the music genres is as shown in Table 1, where indices 1, 2, 3, 4 denote the four music genres (i.e., R&B, Samba, Jazz, and House, respectively). Figure 1(c) illustrates the best trans- formation of q to p in terms of the total cost among all feasible transformations. For instance, there are 3 units in q’s R&B genre. In the transformation, f1;1 = 2 units are moved to p’s R&B (with cost 2",
 "line_count": 21,
 "top": 734.461,
 "bottom": 517.087,
@@ -227,7 +227,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "and every calculation is still conducted at itsentirety. In our study, we observe that it is possible to incrementally derive and tighten arunning lower boundfor the EMD during the SIA calculation. Based on this, we introduce aprogressive bounding(PB) technique, which can terminate the SIA calculations early for histograms that are no longer promising to the similarity query. In addition, we propose adynamic reﬁnement ordering(DRO) technique, which concurrently handles and dynamically re-orders multiple EMD cal- culations. These two techniques greatly reduce the computations at the reﬁnement phase of EMD-based similarity search, boosting the search performance. PB and DRO can be seamlessly integrated with any existing (and future) ﬁltering techniques. We show by experimentation that our techniques can compute EMD-based similarity queries one to two orders of magnitude faster, compared to the current state-of-the- art [25]. To the best of our knowledge, ours is the ﬁrst study on this subject that considers datasets of million-scale on the object cardinality and thousand-scale on the histogram dimensionality. The rest of the paper is organized as follows. Section 2 formally deﬁnes EMD, presents a min-cost ﬂow algorithm for its compu- tation, and discusses the standard ﬁlter-and-reﬁnement framework used for EMD-based similarity queries. Section 3 describes SIA, an optimized implementation of the successive shortest path MCF al- gorithm. Section 4 presents our progressive bounding and dynamic reﬁnement ordering techniques. Section 5 includes an extensive ex- perimental evaluation which demonstrates the effectiveness of our techniques. Related work is presented in Section 6. Finally, Sec- tion 7 concludes the paper with a discussion about future work.",
+"text": "and every calculation is still conducted at its entirety. In our study, we observe that it is possible to incrementally derive and tighten a running lower bound for the EMD during the SIA calculation. Based on this, we introduce a progressive bounding (PB) technique, which can terminate the SIA calculations early for histograms that are no longer promising to the similarity query. In addition, we propose a dynamic reﬁnement ordering (DRO) technique, which concurrently handles and dynamically re-orders multiple EMD cal- culations. These two techniques greatly reduce the computations at the reﬁnement phase of EMD-based similarity search, boosting the search performance. PB and DRO can be seamlessly integrated with any existing (and future) ﬁltering techniques. We show by experimentation that our techniques can compute EMD-based similarity queries one to two orders of magnitude faster, compared to the current state-of-the- art [25]. To the best of our knowledge, ours is the ﬁrst study on this subject that considers datasets of million-scale on the object cardinality and thousand-scale on the histogram dimensionality. The rest of the paper is organized as follows. Section 2 formally deﬁnes EMD, presents a min-cost ﬂow algorithm for its compu- tation, and discusses the standard ﬁlter-and-reﬁnement framework used for EMD-based similarity queries. Section 3 describes SIA, an optimized implementation of the successive shortest path MCF al- gorithm. Section 4 presents our progressive bounding and dynamic reﬁnement ordering techniques. Section 5 includes an extensive ex- perimental evaluation which demonstrates the effectiveness of our techniques. Related work is presented in Section 6. Finally, Sec- tion 7 concludes the paper with a discussion about future work.",
 "line_count": 28,
 "top": 734.318,
 "bottom": 443.861,
@@ -240,7 +240,7 @@
 {
 "order": 2,
 "kind": 0,
-"text": "c1;1= 0) andf1;3= 1unit is moved top’sJazz(with cost 1c1;3= 0:1). Thus, based on the best transformation,emd(q;p) is0:1+2:4+0+0 = 2:5, providing a quantitative measure for the dissimilarity between these two customers. This example demon- strates an application of EMD to viral marketing analysis, which enables enterprises to derive similarities between customers in or- der to promote their products.",
+"text": "c1;1 = 0) and f1;3 = 1 unit is moved to p’s Jazz (with cost 1 c1;3 = 0:1). Thus, based on the best transformation, emd(q; p) is 0:1+2:4+0+0 = 2:5, providing a quantitative measure for the dissimilarity between these two customers. This example demon- strates an application of EMD to viral marketing analysis, which enables enterprises to derive similarities between customers in or- der to promote their products.",
 "line_count": 7,
 "top": 525.246,
 "bottom": 454.322,
@@ -251,7 +251,7 @@
 {
 "order": 3,
 "kind": 0,
-"text": "2.PRELIMINARIES",
+"text": "2. PRELIMINARIES",
 "line_count": 1,
 "top": 431.038,
 "bottom": 420.29,
@@ -262,7 +262,7 @@
 {
 "order": 4,
 "kind": 0,
-"text": "TheEarth Mover’s Distance(EMD), ﬁrst introduced by the com- puter vision community in [23,24], is a distance function that mea- sures the dissimilarity of two histograms (e.g., probability or fea- ture distributions). Given two histogramsq= (q1; : : : ; qn)and p= (p1; : : : ; pn), each havingnbins, aﬂow matrixF, wherefi;j indicates ﬂow (i.e., earth) to move fromqitopj, and acost matrix C, whereci;jmodels cost of moving ﬂow from thei-th bin to the j-th bin, we can deﬁne the total cost of moving unit ﬂow according toFandCbetweenqandpas",
+"text": "The Earth Mover’s Distance (EMD), ﬁrst introduced by the com- puter vision community in [23,24], is a distance function that mea- sures the dissimilarity of two histograms (e.g., probability or fea- ture distributions). Given two histograms q = (q1; : : : ; qn) and p = (p1; : : : ; pn), each having n bins, a ﬂow matrix F, where fi;j indicates ﬂow (i.e., earth) to move from qi to pj, and a cost matrix C, where ci;j models cost of moving ﬂow from the i-th bin to the j-th bin, we can deﬁne the total cost of moving unit ﬂow according to F and C between q and p as",
 "line_count": 9,
 "top": 415.917,
 "bottom": 324.214,
@@ -273,7 +273,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "(a)q’s distribution",
+"text": "(a) q’s distribution",
 "line_count": 1,
 "top": 350.75,
 "bottom": 342.591,
@@ -284,7 +284,7 @@
 {
 "order": 6,
 "kind": 0,
-"text": "(b)p’s distribution",
+"text": "(b) p’s distribution",
 "line_count": 1,
 "top": 350.75,
 "bottom": 342.591,
@@ -295,7 +295,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "(c)emd(q;p)",
+"text": "(c) emd(q; p)",
 "line_count": 1,
 "top": 350.75,
 "bottom": 342.591,
@@ -317,7 +317,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "d(q;p) =nXnX i=1j=1fi;jci;j",
+"text": "d(q; p) = nX nX i=1 j=1 fi;jci;j",
 "line_count": 2,
 "top": 318.464,
 "bottom": 291.56,
@@ -339,7 +339,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "Table 1: Cost matrixCof 4 music genres",
+"text": "Table 1: Cost matrix C of 4 music genres",
 "line_count": 1,
 "top": 286.982,
 "bottom": 278.886,
@@ -350,7 +350,7 @@
 {
 "order": 12,
 "kind": 0,
-"text": "The cost matrix (a.k.a., ground distance)Ccan be designed by domain experts and/or derived from a mathematical formula [25, 32]. Intuitively,ci;i= 0and the larger the distance betweeniand is.3 Assuming thatqandpare",
+"text": "The cost matrix (a.k.a., ground distance) C can be designed by domain experts and/or derived from a mathematical formula [25, 32]. Intuitively, ci;i = 0 and the larger the distance between i and is.3 Assuming that q and p are",
 "line_count": 5,
 "top": 284.109,
 "bottom": 244.567,
@@ -449,7 +449,7 @@
 {
 "order": 21,
 "kind": 0,
-"text": "jin the bin space, the largerci;j",
+"text": "j in the bin space, the larger ci;j",
 "line_count": 1,
 "top": 252.726,
 "bottom": 244.348,
@@ -460,7 +460,7 @@
 {
 "order": 22,
 "kind": 0,
-"text": "normalizedsuch thatPni=1qi=Pni=1pi, the EMD betweenq andpis formally deﬁned as follows:",
+"text": "normalized such that Pni=1 qi = Pni=1 pi, the EMD between q and p is formally deﬁned as follows:",
 "line_count": 2,
 "top": 244.454,
 "bottom": 223.646,
@@ -471,7 +471,7 @@
 {
 "order": 23,
 "kind": 0,
-"text": "emd(q;p) = mind(q;p); F",
+"text": "emd(q; p) = min d(q; p); F",
 "line_count": 2,
 "top": 205.356,
 "bottom": 192.378,
@@ -482,7 +482,7 @@
 {
 "order": 24,
 "kind": 0,
-"text": "8i; j2[1; n] :fi;j",
+"text": "8i; j 2 [1; n] : fi;j",
 "line_count": 1,
 "top": 187.96,
 "bottom": 179.078,
@@ -515,7 +515,7 @@
 {
 "order": 27,
 "kind": 0,
-"text": "8i2[1; n] :nXj=1fi;j=qi;",
+"text": "8i 2 [1; n] : nXj=1 fi;j = qi;",
 "line_count": 1,
 "top": 174.69,
 "bottom": 147.787,
@@ -526,7 +526,7 @@
 {
 "order": 28,
 "kind": 0,
-"text": "8j2[1; n] :nXi=1fi;j=pj",
+"text": "8j 2 [1; n] : nXi=1 fi;j = pj",
 "line_count": 1,
 "top": 143.382,
 "bottom": 116.479,
@@ -598,7 +598,7 @@
 {
 "order": 34,
 "kind": 1,
-"text": "3The motivating example of [32] partitions a 2-dimensional feature space (humidity and temperature) into 4 4 cells based on the range of domain values. The costci;jbetween binsiandjis represented by their Euclidean distance of the corresponding cells.",
+"text": "3The motivating example of [32] partitions a 2-dimensional feature space (humidity and temperature) into 4 4 cells based on the range of domain values. The cost ci;j between bins i and j is represented by their Euclidean distance of the corresponding cells.",
 "line_count": 4,
 "top": 109.451,
 "bottom": 72.753,
@@ -643,7 +643,7 @@
 {
 "order": 0,
 "kind": 1,
-"text": "(CORRECTNESS OFemd",
+"text": "(CORRECTNESS OF emd",
 "line_count": 1,
 "top": 734.461,
 "bottom": 726.302,
@@ -656,7 +656,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "LEMMA2",
+"text": "LEMMA 2",
 "line_count": 1,
 "top": 734.318,
 "bottom": 726.302,
@@ -682,7 +682,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "current costand leads to an early termination of SIA for EMD cal- culations. In this example, the running lower boundemd reaches",
+"text": "current cost and leads to an early termination of SIA for EMD cal- culations. In this example, the running lower bound emd reaches",
 "line_count": 3,
 "top": 734.318,
 "bottom": 715.841,
@@ -708,7 +708,7 @@
 {
 "order": 5,
 "kind": 1,
-"text": "boundemd greater thanemd(q;p)throughout the EMD calculation.",
+"text": "bound emd greater than emd(q; p) throughout the EMD calculation.",
 "line_count": 2,
 "top": 724,
 "bottom": 705.578,
@@ -747,7 +747,7 @@
 {
 "order": 8,
 "kind": 1,
-"text": "the pruning threshold only 2.84% of the total execution time. This result demonstrates the effectiveness ofemd in boosting EMD-based similarity search. We now formally deﬁneemd . First, Lemma 1 shows that the",
+"text": "the pruning threshold only 2.84% of the total execution time. This result demonstrates the effectiveness of emd in boosting EMD-based similarity search. We now formally deﬁne emd . First, Lemma 1 shows that the",
 "line_count": 6,
 "top": 713.397,
 "bottom": 673.998,
@@ -760,7 +760,7 @@
 {
 "order": 9,
 "kind": 1,
-"text": "PROOF. Trivial, due to the monotonicity of the shortest path costs from any vertexqi(Lemma 1) and due to the fact that all",
+"text": "PROOF. Trivial, due to the monotonicity of the shortest path costs from any vertex qi (Lemma 1) and due to the fact that all",
 "line_count": 2,
 "top": 698.931,
 "bottom": 680.235,
@@ -773,7 +773,7 @@
 {
 "order": 10,
 "kind": 1,
-"text": "atqishould be augmented in paths",
+"text": "at qi should be augmented in paths",
 "line_count": 1,
 "top": 678.153,
 "bottom": 669.775,
@@ -799,7 +799,7 @@
 {
 "order": 12,
 "kind": 1,
-"text": "remaining ﬂowcapqi originating atqi.",
+"text": "remaining ﬂow capqi originating at qi.",
 "line_count": 2,
 "top": 678.153,
 "bottom": 659.314,
@@ -825,7 +825,7 @@
 {
 "order": 14,
 "kind": 0,
-"text": "LEMMA1",
+"text": "LEMMA 1",
 "line_count": 1,
 "top": 634.995,
 "bottom": 626.979,
@@ -836,7 +836,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "(COSTMONOTONICITY OFFEASIBLEPATHS).",
+"text": "(COST MONOTONICITY OF FEASIBLE PATHS).",
 "line_count": 1,
 "top": 634.995,
 "bottom": 626.979,
@@ -891,7 +891,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "cf(spi) 0.0 0.0 0.0 0.6",
+"text": "cf (spi) 0.0 0.0 0.0 0.6",
 "line_count": 5,
 "top": 622.055,
 "bottom": 575.549,
@@ -968,7 +968,7 @@
 {
 "order": 27,
 "kind": 0,
-"text": "sp1=he(q1; p1)i sp2=he(q3; p3)i sp3=he(q2; p2)i sp4=he(q2; p3)i",
+"text": "sp1 = he(q1; p1)i sp2 = he(q3; p3)i sp3 = he(q2; p2)i sp4 = he(q2; p3)i",
 "line_count": 4,
 "top": 611.344,
 "bottom": 575.004,
@@ -1012,7 +1012,7 @@
 {
 "order": 31,
 "kind": 0,
-"text": "2qalready been augmented in this order, the cost of",
+"text": "2 q already been augmented in this order, the cost of",
 "line_count": 1,
 "top": 604.259,
 "bottom": 595.795,
@@ -1067,7 +1067,7 @@
 {
 "order": 36,
 "kind": 0,
-"text": "cf(spqi;k);81",
+"text": "cf(spqi;k); 81",
 "line_count": 1,
 "top": 583.338,
 "bottom": 573.323,
@@ -1111,7 +1111,7 @@
 {
 "order": 40,
 "kind": 0,
-"text": "PROOF. To prove the statement, it sufﬁces to show that the cost of the shortest path from anyqi2qto anypj2pis monotonically non-decreasing throughout the entire ﬂow augmentation process; 1(qi i.e.,ctf",
+"text": "PROOF. To prove the statement, it sufﬁces to show that the cost of the shortest path from any qi 2 q to any pj 2 p is monotonically non-decreasing throughout the entire ﬂow augmentation process; 1(qi i.e., ctf",
 "line_count": 5,
 "top": 569.844,
 "bottom": 528.645,
@@ -1122,7 +1122,7 @@
 {
 "order": 41,
 "kind": 0,
-"text": "Using Deﬁnition 3, we can computeemd costan estimated lower bound for all remaining feasible paths orig- inating at each vertexqi, based on the node’s remaining capacity (i.e.,capqi",
+"text": "Using Deﬁnition 3, we can compute emd cost an estimated lower bound for all remaining feasible paths orig- inating at each vertex qi, based on the node’s remaining capacity (i.e., capqi",
 "line_count": 4,
 "top": 561.714,
 "bottom": 520.886,
@@ -1133,7 +1133,7 @@
 {
 "order": 42,
 "kind": 0,
-"text": "by adding tocurrent",
+"text": "by adding to current",
 "line_count": 1,
 "top": 561.571,
 "bottom": 553.555,
@@ -1155,7 +1155,7 @@
 {
 "order": 44,
 "kind": 0,
-"text": "pj), wherectf shortest path fromqitopjaftertaugmentations. If this holds, then the cost of the minimum-cost feasible paths fromqimust be monotonically non-decreasing, because at each iteration, SIA picks forqithe path with the minimum cost, and there is always a feasible path between any pair of nodes with remaining capacity. We prove this by contradiction. Assume that the monotonicity of the shortest path cost fromqito a vertexpjdoes not hold, i.e., 1(qi",
+"text": "pj), where ctf shortest path from qi to pj after t augmentations. If this holds, then the cost of the minimum-cost feasible paths from qi must be monotonically non-decreasing, because at each iteration, SIA picks for qi the path with the minimum cost, and there is always a feasible path between any pair of nodes with remaining capacity. We prove this by contradiction. Assume that the monotonicity of the shortest path cost from qi to a vertex pj does not hold, i.e., 1(qi",
 "line_count": 9,
 "top": 540.34,
 "bottom": 446.54,
@@ -1188,7 +1188,7 @@
 {
 "order": 47,
 "kind": 0,
-"text": "fqi) and the cost of the last augmented feasible path fromqi. Lemma 2 proves the correctness of the bound. The exam- ple of Figure 8 illustrates the computation ofemd . There are 4 paths already augmented; their costs and iteration order are shown in Table 2. The current cost is 1.2 (=cf(sp4)f(sp4) = 0:6 2) and the estimated cost of the remaining ﬂows (computed using the nodes ofqin the dashed-line region) is 0.6 (=cf(sp4)(capq2",
+"text": "fqi) and the cost of the last augmented feasible path from qi. Lemma 2 proves the correctness of the bound. The exam- ple of Figure 8 illustrates the computation of emd . There are 4 paths already augmented; their costs and iteration order are shown in Table 2. The current cost is 1.2 (= cf(sp4)f(sp4) = 0:6 2) and the estimated cost of the remaining ﬂows (computed using the nodes of q in the dashed-line region) is 0.6 (= cf(sp4)(capq2",
 "line_count": 8,
 "top": 530.331,
 "bottom": 458.231,
@@ -1199,7 +1199,7 @@
 {
 "order": 48,
 "kind": 0,
-"text": "3)). Thereby,emd",
+"text": "3)). Thereby, emd",
 "line_count": 1,
 "top": 457.106,
 "bottom": 448.947,
@@ -1210,7 +1210,7 @@
 {
 "order": 49,
 "kind": 0,
-"text": "fq2) = 0:6 (4 compared to just using thecurrent costas the lower bound. Note that the time of updatingemd during SIA is negligible.",
+"text": "fq2) = 0:6 (4 compared to just using the current cost as the lower bound. Note that the time of updating emd during SIA is negligible.",
 "line_count": 4,
 "top": 457.106,
 "bottom": 428.025,
@@ -1243,7 +1243,7 @@
 {
 "order": 52,
 "kind": 0,
-"text": "pj)> ctf(qi",
+"text": "pj) > ctf(qi",
 "line_count": 1,
 "top": 456.654,
 "bottom": 445.68,
@@ -1265,7 +1265,7 @@
 {
 "order": 54,
 "kind": 0,
-"text": "lates the monotonicity property until thet-th iteration. In addition, among all paths that violate the monotonicity property at thet-th iteration,ctf(qi",
+"text": "lates the monotonicity property until the t-th iteration. In addition, among all paths that violate the monotonicity property at the t-th iteration, ctf(qi",
 "line_count": 3,
 "top": 444.457,
 "bottom": 414.297,
@@ -1276,7 +1276,7 @@
 {
 "order": 55,
 "kind": 0,
-"text": "Whenever a new feasible pathspfrom a vertexqiis augmented (i.e., at each iteration of SIA), we reﬁneemd by: (i) adding the augmentation cost ofsp(cf(sp)f(sp)) to the current cost compo- nent ofemd ; (ii) subtracting the previous estimated cost forqiin the estimated cost component; (iii) adding the new estimated cost ofqi. Each of these three increments takes constant time (in fact, (ii) is already cached), so the update ofemd takesO(1)time.",
+"text": "Whenever a new feasible path sp from a vertex qi is augmented (i.e., at each iteration of SIA), we reﬁne emd by: (i) adding the augmentation cost of sp (cf(sp) f(sp)) to the current cost compo- nent of emd ; (ii) subtracting the previous estimated cost for qi in the estimated cost component; (iii) adding the new estimated cost of qi. Each of these three increments takes constant time (in fact, (ii) is already cached), so the update of emd takes O(1) time.",
 "line_count": 10,
 "top": 425.724,
 "bottom": 354.8,
@@ -1287,7 +1287,7 @@
 {
 "order": 56,
 "kind": 0,
-"text": "pj)has the minimum cost. Suppose thatqkis the preceding vertex ofpjin the shortest path, we have",
+"text": "pj) has the minimum cost. Suppose that qk is the preceding vertex of pj in the shortest path, we have",
 "line_count": 2,
 "top": 423.536,
 "bottom": 404.697,
@@ -1309,7 +1309,7 @@
 {
 "order": 58,
 "kind": 0,
-"text": "pj) =ctf(qi",
+"text": "pj) = ctf(qi",
 "line_count": 1,
 "top": 399.669,
 "bottom": 388.475,
@@ -1320,7 +1320,7 @@
 {
 "order": 59,
 "kind": 0,
-"text": "qk) +ctf(qk; pj)",
+"text": "qk) + ctf(qk; pj)",
 "line_count": 1,
 "top": 399.669,
 "bottom": 388.475,
@@ -1353,7 +1353,7 @@
 {
 "order": 62,
 "kind": 0,
-"text": "In addition, based on our assumption, no vertex violates the monotonicity property before thet-th augmentation. Thereby,",
+"text": "In addition, based on our assumption, no vertex violates the monotonicity property before the t-th augmentation. Thereby,",
 "line_count": 2,
 "top": 381.651,
 "bottom": 363.175,
@@ -1419,7 +1419,7 @@
 {
 "order": 68,
 "kind": 0,
-"text": "Summing up, ourprogressive bounding(PB) approach, during the EMD calculation for a candidate, progressively maintains and tightens the running lower boundemd and prunes the object as soon as the intermediateemd reaches the pruning threshold .",
+"text": "Summing up, our progressive bounding (PB) approach, during the EMD calculation for a candidate, progressively maintains and tightens the running lower bound emd and prunes the object as soon as the intermediate emd reaches the pruning threshold .",
 "line_count": 6,
 "top": 352.355,
 "bottom": 312.957,
@@ -1463,7 +1463,7 @@
 {
 "order": 72,
 "kind": 0,
-"text": "pj)> ctf(qi",
+"text": "pj) > ctf(qi",
 "line_count": 1,
 "top": 326.647,
 "bottom": 315.453,
@@ -1540,7 +1540,7 @@
 {
 "order": 79,
 "kind": 0,
-"text": "PB saves unnecessary computations at the latter (expensive) stages of SIA for candidate objects that do not make it to thek-NN result (i.e., conducting only the necessary portion of the entire ﬂow cal- culation), and thus reduces the cost of each individual reﬁnement.",
+"text": "PB saves unnecessary computations at the latter (expensive) stages of SIA for candidate objects that do not make it to the k-NN result (i.e., conducting only the necessary portion of the entire ﬂow cal- culation), and thus reduces the cost of each individual reﬁnement.",
 "line_count": 4,
 "top": 310.512,
 "bottom": 271.114,
@@ -1562,7 +1562,7 @@
 {
 "order": 81,
 "kind": 0,
-"text": "Ife(qk; pj)is feasible inGt",
+"text": "If e(qk; pj) is feasible in Gt",
 "line_count": 1,
 "top": 308.96,
 "bottom": 298.78,
@@ -1628,7 +1628,7 @@
 {
 "order": 87,
 "kind": 0,
-"text": "qk) +ctf",
+"text": "qk) + ctf",
 "line_count": 1,
 "top": 293.818,
 "bottom": 282.014,
@@ -1661,7 +1661,7 @@
 {
 "order": 90,
 "kind": 0,
-"text": "qk) +ctf(qk; pj) =ctf(qi",
+"text": "qk) + ctf(qk; pj) = ctf(qi",
 "line_count": 1,
 "top": 278.498,
 "bottom": 267.305,
@@ -1683,7 +1683,7 @@
 {
 "order": 92,
 "kind": 0,
-"text": "4.3Sensitivity to Reﬁnement Order",
+"text": "4.3 Sensitivity to Reﬁnement Order",
 "line_count": 1,
 "top": 263.263,
 "bottom": 252.515,
@@ -1705,7 +1705,7 @@
 {
 "order": 94,
 "kind": 0,
-"text": "otherwise (e(pj; qk)is feasible inGt",
+"text": "otherwise (e(pj; qk) is feasible in Gt",
 "line_count": 1,
 "top": 261.025,
 "bottom": 250.844,
@@ -1716,7 +1716,7 @@
 {
 "order": 95,
 "kind": 0,
-"text": "So far, we have discussed how to terminate a single EMD cal- culation early by theprogressive boundingtechnique. Still, the performance of ak-NN query does not depend only on individual EMD calculations but also on the amount and progresses of EMD calculations. According to Algorithm 1, the EMD for an objectp is essentially reﬁned if all estimated lower boundslbp(at the ﬁlter phase) are smaller than the pruning threshold (line 6 of Algo- is thek-th best-so-far EMD value. rithm 1), where Figure 9 shows the EMD values of the accessed objects during a4-NN query execution using Algorithm 1. For each candidatep, a bar shows the real EMD valueemd(q;p), the best lower bound lbpfrom the ﬁlter phase, and the pruning threshold at the time of",
+"text": "So far, we have discussed how to terminate a single EMD cal- culation early by the progressive bounding technique. Still, the performance of a k-NN query does not depend only on individual EMD calculations but also on the amount and progresses of EMD calculations. According to Algorithm 1, the EMD for an object p is essentially reﬁned if all estimated lower bounds lbp (at the ﬁlter phase) are smaller than the pruning threshold (line 6 of Algo- is the k-th best-so-far EMD value. rithm 1), where Figure 9 shows the EMD values of the accessed objects during a 4-NN query execution using Algorithm 1. For each candidate p, a bar shows the real EMD value emd(q; p), the best lower bound lbp from the ﬁlter phase, and the pruning threshold at the time of",
 "line_count": 15,
 "top": 248.141,
 "bottom": 124.837,
@@ -1782,7 +1782,7 @@
 {
 "order": 101,
 "kind": 0,
-"text": "pj) +ctf",
+"text": "pj) + ctf",
 "line_count": 1,
 "top": 245.883,
 "bottom": 234.078,
@@ -1815,7 +1815,7 @@
 {
 "order": 104,
 "kind": 0,
-"text": "pj) +ctf(qk; pj)",
+"text": "pj) + ctf(qk; pj)",
 "line_count": 1,
 "top": 230.563,
 "bottom": 219.369,
@@ -1859,7 +1859,7 @@
 {
 "order": 108,
 "kind": 0,
-"text": "(RUNNINGLOWERBOUND,emd",
+"text": "(RUNNING LOWER BOUND, emd",
 "line_count": 1,
 "top": 197.052,
 "bottom": 188.893,
@@ -1870,7 +1870,7 @@
 {
 "order": 109,
 "kind": 0,
-"text": "DEFINITION3",
+"text": "DEFINITION 3",
 "line_count": 1,
 "top": 196.909,
 "bottom": 188.893,
@@ -1892,7 +1892,7 @@
 {
 "order": 111,
 "kind": 0,
-"text": "Consider a ﬂow graph, such that for each nodeqi2q, there is a set ofmiaugmented pathsspqi;1; : : : ; spqi;mi. The running lower boundemd is deﬁned as",
+"text": "Consider a ﬂow graph, such that for each node qi 2 q, there is a set of mi augmented paths spqi;1; : : : ; spqi;mi. The running lower bound emd is deﬁned as",
 "line_count": 4,
 "top": 187.094,
 "bottom": 157.709,
@@ -1903,7 +1903,7 @@
 {
 "order": 112,
 "kind": 1,
-"text": "=Xqi2qmiXj=1cf(spqi;j) qi2qcf(spqi;mi) (capqiX",
+"text": "= Xqi2q miXj=1 cf(spqi;j) qi2q cf(spqi;mi) (capqiX",
 "line_count": 2,
 "top": 152,
 "bottom": 97.583,
@@ -1988,7 +1988,7 @@
 {
 "order": 119,
 "kind": 1,
-"text": "k-NN setH. For instance,",
+"text": "k-NN set H. For instance,",
 "line_count": 1,
 "top": 101.833,
 "bottom": 93.674,
@@ -2014,7 +2014,7 @@
 {
 "order": 121,
 "kind": 1,
-"text": "wherecapvindicates the total ﬂow capacity of nodev, andfvin- dicates the ﬂow units already augmented fromvso far.",
+"text": "where capv indicates the total ﬂow capacity of node v, and fv in- dicates the ﬂow units already augmented from v so far.",
 "line_count": 2,
 "top": 91.373,
 "bottom": 72.951,
@@ -2046,7 +2046,7 @@
 {
 "order": 0,
 "kind": 1,
-"text": "For example, the choice of ground distance could be application- dependent [19, 22, 24]. Note that our proposed techniques do not have any of the above restrictions. Moreover, there is no study on ﬁltering bounds and indexing structures on top of these approxi- mation techniques. Therefore, using the approximation methods, a similarity query may have to compute EMDs between the query and all the objects in the database, which is not scalable for large datasets. Finally, the acceleration of EMD under Manhattan net- work when usingL1as the ground distance is studied in [18].",
+"text": "For example, the choice of ground distance could be application- dependent [19, 22, 24]. Note that our proposed techniques do not have any of the above restrictions. Moreover, there is no study on ﬁltering bounds and indexing structures on top of these approxi- mation techniques. Therefore, using the approximation methods, a similarity query may have to compute EMDs between the query and all the objects in the database, which is not scalable for large datasets. Finally, the acceleration of EMD under Manhattan net- work when using L1 as the ground distance is studied in [18].",
 "line_count": 9,
 "top": 734.318,
 "bottom": 642.397,
@@ -2059,7 +2059,7 @@
 {
 "order": 1,
 "kind": 1,
-"text": "[6] M. H. Coen, M. H. Ansari, and N. Fillmore. Comparing clusterings in space. InICML, pages 231–238, 2010.",
+"text": "[6] M. H. Coen, M. H. Ansari, and N. Fillmore. Comparing clusterings in space. In ICML, pages 231–238, 2010.",
 "line_count": 2,
 "top": 733.643,
 "bottom": 717.551,
@@ -2085,7 +2085,7 @@
 {
 "order": 3,
 "kind": 1,
-"text": "[8] T. Dasu and J. M. Loh. Statistical distortion: Consequences of data cleaning.PVLDB, 5(11):1674–1683, 2012.",
+"text": "[8] T. Dasu and J. M. Loh. Statistical distortion: Consequences of data cleaning. PVLDB, 5(11):1674–1683, 2012.",
 "line_count": 2,
 "top": 686.819,
 "bottom": 670.726,
@@ -2098,7 +2098,7 @@
 {
 "order": 4,
 "kind": 1,
-"text": "[9] N. Ferns, P. S. Castro, D. Precup, and P. Panangaden. Methods for computing state similarity in markov decision processes. InUAI, pages 174–181, 2006.",
+"text": "[9] N. Ferns, P. S. Castro, D. Precup, and P. Panangaden. Methods for computing state similarity in markov decision processes. In UAI, pages 174–181, 2006.",
 "line_count": 3,
 "top": 667.89,
 "bottom": 642.831,
@@ -2111,7 +2111,7 @@
 {
 "order": 5,
 "kind": 0,
-"text": "[10] A. Y. Fu, L. Wenyin, and X. Deng. Detecting phishing web pages with visual similarity assessment based on earth mover’s distance (EMD).IEEE Trans. Dependable Sec. Comput., 3(4):301–311, 2006. [11] K. Grauman and T. Darrell. Fast contour matching using approximate earth mover’s distance. InCVPR (1), pages 220–227, 2004.",
+"text": "[10] A. Y. Fu, L. Wenyin, and X. Deng. Detecting phishing web pages with visual similarity assessment based on earth mover’s distance (EMD). IEEE Trans. Dependable Sec. Comput., 3(4):301–311, 2006. [11] K. Grauman and T. Darrell. Fast contour matching using approximate earth mover’s distance. In CVPR (1), pages 220–227, 2004.",
 "line_count": 5,
 "top": 639.994,
 "bottom": 596.006,
@@ -2122,7 +2122,7 @@
 {
 "order": 6,
 "kind": 0,
-"text": "7.CONCLUSION",
+"text": "7. CONCLUSION",
 "line_count": 1,
 "top": 626.633,
 "bottom": 615.885,
@@ -2133,7 +2133,7 @@
 {
 "order": 7,
 "kind": 0,
-"text": "In this paper, we studied the efﬁcient evaluation of similarity queries using Earth Mover’s Distance (EMD). First, we showed how we can adapt SIA, an algorithm originally proposed for spatial matching problems, to compute the EMD between two histograms efﬁciently. Then, we proposed a progressive reﬁnement strategy, which updates a lower bound for EMD during its computation, in order to abandon early a partial EMD reﬁnement, if the object can- not make it in the query result. Finally, we proposed a technique which concurrently handles the reﬁnement of multiple candidates, by dynamically reordering them and computing upper bounds that help to tighten the pruning threshold early. Our experiments show that our methods are very effective in practice, decreasing the over- all cost of EMD-based similarity queries by up to two orders of magnitude, compared to the state-of-the-art solution [25]. Note that although our discussion assumes that the histograms are normalized to sum up to the same values, EMD can also be ap- plied in cases where histograms are not normalized (in this case, a slightly different deﬁnition than that of Equation 2 is used to reﬂect the maximum ﬂow that could be sent fromqtop). In addition, it is not necessary that the two histograms have the same number or locations of bins. Our framework and solutions are not sensitive to these problem variants. Finally, note that our solution can also be used for evaluatingrangesimilarity queries, where the objective is to retrieve objects whose EMD toqdoes not exceed a given thresh- old . In this case, SIA and PB can directly be applied, however, DRO is not relevant because the threshold is ﬁxed and insensitive to the execution order. In the future, we plan to study the optimization of the reﬁnement step in similarity queries based on other expensive distance mea- sures (such as dynamic time warping).",
+"text": "In this paper, we studied the efﬁcient evaluation of similarity queries using Earth Mover’s Distance (EMD). First, we showed how we can adapt SIA, an algorithm originally proposed for spatial matching problems, to compute the EMD between two histograms efﬁciently. Then, we proposed a progressive reﬁnement strategy, which updates a lower bound for EMD during its computation, in order to abandon early a partial EMD reﬁnement, if the object can- not make it in the query result. Finally, we proposed a technique which concurrently handles the reﬁnement of multiple candidates, by dynamically reordering them and computing upper bounds that help to tighten the pruning threshold early. Our experiments show that our methods are very effective in practice, decreasing the over- all cost of EMD-based similarity queries by up to two orders of magnitude, compared to the state-of-the-art solution [25]. Note that although our discussion assumes that the histograms are normalized to sum up to the same values, EMD can also be ap- plied in cases where histograms are not normalized (in this case, a slightly different deﬁnition than that of Equation 2 is used to reﬂect the maximum ﬂow that could be sent from q to p). In addition, it is not necessary that the two histograms have the same number or locations of bins. Our framework and solutions are not sensitive to these problem variants. Finally, note that our solution can also be used for evaluating range similarity queries, where the objective is to retrieve objects whose EMD to q does not exceed a given thresh- old . In this case, SIA and PB can directly be applied, however, DRO is not relevant because the threshold is ﬁxed and insensitive to the execution order. In the future, we plan to study the optimization of the reﬁnement step in similarity queries based on other expensive distance mea- sures (such as dynamic time warping).",
 "line_count": 30,
 "top": 611.512,
 "bottom": 300.133,
@@ -2144,7 +2144,7 @@
 {
 "order": 8,
 "kind": 0,
-"text": "[12] F. S. Hillier and G. J. Lieberman.Introduction to Mathematical Programming. McGraw-Hill, 1990.",
+"text": "[12] F. S. Hillier and G. J. Lieberman. Introduction to Mathematical Programming. McGraw-Hill, 1990.",
 "line_count": 2,
 "top": 593.17,
 "bottom": 577.077,
@@ -2155,7 +2155,7 @@
 {
 "order": 9,
 "kind": 0,
-"text": "[13] M.-H. Jang, S.-W. Kim, C. Faloutsos, and S. Park. A linear-time approximation of the earth mover’s distance. InCIKM, pages 505–514, 2011.",
+"text": "[13] M.-H. Jang, S.-W. Kim, C. Faloutsos, and S. Park. A linear-time approximation of the earth mover’s distance. In CIKM, pages 505–514, 2011.",
 "line_count": 3,
 "top": 574.241,
 "bottom": 549.182,
@@ -2166,7 +2166,7 @@
 {
 "order": 10,
 "kind": 0,
-"text": "[14] H. J. Karloff, S. Khot, A. Mehta, and Y. Rabani. On earthmover distance, metric labeling, and 0-extension. InSTOC, pages 547–556, 2006.",
+"text": "[14] H. J. Karloff, S. Khot, A. Mehta, and Y. Rabani. On earthmover distance, metric labeling, and 0-extension. In STOC, pages 547–556, 2006.",
 "line_count": 3,
 "top": 546.345,
 "bottom": 521.287,
@@ -2177,7 +2177,7 @@
 {
 "order": 11,
 "kind": 0,
-"text": "[15] E. Levina and P. J. Bickel. The earth mover’s distance is the mallows distance: Some insights from statistics. InICCV, pages 251–256, 2001.",
+"text": "[15] E. Levina and P. J. Bickel. The earth mover’s distance is the mallows distance: Some insights from statistics. In ICCV, pages 251–256, 2001.",
 "line_count": 3,
 "top": 518.45,
 "bottom": 493.391,
@@ -2188,7 +2188,7 @@
 {
 "order": 12,
 "kind": 0,
-"text": "[16] N. Li, T. Li, and S. Venkatasubramanian. t-closeness: Privacy beyond k-anonymity and l-diversity. InICDE, pages 106–115, 2007.",
+"text": "[16] N. Li, T. Li, and S. Venkatasubramanian. t-closeness: Privacy beyond k-anonymity and l-diversity. In ICDE, pages 106–115, 2007.",
 "line_count": 2,
 "top": 490.555,
 "bottom": 474.462,
@@ -2221,7 +2221,7 @@
 {
 "order": 15,
 "kind": 0,
-"text": "[18] H. Ling and K. Okada. An efﬁcient earth mover’s distance algorithm for robust histogram comparison.IEEE Trans. Pattern Anal. Mach. Intell., 29(5):840–853, 2007.",
+"text": "[18] H. Ling and K. Okada. An efﬁcient earth mover’s distance algorithm for robust histogram comparison. IEEE Trans. Pattern Anal. Mach. Intell., 29(5):840–853, 2007.",
 "line_count": 3,
 "top": 443.73,
 "bottom": 418.671,
@@ -2254,7 +2254,7 @@
 {
 "order": 18,
 "kind": 0,
-"text": "[20] J. Puzicha, Y. Rubner, C. Tomasi, and J. M. Buhmann. Empirical evaluation of dissimilarity measures for color and texture. InICCV, pages 1165–1172, 1999.",
+"text": "[20] J. Puzicha, Y. Rubner, C. Tomasi, and J. M. Buhmann. Empirical evaluation of dissimilarity measures for color and texture. In ICCV, pages 1165–1172, 1999.",
 "line_count": 3,
 "top": 396.906,
 "bottom": 371.847,
@@ -2265,7 +2265,7 @@
 {
 "order": 19,
 "kind": 0,
-"text": "[21] Z. Ren, J. Yuan, and Z. Zhang. Robust hand gesture recognition based on ﬁnger-earth mover’s distance with a commodity depth camera. InACM Multimedia, pages 1093–1096, 2011.",
+"text": "[21] Z. Ren, J. Yuan, and Z. Zhang. Robust hand gesture recognition based on ﬁnger-earth mover’s distance with a commodity depth camera. In ACM Multimedia, pages 1093–1096, 2011.",
 "line_count": 3,
 "top": 369.01,
 "bottom": 343.952,
@@ -2276,7 +2276,7 @@
 {
 "order": 20,
 "kind": 0,
-"text": "[22] Y. Rubner and C. Tomasi.Perceptual Metrics for Image Database Navigation. Kluwer Academic Publishers, 2001.",
+"text": "[22] Y. Rubner and C. Tomasi. Perceptual Metrics for Image Database Navigation. Kluwer Academic Publishers, 2001.",
 "line_count": 2,
 "top": 341.115,
 "bottom": 325.023,
@@ -2287,7 +2287,7 @@
 {
 "order": 21,
 "kind": 0,
-"text": "[23] Y. Rubner, C. Tomasi, and L. J. Guibas. A metric for distributions with applications to image databases. InICCV, pages 59–66, 1998. [24] Y. Rubner, C. Tomasi, and L. J. Guibas. The earth mover’s distance as a metric for image retrieval.International Journal of Computer Vision, 40(2):99–121, 2000.",
+"text": "[23] Y. Rubner, C. Tomasi, and L. J. Guibas. A metric for distributions with applications to image databases. In ICCV, pages 59–66, 1998. [24] Y. Rubner, C. Tomasi, and L. J. Guibas. The earth mover’s distance as a metric for image retrieval. International Journal of Computer Vision, 40(2):99–121, 2000.",
 "line_count": 5,
 "top": 322.186,
 "bottom": 278.198,
@@ -2298,7 +2298,7 @@
 {
 "order": 22,
 "kind": 0,
-"text": "8.ACKNOWLEDGMENT",
+"text": "8. ACKNOWLEDGMENT",
 "line_count": 1,
 "top": 284.151,
 "bottom": 273.403,
@@ -2309,7 +2309,7 @@
 {
 "order": 23,
 "kind": 0,
-"text": "[25] B. E. Ruttenberg and A. K. Singh. Indexing the earth mover’s distance using normal distributions.PVLDB, 5(3):205–216, 2011. [26] R. Sandler and M. Lindenbaum. Nonnegative matrix factorization with earth mover’s distance metric. InCVPR, pages 1873–1880, 2009.",
+"text": "[25] B. E. Ruttenberg and A. K. Singh. Indexing the earth mover’s distance using normal distributions. PVLDB, 5(3):205–216, 2011. [26] R. Sandler and M. Lindenbaum. Nonnegative matrix factorization with earth mover’s distance metric. In CVPR, pages 1873–1880, 2009.",
 "line_count": 5,
 "top": 275.362,
 "bottom": 231.374,
@@ -2331,7 +2331,7 @@
 {
 "order": 25,
 "kind": 0,
-"text": "[27] S. Shirdhonkar and D. W. Jacobs. Approximate earth mover’s distance in linear time. InCVPR, pages 1–8, 2008.",
+"text": "[27] S. Shirdhonkar and D. W. Jacobs. Approximate earth mover’s distance in linear time. In CVPR, pages 1–8, 2008.",
 "line_count": 2,
 "top": 228.537,
 "bottom": 212.445,
@@ -2342,7 +2342,7 @@
 {
 "order": 26,
 "kind": 0,
-"text": "[28] R. Typke, P. Giannopoulos, R. C. Veltkamp, F. Wiering, and R. van Oostrum. Using transportation distances for measuring melodic similarity. InISMIR, pages 107–114, 2003.",
+"text": "[28] R. Typke, P. Giannopoulos, R. C. Veltkamp, F. Wiering, and R. van Oostrum. Using transportation distances for measuring melodic similarity. In ISMIR, pages 107–114, 2003.",
 "line_count": 3,
 "top": 209.608,
 "bottom": 184.549,
@@ -2353,7 +2353,7 @@
 {
 "order": 27,
 "kind": 0,
-"text": "9.REFERENCES",
+"text": "9. REFERENCES",
 "line_count": 1,
 "top": 203.188,
 "bottom": 192.44,
@@ -2364,7 +2364,7 @@
 {
 "order": 28,
 "kind": 0,
-"text": "[1] R. K. Ahuja, T. L. Magnanti, and J. B. Orlin.Network ﬂows: theory, algorithms and applications. Prentice Hall, 1993.",
+"text": "[1] R. K. Ahuja, T. L. Magnanti, and J. B. Orlin. Network ﬂows: theory, algorithms and applications. Prentice Hall, 1993.",
 "line_count": 2,
 "top": 191.675,
 "bottom": 175.583,
@@ -2375,7 +2375,7 @@
 {
 "order": 29,
 "kind": 0,
-"text": "[29] L. H. U, K. Mouratidis, M. L. Yiu, and N. Mamoulis. Optimal matching between spatial datasets under capacity constraints.ACM Trans. Database Syst., 35(2), 2010.",
+"text": "[29] L. H. U, K. Mouratidis, M. L. Yiu, and N. Mamoulis. Optimal matching between spatial datasets under capacity constraints. ACM Trans. Database Syst., 35(2), 2010.",
 "line_count": 3,
 "top": 181.713,
 "bottom": 156.654,
@@ -2386,7 +2386,7 @@
 {
 "order": 30,
 "kind": 0,
-"text": "[2] A. Andoni, K. D. Ba, P. Indyk, and D. P. Woodruff. Efﬁcient sketches for earth-mover distance, with applications. InFOCS, pages 324–330, 2009.",
+"text": "[2] A. Andoni, K. D. Ba, P. Indyk, and D. P. Woodruff. Efﬁcient sketches for earth-mover distance, with applications. In FOCS, pages 324–330, 2009.",
 "line_count": 3,
 "top": 172.746,
 "bottom": 147.688,
@@ -2397,7 +2397,7 @@
 {
 "order": 31,
 "kind": 0,
-"text": "[30] M. Wichterich, I. Assent, P. Kranen, and T. Seidl. Efﬁcient EMD-based similarity search in multimedia databases via ﬂexible dimensionality reduction. InSIGMOD, pages 199–212, 2008.",
+"text": "[30] M. Wichterich, I. Assent, P. Kranen, and T. Seidl. Efﬁcient EMD-based similarity search in multimedia databases via ﬂexible dimensionality reduction. In SIGMOD, pages 199–212, 2008.",
 "line_count": 3,
 "top": 153.817,
 "bottom": 128.759,
@@ -2408,7 +2408,7 @@
 {
 "order": 32,
 "kind": 0,
-"text": "[3] A. Andoni, P. Indyk, and R. Krauthgamer. Earth mover distance over high-dimensional spaces. InSODA, pages 343–352, 2008.",
+"text": "[3] A. Andoni, P. Indyk, and R. Krauthgamer. Earth mover distance over high-dimensional spaces. In SODA, pages 343–352, 2008.",
 "line_count": 2,
 "top": 144.851,
 "bottom": 128.759,
@@ -2419,7 +2419,7 @@
 {
 "order": 33,
 "kind": 1,
-"text": "[4] D. Applegate, T. Dasu, S. Krishnan, and S. Urbanek. Unsupervised clustering of multidimensional distributions using earth mover distance. InKDD, pages 636–644, 2011.",
+"text": "[4] D. Applegate, T. Dasu, S. Krishnan, and S. Urbanek. Unsupervised clustering of multidimensional distributions using earth mover distance. In KDD, pages 636–644, 2011.",
 "line_count": 3,
 "top": 125.922,
 "bottom": 100.863,
@@ -2432,7 +2432,7 @@
 {
 "order": 34,
 "kind": 1,
-"text": "[31] J. Xu, Q. Bai, Y. Gu, A. K. H. Tung, G. Wang, G. Yu, and Z. Zhang. EUDEMON: A system for online video frame copy detection by earth mover’s distance. InICDE, pages 1233–1236, 2012.",
+"text": "[31] J. Xu, Q. Bai, Y. Gu, A. K. H. Tung, G. Wang, G. Yu, and Z. Zhang. EUDEMON: A system for online video frame copy detection by earth mover’s distance. In ICDE, pages 1233–1236, 2012.",
 "line_count": 3,
 "top": 125.922,
 "bottom": 100.863,
@@ -2445,7 +2445,7 @@
 {
 "order": 35,
 "kind": 1,
-"text": "[32] J. Xu, Z. Zhang, A. K. H. Tung, and G. Yu. Efﬁcient and effective similarity search over probabilistic data based on earth mover’s distance.PVLDB, 3(1):758–769, 2010.",
+"text": "[32] J. Xu, Z. Zhang, A. K. H. Tung, and G. Yu. Efﬁcient and effective similarity search over probabilistic data based on earth mover’s distance. PVLDB, 3(1):758–769, 2010.",
 "line_count": 3,
 "top": 98.027,
 "bottom": 72.968,
