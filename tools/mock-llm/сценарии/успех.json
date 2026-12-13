@@ -1,6 +1,30 @@
 {
-  "описание": "Успешный ответ модели: один вызов, полный OpenAI-совместимый ответ",
+  "описание": "Успешный ответ модели: ответ выбирается по признаку в запросе, иначе порядковый",
   "ответы": [
+    {
+      "еслиСодержит": "Reply with JSON only:",
+      "код": 200,
+      "тело": {
+        "id": "мок-раскрытие",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"subsections\": [{\"title\": \"Мок-подраздел\", \"page\": 2}]}"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 21,
+          "completion_tokens": 9,
+          "total_tokens": 30
+        }
+      }
+    },
     {
       "код": 200,
       "тело": {
