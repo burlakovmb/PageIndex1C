@@ -6,6 +6,7 @@
     <value>Очистка событий диалогов</value>
   </synonym>
   <methodName>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОчиститьУстаревшиеСобытия</methodName>
+  <use>true</use>
   <restartCountOnFailure>3</restartCountOnFailure>
   <restartIntervalOnFailure>10</restartIntervalOnFailure>
 </mdclass:ScheduledJob>
