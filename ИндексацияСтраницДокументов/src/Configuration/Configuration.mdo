@@ -79,7 +79,7 @@
   <commonModules>CommonModule.ИндексацияСтраницДокументовДокументыСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовЗаголовкиСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовЗаданияИндексацииСервер</commonModules>
-  <commonModules>CommonModule.ИндексацияСтраницДокументовИменованиеКлиентСервер</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовИменованиеСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовИндексацияMarkdownСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовИнструментыАгентаСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовИнтеграцияCloudСервер</commonModules>
