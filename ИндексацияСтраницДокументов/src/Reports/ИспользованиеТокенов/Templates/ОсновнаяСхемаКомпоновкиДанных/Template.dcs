@@ -52,6 +52,18 @@
 			</v8:item>
 		</title>
 	</calculatedField>
+	<totalField>
+		<dataPath>ТокеныЗапроса</dataPath>
+		<expression>Сумма(ТокеныЗапроса)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ТокеныОтвета</dataPath>
+		<expression>Сумма(ТокеныОтвета)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЧислоВызовов</dataPath>
+		<expression>Сумма(ЧислоВызовов)</expression>
+	</totalField>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="v8:LocalStringType">
