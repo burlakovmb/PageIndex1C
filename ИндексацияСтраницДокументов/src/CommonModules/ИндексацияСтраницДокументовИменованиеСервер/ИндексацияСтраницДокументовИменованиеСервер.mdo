@@ -3,7 +3,9 @@
   <name>ИндексацияСтраницДокументовИменованиеСервер</name>
   <synonym>
     <key>ru</key>
-    <value>Индексация страниц документов: именование</value>
+    <value>Индексация страниц документов: именование (сервер)</value>
   </synonym>
   <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
 </mdclass:CommonModule>
