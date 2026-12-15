@@ -1,0 +1,52 @@
+{
+  "описание": "Успешный ответ модели: ответ выбирается по признаку в запросе, иначе порядковый",
+  "ответы": [
+    {
+      "еслиСодержит": "Reply with JSON only:",
+      "код": 200,
+      "тело": {
+        "id": "мок-раскрытие",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"subsections\": [{\"title\": \"Мок-подраздел\", \"page\": 2}]}"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 21,
+          "completion_tokens": 9,
+          "total_tokens": 30
+        }
+      }
+    },
+    {
+      "код": 200,
+      "тело": {
+        "id": "мок-1",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "{\"summary\": \"Краткое описание по моку\"}"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 12,
+          "completion_tokens": 7,
+          "total_tokens": 19
+        }
+      }
+    }
+  ]
+}

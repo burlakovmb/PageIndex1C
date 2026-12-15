@@ -1,0 +1,46 @@
+{
+  "описание": "Два временных отказа 500, затем успех: проверка политики повторов",
+  "ответы": [
+    {
+      "код": 500,
+      "тело": {
+        "error": {
+          "message": "временный отказ сервера",
+          "type": "server_error"
+        }
+      }
+    },
+    {
+      "код": 500,
+      "тело": {
+        "error": {
+          "message": "временный отказ сервера",
+          "type": "server_error"
+        }
+      }
+    },
+    {
+      "код": 200,
+      "тело": {
+        "id": "мок-3",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Ответ после двух повторов"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 15,
+          "completion_tokens": 5,
+          "total_tokens": 20
+        }
+      }
+    }
+  ]
+}
