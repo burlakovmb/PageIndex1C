@@ -167,4 +167,12 @@
       <fullTextSearch>Use</fullTextSearch>
     </attributes>
   </tabularSections>
+  <forms uuid="18d75630-f2a1-4a6b-897e-22c94f5b881b">
+    <name>ФормаДиалога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Диалог с документом</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
 </mdclass:Catalog>
