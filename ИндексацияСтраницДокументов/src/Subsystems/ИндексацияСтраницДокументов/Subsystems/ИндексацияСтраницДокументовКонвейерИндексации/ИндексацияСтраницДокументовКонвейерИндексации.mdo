@@ -19,6 +19,6 @@
   <content>CommonModule.ИндексацияСтраницДокументовСборкаДереваСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовОптимизацияДереваСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовПараллелизмИндексацииСервер</content>
-  <content>CommonModule.ИндексацияСтраницДокументовИменованиеКлиентСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовИменованиеСервер</content>
   <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
 </mdclass:Subsystem>
