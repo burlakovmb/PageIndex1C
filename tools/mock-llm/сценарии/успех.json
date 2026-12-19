@@ -47,6 +47,40 @@
           "total_tokens": 19
         }
       }
+    },
+    {
+      "еслиСодержит": "\"tools\"",
+      "код": 200,
+      "тело": {
+        "id": "мок-вызов-инструмента",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": null,
+              "tool_calls": [
+                {
+                  "id": "вызов-1",
+                  "type": "function",
+                  "function": {
+                    "name": "get_document",
+                    "arguments": "{\"doc_name\": \"prml\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 30,
+          "completion_tokens": 12,
+          "total_tokens": 42
+        }
+      }
     }
   ]
 }
