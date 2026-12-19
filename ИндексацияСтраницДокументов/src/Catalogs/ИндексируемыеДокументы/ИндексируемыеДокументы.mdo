@@ -227,4 +227,12 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="cd1dead8-fe75-4b8f-b94a-0f9acad698d8">
+    <name>ФормаКарточки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карточка документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
 </mdclass:Catalog>

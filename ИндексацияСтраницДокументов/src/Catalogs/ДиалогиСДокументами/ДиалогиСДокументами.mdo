@@ -175,4 +175,12 @@
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
   </forms>
+  <forms uuid="f8a1fbe9-1db3-437a-aee7-ad7b47f832db">
+    <name>ФормаСпискаДиалогов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список диалогов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+  </forms>
 </mdclass:Catalog>
