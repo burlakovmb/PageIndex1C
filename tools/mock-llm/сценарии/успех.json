@@ -2,6 +2,50 @@
   "описание": "Успешный ответ модели: ответ выбирается по признаку в запросе, иначе порядковый",
   "ответы": [
     {
+      "еслиСодержит": "LIMITTEST",
+      "код": 200,
+      "тело": {
+        "id": "мок-рант-предел-ходов",
+        "object": "chat.completion",
+        "model": "deepseek-chat",
+        "choices": [
+          {
+            "index": 0,
+            "finish_reason": "tool_calls",
+            "message": {
+              "role": "assistant",
+              "content": null,
+              "tool_calls": [
+                {
+                  "id": "вызов-предел",
+                  "type": "function",
+                  "function": {
+                    "name": "get_document_structure",
+                    "arguments": "{\"doc_name\": \"Тестовый документ инструментов\"}"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 100,
+          "completion_tokens": 15,
+          "total_tokens": 115
+        }
+      }
+    },
+    {
+      "еслиСодержит": "ERRORTEST",
+      "код": 401,
+      "тело": {
+        "error": {
+          "message": "мок: нет доступа",
+          "type": "authentication_error"
+        }
+      }
+    },
+    {
       "еслиСодержит": "tool_call_id",
       "код": 200,
       "тело": {
