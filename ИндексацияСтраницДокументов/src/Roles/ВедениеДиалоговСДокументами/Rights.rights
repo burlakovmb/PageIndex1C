@@ -30,6 +30,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.СпаныСтраницДокументов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ТекстыСтраницДокументов</name>
 		<right>
 			<name>Read</name>

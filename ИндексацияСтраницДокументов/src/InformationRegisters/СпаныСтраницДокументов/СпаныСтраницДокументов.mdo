@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a329639-199f-42f2-8248-01c608abfc95">
+  <producedTypes>
+    <selectionType typeId="d33d5ea2-e164-4819-8f20-4ac2ddc9f638" valueTypeId="ba731b16-1b9e-495b-b0fb-c6e35054cacb"/>
+    <listType typeId="6fb5a056-fe9d-460c-8988-41b0aad4e43d" valueTypeId="8af6fd3a-2aaf-4a14-bc4a-a421749bcfd6"/>
+    <managerType typeId="e1dde69f-36be-46fa-a588-513125a8ff0b" valueTypeId="13779ded-9be7-4629-82c6-908cc2c12ebb"/>
+    <recordSetType typeId="29b982ba-a6c3-4e94-a4d4-d3783590afbd" valueTypeId="5f0903b6-fca6-4bfc-9247-fef9951595dd"/>
+    <recordKeyType typeId="3448dc99-d524-41b3-b2ba-4eb026271c16" valueTypeId="9d85bec0-0b0d-4927-9606-fd2197ea6287"/>
+    <recordType typeId="a402da75-434c-4b65-ab51-e5ebb932a668" valueTypeId="fde077e3-57b3-46df-afa8-d26d8d6c48f3"/>
+    <recordManagerType typeId="f82e0577-b7d1-4937-8582-2680a07af8b0" valueTypeId="4607c20e-45ee-4f52-ba27-bea980e76044"/>
+  </producedTypes>
+  <name>СпаныСтраницДокументов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спаны страниц документов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="31e7d6e9-0dfb-473b-9187-23636512579b">
+    <name>Спаны</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спаны</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1c7ff708-9b3c-43db-98d3-86fc59544a13">
+    <name>ШиринаСтраницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ширина страницы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="703e65ca-932e-411e-bef3-0eb7069aea75">
+    <name>ВысотаСтраницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Высота страницы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="e6e7ac6e-82cf-4410-9c96-d6513d58013b">
+    <name>Документ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИндексируемыеДокументы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="22e3205f-280b-492c-9c5c-6bbce7cbfdab">
+    <name>НомерСтраницы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер страницы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -15,5 +15,6 @@
   <content>Role.ЧтениеИндексируемыхДокументов</content>
   <content>Role.ИзменениеИндексируемыхДокументов</content>
   <content>Role.ЗапускИндексацииДокументов</content>
+  <content>InformationRegister.СпаныСтраницДокументов</content>
   <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
 </mdclass:Subsystem>

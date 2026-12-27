@@ -95,7 +95,9 @@
   <commonModules>CommonModule.ИндексацияСтраницДокументовОптимизацияДереваСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовПараллелизмИндексацииСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовПереопределяемый</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовРендерСтраницыСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовСборкаДереваСервер</commonModules>
+  <commonModules>CommonModule.ИндексацияСтраницДокументовСпаныСтраницСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовСтатистикаДокументаСервер</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхПовтИсп</commonModules>
   <commonModules>CommonModule.ИндексацияСтраницДокументовТаблицыДанныхСервер</commonModules>
@@ -140,5 +142,6 @@
   <informationRegisters>InformationRegister.ЗаданияИндексации</informationRegisters>
   <informationRegisters>InformationRegister.СобытияДиалогов</informationRegisters>
   <informationRegisters>InformationRegister.СообщенияДиалогов</informationRegisters>
+  <informationRegisters>InformationRegister.СпаныСтраницДокументов</informationRegisters>
   <informationRegisters>InformationRegister.ТекстыСтраницДокументов</informationRegisters>
 </mdclass:Configuration>
