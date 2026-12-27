@@ -28,5 +28,7 @@
   <content>CommonModule.ИндексацияСтраницДокументовСтатистикаДокументаСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовКлассификацияСервер</content>
   <content>CommonModule.ИндексацияСтраницДокументовЗаголовкиСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовСпаныСтраницСервер</content>
+  <content>CommonModule.ИндексацияСтраницДокументовРендерСтраницыСервер</content>
   <parentSubsystem>Subsystem.ИндексацияСтраницДокументов</parentSubsystem>
 </mdclass:Subsystem>

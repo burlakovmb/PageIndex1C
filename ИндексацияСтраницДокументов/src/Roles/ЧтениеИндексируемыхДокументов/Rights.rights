@@ -11,6 +11,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.СпаныСтраницДокументов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПапкиДокументов</name>
 		<right>
 			<name>Read</name>
