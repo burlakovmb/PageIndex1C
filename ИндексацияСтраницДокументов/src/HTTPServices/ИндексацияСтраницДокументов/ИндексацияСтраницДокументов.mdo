@@ -13,7 +13,6 @@
     <template>/documents</template>
     <methods uuid="82b88991-5978-4da7-8ed7-a933bcc6c3b8">
       <name>ПолучитьДокументы</name>
-      <httpMethod>GET</httpMethod>
       <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументыGET</handler>
     </methods>
     <methods uuid="c5dbf5e8-4905-4404-9f7e-49e3b0f6b415">
@@ -27,7 +26,6 @@
     <template>/documents/{doc_id}</template>
     <methods uuid="f36e604b-d19b-429d-a00a-4a926252b886">
       <name>ПолучитьДокумент</name>
-      <httpMethod>GET</httpMethod>
       <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДокументGET</handler>
     </methods>
     <methods uuid="46ef9bb9-e107-49a2-8dbf-ce5531a0ccdd">
@@ -41,7 +39,6 @@
     <template>/documents/{doc_id}/tree</template>
     <methods uuid="4d418ce0-d958-4565-9720-fdab2cb06a0d">
       <name>ПолучитьДерево</name>
-      <httpMethod>GET</httpMethod>
       <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикДеревоGET</handler>
     </methods>
   </urlTemplates>
@@ -50,7 +47,6 @@
     <template>/documents/{doc_id}/pages</template>
     <methods uuid="33520584-e6cb-41e4-9baf-ccbdaa826784">
       <name>ПолучитьСтраницы</name>
-      <httpMethod>GET</httpMethod>
       <handler>CommonModule.ИндексацияСтраницДокументовДокументыСервер.ОбработчикСтраницыGET</handler>
     </methods>
   </urlTemplates>
@@ -61,6 +57,15 @@
       <name>ЗавершитьЧат</name>
       <httpMethod>POST</httpMethod>
       <handler>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОбработчикЧатЗавершенияPOST</handler>
+    </methods>
+    <methods uuid="3b3fdeaf-2d5d-4a47-815c-e25b22efeb12">
+      <name>ПолучитьЗадание</name>
+      <handler>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОбработчикЧатЗавершенияGET</handler>
+    </methods>
+    <methods uuid="69006f14-85cc-4259-93f8-df1f887dce50">
+      <name>ОтменитьЗадание</name>
+      <httpMethod>DELETE</httpMethod>
+      <handler>CommonModule.ИндексацияСтраницДокументовАгентЧатаСервер.ОбработчикЧатЗавершенияDELETE</handler>
     </methods>
   </urlTemplates>
   <urlTemplates uuid="1840c1b8-abd9-49b0-81d5-6a5849fab1fc">
